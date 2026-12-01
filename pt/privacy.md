@@ -86,11 +86,13 @@ Os mapas já consultados e as zonas descarregadas ficam no iPhone para utilizaç
 
 Tudo o que precede vale também para a versão Android (onde esta página diz «iPhone», leia «telemóvel»). Eis o que muda:
 
-- **Sem serviços Apple**: nem Apple Mapas nem Apple Intelligence. A pesquisa de um local ou de uma morada é enviada ao IGN (Géoplateforme). A app não usa o Google Maps nem qualquer serviço de mapas da Google.
-- **Textos redigidos (índice de crescimento, parecer sobre uma fotografia)**: são produzidos no telemóvel, quer pelo Gemini Nano, gerido pelo sistema Android (Google AICore), quer por um modelo de linguagem descarregado uma só vez, a seu pedido, do **Hugging Face** (huggingface.co): o Hugging Face vê o pedido do ficheiro, como em qualquer descarregamento, mas nenhum dado da app é enviado. Nenhuma fotografia é enviada.
-- **Saúde**: o Health Connect substitui o HealthKit. A app escreve lá as suas caminhadas (percurso, distância, desnível), apenas com a sua autorização, pedida uma vez, e não lê nenhum dado de saúde.
-- **Autorizações adicionais**: Bluetooth, para saber se o telemóvel está ligado a um carro (lembrete de um percurso ainda ativo), e reconhecimento de atividade (facultativo), para detetar uma viagem de veículo. Estas informações ficam no telemóvel.
-- **Cópia de segurança**: se a ativar, os seus dados são incluídos na cópia de segurança Android do telemóvel, gerida pela Google.
+- **Sem serviços Apple**: nem Apple Mapas nem Apple Intelligence. A pesquisa de um local ou de uma morada, e o nome do local de um spot, de um percurso ou de uma zona descarregada, são pedidos ao IGN (Géoplateforme) a partir das coordenadas em causa. A app não usa nenhum serviço de mapas da Google.
+- **Serviços Google Play**: como qualquer app Android, o SnapSpot apoia-se nos Serviços Google Play do dispositivo para a localização, a deteção de uma viagem de veículo, a realidade aumentada (ARCore) e o Gemini Nano (ver abaixo). O SnapSpot não envia à Google nem fotografias nem localização.
+- **Textos redigidos (índice de crescimento, parecer sobre uma fotografia)**: são produzidos no telemóvel, quer pelo Gemini Nano, gerido pelo sistema Android (Google AICore) quando o telemóvel o oferece (nada a descarregar), quer por um modelo de linguagem descarregado do **Hugging Face** (huggingface.co), apenas por ação sua ou se aceitar a oferta apresentada: o Hugging Face vê o pedido do ficheiro, como em qualquer descarregamento, mas nenhum dado da app é enviado. Nenhuma fotografia é enviada.
+- **Descarregamentos de modelos** (GitHub, Hugging Face): por predefinição por Wi-Fi ou numa ligação sem tarifa por consumo; uma caixa permite autorizar os dados móveis.
+- **Saúde**: o Health Connect substitui o HealthKit. Se ativar a opção e conceder a autorização, a app escreve lá as suas caminhadas (percurso, distância, desnível); não lê nenhum dado de saúde.
+- **Autorizações**: câmara; localização precisa ou aproximada (durante a gravação de um percurso é usada por um serviço em primeiro plano, assinalado por uma notificação); fotografias que escolher, com a sua localização; notificações; vibração. Facultativas: Bluetooth (para saber se o telemóvel está ligado a um carro) e reconhecimento de atividade (para detetar uma viagem de veículo e propor parar um percurso); sem elas, a deteção de carro fica simplesmente desativada. Estas informações ficam no telemóvel.
+- **Cópia de segurança**: os dados da app (spots, percursos, marcadores, definições, miniaturas) são incluídos na cópia de segurança automática do Android e na transferência para um telemóvel novo, ambas geridas pela Google. Define-se nas definições do telemóvel, não no SnapSpot.
 
 ## Este site
 

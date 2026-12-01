@@ -86,11 +86,13 @@ Reeds bekeken kaarten en gedownloade gebieden blijven op de iPhone voor gebruik 
 
 Alles hierboven geldt ook voor de Android-versie (waar deze pagina ‘iPhone’ zegt, lees ‘telefoon’). Dit verschilt:
 
-- **Geen Apple-diensten**: geen Apple Kaarten en geen Apple Intelligence. Het zoeken naar een plaats of adres wordt naar IGN (Géoplateforme) gestuurd. De app gebruikt geen Google Maps en geen enkele kaartdienst van Google.
-- **Geschreven teksten (groei-index, oordeel over een foto)**: ze worden op de telefoon gemaakt, door Gemini Nano, uitgevoerd door het Android-systeem (Google AICore), of door een taalmodel dat eenmalig, op uw verzoek, wordt gedownload van **Hugging Face** (huggingface.co): Hugging Face ziet het verzoek om het bestand, zoals bij elke download, maar er worden geen gegevens van de app verstuurd. Er wordt geen foto verstuurd.
-- **Gezondheid**: Health Connect vervangt HealthKit. De app schrijft uw wandelingen daar weg (route, afstand, hoogteverschil), alleen met uw toestemming, eenmalig gevraagd, en leest geen gezondheidsgegevens.
-- **Extra toestemmingen**: Bluetooth, om te weten of de telefoon met een auto is verbonden (herinnering aan een nog actieve route), en activiteitsherkenning (optioneel), om een rit in een voertuig te herkennen. Deze informatie blijft op de telefoon.
-- **Back-up**: als u die inschakelt, zijn uw gegevens opgenomen in de Android-back-up van uw telefoon, beheerd door Google.
+- **Geen Apple-diensten**: geen Apple Kaarten en geen Apple Intelligence. Het zoeken naar een plaats of adres, en de plaatsnaam van een spot, een route of een gedownload gebied, worden bij IGN (Géoplateforme) opgevraagd aan de hand van de betreffende coördinaten. De app gebruikt geen kaartdienst van Google.
+- **Google Play-services**: zoals elke Android-app steunt SnapSpot op de Google Play-services van het toestel voor de locatie, het herkennen van een rit in een voertuig, augmented reality (ARCore) en Gemini Nano (zie hieronder). SnapSpot stuurt Google geen foto's en geen locatie.
+- **Geschreven teksten (groei-index, oordeel over een foto)**: ze worden op de telefoon gemaakt, door Gemini Nano, uitgevoerd door het Android-systeem (Google AICore) als de telefoon het aanbiedt (niets te downloaden), of door een taalmodel van **Hugging Face** (huggingface.co), alleen op uw actie of als u het getoonde aanbod accepteert: Hugging Face ziet het verzoek om het bestand, zoals bij elke download, maar er worden geen gegevens van de app verstuurd. Er wordt geen foto verstuurd.
+- **Modeldownloads** (GitHub, Hugging Face): standaard via wifi of een onbeperkte verbinding; met een selectievakje kunt u mobiele data toestaan.
+- **Gezondheid**: Health Connect vervangt HealthKit. Als u de optie inschakelt en toestemming geeft, schrijft de app uw wandelingen daar weg (route, afstand, hoogteverschil); ze leest geen gezondheidsgegevens.
+- **Toestemmingen**: camera; nauwkeurige of geschatte locatie (tijdens het opnemen van een route wordt ze gebruikt door een voorgrondservice, aangegeven met een melding); foto's die u kiest, met hun locatie; meldingen; trillen. Optioneel: Bluetooth (om te weten of de telefoon met een auto is verbonden) en activiteitsherkenning (om een rit in een voertuig te herkennen en voor te stellen een route te stoppen); zonder deze is de autodetectie gewoon uitgeschakeld. Deze informatie blijft op de telefoon.
+- **Back-up**: de gegevens van de app (spots, routes, markeringen, instellingen, miniaturen) zijn opgenomen in de automatische Android-back-up en in de overdracht naar een nieuwe telefoon, beide beheerd door Google. Dit stelt u in via de instellingen van de telefoon, niet in SnapSpot.
 
 ## Deze website
 

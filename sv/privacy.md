@@ -86,11 +86,13 @@ Kartor som redan visats och nedladdade områden stannar på iPhone för användn
 
 Allt ovan gäller även Android-versionen (där sidan säger ”iPhone”, läs ”telefon”). Det här skiljer sig:
 
-- **Inga Apple-tjänster**: varken Apple Kartor eller Apple Intelligence. Sökning efter en plats eller adress skickas till IGN (Géoplateforme). Appen använder varken Google Maps eller någon kartjänst från Google.
-- **Skrivna texter (växtindex, omdöme om ett foto)**: de skapas på telefonen, antingen av Gemini Nano, som körs av Android-systemet (Google AICore), eller av en språkmodell som hämtas en gång, på din begäran, från **Hugging Face** (huggingface.co): Hugging Face ser begäran om filen, som vid alla nedladdningar, men inga data från appen skickas. Inget foto skickas.
-- **Hälsa**: Health Connect ersätter HealthKit. Appen skriver dina vandringar dit (rutt, distans, höjdskillnad), bara med ditt tillstånd, som frågas en gång, och läser inga hälsodata.
-- **Ytterligare behörigheter**: Bluetooth, för att veta om telefonen är ansluten till en bil (påminnelse om en rutt som fortfarande pågår), och aktivitetsigenkänning (valfri), för att upptäcka en färd i fordon. Den informationen stannar på telefonen.
-- **Säkerhetskopia**: om du slår på den ingår dina data i telefonens Android-säkerhetskopia, som hanteras av Google.
+- **Inga Apple-tjänster**: varken Apple Kartor eller Apple Intelligence. Sökning efter en plats eller adress, och platsnamnet för ett ställe, en rutt eller ett nedladdat område, efterfrågas hos IGN (Géoplateforme) utifrån aktuella koordinater. Appen använder ingen kartjänst från Google.
+- **Google Play-tjänster**: som alla Android-appar förlitar sig SnapSpot på enhetens Google Play-tjänster för position, igenkänning av en färd i fordon, förstärkt verklighet (ARCore) och Gemini Nano (se nedan). SnapSpot skickar varken foton eller position till Google.
+- **Skrivna texter (växtindex, omdöme om ett foto)**: de skapas på telefonen, antingen av Gemini Nano, som körs av Android-systemet (Google AICore) när telefonen erbjuder det (inget att hämta), eller av en språkmodell som hämtas från **Hugging Face** (huggingface.co), bara på din åtgärd eller om du accepterar erbjudandet som visas: Hugging Face ser begäran om filen, som vid alla nedladdningar, men inga data från appen skickas. Inget foto skickas.
+- **Modellnedladdningar** (GitHub, Hugging Face): som standard via wifi eller en obegränsad anslutning; en kryssruta låter dig tillåta mobildata.
+- **Hälsa**: Health Connect ersätter HealthKit. Om du slår på alternativet och ger tillstånd skriver appen dina vandringar dit (rutt, distans, höjdskillnad); den läser inga hälsodata.
+- **Behörigheter**: kamera; exakt eller ungefärlig position (under inspelning av en rutt används den av en förgrundstjänst, som visas med en avisering); foton som du väljer, med deras position; aviseringar; vibration. Valfria: Bluetooth (för att veta om telefonen är ansluten till en bil) och aktivitetsigenkänning (för att upptäcka en färd i fordon och föreslå att en rutt stoppas); utan dem är bildetekteringen helt enkelt avstängd. Den informationen stannar på telefonen.
+- **Säkerhetskopia**: appens data (ställen, rutter, markörer, inställningar, miniatyrer) ingår i Androids automatiska säkerhetskopia och i överföringen till en ny telefon, båda hanterade av Google. Den ställs in i telefonens inställningar, inte i SnapSpot.
 
 ## Den här webbplatsen
 

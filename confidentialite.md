@@ -85,11 +85,13 @@ Les cartes déjà consultées et les zones téléchargées restent sur l'iPhone 
 
 Tout ce qui précède vaut aussi pour la version Android (là où la page dit « iPhone », lisez « téléphone »). Voici ce qui diffère :
 
-- **Pas de service Apple** : ni Apple Plans ni Apple Intelligence. La recherche d'un lieu ou d'une adresse est envoyée à l'IGN (Géoplateforme). L'app n'utilise ni Google Maps ni aucun service de cartes de Google.
-- **Textes rédigés (indice de pousse, avis sur une photo)** : ils sont produits sur le téléphone, soit par Gemini Nano, géré par le système Android (Google AICore), soit par un modèle de langage téléchargé une seule fois, à votre demande, depuis **Hugging Face** (huggingface.co) : Hugging Face voit la demande du fichier, comme pour tout téléchargement, mais aucune donnée de l'app n'est envoyée. Aucune photo n'est envoyée.
-- **Santé** : Health Connect remplace HealthKit. L'app y écrit vos randonnées (tracé, distance, dénivelé), seulement avec votre autorisation demandée une fois, et ne lit aucune donnée de santé.
-- **Autorisations supplémentaires** : Bluetooth, pour savoir si le téléphone est relié à une voiture (rappel d'un parcours encore actif), et reconnaissance d'activité (facultative), pour détecter un trajet en véhicule. Ces informations restent sur le téléphone.
-- **Sauvegarde** : si vous l'activez, vos données sont incluses dans la sauvegarde Android de votre téléphone, gérée par Google.
+- **Pas de service Apple** : ni Apple Plans ni Apple Intelligence. La recherche d'un lieu ou d'une adresse, et le nom du lieu d'un spot, d'un parcours ou d'une zone téléchargée, sont demandés à l'IGN (Géoplateforme) à partir des coordonnées concernées. L'app n'utilise aucun service de cartes de Google.
+- **Services Google Play** : comme toute app Android, SnapSpot s'appuie sur les Services Google Play de l'appareil pour la position, la détection d'un trajet en véhicule, la réalité augmentée (ARCore) et Gemini Nano (voir plus bas). SnapSpot n'envoie à Google ni photo ni position.
+- **Textes rédigés (indice de pousse, avis sur une photo)** : ils sont produits sur le téléphone, soit par Gemini Nano, géré par le système Android (Google AICore) quand le téléphone le propose (rien à télécharger), soit par un modèle de langage téléchargé depuis **Hugging Face** (huggingface.co), seulement sur votre action ou si vous acceptez l'offre affichée : Hugging Face voit la demande du fichier, comme pour tout téléchargement, mais aucune donnée de l'app n'est envoyée. Aucune photo n'est envoyée.
+- **Téléchargements de modèles** (GitHub, Hugging Face) : en Wi-Fi, ou sur une connexion non facturée, par défaut ; une case permet d'autoriser les données mobiles.
+- **Santé** : Health Connect remplace HealthKit. Si vous activez l'option et accordez l'autorisation, l'app y écrit vos randonnées (tracé, distance, dénivelé) ; elle ne lit aucune donnée de santé.
+- **Autorisations** : caméra ; position précise ou approximative (pendant l'enregistrement d'un parcours, elle est utilisée par un service au premier plan, signalé par une notification) ; photos que vous choisissez, avec leur position ; notifications ; vibration. Facultatives : Bluetooth (savoir si le téléphone est relié à une voiture) et reconnaissance d'activité (détecter un trajet en véhicule, pour proposer d'arrêter un parcours) ; sans elles, la détection de voiture est simplement désactivée. Ces informations restent sur le téléphone.
+- **Sauvegarde** : les données de l'app (spots, parcours, repères, réglages, miniatures) sont incluses dans la sauvegarde automatique d'Android et dans le transfert vers un nouveau téléphone, gérés par Google. Elle se règle dans les paramètres du téléphone, pas dans SnapSpot.
 
 ## Ce site
 

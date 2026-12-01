@@ -84,11 +84,13 @@ Maps already viewed and downloaded areas stay on the iPhone for offline use.
 
 Everything above also applies to the Android version (where this page says “iPhone”, read “phone”). Here is what differs:
 
-- **No Apple services**: neither Apple Maps nor Apple Intelligence. A search for a place or address is sent to IGN (Géoplateforme). The app uses neither Google Maps nor any Google map service.
-- **Written texts (growth index, opinion on a photo)**: they are produced on the phone, either by Gemini Nano, run by the Android system (Google AICore), or by a language model downloaded once, at your request, from **Hugging Face** (huggingface.co): Hugging Face sees the request for the file, as with any download, but no data from the app is sent. No photo is sent.
-- **Health**: Health Connect replaces HealthKit. The app writes your hikes there (route, distance, elevation), only with your permission, asked once, and reads no health data.
-- **Additional permissions**: Bluetooth, to know whether the phone is connected to a car (reminder of a track still running), and activity recognition (optional), to detect a trip in a vehicle. This information stays on the phone.
-- **Backup**: if you turn it on, your data is included in your phone's Android backup, managed by Google.
+- **No Apple services**: neither Apple Maps nor Apple Intelligence. A search for a place or address, and the place name of a spot, a track or a downloaded area, are requested from IGN (Géoplateforme) using the coordinates concerned. The app uses no Google map service.
+- **Google Play services**: like any Android app, SnapSpot relies on the device's Google Play services for location, detection of a trip in a vehicle, augmented reality (ARCore) and Gemini Nano (see below). SnapSpot sends Google no photo and no location.
+- **Written texts (growth index, opinion on a photo)**: they are produced on the phone, either by Gemini Nano, run by the Android system (Google AICore) when the phone offers it (nothing to download), or by a language model downloaded from **Hugging Face** (huggingface.co), only on your action or if you accept the offer shown: Hugging Face sees the request for the file, as with any download, but no data from the app is sent. No photo is sent.
+- **Model downloads** (GitHub, Hugging Face): over Wi-Fi, or an unmetered connection, by default; a checkbox lets you allow mobile data.
+- **Health**: Health Connect replaces HealthKit. If you turn the option on and grant permission, the app writes your hikes there (route, distance, elevation); it reads no health data.
+- **Permissions**: camera; precise or approximate location (while a track is being recorded, it is used by a foreground service, shown by a notification); photos you choose, with their location; notifications; vibration. Optional: Bluetooth (to know whether the phone is connected to a car) and activity recognition (to detect a trip in a vehicle, in order to offer to stop a track); without them, car detection is simply turned off. This information stays on the phone.
+- **Backup**: the app's data (spots, tracks, markers, settings, thumbnails) is included in Android's automatic backup and in the transfer to a new phone, both managed by Google. It is set in the phone's settings, not in SnapSpot.
 
 ## This website
 
