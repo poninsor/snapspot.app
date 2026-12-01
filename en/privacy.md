@@ -7,9 +7,9 @@ title: Privacy policy
 
 # SnapSpot privacy policy
 
-*Last updated: 31 October 2026*
+*Last updated: 1 December 2026*
 
-SnapSpot is an iOS app developed by Ponin Sor (“we”). This page explains which data the app uses, where it stays,
+SnapSpot is an app for iPhone (iOS) and Android, developed by Ponin Sor (“we”). This page explains which data the app uses, where it stays,
 and which services it contacts.
 
 ## In short
@@ -39,7 +39,7 @@ To photograph a find, identify a mushroom live and display augmented reality gui
 the iPhone and are not kept, except the photo you take.
 
 **Species recognition and Apple Intelligence**
-Species recognition uses a model built into the app. Photo description uses Apple Intelligence on the device. No image
+Species recognition uses a light model built into the app; a more accurate model can be downloaded once, at your request (Wi-Fi only by default). Either way, the photo is analysed on the iPhone and sent to no one. Photo description uses Apple Intelligence on the device. No image
 is sent over the Internet for these analyses.
 
 **Motion and fitness**
@@ -75,9 +75,20 @@ requested area; they receive no other information about you.
   shown on the map's “Here” sheet and in the detail of a find. The position of the touched point or of the find,
   rounded to about 1 km, and the date of the find are sent, only when a network is available; the last weather
   consulted is kept on the device.
+- **GitHub** (github.com) : If you download a more accurate identification model (at your request, once), the file is fetched from GitHub (the public repository of the SnapSpot website): GitHub sees the request for the file, as with any download, but no data from the app is sent.
 - **Wikipedia**: an article opens in your browser only if you tap its link.
 
 Maps already viewed and downloaded areas stay on the iPhone for offline use.
+
+## On Android
+
+Everything above also applies to the Android version (where this page says “iPhone”, read “phone”). Here is what differs:
+
+- **No Apple services**: neither Apple Maps nor Apple Intelligence. A search for a place or address is sent to IGN (Géoplateforme). The app uses neither Google Maps nor any Google map service.
+- **Written texts (growth index, opinion on a photo)**: they are produced on the phone, either by Gemini Nano, run by the Android system (Google AICore), or by a language model downloaded once, at your request, from **Hugging Face** (huggingface.co): Hugging Face sees the request for the file, as with any download, but no data from the app is sent. No photo is sent.
+- **Health**: Health Connect replaces HealthKit. The app writes your hikes there (route, distance, elevation), only with your permission, asked once, and reads no health data.
+- **Additional permissions**: Bluetooth, to know whether the phone is connected to a car (reminder of a track still running), and activity recognition (optional), to detect a trip in a vehicle. This information stays on the phone.
+- **Backup**: if you turn it on, your data is included in your phone's Android backup, managed by Google.
 
 ## This website
 

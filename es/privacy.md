@@ -7,9 +7,9 @@ title: Política de privacidad
 
 # Política de privacidad de SnapSpot
 
-*Última actualización: 31 de octubre de 2026*
+*Última actualización: 1 de diciembre de 2026*
 
-SnapSpot es una app para iOS desarrollada por Ponin Sor («nosotros»). Esta página explica qué datos utiliza la app,
+SnapSpot es una app para iPhone (iOS) y Android desarrollada por Ponin Sor («nosotros»). Esta página explica qué datos utiliza la app,
 dónde se quedan y qué servicios contacta.
 
 ## En resumen
@@ -40,7 +40,7 @@ Para fotografiar un hallazgo, identificar una seta en directo y mostrar la guía
 de la cámara se analizan en el iPhone y no se conservan, salvo la foto que haces.
 
 **Reconocimiento de especies y Apple Intelligence**
-El reconocimiento de especies utiliza un modelo integrado en la app. La descripción de las fotos utiliza Apple
+El reconocimiento de especies utiliza un modelo ligero integrado en la app; se puede descargar una sola vez un modelo más preciso, a petición suya (por defecto solo con Wi-Fi). En ambos casos, la foto se analiza en el iPhone y no se envía a nadie. La descripción de las fotos utiliza Apple
 Intelligence en el dispositivo. Ninguna imagen se envía a Internet para estos análisis.
 
 **Movimiento y forma física**
@@ -76,9 +76,20 @@ dirección IP y la zona solicitada; no reciben ninguna otra información sobre t
   suelo), mostrado en la ficha «Aquí» del mapa y en el detalle de un hallazgo. La posición del punto tocado o del
   hallazgo, redondeada a aproximadamente 1 km, y la fecha del hallazgo se envían solo cuando hay red; el último tiempo
   consultado se guarda en el dispositivo.
+- **GitHub** (github.com) : Si descarga un modelo de identificación más preciso (a petición suya, una sola vez), el archivo se obtiene de GitHub (repositorio público del sitio de SnapSpot): GitHub ve la solicitud del archivo, como en cualquier descarga, pero no se envía ningún dato de la app.
 - **Wikipedia**: un artículo solo se abre en tu navegador si tocas su enlace.
 
 Los mapas ya consultados y las zonas descargadas se quedan en el iPhone para su uso sin red.
+
+## En Android
+
+Todo lo anterior vale también para la versión Android (donde esta página dice «iPhone», lea «teléfono»). Esto es lo que cambia:
+
+- **Sin servicios de Apple**: ni Apple Mapas ni Apple Intelligence. La búsqueda de un lugar o una dirección se envía al IGN (Géoplateforme). La app no usa Google Maps ni ningún servicio de mapas de Google.
+- **Textos redactados (índice de crecimiento, opinión sobre una foto)**: se producen en el teléfono, ya sea con Gemini Nano, gestionado por el sistema Android (Google AICore), o con un modelo de lenguaje descargado una sola vez, a petición suya, desde **Hugging Face** (huggingface.co): Hugging Face ve la solicitud del archivo, como en cualquier descarga, pero no se envía ningún dato de la app. No se envía ninguna foto.
+- **Salud**: Health Connect sustituye a HealthKit. La app escribe allí sus excursiones (recorrido, distancia, desnivel), solo con su autorización, pedida una vez, y no lee ningún dato de salud.
+- **Permisos adicionales**: Bluetooth, para saber si el teléfono está conectado a un coche (recordatorio de un recorrido aún activo), y reconocimiento de actividad (opcional), para detectar un trayecto en vehículo. Esta información se queda en el teléfono.
+- **Copia de seguridad**: si la activa, sus datos se incluyen en la copia de seguridad de Android de su teléfono, gestionada por Google.
 
 ## Este sitio web
 

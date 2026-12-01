@@ -7,9 +7,9 @@ title: Datenschutzerklärung
 
 # Datenschutzerklärung von SnapSpot
 
-*Zuletzt aktualisiert: 31. Oktober 2026*
+*Zuletzt aktualisiert: 1. Dezember 2026*
 
-SnapSpot ist eine iOS-App, entwickelt von Ponin Sor („wir“). Diese Seite erklärt, welche Daten die App verwendet,
+SnapSpot ist eine App für iPhone (iOS) und Android, entwickelt von Ponin Sor („wir“). Diese Seite erklärt, welche Daten die App verwendet,
 wo sie bleiben und welche Dienste sie kontaktiert.
 
 ## Kurz gesagt
@@ -40,7 +40,7 @@ Um einen Fund zu fotografieren, einen Pilz live zu bestimmen und die Navigation 
 Kamerabilder werden auf dem iPhone analysiert und nicht gespeichert, außer dem Foto, das Sie aufnehmen.
 
 **Arterkennung und Apple Intelligence**
-Die Arterkennung verwendet ein in die App integriertes Modell. Die Fotobeschreibung nutzt Apple Intelligence auf dem
+Die Arterkennung verwendet ein leichtes, in die App integriertes Modell; ein genaueres Modell kann auf Ihren Wunsch einmalig heruntergeladen werden (standardmäßig nur über WLAN). In beiden Fällen wird das Foto auf dem iPhone analysiert und an niemanden gesendet. Die Fotobeschreibung nutzt Apple Intelligence auf dem
 Gerät. Für diese Analysen wird kein Bild ins Internet gesendet.
 
 **Bewegung und Fitness**
@@ -78,9 +78,20 @@ IP-Adresse und das angefragte Gebiet; sie erhalten keine weiteren Informationen 
   Bodentemperatur), angezeigt auf dem Blatt „Hier“ der Karte und in den Details eines Fundes. Die auf etwa 1 km
   gerundete Position des berührten Punkts oder des Fundes und das Datum des Fundes werden nur gesendet, wenn ein Netz
   verfügbar ist; das zuletzt abgerufene Wetter wird auf dem Gerät gespeichert.
+- **GitHub** (github.com) : Wenn Sie ein genaueres Erkennungsmodell herunterladen (auf Ihren Wunsch, einmalig), wird die Datei von GitHub geholt (öffentliches Repository der SnapSpot-Website): GitHub sieht die Anfrage der Datei, wie bei jedem Download, aber es werden keine Daten der App gesendet.
 - **Wikipedia**: Ein Artikel öffnet sich in Ihrem Browser nur, wenn Sie seinen Link antippen.
 
 Bereits angesehene Karten und heruntergeladene Gebiete bleiben für die Offline-Nutzung auf dem iPhone.
+
+## Auf Android
+
+Alles Obige gilt auch für die Android-Version (wo diese Seite „iPhone“ sagt, lesen Sie „Smartphone“). Das ist anders:
+
+- **Keine Apple-Dienste**: weder Apple Karten noch Apple Intelligence. Die Suche nach einem Ort oder einer Adresse wird an das IGN (Géoplateforme) gesendet. Die App verwendet weder Google Maps noch einen anderen Kartendienst von Google.
+- **Verfasste Texte (Wachstumsindex, Einschätzung zu einem Foto)**: Sie entstehen auf dem Smartphone, entweder mit Gemini Nano, das vom Android-System (Google AICore) ausgeführt wird, oder mit einem Sprachmodell, das einmalig auf Ihren Wunsch von **Hugging Face** (huggingface.co) heruntergeladen wird: Hugging Face sieht die Anfrage der Datei, wie bei jedem Download, aber es werden keine Daten der App gesendet. Es wird kein Foto gesendet.
+- **Gesundheit**: Health Connect ersetzt HealthKit. Die App schreibt Ihre Wanderungen dorthin (Strecke, Distanz, Höhenmeter), nur mit Ihrer einmalig erfragten Erlaubnis, und liest keine Gesundheitsdaten.
+- **Zusätzliche Berechtigungen**: Bluetooth, um zu erkennen, ob das Smartphone mit einem Auto verbunden ist (Erinnerung an eine noch laufende Aufzeichnung), und Aktivitätserkennung (optional), um eine Fahrt im Fahrzeug zu erkennen. Diese Informationen bleiben auf dem Smartphone.
+- **Sicherung**: Wenn Sie sie aktivieren, sind Ihre Daten in der Android-Sicherung Ihres Smartphones enthalten, die von Google verwaltet wird.
 
 ## Diese Website
 

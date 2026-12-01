@@ -7,9 +7,9 @@ title: Polityka prywatności
 
 # Polityka prywatności SnapSpot
 
-*Ostatnia aktualizacja: 31 października 2026*
+*Ostatnia aktualizacja: 1 grudnia 2026*
 
-SnapSpot to aplikacja na iOS opracowana przez Ponin Sor („my”). Ta strona wyjaśnia, jakich danych używa aplikacja,
+SnapSpot to aplikacja na iPhone'a (iOS) i na Androida, opracowana przez Ponin Sor („my”). Ta strona wyjaśnia, jakich danych używa aplikacja,
 gdzie one pozostają i z jakimi usługami się łączy.
 
 ## W skrócie
@@ -40,7 +40,7 @@ Aby fotografować znalezisko, rozpoznawać grzyba na żywo i wyświetlać nawiga
 z aparatu są analizowane na iPhonie i nie są przechowywane, z wyjątkiem zdjęcia, które robisz.
 
 **Rozpoznawanie gatunków i Apple Intelligence**
-Rozpoznawanie gatunków korzysta z modelu wbudowanego w aplikację. Opis zdjęć korzysta z Apple Intelligence na
+Rozpoznawanie gatunków korzysta z lekkiego modelu wbudowanego w aplikację; dokładniejszy model można pobrać jednorazowo, na Twoją prośbę (domyślnie tylko przez Wi-Fi). W obu przypadkach zdjęcie jest analizowane na iPhonie i nikomu nie jest wysyłane. Opis zdjęć korzysta z Apple Intelligence na
 urządzeniu. Do tych analiz żaden obraz nie jest wysyłany do internetu.
 
 **Ruch i kondycja**
@@ -77,9 +77,20 @@ widzą Twój adres IP i żądany obszar; nie otrzymują żadnych innych informac
   wyświetlana na karcie „Tutaj” na mapie i w szczegółach znaleziska. Pozycja dotkniętego punktu lub znaleziska,
   zaokrąglona do około 1 km, oraz data znaleziska są wysyłane tylko wtedy, gdy dostępna jest sieć; ostatnio
   sprawdzona pogoda jest przechowywana na urządzeniu.
+- **GitHub** (github.com) : Jeśli pobierzesz dokładniejszy model rozpoznawania (na Twoją prośbę, jednorazowo), plik jest pobierany z GitHuba (publiczne repozytorium strony SnapSpot): GitHub widzi żądanie pliku, jak przy każdym pobieraniu, ale żadne dane z aplikacji nie są wysyłane.
 - **Wikipedia**: artykuł otwiera się w przeglądarce tylko wtedy, gdy dotkniesz jego odnośnika.
 
 Wcześniej przeglądane mapy i pobrane obszary zostają na iPhonie do użytku bez sieci.
+
+## Na Androidzie
+
+Wszystko powyższe dotyczy także wersji na Androida (tam, gdzie ta strona mówi „iPhone”, czytaj „telefon”). Różnice:
+
+- **Bez usług Apple**: ani Map Apple, ani Apple Intelligence. Wyszukiwanie miejsca lub adresu jest wysyłane do IGN (Géoplateforme). Aplikacja nie używa Map Google ani żadnej usługi map Google.
+- **Pisane teksty (wskaźnik wzrostu, opinia o zdjęciu)**: powstają na telefonie, albo dzięki Gemini Nano, uruchamianemu przez system Android (Google AICore), albo dzięki modelowi językowemu pobranemu jednorazowo, na Twoją prośbę, z **Hugging Face** (huggingface.co): Hugging Face widzi żądanie pliku, jak przy każdym pobieraniu, ale żadne dane z aplikacji nie są wysyłane. Żadne zdjęcie nie jest wysyłane.
+- **Zdrowie**: Health Connect zastępuje HealthKit. Aplikacja zapisuje tam Twoje wędrówki (trasę, dystans, przewyższenie), tylko za Twoją zgodą, pytaną jednorazowo, i nie odczytuje żadnych danych zdrowotnych.
+- **Dodatkowe uprawnienia**: Bluetooth, aby wiedzieć, czy telefon jest połączony z samochodem (przypomnienie o trwającej trasie), oraz rozpoznawanie aktywności (opcjonalne), aby wykryć przejazd pojazdem. Te informacje zostają na telefonie.
+- **Kopia zapasowa**: jeśli ją włączysz, Twoje dane są objęte kopią zapasową Androida na telefonie, zarządzaną przez Google.
 
 ## Ta strona internetowa
 

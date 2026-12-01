@@ -7,9 +7,9 @@ title: Integritetspolicy
 
 # SnapSpots integritetspolicy
 
-*Senast uppdaterad: 31 oktober 2026*
+*Senast uppdaterad: 1 december 2026*
 
-SnapSpot är en iOS-app utvecklad av Ponin Sor (”vi”). Den här sidan förklarar vilka data appen använder, var de
+SnapSpot är en app för iPhone (iOS) och Android, utvecklad av Ponin Sor (”vi”). Den här sidan förklarar vilka data appen använder, var de
 stannar och vilka tjänster den kontaktar.
 
 ## Kort sagt
@@ -40,7 +40,7 @@ För att fotografera ett fynd, bestämma en svamp direkt och visa vägledning i 
 analyseras på iPhone och sparas inte, förutom den bild du tar.
 
 **Artigenkänning och Apple Intelligence**
-Artigenkänningen använder en modell som är inbyggd i appen. Bildbeskrivningen använder Apple Intelligence på enheten.
+Artigenkänningen använder en lätt modell som är inbyggd i appen; en mer exakt modell kan hämtas en gång, på din begäran (som standard bara via Wi-Fi). I båda fallen analyseras fotot på iPhone och skickas till ingen. Bildbeskrivningen använder Apple Intelligence på enheten.
 Ingen bild skickas ut på internet för dessa analyser.
 
 **Rörelse och kondition**
@@ -77,9 +77,20 @@ IP-adress och det efterfrågade området; de får ingen annan information om dig
   marktemperatur), visat på kortet ”Här” på kartan och i ett fynds detaljer. Positionen för den punkt du trycker på
   eller för fyndet, avrundad till cirka 1 km, och fyndets datum skickas bara när ett nät finns; det senast
   konsulterade vädret sparas på enheten.
+- **GitHub** (github.com) : Om du hämtar en mer exakt igenkänningsmodell (på din begäran, en gång) hämtas filen från GitHub (webbplatsens publika arkiv): GitHub ser begäran om filen, som vid alla nedladdningar, men inga data från appen skickas.
 - **Wikipedia**: en artikel öppnas i din webbläsare bara om du trycker på dess länk.
 
 Kartor som redan visats och nedladdade områden stannar på iPhone för användning utan nät.
+
+## På Android
+
+Allt ovan gäller även Android-versionen (där sidan säger ”iPhone”, läs ”telefon”). Det här skiljer sig:
+
+- **Inga Apple-tjänster**: varken Apple Kartor eller Apple Intelligence. Sökning efter en plats eller adress skickas till IGN (Géoplateforme). Appen använder varken Google Maps eller någon kartjänst från Google.
+- **Skrivna texter (växtindex, omdöme om ett foto)**: de skapas på telefonen, antingen av Gemini Nano, som körs av Android-systemet (Google AICore), eller av en språkmodell som hämtas en gång, på din begäran, från **Hugging Face** (huggingface.co): Hugging Face ser begäran om filen, som vid alla nedladdningar, men inga data från appen skickas. Inget foto skickas.
+- **Hälsa**: Health Connect ersätter HealthKit. Appen skriver dina vandringar dit (rutt, distans, höjdskillnad), bara med ditt tillstånd, som frågas en gång, och läser inga hälsodata.
+- **Ytterligare behörigheter**: Bluetooth, för att veta om telefonen är ansluten till en bil (påminnelse om en rutt som fortfarande pågår), och aktivitetsigenkänning (valfri), för att upptäcka en färd i fordon. Den informationen stannar på telefonen.
+- **Säkerhetskopia**: om du slår på den ingår dina data i telefonens Android-säkerhetskopia, som hanteras av Google.
 
 ## Den här webbplatsen
 

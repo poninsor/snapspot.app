@@ -7,9 +7,9 @@ title: Privacybeleid
 
 # Privacybeleid van SnapSpot
 
-*Laatst bijgewerkt: 31 oktober 2026*
+*Laatst bijgewerkt: 1 december 2026*
 
-SnapSpot is een iOS-app, ontwikkeld door Ponin Sor (“wij”). Deze pagina legt uit welke gegevens de app gebruikt,
+SnapSpot is een app voor iPhone (iOS) en Android, ontwikkeld door Ponin Sor (“wij”). Deze pagina legt uit welke gegevens de app gebruikt,
 waar ze blijven en welke diensten de app benadert.
 
 ## Kort samengevat
@@ -40,7 +40,7 @@ Om een vondst te fotograferen, een paddenstoel live te determineren en de naviga
 camerabeelden worden op de iPhone geanalyseerd en niet bewaard, behalve de foto die je neemt.
 
 **Soortherkenning en Apple Intelligence**
-De soortherkenning gebruikt een in de app ingebouwd model. De beschrijving van foto's gebruikt Apple Intelligence op
+De soortherkenning gebruikt een licht, in de app ingebouwd model; een nauwkeuriger model kan op uw verzoek eenmalig worden gedownload (standaard alleen via wifi). In beide gevallen wordt de foto op de iPhone geanalyseerd en aan niemand doorgegeven. De beschrijving van foto's gebruikt Apple Intelligence op
 het apparaat. Voor deze analyses wordt geen enkele afbeelding het internet op gestuurd.
 
 **Beweging en fitness**
@@ -77,9 +77,20 @@ het opgevraagde gebied; ze ontvangen geen andere informatie over jou.
   bodemtemperatuur), getoond op de kaart “Hier” en in de details van een vondst. De positie van het aangeraakte punt
   of van de vondst, afgerond op ongeveer 1 km, en de datum van de vondst worden alleen verstuurd wanneer er een
   netwerk is; het laatst geraadpleegde weer wordt op het apparaat bewaard.
+- **GitHub** (github.com) : Als u een nauwkeuriger herkenningsmodel downloadt (op uw verzoek, eenmalig), wordt het bestand opgehaald bij GitHub (openbare repository van de SnapSpot-website): GitHub ziet het verzoek om het bestand, zoals bij elke download, maar er worden geen gegevens van de app verstuurd.
 - **Wikipedia**: een artikel opent alleen in je browser als je op de link tikt.
 
 Reeds bekeken kaarten en gedownloade gebieden blijven op de iPhone voor gebruik zonder netwerk.
+
+## Op Android
+
+Alles hierboven geldt ook voor de Android-versie (waar deze pagina ‘iPhone’ zegt, lees ‘telefoon’). Dit verschilt:
+
+- **Geen Apple-diensten**: geen Apple Kaarten en geen Apple Intelligence. Het zoeken naar een plaats of adres wordt naar IGN (Géoplateforme) gestuurd. De app gebruikt geen Google Maps en geen enkele kaartdienst van Google.
+- **Geschreven teksten (groei-index, oordeel over een foto)**: ze worden op de telefoon gemaakt, door Gemini Nano, uitgevoerd door het Android-systeem (Google AICore), of door een taalmodel dat eenmalig, op uw verzoek, wordt gedownload van **Hugging Face** (huggingface.co): Hugging Face ziet het verzoek om het bestand, zoals bij elke download, maar er worden geen gegevens van de app verstuurd. Er wordt geen foto verstuurd.
+- **Gezondheid**: Health Connect vervangt HealthKit. De app schrijft uw wandelingen daar weg (route, afstand, hoogteverschil), alleen met uw toestemming, eenmalig gevraagd, en leest geen gezondheidsgegevens.
+- **Extra toestemmingen**: Bluetooth, om te weten of de telefoon met een auto is verbonden (herinnering aan een nog actieve route), en activiteitsherkenning (optioneel), om een rit in een voertuig te herkennen. Deze informatie blijft op de telefoon.
+- **Back-up**: als u die inschakelt, zijn uw gegevens opgenomen in de Android-back-up van uw telefoon, beheerd door Google.
 
 ## Deze website
 
