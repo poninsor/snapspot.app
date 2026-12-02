@@ -76,7 +76,7 @@ IP-adress och det efterfrågade området; de får ingen annan information om dig
 - **Open-Meteo** (open-meteo.com): vädret de senaste 14 dagarna (regn, temperaturer, markfuktighet och
   marktemperatur), visat på kortet ”Här” på kartan och i ett fynds detaljer. Positionen för den punkt du trycker på
   eller för fyndet, avrundad till cirka 1 km, och fyndets datum skickas bara när ett nät finns; det senast
-  konsulterade vädret sparas på enheten. För tillväxtaviseringarna skickas även positionen för varje aviserings plats, avrundad till cirka 1 km, till Open-Meteo.
+  konsulterade vädret sparas på enheten. Tillväxtaviseringarna frågar också Open-Meteo efter vädret de senaste 14 dagarna och prognosen på varje aviserings plats (positionen avrundas till cirka 1 km); förfrågan kan ske i bakgrunden.
 - **GitHub** (github.com) : Om du hämtar en mer exakt igenkänningsmodell (på din begäran, en gång) hämtas filen från GitHub (webbplatsens publika arkiv): GitHub ser begäran om filen, som vid alla nedladdningar, men inga data från appen skickas. Detsamma gäller om du hämtar fotona i artgalleriet (på din begäran, i flera block).
 - **Wikipedia**: en artikel öppnas i din webbläsare bara om du trycker på dess länk.
 
