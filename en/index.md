@@ -93,7 +93,8 @@ Create a **growth alert** for a place and a species, with the criterion of your 
 - **From 1 to 7 forecast days, up to 14 in Expert display**: beyond a week the forecast is less reliable, and the bulletin says so.
 - **Readable offline**: the day-by-day detail stays available without a network.
 
-<div class="shots one">
+<div class="shots">
+<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Growth alert settings: bulletin days and time, watched places and next bulletin." loading="lazy"><figcaption>Growth alert settings: bulletin days and time, watched places and next bulletin.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="The forecast bulletin: for each watched place, the index for the coming days and the best day." loading="lazy"><figcaption>The forecast bulletin: for each watched place, the index for the coming days and the best day.</figcaption></figure>
 </div>
 

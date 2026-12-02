@@ -93,7 +93,8 @@ Utwórz **alert o wzroście** dla miejsca i gatunku, z wybranym kryterium: minim
 - **Od 1 do 7 dni prognozy, do 14 w widoku Ekspert**: po upływie tygodnia prognoza jest mniej wiarygodna i biuletyn o tym informuje.
 - **Dostępny offline**: szczegóły dzień po dniu pozostają czytelne bez sieci.
 
-<div class="shots one">
+<div class="shots">
+<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Ustawienia alertów o wzroście: dni i godzina biuletynu, obserwowane miejsca i następny biuletyn." loading="lazy"><figcaption>Ustawienia alertów o wzroście: dni i godzina biuletynu, obserwowane miejsca i następny biuletyn.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Biuletyn prognozy: dla każdego obserwowanego miejsca wskaźnik na nadchodzące dni i najlepszy dzień." loading="lazy"><figcaption>Biuletyn prognozy: dla każdego obserwowanego miejsca wskaźnik na nadchodzące dni i najlepszy dzień.</figcaption></figure>
 </div>
 

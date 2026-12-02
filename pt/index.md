@@ -93,7 +93,8 @@ Crie um **alerta de crescimento** para um local e uma espécie, com o critério 
 - **De 1 a 7 dias de previsão, até 14 na vista Especialista**: passada uma semana, a previsão é menos fiável, e o boletim di-lo.
 - **Consultável offline**: o detalhe dia a dia continua legível sem rede.
 
-<div class="shots one">
+<div class="shots">
+<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Definições dos alertas de crescimento: dias e hora do boletim, locais vigiados e próximo boletim." loading="lazy"><figcaption>Definições dos alertas de crescimento: dias e hora do boletim, locais vigiados e próximo boletim.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="O boletim de previsão: para cada local vigiado, o índice dos próximos dias e o melhor dia." loading="lazy"><figcaption>O boletim de previsão: para cada local vigiado, o índice dos próximos dias e o melhor dia.</figcaption></figure>
 </div>
 

@@ -93,7 +93,8 @@ Maak een **groeimelding** voor een plaats en een soort, met het criterium van uw
 - **1 tot 7 dagen voorspelling, tot 14 in de weergave Expert**: na een week is de voorspelling minder betrouwbaar, en het bulletin zegt dat.
 - **Offline leesbaar**: het detail per dag blijft zonder netwerk beschikbaar.
 
-<div class="shots one">
+<div class="shots">
+<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Instellingen van de groeimeldingen: dagen en uur van het bulletin, bewaakte plaatsen en volgend bulletin." loading="lazy"><figcaption>Instellingen van de groeimeldingen: dagen en uur van het bulletin, bewaakte plaatsen en volgend bulletin.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Het voorspellingsbulletin: voor elke bewaakte plaats de index van de komende dagen en de beste dag." loading="lazy"><figcaption>Het voorspellingsbulletin: voor elke bewaakte plaats de index van de komende dagen en de beste dag.</figcaption></figure>
 </div>
 

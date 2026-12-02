@@ -93,7 +93,8 @@ Skapa en **tillväxtavisering** för en plats och en art, med det kriterium du v
 - **1 till 7 dagars prognos, upp till 14 i Expertvyn**: efter en vecka är prognosen mindre tillförlitlig, och bulletinen säger det.
 - **Kan läsas offline**: detaljerna dag för dag finns kvar utan nät.
 
-<div class="shots one">
+<div class="shots">
+<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Inställningar för tillväxtaviseringar: bulletinens dagar och tid, bevakade platser och nästa bulletin." loading="lazy"><figcaption>Inställningar för tillväxtaviseringar: bulletinens dagar och tid, bevakade platser och nästa bulletin.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Prognosbulletinen: för varje bevakad plats indexet för de kommande dagarna och den bästa dagen." loading="lazy"><figcaption>Prognosbulletinen: för varje bevakad plats indexet för de kommande dagarna och den bästa dagen.</figcaption></figure>
 </div>
 

@@ -93,7 +93,8 @@ Legen Sie einen **Wachstumsalarm** für einen Ort und eine Art an, mit dem Krite
 - **1 bis 7 Tage Vorhersage, in der Expertenansicht bis 14**: Über eine Woche hinaus ist die Vorhersage weniger zuverlässig, und das Bulletin sagt es.
 - **Offline lesbar**: Die Tagesdetails bleiben ohne Netz verfügbar.
 
-<div class="shots one">
+<div class="shots">
+<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Einstellungen der Wachstumsalarme: Tage und Uhrzeit des Bulletins, beobachtete Orte und nächstes Bulletin." loading="lazy"><figcaption>Einstellungen der Wachstumsalarme: Tage und Uhrzeit des Bulletins, beobachtete Orte und nächstes Bulletin.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Das Vorhersagebulletin: für jeden beobachteten Ort der Index der kommenden Tage und der beste Tag." loading="lazy"><figcaption>Das Vorhersagebulletin: für jeden beobachteten Ort der Index der kommenden Tage und der beste Tag.</figcaption></figure>
 </div>
 

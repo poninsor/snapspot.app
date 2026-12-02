@@ -93,7 +93,8 @@ Create un **avviso di crescita** per un luogo e una specie, con il criterio che 
 - **Da 1 a 7 giorni di previsione, fino a 14 in visualizzazione Esperto**: oltre una settimana la previsione è meno affidabile, e il bollettino lo dice.
 - **Consultabile offline**: il dettaglio giorno per giorno resta leggibile senza rete.
 
-<div class="shots one">
+<div class="shots">
+<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Impostazioni degli avvisi di crescita: giorni e ora del bollettino, luoghi sorvegliati e prossimo bollettino." loading="lazy"><figcaption>Impostazioni degli avvisi di crescita: giorni e ora del bollettino, luoghi sorvegliati e prossimo bollettino.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Il bollettino di previsione: per ogni luogo sorvegliato, l'indice dei giorni a venire e il giorno migliore." loading="lazy"><figcaption>Il bollettino di previsione: per ogni luogo sorvegliato, l'indice dei giorni a venire e il giorno migliore.</figcaption></figure>
 </div>
 

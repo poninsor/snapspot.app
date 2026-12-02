@@ -93,7 +93,8 @@ Créez une **alerte de pousse** pour un lieu et une espèce, avec le critère de
 - **De 1 à 7 jours de prévision, jusqu'à 14 en affichage Expert** : au-delà d'une semaine, la prévision est moins fiable, et le bulletin le dit.
 - **Consultable hors ligne** : le détail jour par jour reste lisible sans réseau.
 
-<div class="shots one">
+<div class="shots">
+<figure><img src="images/alertes-pousse-reglages.jpg" alt="Réglages des alertes de pousse : jours et heure du bulletin, lieux surveillés et prochain bulletin." loading="lazy"><figcaption>Réglages des alertes de pousse : jours et heure du bulletin, lieux surveillés et prochain bulletin.</figcaption></figure>
 <figure><img src="images/bulletin-pousse.jpg" alt="Le bulletin de prévision : pour chaque lieu surveillé, l'indice des jours à venir et le meilleur jour." loading="lazy"><figcaption>Le bulletin de prévision : pour chaque lieu surveillé, l'indice des jours à venir et le meilleur jour.</figcaption></figure>
 </div>
 
