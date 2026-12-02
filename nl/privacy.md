@@ -7,7 +7,7 @@ title: Privacybeleid
 
 # Privacybeleid van SnapSpot
 
-*Laatst bijgewerkt: 1 december 2026*
+*Laatst bijgewerkt: 2 december 2026*
 
 SnapSpot is een app voor iPhone (iOS) en Android, ontwikkeld door Ponin Sor (“wij”). Deze pagina legt uit welke gegevens de app gebruikt,
 waar ze blijven en welke diensten de app benadert.

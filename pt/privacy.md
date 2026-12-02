@@ -7,7 +7,7 @@ title: Política de privacidade
 
 # Política de privacidade do SnapSpot
 
-*Última atualização: 1 de dezembro de 2026*
+*Última atualização: 2 de dezembro de 2026*
 
 O SnapSpot é uma app para iPhone (iOS) e Android, desenvolvida por Ponin Sor («nós»). Esta página explica que dados a app utiliza, onde
 ficam e que serviços contacta.

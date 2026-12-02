@@ -7,7 +7,7 @@ title: Datenschutzerklärung
 
 # Datenschutzerklärung von SnapSpot
 
-*Zuletzt aktualisiert: 1. Dezember 2026*
+*Zuletzt aktualisiert: 2. Dezember 2026*
 
 SnapSpot ist eine App für iPhone (iOS) und Android, entwickelt von Ponin Sor („wir“). Diese Seite erklärt, welche Daten die App verwendet,
 wo sie bleiben und welche Dienste sie kontaktiert.

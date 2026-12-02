@@ -7,7 +7,7 @@ title: Integritetspolicy
 
 # SnapSpots integritetspolicy
 
-*Senast uppdaterad: 1 december 2026*
+*Senast uppdaterad: 2 december 2026*
 
 SnapSpot är en app för iPhone (iOS) och Android, utvecklad av Ponin Sor (”vi”). Den här sidan förklarar vilka data appen använder, var de
 stannar och vilka tjänster den kontaktar.
