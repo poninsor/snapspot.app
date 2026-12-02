@@ -76,7 +76,7 @@ dirección IP y la zona solicitada; no reciben ninguna otra información sobre t
   suelo), mostrado en la ficha «Aquí» del mapa y en el detalle de un hallazgo. La posición del punto tocado o del
   hallazgo, redondeada a aproximadamente 1 km, y la fecha del hallazgo se envían solo cuando hay red; el último tiempo
   consultado se guarda en el dispositivo.
-- **GitHub** (github.com) : Si descarga un modelo de identificación más preciso (a petición suya, una sola vez), el archivo se obtiene de GitHub (repositorio público del sitio de SnapSpot): GitHub ve la solicitud del archivo, como en cualquier descarga, pero no se envía ningún dato de la app.
+- **GitHub** (github.com) : Si descarga un modelo de identificación más preciso (a petición suya, una sola vez), el archivo se obtiene de GitHub (repositorio público del sitio de SnapSpot): GitHub ve la solicitud del archivo, como en cualquier descarga, pero no se envía ningún dato de la app. Lo mismo ocurre si descarga las fotos de la galería de fichas de especies (a petición suya, en varios bloques).
 - **Wikipedia**: un artículo solo se abre en tu navegador si tocas su enlace.
 
 Los mapas ya consultados y las zonas descargadas se quedan en el iPhone para su uso sin red.

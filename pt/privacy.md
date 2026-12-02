@@ -77,7 +77,7 @@ endereço IP e a zona pedida; não recebem nenhuma outra informação sobre si.
   solo), mostrada na ficha «Aqui» do mapa e no detalhe de um achado. A posição do ponto tocado ou do achado,
   arredondada a cerca de 1 km, e a data do achado são enviadas apenas quando há rede; a última meteorologia consultada
   é guardada no dispositivo.
-- **GitHub** (github.com) : Se descarregar um modelo de identificação mais preciso (a seu pedido, uma só vez), o ficheiro é obtido do GitHub (repositório público do site do SnapSpot): o GitHub vê o pedido do ficheiro, como em qualquer descarregamento, mas nenhum dado da app é enviado.
+- **GitHub** (github.com) : Se descarregar um modelo de identificação mais preciso (a seu pedido, uma só vez), o ficheiro é obtido do GitHub (repositório público do site do SnapSpot): o GitHub vê o pedido do ficheiro, como em qualquer descarregamento, mas nenhum dado da app é enviado. O mesmo acontece se descarregar as fotos da galeria das fichas de espécies (a seu pedido, em vários blocos).
 - **Wikipédia**: um artigo só se abre no seu navegador se tocar na sua ligação.
 
 Os mapas já consultados e as zonas descarregadas ficam no iPhone para utilização sem rede.

@@ -77,7 +77,7 @@ IP-adress och det efterfrågade området; de får ingen annan information om dig
   marktemperatur), visat på kortet ”Här” på kartan och i ett fynds detaljer. Positionen för den punkt du trycker på
   eller för fyndet, avrundad till cirka 1 km, och fyndets datum skickas bara när ett nät finns; det senast
   konsulterade vädret sparas på enheten.
-- **GitHub** (github.com) : Om du hämtar en mer exakt igenkänningsmodell (på din begäran, en gång) hämtas filen från GitHub (webbplatsens publika arkiv): GitHub ser begäran om filen, som vid alla nedladdningar, men inga data från appen skickas.
+- **GitHub** (github.com) : Om du hämtar en mer exakt igenkänningsmodell (på din begäran, en gång) hämtas filen från GitHub (webbplatsens publika arkiv): GitHub ser begäran om filen, som vid alla nedladdningar, men inga data från appen skickas. Detsamma gäller om du hämtar fotona i artgalleriet (på din begäran, i flera block).
 - **Wikipedia**: en artikel öppnas i din webbläsare bara om du trycker på dess länk.
 
 Kartor som redan visats och nedladdade områden stannar på iPhone för användning utan nät.

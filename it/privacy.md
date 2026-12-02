@@ -77,7 +77,7 @@ indirizzo IP e la zona richiesta; non ricevono nessun'altra informazione su di t
   suolo), mostrato nella scheda «Qui» della mappa e nel dettaglio di un ritrovamento. La posizione del punto toccato o
   del ritrovamento, arrotondata a circa 1 km, e la data del ritrovamento sono inviate solo quando è disponibile una
   rete; l'ultimo meteo consultato è conservato sul dispositivo.
-- **GitHub** (github.com) : Se scaricate un modello di identificazione più preciso (su vostra richiesta, una sola volta), il file viene recuperato da GitHub (repository pubblico del sito di SnapSpot): GitHub vede la richiesta del file, come per qualsiasi download, ma nessun dato dell'app viene inviato.
+- **GitHub** (github.com) : Se scaricate un modello di identificazione più preciso (su vostra richiesta, una sola volta), il file viene recuperato da GitHub (repository pubblico del sito di SnapSpot): GitHub vede la richiesta del file, come per qualsiasi download, ma nessun dato dell'app viene inviato. Lo stesso vale se scaricate le foto della galleria delle schede delle specie (su vostra richiesta, in più blocchi).
 - **Wikipedia**: un articolo si apre nel tuo browser solo se tocchi il suo link.
 
 Le mappe già consultate e le zone scaricate restano sull'iPhone per l'uso senza rete.

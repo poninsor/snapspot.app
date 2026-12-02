@@ -75,7 +75,7 @@ requested area; they receive no other information about you.
   shown on the map's “Here” sheet and in the detail of a find. The position of the touched point or of the find,
   rounded to about 1 km, and the date of the find are sent, only when a network is available; the last weather
   consulted is kept on the device.
-- **GitHub** (github.com) : If you download a more accurate identification model (at your request, once), the file is fetched from GitHub (the public repository of the SnapSpot website): GitHub sees the request for the file, as with any download, but no data from the app is sent.
+- **GitHub** (github.com) : If you download a more accurate identification model (at your request, once), the file is fetched from GitHub (the public repository of the SnapSpot website): GitHub sees the request for the file, as with any download, but no data from the app is sent. The same applies if you download the photos of the species sheet gallery (at your request, in several blocks).
 - **Wikipedia**: an article opens in your browser only if you tap its link.
 
 Maps already viewed and downloaded areas stay on the iPhone for offline use.

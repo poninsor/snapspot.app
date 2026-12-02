@@ -76,7 +76,7 @@ votre adresse IP et la zone demandée ; ils ne reçoivent aucune autre informa
   sol), affichée sur la fiche « Ici » de la carte et dans le détail d'une cueillette. La position du point touché ou
   de la cueillette, arrondie à environ 1 km, et la date de la cueillette sont envoyées, seulement quand un réseau est
   disponible ; la dernière météo consultée est gardée sur l'appareil.
-- **GitHub** (github.com) : Si vous téléchargez un modèle d'identification plus précis (à votre demande, une seule fois), le fichier est récupéré sur GitHub (dépôt public du site de SnapSpot) : GitHub voit la demande du fichier, comme pour tout téléchargement, mais aucune donnée de l'app n'est envoyée.
+- **GitHub** (github.com) : Si vous téléchargez un modèle d'identification plus précis (à votre demande, une seule fois), le fichier est récupéré sur GitHub (dépôt public du site de SnapSpot) : GitHub voit la demande du fichier, comme pour tout téléchargement, mais aucune donnée de l'app n'est envoyée. Il en va de même si vous téléchargez les photos de la galerie des fiches espèces (à votre demande, en plusieurs blocs).
 - **Wikipédia** : un article ne s'ouvre dans votre navigateur que si vous touchez son lien.
 
 Les cartes déjà consultées et les zones téléchargées restent sur l'iPhone pour un usage hors réseau.
