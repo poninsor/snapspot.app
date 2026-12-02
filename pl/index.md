@@ -84,6 +84,19 @@ SnapSpot analizuje pogodę z minionych i nadchodzących dni w danym miejscu: des
 <figure><img src="../images/indice-pousse-ia.jpg" alt="Wskaźnik wzrostu i interpretacja napisana przez Apple Intelligence: „Zbiór zapowiada się dziś obiecująco… poczekaj na idealne okno zapowiadane za 7 dni”." loading="lazy"><figcaption>Wskaźnik wzrostu i interpretacja napisana przez Apple Intelligence: „Zbiór zapowiada się dziś obiecująco… poczekaj na idealne okno zapowiadane za 7 dni”.</figcaption></figure>
 </div>
 
+### Dostać powiadomienie, gdy warunki staną się sprzyjające
+
+Utwórz **alert o wzroście** dla miejsca i gatunku, z wybranym kryterium: minimalnym wskaźnikiem, klasą warunków lub przewidywanym idealnym oknem. SnapSpot wysyła wtedy **biuletyn prognozy**: jedno powiadomienie, w wybrane dni i o wybranej godzinie (domyślnie w piątek o 8:00, by zaplanować weekend), podsumowujące nadchodzące dni dla wszystkich Twoich miejsc.
+
+- **Gdy nic nie sprzyja, nic nie jest wysyłane**: żadnego powiadomienia na darmo.
+- **Bez serwera**: biuletyn jest obliczany i planowany na Twoim iPhonie i dociera nawet przy zamkniętej aplikacji. Do Open-Meteo wysyłana jest tylko pozycja miejsca, zaokrąglona do około 1 km, aby uzyskać prognozę. Ponieważ iOS może opóźniać odświeżanie w tle, biuletyn aktualizuje się, gdy tylko otworzysz aplikację.
+- **Od 1 do 7 dni prognozy, do 14 w widoku Ekspert**: po upływie tygodnia prognoza jest mniej wiarygodna i biuletyn o tym informuje.
+- **Dostępny offline**: szczegóły dzień po dniu pozostają czytelne bez sieci.
+
+<div class="shots one">
+<figure><img src="../images/bulletin-pousse.jpg" alt="Biuletyn prognozy: dla każdego obserwowanego miejsca wskaźnik na nadchodzące dni i najlepszy dzień." loading="lazy"><figcaption>Biuletyn prognozy: dla każdego obserwowanego miejsca wskaźnik na nadchodzące dni i najlepszy dzień.</figcaption></figure>
+</div>
+
 ## Rozpoznawać, modelem stworzonym dla grzybów
 
 Rozpoznawanie opiera się na **wyspecjalizowanym modelu**, wytrenowanym na tysiącach zdjęć grzybów z Francji i

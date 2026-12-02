@@ -84,6 +84,19 @@ SnapSpot analizza il meteo dei giorni passati e prossimi nel luogo: pioggia, umi
 <figure><img src="../images/indice-pousse-ia.jpg" alt="L'indice di crescita e la sua interpretazione scritta da Apple Intelligence: «La raccolta è promettente oggi… aspetta la finestra ideale prevista tra 7 giorni»." loading="lazy"><figcaption>L'indice di crescita e la sua interpretazione scritta da Apple Intelligence: «La raccolta è promettente oggi… aspetta la finestra ideale prevista tra 7 giorni».</figcaption></figure>
 </div>
 
+### Essere avvisati quando le condizioni diventano favorevoli
+
+Create un **avviso di crescita** per un luogo e una specie, con il criterio che preferite: un indice minimo, una classe di condizioni o la finestra ideale prevista. SnapSpot vi invia allora un **bollettino di previsione**: una sola notifica, nei giorni e all'ora che scegliete (per impostazione predefinita il venerdì alle 8, per preparare il fine settimana), che riassume i giorni a venire di tutti i vostri luoghi.
+
+- **Non viene inviato nulla se nulla è favorevole**: nessuna notifica a vuoto.
+- **Senza server**: il bollettino è calcolato e programmato sul vostro iPhone e arriva anche se l'app è chiusa. Solo la posizione del luogo, arrotondata a circa 1 km, viene inviata a Open-Meteo per ottenere la previsione. Poiché iOS può ritardare gli aggiornamenti in background, il bollettino si aggiorna non appena aprite l'app.
+- **Da 1 a 7 giorni di previsione, fino a 14 in visualizzazione Esperto**: oltre una settimana la previsione è meno affidabile, e il bollettino lo dice.
+- **Consultabile offline**: il dettaglio giorno per giorno resta leggibile senza rete.
+
+<div class="shots one">
+<figure><img src="../images/bulletin-pousse.jpg" alt="Il bollettino di previsione: per ogni luogo sorvegliato, l'indice dei giorni a venire e il giorno migliore." loading="lazy"><figcaption>Il bollettino di previsione: per ogni luogo sorvegliato, l'indice dei giorni a venire e il giorno migliore.</figcaption></figure>
+</div>
+
 ## Identificare, con un modello fatto per i funghi
 
 L'identificazione si basa su un **modello specializzato**, addestrato su migliaia di foto di funghi di Francia e

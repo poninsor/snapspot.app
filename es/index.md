@@ -84,6 +84,19 @@ SnapSpot analiza la meteorología de los días pasados y próximos en el lugar: 
 <figure><img src="../images/indice-pousse-ia.jpg" alt="El índice de crecimiento y su interpretación redactada por Apple Intelligence: «La recolección es prometedora hoy… espera la ventana ideal prevista dentro de 7 días»." loading="lazy"><figcaption>El índice de crecimiento y su interpretación redactada por Apple Intelligence: «La recolección es prometedora hoy… espera la ventana ideal prevista dentro de 7 días».</figcaption></figure>
 </div>
 
+### Recibir un aviso cuando las condiciones se vuelven favorables
+
+Cree una **alerta de crecimiento** para un lugar y una especie, con el criterio que prefiera: un índice mínimo, una clase de condiciones o la ventana ideal prevista. SnapSpot le envía entonces un **boletín de previsión**: una sola notificación, los días y a la hora que elija (por defecto el viernes a las 8 h, para preparar el fin de semana), que resume los próximos días de todos sus lugares.
+
+- **No se envía nada si nada es favorable**: ninguna notificación porque sí.
+- **Sin servidor**: el boletín se calcula y se programa en su iPhone, y llega aunque la app esté cerrada. Solo la posición del lugar, redondeada a aproximadamente 1 km, se envía a Open-Meteo para obtener la previsión. Como iOS puede retrasar las actualizaciones en segundo plano, el boletín se actualiza en cuanto abre la app.
+- **De 1 a 7 días de previsión, hasta 14 en vista Experto**: pasada una semana, la previsión es menos fiable, y el boletín lo dice.
+- **Consultable sin conexión**: el detalle día a día sigue siendo legible sin red.
+
+<div class="shots one">
+<figure><img src="../images/bulletin-pousse.jpg" alt="El boletín de previsión: para cada lugar vigilado, el índice de los próximos días y el mejor día." loading="lazy"><figcaption>El boletín de previsión: para cada lugar vigilado, el índice de los próximos días y el mejor día.</figcaption></figure>
+</div>
+
 ## Identificar, con un modelo hecho para las setas
 
 La identificación se basa en un **modelo especializado**, entrenado con miles de fotos de setas de Francia e

@@ -84,6 +84,19 @@ SnapSpot wertet das Wetter der vergangenen und kommenden Tage am Fundort aus: Re
 <figure><img src="../images/indice-pousse-ia.jpg" alt="Der Wachstumsindex und die von Apple Intelligence verfasste Einschätzung: „Die Ernte ist heute vielversprechend … warten Sie auf das in 7 Tagen vorhergesagte ideale Fenster“." loading="lazy"><figcaption>Der Wachstumsindex und die von Apple Intelligence verfasste Einschätzung: „Die Ernte ist heute vielversprechend … warten Sie auf das in 7 Tagen vorhergesagte ideale Fenster“.</figcaption></figure>
 </div>
 
+### Benachrichtigt werden, wenn die Bedingungen günstig werden
+
+Legen Sie einen **Wachstumsalarm** für einen Ort und eine Art an, mit dem Kriterium Ihrer Wahl: ein Mindestindex, eine Bedingungsklasse oder das vorhergesagte ideale Fenster. SnapSpot sendet Ihnen dann ein **Vorhersagebulletin**: eine einzige Benachrichtigung, an den Tagen und zur Uhrzeit Ihrer Wahl (standardmäßig freitags um 8 Uhr, um das Wochenende zu planen), die die kommenden Tage für alle Ihre Orte zusammenfasst.
+
+- **Ist nichts günstig, wird nichts gesendet**: keine Benachrichtigung ohne Grund.
+- **Ohne Server**: Das Bulletin wird auf Ihrem iPhone berechnet und geplant und kommt auch bei geschlossener App. Nur die auf etwa 1 km gerundete Position des Ortes wird an Open-Meteo gesendet, um die Vorhersage zu erhalten. Da iOS Hintergrundaktualisierungen verzögern kann, aktualisiert sich das Bulletin, sobald Sie die App öffnen.
+- **1 bis 7 Tage Vorhersage, in der Expertenansicht bis 14**: Über eine Woche hinaus ist die Vorhersage weniger zuverlässig, und das Bulletin sagt es.
+- **Offline lesbar**: Die Tagesdetails bleiben ohne Netz verfügbar.
+
+<div class="shots one">
+<figure><img src="../images/bulletin-pousse.jpg" alt="Das Vorhersagebulletin: für jeden beobachteten Ort der Index der kommenden Tage und der beste Tag." loading="lazy"><figcaption>Das Vorhersagebulletin: für jeden beobachteten Ort der Index der kommenden Tage und der beste Tag.</figcaption></figure>
+</div>
+
 ## Bestimmen, mit einem Modell für Pilze
 
 Die Bestimmung beruht auf einem **spezialisierten Modell**, trainiert mit Tausenden Fotos von Pilzen aus Frankreich

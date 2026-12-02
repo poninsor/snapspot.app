@@ -84,6 +84,19 @@ O SnapSpot analisa o tempo dos dias passados e seguintes no local: chuva, humida
 <figure><img src="../images/indice-pousse-ia.jpg" alt="O índice de crescimento e a sua interpretação escrita pela Apple Intelligence: «A colheita é promissora hoje… espere pela janela ideal prevista dentro de 7 dias»." loading="lazy"><figcaption>O índice de crescimento e a sua interpretação escrita pela Apple Intelligence: «A colheita é promissora hoje… espere pela janela ideal prevista dentro de 7 dias».</figcaption></figure>
 </div>
 
+### Ser avisado quando as condições se tornam favoráveis
+
+Crie um **alerta de crescimento** para um local e uma espécie, com o critério que preferir: um índice mínimo, uma classe de condições ou a janela ideal prevista. O SnapSpot envia-lhe então um **boletim de previsão**: uma única notificação, nos dias e à hora que escolher (por defeito à sexta-feira às 8 h, para preparar o fim de semana), que resume os próximos dias de todos os seus locais.
+
+- **Não é enviado nada se nada for favorável**: nenhuma notificação em vão.
+- **Sem servidor**: o boletim é calculado e programado no seu iPhone e chega mesmo com a app fechada. Apenas a posição do local, arredondada a cerca de 1 km, é enviada ao Open-Meteo para obter a previsão. Como o iOS pode atrasar as atualizações em segundo plano, o boletim atualiza-se assim que abrir a app.
+- **De 1 a 7 dias de previsão, até 14 na vista Especialista**: passada uma semana, a previsão é menos fiável, e o boletim di-lo.
+- **Consultável offline**: o detalhe dia a dia continua legível sem rede.
+
+<div class="shots one">
+<figure><img src="../images/bulletin-pousse.jpg" alt="O boletim de previsão: para cada local vigiado, o índice dos próximos dias e o melhor dia." loading="lazy"><figcaption>O boletim de previsão: para cada local vigiado, o índice dos próximos dias e o melhor dia.</figcaption></figure>
+</div>
+
 ## Identificar, com um modelo feito para cogumelos
 
 A identificação assenta num **modelo especializado**, treinado com milhares de fotografias de cogumelos de França e

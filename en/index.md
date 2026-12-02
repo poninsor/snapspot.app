@@ -84,6 +84,19 @@ SnapSpot analyses the weather of the past and coming days at the spot: rain, soi
 <figure><img src="../images/indice-pousse-ia.jpg" alt="The growth index and its Apple Intelligence interpretation: “Picking looks promising today… wait for the ideal window forecast in 7 days”." loading="lazy"><figcaption>The growth index and its Apple Intelligence interpretation: “Picking looks promising today… wait for the ideal window forecast in 7 days”.</figcaption></figure>
 </div>
 
+### Get notified when conditions turn favorable
+
+Create a **growth alert** for a place and a species, with the criterion of your choice: a minimum index, a class of conditions or the forecast ideal window. SnapSpot then sends you a **forecast bulletin**: a single notification, on the days and at the time you choose (by default Friday at 8 am, to plan the weekend), summarizing the coming days for all your places.
+
+- **Nothing is sent when nothing is favorable**: no notification for nothing.
+- **No server**: the bulletin is computed and scheduled on your iPhone, and it arrives even if the app is closed. Only the position of the place, rounded to about 1 km, is sent to Open-Meteo to get the forecast. Since iOS may delay background refreshes, the bulletin updates as soon as you open the app.
+- **From 1 to 7 forecast days, up to 14 in Expert display**: beyond a week the forecast is less reliable, and the bulletin says so.
+- **Readable offline**: the day-by-day detail stays available without a network.
+
+<div class="shots one">
+<figure><img src="../images/bulletin-pousse.jpg" alt="The forecast bulletin: for each watched place, the index for the coming days and the best day." loading="lazy"><figcaption>The forecast bulletin: for each watched place, the index for the coming days and the best day.</figcaption></figure>
+</div>
+
 ## Identify, with a model made for mushrooms
 
 Identification relies on a **specialised model**, trained on thousands of photos of mushrooms from France and

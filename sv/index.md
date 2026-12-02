@@ -84,6 +84,19 @@ SnapSpot analyserar vädret de senaste och kommande dagarna på platsen: regn, m
 <figure><img src="../images/indice-pousse-ia.jpg" alt="Växtindexet och tolkningen skriven av Apple Intelligence: ”Plockningen ser lovande ut idag… vänta på det ideala fönstret som väntas om 7 dagar”." loading="lazy"><figcaption>Växtindexet och tolkningen skriven av Apple Intelligence: ”Plockningen ser lovande ut idag… vänta på det ideala fönstret som väntas om 7 dagar”.</figcaption></figure>
 </div>
 
+### Få en avisering när förhållandena blir gynnsamma
+
+Skapa en **tillväxtavisering** för en plats och en art, med det kriterium du väljer: ett lägsta index, en klass av förhållanden eller det förutspådda ideala fönstret. SnapSpot skickar då ett **prognosbulletin**: en enda avisering, de dagar och den tid du väljer (som standard fredag kl. 8, för att planera helgen), som sammanfattar de kommande dagarna för alla dina platser.
+
+- **Inget skickas om inget är gynnsamt**: ingen avisering i onödan.
+- **Utan server**: bulletinen beräknas och schemaläggs på din iPhone och kommer fram även om appen är stängd. Bara platsens position, avrundad till cirka 1 km, skickas till Open-Meteo för att få prognosen. Eftersom iOS kan försena uppdateringar i bakgrunden uppdateras bulletinen så snart du öppnar appen.
+- **1 till 7 dagars prognos, upp till 14 i Expertvyn**: efter en vecka är prognosen mindre tillförlitlig, och bulletinen säger det.
+- **Kan läsas offline**: detaljerna dag för dag finns kvar utan nät.
+
+<div class="shots one">
+<figure><img src="../images/bulletin-pousse.jpg" alt="Prognosbulletinen: för varje bevakad plats indexet för de kommande dagarna och den bästa dagen." loading="lazy"><figcaption>Prognosbulletinen: för varje bevakad plats indexet för de kommande dagarna och den bästa dagen.</figcaption></figure>
+</div>
+
 ## Bestäm, med en modell gjord för svamp
 
 Bestämningen bygger på en **specialiserad modell**, tränad på tusentals bilder av svamp från Frankrike och inbyggd i

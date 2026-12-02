@@ -84,6 +84,19 @@ SnapSpot analyseert het weer van de afgelopen en komende dagen op de plek: regen
 <figure><img src="../images/indice-pousse-ia.jpg" alt="De groei-index en de door Apple Intelligence geschreven duiding: „Plukken ziet er vandaag veelbelovend uit… wacht op het ideale venster dat over 7 dagen wordt verwacht”." loading="lazy"><figcaption>De groei-index en de door Apple Intelligence geschreven duiding: „Plukken ziet er vandaag veelbelovend uit… wacht op het ideale venster dat over 7 dagen wordt verwacht”.</figcaption></figure>
 </div>
 
+### Een melding krijgen wanneer de omstandigheden gunstig worden
+
+Maak een **groeimelding** voor een plaats en een soort, met het criterium van uw keuze: een minimale index, een klasse van omstandigheden of het verwachte ideale venster. SnapSpot stuurt u dan een **voorspellingsbulletin**: één enkele melding, op de dagen en het uur die u kiest (standaard vrijdag om 8 uur, om het weekend voor te bereiden), die de komende dagen van al uw plaatsen samenvat.
+
+- **Er wordt niets verstuurd als niets gunstig is**: geen melding voor niets.
+- **Zonder server**: het bulletin wordt op uw iPhone berekend en ingepland en komt ook aan als de app gesloten is. Alleen de positie van de plaats, afgerond op ongeveer 1 km, wordt naar Open-Meteo gestuurd om de voorspelling te krijgen. Omdat iOS achtergrondverversingen kan uitstellen, wordt het bulletin bijgewerkt zodra u de app opent.
+- **1 tot 7 dagen voorspelling, tot 14 in de weergave Expert**: na een week is de voorspelling minder betrouwbaar, en het bulletin zegt dat.
+- **Offline leesbaar**: het detail per dag blijft zonder netwerk beschikbaar.
+
+<div class="shots one">
+<figure><img src="../images/bulletin-pousse.jpg" alt="Het voorspellingsbulletin: voor elke bewaakte plaats de index van de komende dagen en de beste dag." loading="lazy"><figcaption>Het voorspellingsbulletin: voor elke bewaakte plaats de index van de komende dagen en de beste dag.</figcaption></figure>
+</div>
+
 ## Determineren, met een model gemaakt voor paddenstoelen
 
 De determinatie berust op een **gespecialiseerd model**, getraind op duizenden foto's van Franse paddenstoelen en

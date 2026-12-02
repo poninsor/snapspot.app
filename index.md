@@ -84,6 +84,19 @@ SnapSpot analyse la météo des jours passés et à venir à l'endroit de la cue
 <figure><img src="images/indice-pousse-ia.jpg" alt="L'indice de pousse et son interprétation rédigée par Apple Intelligence : « La récolte est prometteuse aujourd'hui… attendre la fenêtre idéale prévue dans 7 jours »." loading="lazy"><figcaption>L'indice de pousse et son interprétation rédigée par Apple Intelligence : « La récolte est prometteuse aujourd'hui… attendre la fenêtre idéale prévue dans 7 jours ».</figcaption></figure>
 </div>
 
+### Être prévenu quand les conditions deviennent favorables
+
+Créez une **alerte de pousse** pour un lieu et une espèce, avec le critère de votre choix : un indice minimal, une classe de conditions ou la fenêtre idéale prévue. SnapSpot vous envoie alors un **bulletin de prévision** : une seule notification, aux jours et à l'heure que vous choisissez (par défaut le vendredi à 8 h, pour préparer le week-end), qui résume les jours à venir de tous vos lieux.
+
+- **Rien n'est envoyé s'il n'y a rien de favorable** : pas de notification pour rien.
+- **Sans serveur** : le bulletin est calculé et programmé sur votre iPhone, et il part même si l'app est fermée. Seule la position du lieu, arrondie à environ 1 km, est envoyée à Open-Meteo pour obtenir la prévision. iOS pouvant retarder les actualisations en arrière-plan, le bulletin se remet à jour dès que vous ouvrez l'app.
+- **De 1 à 7 jours de prévision, jusqu'à 14 en affichage Expert** : au-delà d'une semaine, la prévision est moins fiable, et le bulletin le dit.
+- **Consultable hors ligne** : le détail jour par jour reste lisible sans réseau.
+
+<div class="shots one">
+<figure><img src="images/bulletin-pousse.jpg" alt="Le bulletin de prévision : pour chaque lieu surveillé, l'indice des jours à venir et le meilleur jour." loading="lazy"><figcaption>Le bulletin de prévision : pour chaque lieu surveillé, l'indice des jours à venir et le meilleur jour.</figcaption></figure>
+</div>
+
 ## Identifier, avec un modèle fait pour les champignons
 
 L'identification repose sur un **modèle spécialisé**, entraîné sur des milliers de photos de champignons de France et
