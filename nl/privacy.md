@@ -76,7 +76,7 @@ het opgevraagde gebied; ze ontvangen geen andere informatie over jou.
 - **Open-Meteo** (open-meteo.com): het weer van de afgelopen 14 dagen (regen, temperaturen, bodemvochtigheid en
   bodemtemperatuur), getoond op de kaart “Hier” en in de details van een vondst. De positie van het aangeraakte punt
   of van de vondst, afgerond op ongeveer 1 km, en de datum van de vondst worden alleen verstuurd wanneer er een
-  netwerk is; het laatst geraadpleegde weer wordt op het apparaat bewaard.
+  netwerk is; het laatst geraadpleegde weer wordt op het apparaat bewaard. Voor de groeimeldingen wordt ook de positie van de plaats van elke melding, afgerond op ongeveer 1 km, naar Open-Meteo verstuurd.
 - **GitHub** (github.com) : Als u een nauwkeuriger herkenningsmodel downloadt (op uw verzoek, eenmalig), wordt het bestand opgehaald bij GitHub (openbare repository van de SnapSpot-website): GitHub ziet het verzoek om het bestand, zoals bij elke download, maar er worden geen gegevens van de app verstuurd. Hetzelfde geldt als u de foto's van de soortengalerij downloadt (op uw verzoek, in meerdere blokken).
 - **Wikipedia**: een artikel opent alleen in je browser als je op de link tikt.
 

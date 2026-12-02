@@ -77,7 +77,7 @@ IP-Adresse und das angefragte Gebiet; sie erhalten keine weiteren Informationen 
 - **Open-Meteo** (open-meteo.com): Wetter der letzten 14 Tage (Regen, Temperaturen, Bodenfeuchte und
   Bodentemperatur), angezeigt auf dem Blatt „Hier“ der Karte und in den Details eines Fundes. Die auf etwa 1 km
   gerundete Position des berührten Punkts oder des Fundes und das Datum des Fundes werden nur gesendet, wenn ein Netz
-  verfügbar ist; das zuletzt abgerufene Wetter wird auf dem Gerät gespeichert.
+  verfügbar ist; das zuletzt abgerufene Wetter wird auf dem Gerät gespeichert. Für die Wachstumsalarme wird die auf etwa 1 km gerundete Position des Ortes jedes Alarms ebenfalls an Open-Meteo gesendet.
 - **GitHub** (github.com) : Wenn Sie ein genaueres Erkennungsmodell herunterladen (auf Ihren Wunsch, einmalig), wird die Datei von GitHub geholt (öffentliches Repository der SnapSpot-Website): GitHub sieht die Anfrage der Datei, wie bei jedem Download, aber es werden keine Daten der App gesendet. Dasselbe gilt, wenn Sie die Fotos der Artengalerie herunterladen (auf Ihren Wunsch, in mehreren Blöcken).
 - **Wikipedia**: Ein Artikel öffnet sich in Ihrem Browser nur, wenn Sie seinen Link antippen.
 

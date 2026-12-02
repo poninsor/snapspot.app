@@ -76,7 +76,7 @@ widzą Twój adres IP i żądany obszar; nie otrzymują żadnych innych informac
 - **Open-Meteo** (open-meteo.com): pogoda z ostatnich 14 dni (deszcz, temperatury, wilgotność i temperatura gleby),
   wyświetlana na karcie „Tutaj” na mapie i w szczegółach znaleziska. Pozycja dotkniętego punktu lub znaleziska,
   zaokrąglona do około 1 km, oraz data znaleziska są wysyłane tylko wtedy, gdy dostępna jest sieć; ostatnio
-  sprawdzona pogoda jest przechowywana na urządzeniu.
+  sprawdzona pogoda jest przechowywana na urządzeniu. W przypadku alertów o wzroście pozycja miejsca każdego alertu, zaokrąglona do około 1 km, jest również wysyłana do Open-Meteo.
 - **GitHub** (github.com) : Jeśli pobierzesz dokładniejszy model rozpoznawania (na Twoją prośbę, jednorazowo), plik jest pobierany z GitHuba (publiczne repozytorium strony SnapSpot): GitHub widzi żądanie pliku, jak przy każdym pobieraniu, ale żadne dane z aplikacji nie są wysyłane. To samo dotyczy pobierania zdjęć z galerii kart gatunków (na Twoją prośbę, w kilku blokach).
 - **Wikipedia**: artykuł otwiera się w przeglądarce tylko wtedy, gdy dotkniesz jego odnośnika.
 
