@@ -1,0 +1,10 @@
+{
+ "format": 1,
+ "version": "2026-12",
+ "baseURL": "https://github.com/poninsor/snapspot.app/releases/download/galerie-2026-12/",
+ "indexSize": 1026802,
+ "indexSha256": "c71a08f682ef1e1d5c6959118b8b11424da484fa1ef26abbd6ff3be2b9cc8604",
+ "photos": 3826,
+ "bytes": 107917747,
+ "shards": 7
+}
