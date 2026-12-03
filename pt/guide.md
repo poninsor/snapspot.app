@@ -1,0 +1,216 @@
+---
+lang: pt-PT
+page_id: guide
+title: "Guia do SnapSpot"
+---
+{% include langs.html %}
+
+# Guia do SnapSpot
+{:.no_toc}
+
+Todas as funções da app, em detalhe. O SnapSpot existe em iPhone e em Android, com as mesmas funções: as capturas, feitas em iPhone, são quase idênticas em Android. A app segue o modo claro ou escuro do telemóvel, e as capturas alternam os dois.
+
+[← Voltar ao início](./)
+
+<nav class="toc" markdown="1">
+
+<p class="toc-title">Índice</p>
+
+* TOC
+{:toc}
+
+</nav>
+
+## Explorar {#prospecter}
+
+### Os mapas para encontrar os bons habitats
+
+Os mapas do IGN descarregam-se antecipadamente: fotografias aéreas, planta, relevo, mapa florestal, florestas públicas, florestas antigas, cadastro, declives, hidrografia, curvas de nível, geologia. Um toque prolongado no mapa diz o que a camada mostra nesse local.
+
+- **Mapa de solos (INRAE)** ao lado das camadas florestais: o tipo de solo, com a sua legenda, lê-se com um toque prolongado.
+- **Cada camada tem a sua própria transparência**, e um cursor global permite ver a foto de satélite por baixo.
+- **Pesquisar no mapa**: um local, uma morada, coordenadas, ou uma das suas colheitas, um percurso, uma marca.
+- **Chuva e lua**: a chuva dos últimos 14 dias e a humidade do solo na ficha «Aqui», e a fase da lua do dia, a título indicativo.
+
+<div class="shots">
+<figure><img src="../images/carte-couches.jpg" alt="A folha Camadas: opacidade global, mapa de base, depois as camadas do IGN por secção, cada uma com a sua transparência." loading="lazy"><figcaption>A folha Camadas: opacidade global, mapa de base, depois as camadas do IGN por secção, cada uma com a sua transparência.</figcaption></figure>
+<figure><img src="../images/carte-ici.jpg" alt="Um toque prolongado: o que as camadas mostram aqui (floresta, estatuto, solo, declive), a chuva em 7 dias, «Crescimento: pouco favorável» e «Ir»." loading="lazy"><figcaption>Um toque prolongado: o que as camadas mostram aqui (floresta, estatuto, solo, declive), a chuva em 7 dias, «Crescimento: pouco favorável» e «Ir».</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Definições › Mapa e sem rede: mapa de base, opacidade das camadas, depois as camadas por secção." loading="lazy"><figcaption>Definições › Mapa e sem rede: mapa de base, opacidade das camadas, depois as camadas por secção.</figcaption></figure>
+</div>
+
+### O índice de condições de crescimento
+
+O SnapSpot analisa a meteorologia dos dias passados e seguintes no local escolhido: chuva, humidade e temperatura do solo, estação, habitat. Daí tira um **índice de condições de crescimento** em 100, dividido em quatro critérios (água recebida, momento da chuva, humidade do solo, temperatura do solo), com os bónus e penalizações do local.
+
+A **IA do telemóvel** (Apple Intelligence no iPhone, Gemini Nano ou um modelo descarregado no Android) redige depois uma interpretação em linguagem corrente: as condições são propícias, porquê, e quando voltar a sair.
+
+- **Escrito no seu telemóvel**: nada é enviado para lado nenhum. Só são descarregados dados meteorológicos públicos.
+- **Gerar de novo, ouvir, leitura automática**: outra formulação com um toque, ou leitura em voz alta.
+- **Indicativo, nunca uma promessa**: uma ajuda para escolher onde e quando procurar, sem nunca dizer se um cogumelo se come.
+
+<div class="shots">
+<figure><img src="../images/indice-pousse-ia.jpg" alt="O índice de crescimento e a sua interpretação escrita pela IA do telemóvel." loading="lazy"><figcaption>O índice de crescimento e a sua interpretação escrita pela IA do telemóvel.</figcaption></figure>
+<figure><img src="../images/photo-conditions-pousse.jpg" alt="Condições de crescimento de uma colheita: os 4 critérios, depois os bónus e penalizações do local." loading="lazy"><figcaption>Condições de crescimento de uma colheita: os 4 critérios, depois os bónus e penalizações do local.</figcaption></figure>
+<figure><img src="../images/carte-lune.jpg" alt="A fase da lua e as próximas luas, a título indicativo." loading="lazy"><figcaption>A fase da lua e as próximas luas, a título indicativo.</figcaption></figure>
+</div>
+
+### Os alertas de crescimento e o boletim
+
+Crie um **alerta de crescimento** para um local e uma espécie, com o critério que preferir: um índice mínimo, uma classe de condições ou a janela ideal prevista. O SnapSpot envia-lhe então um **boletim de previsão**: uma única notificação, nos dias e à hora que escolher (por defeito à sexta-feira às 8 h, para preparar o fim de semana), que resume os próximos dias de todos os seus locais.
+
+- **Não é enviado nada se nada for favorável**: nenhuma notificação em vão.
+- **Sem servidor**: o boletim é calculado e programado no seu telemóvel e chega mesmo com a app fechada. Apenas a posição do local, arredondada a cerca de 1 km, é enviada ao Open-Meteo para obter a previsão. Como o sistema pode atrasar as atualizações em segundo plano, o boletim atualiza-se assim que abrir a app.
+- **De 1 a 7 dias de previsão, até 14 na vista Especialista**: passada uma semana, a previsão é menos fiável, e o boletim di-lo.
+- **Consultável sem rede**: o detalhe dia a dia continua legível sem rede.
+
+<div class="shots">
+<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Definições dos alertas de crescimento: dias e hora do boletim, locais vigiados e próximo boletim." loading="lazy"><figcaption>Definições dos alertas de crescimento: dias e hora do boletim, locais vigiados e próximo boletim.</figcaption></figure>
+<figure><img src="../images/bulletin-pousse.jpg" alt="O boletim de previsão: para cada local vigiado, o índice dos próximos dias e o melhor dia." loading="lazy"><figcaption>O boletim de previsão: para cada local vigiado, o índice dos próximos dias e o melhor dia.</figcaption></figure>
+</div>
+
+## Identificar {#identifier}
+
+A identificação assenta num **modelo especializado**, treinado com milhares de fotos de cogumelos de França e integrado na app. Baseia-se no BioCLIP, um modelo de reconhecimento de seres vivos do Imageomics Institute. Dois modelos mais precisos podem ser descarregados uma vez, a seu pedido, consoante a memória do seu telemóvel.
+
+- **Mais de 200 espécies.** A app não as conhece todas: algumas espécies mortais estão ausentes por falta de fotos, e a app lembra-o disso.
+- **Nas nossas fotos de teste**, a espécie certa surge em primeiro lugar em cerca de 9 casos em 10, e entre as três primeiras propostas em quase 98 % dos casos. A app mostra sempre várias propostas e os critérios a verificar, nunca um veredicto.
+- **Em direto** com a câmara, numa foto, a partir dos seus álbuns, ou um spot sem foto.
+- **Tudo no telemóvel**: nenhuma imagem vai para a Internet, e funciona em plena floresta, sem rede.
+- **A IA do telemóvel** só descreve o que a foto mostra, comparado com os critérios da ficha. Nunca nomeia a espécie: quem propõe é o modelo SnapSpot.
+- **Indícios de terreno**: anote o cheiro, a carne, o habitat ou a esporada, por ditado ou por sugestões. Ponderam as propostas e um parecer comparativo da IA, que pode gerar de novo.
+- **As espécies tóxicas ou mortais são sempre assinaladas.** Também pode ocultar do mapa as espécies não comestíveis.
+
+<div class="wide">
+<figure><img src="../images/02-identifier-photo.jpg" alt="A identificação em direto: moldura de enquadramento, propostas e descrição da IA." loading="lazy"><figcaption>A identificação em direto: moldura de enquadramento, propostas e descrição da IA.</figcaption></figure>
+<figure><img src="../images/identification-spot-cree.jpg" alt="Depois da foto, o spot é criado: pista mais provável, outras pistas e aviso. A espécie é o utilizador que a escolhe." loading="lazy"><figcaption>Depois da foto, o spot é criado: pista mais provável, outras pistas e aviso. A espécie é o utilizador que a escolhe.</figcaption></figure>
+</div>
+
+<div class="shots">
+<figure><img src="../images/identifier-choix.jpg" alt="Identificar: em direto, tirar uma foto, a partir das suas fotos, ou um spot sem foto." loading="lazy"><figcaption>Identificar: em direto, tirar uma foto, a partir das suas fotos, ou um spot sem foto.</figcaption></figure>
+<figure><img src="../images/12-identification-avion.jpg" alt="Em modo de avião, tudo funciona." loading="lazy"><figcaption>Em modo de avião, tudo funciona.</figcaption></figure>
+<figure><img src="../images/photo-detail.jpg" alt="Uma colheita: foto, espécie e comestibilidade, local e data, condições de crescimento, parecer da IA e «Guiar-me»." loading="lazy"><figcaption>Uma colheita: foto, espécie e comestibilidade, local e data, condições de crescimento, parecer da IA e «Guiar-me».</figcaption></figure>
+</div>
+
+### As fichas de espécies
+
+Mais de 200 fichas, consultáveis sem rede: épocas, habitats, comestibilidade, semelhanças perigosas, fotos livres de direitos e créditos.
+
+<div class="shots">
+<figure><img src="../images/especes-catalogue.jpg" alt="O catálogo: pesquisa, filtros, época e comestibilidade de cada espécie." loading="lazy"><figcaption>O catálogo: pesquisa, filtros, época e comestibilidade de cada espécie.</figcaption></figure>
+<figure><img src="../images/espece-fiche.jpg" alt="Uma ficha por espécie, consultável sem rede." loading="lazy"><figcaption>Uma ficha por espécie, consultável sem rede.</figcaption></figure>
+<figure><img src="../images/13-fiche-saison.jpg" alt="A época de cada espécie." loading="lazy"><figcaption>A época de cada espécie.</figcaption></figure>
+</div>
+
+> **Importante**: a identificação é indicativa e pode enganar-se. Nunca consuma um cogumelo com base na app: mande-o verificar por um farmacêutico ou uma associação micológica.
+
+## Memorizar {#memoriser}
+
+Cada foto geolocalizada torna-se um spot. Percorra-os em grelha ou em lista, filtre por período, espécie, ano ou comestibilidade, agrupe as fotos de um mesmo cogumelo, coloque marcas (carro, ponto de água, cabana, árvore notável, miradouro) e adicione fotos da sua fototeca, de um álbum ou de outro telemóvel. Cada foto guarda o local, a data, a meteorologia dos dias anteriores e um índice indicativo de condições de crescimento.
+
+<div class="shots">
+<figure><img src="../images/cueillettes-liste.jpg" alt="A lista: foto, data, local, espécie e comestibilidade de cada colheita." loading="lazy"><figcaption>A lista: foto, data, local, espécie e comestibilidade de cada colheita.</figcaption></figure>
+<figure><img src="../images/cueillettes-plus.jpg" alt="Mais ações: adicionar fotos e limpar (duplicados, fotos sem cogumelo)." loading="lazy"><figcaption>Mais ações: adicionar fotos e limpar (duplicados, fotos sem cogumelo).</figcaption></figure>
+<figure><img src="../images/carte-filtres.jpg" alt="Filtros do mapa: período, comestibilidade, espécie, e «Enquadrar o mapa» nas suas colheitas." loading="lazy"><figcaption>Filtros do mapa: período, comestibilidade, espécie, e «Enquadrar o mapa» nas suas colheitas.</figcaption></figure>
+</div>
+
+<div class="shots one">
+<figure><img src="../images/carte-zone.jpg" alt="Uma zona: as fotos tiradas no mesmo sítio, com «Ver as fotos» e «Guiar-me»." loading="lazy"><figcaption>Uma zona: as fotos tiradas no mesmo sítio, com «Ver as fotos» e «Guiar-me».</figcaption></figure>
+</div>
+
+### Partilhar e transferir
+
+- **Partilhar a partir das Fotos**: a folha de partilha do telemóvel envia fotos para o SnapSpot, que lê a sua localização.
+- **Exportação e transferência**: GPX, spots, percursos com as suas fotos, ou toda a sua coleção para outro telemóvel (AirDrop no iPhone, partilha do sistema no Android).
+
+## Reencontrar {#retrouver}
+
+A orientação leva-o a pé até um spot: distância, direção, tempo a pé, e em realidade aumentada um sonar no chão que mostra a zona. Com o ecrã bloqueado, sinais sonoros e vibrações dizem-lhe se vai na direção certa, e uma voz pode corrigir o seu rumo.
+
+<p class="video"><video src="../images/guidage-ra.mp4" poster="../images/guidage-ra-poster.jpg" controls muted loop playsinline preload="none"></video></p>
+
+*O sonar: uma onda parte do spot e alarga-se no chão, ao tamanho real da zona, para avaliar a distância.*
+
+- **Três vistas**: mapa, bússola radar ou realidade aumentada, com uma gaveta que se puxa para cima para o detalhe ou se minimiza para manter o mapa à vista.
+- **Vários pontos seguidos**: encadeie spots num percurso, ou coloque pontos no mapa e deixe o SnapSpot guiá-lo de um para o outro.
+- **Telemóvel no bolso**: sons, vibrações e copiloto de voz ajustam-se com um gesto.
+
+<div class="shots">
+<figure><img src="../images/guidage-carte-chemin.jpg" alt="A orientação no mapa: o caminho tracejado leva à zona de 4 fotos, a 106 m." loading="lazy"><figcaption>A orientação no mapa: o caminho tracejado leva à zona de 4 fotos, a 106 m.</figcaption></figure>
+<figure><img src="../images/09-realite-augmentee.jpg" alt="Em realidade aumentada, um antigo spot de boletos aparece a 53 m." loading="lazy"><figcaption>Em realidade aumentada, um antigo spot de boletos aparece a 53 m.</figcaption></figure>
+<figure><img src="../images/guidage-ra-decouverte.jpg" alt="A 14 m, outro antigo spot: a ficha lembra a espécie, a comestibilidade e a data." loading="lazy"><figcaption>A 14 m, outro antigo spot: a ficha lembra a espécie, a comestibilidade e a data.</figcaption></figure>
+</div>
+
+<div class="shots">
+<figure><img src="../images/guidage-minimise.jpg" alt="O modo Bússola: radar das colheitas à sua volta, direção e tempo a pé." loading="lazy"><figcaption>O modo Bússola: radar das colheitas à sua volta, direção e tempo a pé.</figcaption></figure>
+<figure><img src="../images/guidage-reglages.jpg" alt="Definições rápidas da orientação: sons, vibrações, copiloto de voz e orientação do ecrã." loading="lazy"><figcaption>Definições rápidas da orientação: sons, vibrações, copiloto de voz e orientação do ecrã.</figcaption></figure>
+<figure><img src="../images/guidage-tiroir-detaille.jpg" alt="A gaveta aberta: próxima viragem, precisão, distância restante e próximos pontos." loading="lazy"><figcaption>A gaveta aberta: próxima viragem, precisão, distância restante e próximos pontos.</figcaption></figure>
+</div>
+
+<div class="shots">
+<figure><img src="../images/guidage-colonne-depliee.jpg" alt="A coluna de botões aberta: vibrações, sons, marca, identificar, gravação." loading="lazy"><figcaption>A coluna de botões aberta: vibrações, sons, marca, identificar, gravação.</figcaption></figure>
+<figure><img src="../images/guidage-carte-minimise.jpg" alt="A orientação minimizada: uma simples faixa no topo." loading="lazy"><figcaption>A orientação minimizada: uma simples faixa no topo.</figcaption></figure>
+<figure><img src="../images/11-live-activity.jpg" alt="O seu passeio no ecrã bloqueado." loading="lazy"><figcaption>O seu passeio no ecrã bloqueado.</figcaption></figure>
+</div>
+
+*Capturas feitas com dados de demonstração.*
+
+## Caminhar {#marcher}
+
+### Os seus passeios e os seus percursos
+
+- **Registo GPS** dos seus passeios: distância, desnível, velocidade, pausas e marcas, mesmo com o ecrã bloqueado.
+- **Os seus próprios percursos**: encadeie as suas colheitas ou coloque pontos no mapa, o SnapSpot guia-o de ponto em ponto.
+- **Regresso ao ponto de partida** em linha reta, pelo seu trajeto ou pelos trilhos. Só «Pelos trilhos» contacta o serviço de percursos do IGN, com a sua posição e o destino, nunca as suas fotos nem os seus spots.
+- **Gaveta de gravação**: duração, distância, velocidade e marcas num relance, pausa, paragem e «Regressar ao início» à mão.
+- **Deteção do carro**: se se esquecer de parar a gravação no carro, o SnapSpot propõe cortar o fim do percurso.
+- **Aviso do pôr do sol**: um alerta quando é hora de regressar, para não ser surpreendido pela noite.
+- **Saúde**: os seus passeios podem ser guardados como caminhadas na Saúde (iPhone) ou no Health Connect (Android), apenas em escrita.
+
+<div class="shots">
+<figure><img src="../images/balades-parcours.jpg" alt="Passeios: os seus percursos por data, com o balanço do período." loading="lazy"><figcaption>Passeios: os seus percursos por data, com o balanço do período.</figcaption></figure>
+<figure><img src="../images/balade-detail.jpg" alt="Um passeio: traçado colorido segundo a velocidade, fotos tiradas, números e perfil." loading="lazy"><figcaption>Um passeio: traçado colorido segundo a velocidade, fotos tiradas, números e perfil.</figcaption></figure>
+<figure><img src="../images/enregistrement-detaille.jpg" alt="A gravação em curso: duração, distância, velocidade, desnível e «Regressar ao início»." loading="lazy"><figcaption>A gravação em curso: duração, distância, velocidade, desnível e «Regressar ao início».</figcaption></figure>
+</div>
+
+<div class="shots">
+<figure><img src="../images/fin-de-parcours.jpg" alt="Fim de um passeio: guardar, retomar ou eliminar." loading="lazy"><figcaption>Fim de um passeio: guardar, retomar ou eliminar.</figcaption></figure>
+<figure><img src="../images/balades-mes-itineraires.jpg" alt="Os meus percursos: criar, desenhar com o dedo ou importar um ficheiro .snapspot." loading="lazy"><figcaption>Os meus percursos: criar, desenhar com o dedo ou importar um ficheiro .snapspot.</figcaption></figure>
+<figure><img src="../images/balade-actions.jpg" alt="Ações de um passeio: mudar o nome, anotar, recortar, juntar um GPX, converter em percurso." loading="lazy"><figcaption>Ações de um passeio: mudar o nome, anotar, recortar, juntar um GPX, converter em percurso.</figcaption></figure>
+</div>
+
+### As caminhadas
+
+Um catálogo de quase 38 000 percursos em França (OpenStreetMap, IGN) está integrado na app e consulta-se sem rede: distância, desnível, perfil de altitude, duração e dificuldade, calculados pela app e dados a título indicativo.
+
+- **Pesquisa por local e filtros** nos percursos de uma zona, num mapa e em lista.
+- **Começar**: o SnapSpot grava o seu passeio e guia-o ao longo do percurso, com indicações de voz nas viragens e um alerta se sair do trilho. A gravação pode ser desativada.
+- **Os meus percursos**: desenhe o seu à mão ou ponto a ponto, ajustado à rede de trilhos do IGN (requer rede), e depois partilhe-o com outro telemóvel ou exporte-o em GPX.
+
+<div class="shots">
+<figure><img src="../images/randonnees-catalogue.jpg" alt="O catálogo de caminhadas: mapa e lista com distância, desnível e dificuldade." loading="lazy"><figcaption>O catálogo de caminhadas: mapa e lista com distância, desnível e dificuldade.</figcaption></figure>
+<figure><img src="../images/randonnee-fiche.jpg" alt="Ficha de uma caminhada: «Começar», mapas a descarregar, números e perfil de altitude." loading="lazy"><figcaption>Ficha de uma caminhada: «Começar», mapas a descarregar, números e perfil de altitude.</figcaption></figure>
+<figure><img src="../images/randonnee-demarrage.jpg" alt="Caminhada guiada: indicação «Vire à esquerda» e caminho até ao próximo ponto." loading="lazy"><figcaption>Caminhada guiada: indicação «Vire à esquerda» e caminho até ao próximo ponto.</figcaption></figure>
+</div>
+
+## A interface {#interface}
+
+A interface do SnapSpot foi pensada para a forma como se usa um telemóvel na floresta: uma mão, pouco tempo, por vezes pouca rede.
+
+- **Cinco separadores**: Mapa, Colheitas, Identificar (o grande botão do meio), Passeios e Espécies.
+- **Simples ou Especialista**: em Simples, os detalhes ficam recolhidos atrás de um pequeno botão; em Especialista, ficam abertos. Todas as funções e todos os dados continuam disponíveis em ambos, e os avisos de segurança nunca são recolhidos. Pode mudar a qualquer momento.
+- **Claro ou escuro, vertical ou horizontal**: a interface segue o telemóvel, e a orientação do ecrã pode ser imposta nas definições.
+- **Ajuda integrada**: uma visita guiada, um centro de ajuda por temas com ilustrações, e dicas que só aparecem uma vez.
+- **Nove línguas**: francês, inglês, alemão, espanhol, italiano, português, neerlandês, polaco e sueco.
+
+<div class="shots">
+<figure><img src="../images/choix-affichage.jpg" alt="Simples ou Especialista: mesmas funções e mesmos dados, detalhes recolhidos ou abertos." loading="lazy"><figcaption>Simples ou Especialista: mesmas funções e mesmos dados, detalhes recolhidos ou abertos.</figcaption></figure>
+<figure><img src="../images/centre-aide.jpg" alt="O centro de ajuda: visita guiada e temas." loading="lazy"><figcaption>O centro de ajuda: visita guiada e temas.</figcaption></figure>
+<figure><img src="../images/carte-sombre.jpg" alt="O modo escuro no mapa." loading="lazy"><figcaption>O modo escuro no mapa.</figcaption></figure>
+</div>
+
+<div class="wide">
+<figure><img src="../images/paysage-carte.jpg" alt="O mapa em horizontal: separadores em barra à esquerda, botões à direita." loading="lazy"><figcaption>O mapa em horizontal: separadores em barra à esquerda, botões à direita.</figcaption></figure>
+<figure><img src="../images/paysage-cueillettes.jpg" alt="O separador Colheitas em horizontal, com os seus filtros em etiquetas." loading="lazy"><figcaption>O separador Colheitas em horizontal, com os seus filtros em etiquetas.</figcaption></figure>
+</div>
+
+[← Voltar ao início](./) · [Política de privacidade](privacy) · [Assistência](support) · Contacto: snapspot.app@outlook.com
