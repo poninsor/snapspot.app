@@ -74,7 +74,7 @@
 "pros_maps_b4": "**Regen und Mond**: der Regen der letzten 14 Tage und die Bodenfeuchte auf dem Blatt „Hier“, und die Mondphase des Tages, nur als Hinweis.",
 "c_couches": "Das Blatt Ebenen: globale Deckkraft, Grundkarte, dann die IGN-Ebenen nach Rubrik, jede mit eigener Transparenz.",
 "c_ici": "Ein langer Druck: was die Ebenen hier zeigen (Wald, Status, Boden, Hang), Regen über 7 Tage, „Wachstum: wenig günstig“ und „Hingehen“.",
-"c_reglcarte": "Einstellungen › Karte und offline: Grundkarte, Deckkraft der Ebenen, dann die Ebenen nach Rubrik.",
+"c_reglcarte": "Einstellungen › Karte: Grundkarte, Deckkraft der Ebenen, dann die Ebenen nach Rubrik.",
 "idx_h": "Der Wachstumsindex",
 "idx_t1": "SnapSpot analysiert das Wetter der vergangenen und kommenden Tage am gewählten Ort: Regen, Bodenfeuchte und Bodentemperatur, Saison, Lebensraum. Daraus ergibt sich ein **Wachstumsindex** von 0 bis 100, aufgeschlüsselt in vier Kriterien (erhaltenes Wasser, Zeitpunkt des Regens, Bodenfeuchte, Bodentemperatur), mit den Boni und Mali des Ortes.",
 "idx_t2": "Die **KI des Telefons** (Apple Intelligence auf dem iPhone, Gemini Nano oder ein heruntergeladenes Modell auf Android) schreibt dann eine Einschätzung in Alltagssprache: Sind die Bedingungen günstig, warum, und wann lohnt es sich wieder hinauszugehen.",

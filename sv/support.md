@@ -16,7 +16,7 @@ title: Support
 <details markdown="1">
 <summary>Hur lägger jag till bilder?</summary>
 
-Från fliken Bilder: appens kamera, import från ditt bildbibliotek eller knappen **Dela** i en annan app. Bara bilder med GPS-position placeras på kartan; appen talar om vilka som saknar den.
+Från fliken Fynd: appens kamera, import från ditt bildbibliotek (Fler åtgärder) eller knappen **Dela** i en annan app. Bara bilder med GPS-position placeras på kartan; appen talar om vilka som saknar den.
 </details>
 
 <details markdown="1">
@@ -82,19 +82,19 @@ Tillåt platsen minst ”Under användning”. På Android kan batterioptimering
 <details markdown="1">
 <summary>Vägledningen tystnar när skärmen är låst.</summary>
 
-Vägledningen behåller platsen i 4 minuter efter låsning (1 till 30 minuter i Inställningar › Vägledning till ett ställe). Kontrollera också att ljudknappen på vägledningsskärmen inte är avstängd.
+Vägledningen behåller platsen i 4 minuter efter låsning (1 till 30 minuter i Inställningar › Vägledning). Kontrollera också att ljudknappen på vägledningsskärmen inte är avstängd.
 </details>
 
 <details markdown="1">
 <summary>Hur fungerar vägledningsljuden?</summary>
 
-Ett kurspip visar om du går åt rätt håll (ljusare när du viker av, i stereo med hörlurar), sedan går ett ekolod snabbare när du närmar dig. Inställningar › Vägledning till ett ställe › ”Förstå ljuden” förklarar dem på ett lekfullt sätt.
+Ett kurspip visar om du går åt rätt håll (ljusare när du viker av, i stereo med hörlurar), sedan går ett ekolod snabbare när du närmar dig. Inställningar › Vägledning › ”Förstå ljuden” förklarar dem på ett lekfullt sätt.
 </details>
 
 <details markdown="1">
 <summary>Förstärkt verklighet startar inte.</summary>
 
-Tillåt kameran. Byt annars till kompassläge i Inställningar › Vägledning till ett ställe.
+Tillåt kameran. Byt annars till kompassläge i Inställningar › Vägledning.
 </details>
 
 ## Dina data
@@ -102,13 +102,13 @@ Tillåt kameran. Byt annars till kompassläge i Inställningar › Vägledning t
 <details markdown="1">
 <summary>Hur flyttar jag mina data till en annan telefon?</summary>
 
-Fliken Bilder › Importera eller exportera › Överför till en annan telefon: förbered filen och skicka den (AirDrop på iPhone, systemets delning på Android). Den öppnas i SnapSpot på den andra telefonen. En tur kan också exporteras för sig, med sina bilder eller som GPX.
+Inställningar › Säkerhetskopiering och överföring: förbered filen och skicka den (AirDrop på iPhone, systemets delning på Android). Den öppnas i SnapSpot på den andra telefonen. En tur kan också exporteras för sig, med sina bilder eller som GPX.
 </details>
 
 <details markdown="1">
 <summary>Hur raderar jag mina data?</summary>
 
-I appen (flikarna Bilder och Rutter, Inställningar › Lagring) eller genom att ta bort appen, vilket raderar allt. Se [integritetspolicyn](privacy).
+I appen (flikarna Fynd och Turer, Inställningar › Lagring) eller genom att ta bort appen, vilket raderar allt. Se [integritetspolicyn](privacy).
 </details>
 
 ## Säkerhet

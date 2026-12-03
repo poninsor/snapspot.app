@@ -35,7 +35,7 @@ Le mappe IGN si scaricano in anticipo: foto aeree, piano, rilievo, carta foresta
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="Il foglio Livelli: opacità globale, mappa di base, poi i livelli IGN per sezione, ciascuno con la propria trasparenza." loading="lazy"><figcaption>Il foglio Livelli: opacità globale, mappa di base, poi i livelli IGN per sezione, ciascuno con la propria trasparenza.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Una pressione prolungata: cosa mostrano qui i livelli (bosco, stato, suolo, pendenza), la pioggia su 7 giorni, «Crescita: poco favorevole» e «Vai»." loading="lazy"><figcaption>Una pressione prolungata: cosa mostrano qui i livelli (bosco, stato, suolo, pendenza), la pioggia su 7 giorni, «Crescita: poco favorevole» e «Vai».</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Impostazioni › Mappa e offline: mappa di base, opacità dei livelli, poi i livelli per sezione." loading="lazy"><figcaption>Impostazioni › Mappa e offline: mappa di base, opacità dei livelli, poi i livelli per sezione.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Impostazioni › Mappa: mappa di base, opacità dei livelli, poi i livelli per sezione." loading="lazy"><figcaption>Impostazioni › Mappa: mappa di base, opacità dei livelli, poi i livelli per sezione.</figcaption></figure>
 </div>
 
 ### L'indice delle condizioni di crescita

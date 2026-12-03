@@ -74,7 +74,7 @@
 "pros_maps_b4": "**Deszcz i księżyc**: opady z ostatnich 14 dni i wilgotność gleby na karcie „Tutaj”, oraz faza księżyca danego dnia, orientacyjnie.",
 "c_couches": "Arkusz Warstwy: krycie ogólne, mapa bazowa, potem warstwy IGN według działów, każda z własną przezroczystością.",
 "c_ici": "Długie naciśnięcie: co pokazują tu warstwy (las, status, gleba, nachylenie), opady z 7 dni, „Wzrost: mało sprzyjający” i „Idź tam”.",
-"c_reglcarte": "Ustawienia › Mapa i offline: mapa bazowa, krycie warstw, potem warstwy według działów.",
+"c_reglcarte": "Ustawienia › Mapa: mapa bazowa, krycie warstw, potem warstwy według działów.",
 "idx_h": "Wskaźnik warunków wzrostu",
 "idx_t1": "SnapSpot analizuje pogodę z ostatnich i nadchodzących dni w wybranym miejscu: opady, wilgotność i temperaturę gleby, sezon, siedlisko. Wylicza z tego **wskaźnik warunków wzrostu** w skali do 100, rozłożony na cztery kryteria (otrzymana woda, moment opadów, wilgotność gleby, temperatura gleby), z premiami i karami za miejsce.",
 "idx_t2": "**AI telefonu** (Apple Intelligence na iPhonie, Gemini Nano lub pobrany model na Androidzie) pisze następnie interpretację prostym językiem: czy warunki są sprzyjające, dlaczego i kiedy znów wyjść.",

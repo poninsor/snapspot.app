@@ -74,7 +74,7 @@
 "pros_maps_b4": "**Regen en maan**: de regen van de afgelopen 14 dagen en de bodemvochtigheid op het blad „Hier”, en de maanfase van de dag, ter indicatie.",
 "c_couches": "Het blad Lagen: algemene dekking, basiskaart, dan de IGN-lagen per rubriek, elk met een eigen transparantie.",
 "c_ici": "Lang drukken: wat de lagen hier tonen (bos, status, bodem, helling), de regen over 7 dagen, „Groei: weinig gunstig” en „Erheen”.",
-"c_reglcarte": "Instellingen › Kaart en offline: basiskaart, dekking van de lagen, dan de lagen per rubriek.",
+"c_reglcarte": "Instellingen › Kaart: basiskaart, dekking van de lagen, dan de lagen per rubriek.",
 "idx_h": "De groei-index",
 "idx_t1": "SnapSpot analyseert het weer van de afgelopen en komende dagen op de gekozen plek: regen, bodemvochtigheid en -temperatuur, seizoen, leefgebied. Daaruit volgt een **groei-index** op 100, opgesplitst in vier criteria (ontvangen water, moment van de regen, bodemvochtigheid, bodemtemperatuur), met de bonussen en minpunten van de plek.",
 "idx_t2": "De **AI van je telefoon** (Apple Intelligence op iPhone, Gemini Nano of een gedownload model op Android) schrijft vervolgens een duiding in gewone taal: zijn de omstandigheden gunstig, waarom, en wanneer ga je weer op pad.",

@@ -16,7 +16,7 @@ The [guide](guide) explains every feature. Permissions (location, photos, camera
 <details markdown="1">
 <summary>How do I add photos?</summary>
 
-From the Photos tab: the app's camera, import from your photo library, or the **Share** button of another app. Only photos with a GPS position are placed on the map; the app tells you about the others.
+From the Finds tab: the app's camera, import from your photo library (More actions), or the **Share** button of another app. Only photos with a GPS position are placed on the map; the app tells you about the others.
 </details>
 
 <details markdown="1">
@@ -82,19 +82,19 @@ Allow location at least “While Using the App”. On Android, some phones' batt
 <details markdown="1">
 <summary>Guidance goes quiet when the screen is locked.</summary>
 
-Guidance keeps the location for 4 minutes after locking (1 to 30 minutes in Settings › Guidance to a spot). Also check that the sound button on the guidance screen is not muted.
+Guidance keeps the location for 4 minutes after locking (1 to 30 minutes in Settings › Guidance). Also check that the sound button on the guidance screen is not muted.
 </details>
 
 <details markdown="1">
 <summary>How do the guidance sounds work?</summary>
 
-A heading beep tells you whether you are going the right way (higher-pitched as you drift off, in stereo with headphones), then a sonar speeds up as you get closer. Settings › Guidance to a spot › “Understanding the sounds” explains them through play.
+A heading beep tells you whether you are going the right way (higher-pitched as you drift off, in stereo with headphones), then a sonar speeds up as you get closer. Settings › Guidance › “Understanding the sounds” explains them through play.
 </details>
 
 <details markdown="1">
 <summary>Augmented reality won't start.</summary>
 
-Allow the camera. Otherwise, switch to compass mode in Settings › Guidance to a spot.
+Allow the camera. Otherwise, switch to compass mode in Settings › Guidance.
 </details>
 
 ## Your data
@@ -102,13 +102,13 @@ Allow the camera. Otherwise, switch to compass mode in Settings › Guidance to 
 <details markdown="1">
 <summary>How do I move my data to another phone?</summary>
 
-Photos tab › Import or export › Transfer to another phone: prepare the file, then send it (AirDrop on iPhone, system sharing on Android). It opens in SnapSpot on the other phone. A walk can also be exported on its own, with its photos or as GPX.
+Settings › Backup and transfer: prepare the file, then send it (AirDrop on iPhone, system sharing on Android). It opens in SnapSpot on the other phone. A walk can also be exported on its own, with its photos or as GPX.
 </details>
 
 <details markdown="1">
 <summary>How do I delete my data?</summary>
 
-In the app (Photos and Tracks tabs, Settings › Storage), or by deleting the app, which erases everything. See the [privacy policy](privacy).
+In the app (Finds and Walks tabs, Settings › Storage), or by deleting the app, which erases everything. See the [privacy policy](privacy).
 </details>
 
 ## Safety

@@ -16,7 +16,7 @@ De [handleiding](guide) legt alle functies uit. Toestemmingen (locatie, foto's, 
 <details markdown="1">
 <summary>Hoe voeg ik foto's toe?</summary>
 
-Via het tabblad Foto's: de camera van de app, importeren uit je fotobibliotheek, of de knop **Deel** van een andere app. Alleen foto's met een gps-positie komen op de kaart; de app meldt je de andere.
+Via het tabblad Vondsten: de camera van de app, importeren uit je fotobibliotheek (Meer acties), of de knop **Deel** van een andere app. Alleen foto's met een gps-positie komen op de kaart; de app meldt je de andere.
 </details>
 
 <details markdown="1">
@@ -82,19 +82,19 @@ Sta locatie minstens ‘Tijdens gebruik’ toe. Op Android kan de batterijoptima
 <details markdown="1">
 <summary>De navigatie zwijgt bij een vergrendeld scherm.</summary>
 
-De navigatie houdt de locatie 4 minuten na het vergrendelen vast (1 tot 30 minuten in Instellingen › Navigatie naar een spot). Controleer ook dat de geluidsknop van het navigatiescherm niet gedempt is.
+De navigatie houdt de locatie 4 minuten na het vergrendelen vast (1 tot 30 minuten in Instellingen › Navigatie). Controleer ook dat de geluidsknop van het navigatiescherm niet gedempt is.
 </details>
 
 <details markdown="1">
 <summary>Hoe werken de navigatiegeluiden?</summary>
 
-Een koerspiep geeft aan of je de goede kant op gaat (hoger als je afwijkt, in stereo met een koptelefoon), daarna versnelt een sonar naarmate je dichterbij komt. Instellingen › Navigatie naar een spot › ‘De geluiden begrijpen’ legt ze spelenderwijs uit.
+Een koerspiep geeft aan of je de goede kant op gaat (hoger als je afwijkt, in stereo met een koptelefoon), daarna versnelt een sonar naarmate je dichterbij komt. Instellingen › Navigatie › ‘De geluiden begrijpen’ legt ze spelenderwijs uit.
 </details>
 
 <details markdown="1">
 <summary>Augmented reality start niet.</summary>
 
-Sta de camera toe. Schakel anders over op de kompasmodus in Instellingen › Navigatie naar een spot.
+Sta de camera toe. Schakel anders over op de kompasmodus in Instellingen › Navigatie.
 </details>
 
 ## Je gegevens
@@ -102,13 +102,13 @@ Sta de camera toe. Schakel anders over op de kompasmodus in Instellingen › Nav
 <details markdown="1">
 <summary>Hoe zet ik mijn gegevens over naar een andere telefoon?</summary>
 
-Tabblad Foto's › Importeer of exporteer › Overzetten naar een andere telefoon: bereid het bestand voor en verstuur het (AirDrop op iPhone, delen via het systeem op Android). Het opent in SnapSpot op de andere telefoon. Een tocht kun je ook los exporteren, met zijn foto's of als GPX.
+Instellingen › Back-up en overdracht: bereid het bestand voor en verstuur het (AirDrop op iPhone, delen via het systeem op Android). Het opent in SnapSpot op de andere telefoon. Een tocht kun je ook los exporteren, met zijn foto's of als GPX.
 </details>
 
 <details markdown="1">
 <summary>Hoe verwijder ik mijn gegevens?</summary>
 
-In de app (tabbladen Foto's en Routes, Instellingen › Opslag), of door de app te verwijderen, wat alles wist. Zie het [privacybeleid](privacy).
+In de app (tabbladen Vondsten en Tochten, Instellingen › Opslag), of door de app te verwijderen, wat alles wist. Zie het [privacybeleid](privacy).
 </details>
 
 ## Veiligheid

@@ -40,7 +40,7 @@ montre la couche à cet endroit.
 <div class="shots">
 <figure><img src="images/carte-couches.jpg" alt="La feuille Couches : opacité globale, fond de carte, puis les couches IGN par rubrique, chacune avec sa transparence" loading="lazy"><figcaption>La feuille Couches : opacité globale, fond de carte, puis les couches IGN par rubrique, chacune avec sa transparence.</figcaption></figure>
 <figure><img src="images/carte-ici.jpg" alt="Un appui long : ce que montrent les couches ici (forêt, statut, sol, pente), la pluie sur 7 jours, « Pousse : peu favorable » et « Y aller »" loading="lazy"><figcaption>Un appui long : ce que montrent les couches ici (forêt, statut, sol, pente), la pluie sur 7 jours, « Pousse : peu favorable » et « Y aller ».</figcaption></figure>
-<figure><img src="images/reglages-carte.jpg" alt="Réglages › Carte et hors ligne : fond de carte, opacité des couches, puis les couches par rubrique (forêt et végétation, sol et eau, relief et pentes)" loading="lazy"><figcaption>Réglages › Carte et hors ligne : fond de carte, opacité des couches, puis les couches par rubrique.</figcaption></figure>
+<figure><img src="images/reglages-carte.jpg" alt="Réglages › Carte : fond de carte, opacité des couches, puis les couches par rubrique (forêt et végétation, sol et eau, relief et pentes)" loading="lazy"><figcaption>Réglages › Carte : fond de carte, opacité des couches, puis les couches par rubrique.</figcaption></figure>
 </div>
 
 ### L'indice de conditions de pousse

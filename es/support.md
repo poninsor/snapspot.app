@@ -16,7 +16,7 @@ La [guía](guide) explica todas las funciones. Los permisos (ubicación, fotos, 
 <details markdown="1">
 <summary>¿Cómo añado fotos?</summary>
 
-Desde la pestaña Fotos: la cámara de la app, la importación desde tu fototeca o el botón **Compartir** de otra app. Solo las fotos con posición GPS se colocan en el mapa; la app te avisa de las demás.
+Desde la pestaña Recolecciones: la cámara de la app, la importación desde tu fototeca (Más acciones) o el botón **Compartir** de otra app. Solo las fotos con posición GPS se colocan en el mapa; la app te avisa de las demás.
 </details>
 
 <details markdown="1">
@@ -82,19 +82,19 @@ Permite la ubicación al menos «Al usar la app». En Android, la optimización 
 <details markdown="1">
 <summary>El guiado se calla con la pantalla bloqueada.</summary>
 
-El guiado mantiene la ubicación 4 minutos después del bloqueo (de 1 a 30 minutos en Ajustes › Guía hasta un spot). Comprueba también que el botón de sonido de la pantalla de guiado no está silenciado.
+El guiado mantiene la ubicación 4 minutos después del bloqueo (de 1 a 30 minutos en Ajustes › Guía). Comprueba también que el botón de sonido de la pantalla de guiado no está silenciado.
 </details>
 
 <details markdown="1">
 <summary>¿Cómo funcionan los sonidos del guiado?</summary>
 
-Un pitido de rumbo indica si vas en la buena dirección (más agudo cuando te desvías, en estéreo con auriculares), y luego un sonar se acelera al acercarte. Ajustes › Guía hasta un spot › «Entender los sonidos» los explica jugando.
+Un pitido de rumbo indica si vas en la buena dirección (más agudo cuando te desvías, en estéreo con auriculares), y luego un sonar se acelera al acercarte. Ajustes › Guía › «Entender los sonidos» los explica jugando.
 </details>
 
 <details markdown="1">
 <summary>La realidad aumentada no arranca.</summary>
 
-Permite la cámara. Si no, pasa al modo brújula en Ajustes › Guía hasta un spot.
+Permite la cámara. Si no, pasa al modo brújula en Ajustes › Guía.
 </details>
 
 ## Tus datos
@@ -102,13 +102,13 @@ Permite la cámara. Si no, pasa al modo brújula en Ajustes › Guía hasta un s
 <details markdown="1">
 <summary>¿Cómo paso mis datos a otro teléfono?</summary>
 
-Pestaña Fotos › Importar o exportar › Transferir a otro teléfono: prepara el archivo y envíalo (AirDrop en iPhone, compartir del sistema en Android). Se abre en SnapSpot en el otro teléfono. Un recorrido también se puede exportar solo, con sus fotos o en GPX.
+Ajustes › Copia de seguridad y traslado: prepara el archivo y envíalo (AirDrop en iPhone, compartir del sistema en Android). Se abre en SnapSpot en el otro teléfono. Una salida también se puede exportar sola, con sus fotos o en GPX.
 </details>
 
 <details markdown="1">
 <summary>¿Cómo elimino mis datos?</summary>
 
-En la app (pestañas Fotos y Rutas, Ajustes › Almacenamiento), o eliminando la app, lo que lo borra todo. Consulta la [política de privacidad](privacy).
+En la app (pestañas Recolecciones y Salidas, Ajustes › Almacenamiento), o eliminando la app, lo que lo borra todo. Consulta la [política de privacidad](privacy).
 </details>
 
 ## Seguridad

@@ -74,7 +74,7 @@
 "pros_maps_b4": "**Pioggia e luna**: la pioggia degli ultimi 14 giorni e l'umidità del suolo nella scheda «Qui», e la fase lunare del giorno, a titolo indicativo.",
 "c_couches": "Il foglio Livelli: opacità globale, mappa di base, poi i livelli IGN per sezione, ciascuno con la propria trasparenza.",
 "c_ici": "Una pressione prolungata: cosa mostrano qui i livelli (bosco, stato, suolo, pendenza), la pioggia su 7 giorni, «Crescita: poco favorevole» e «Vai».",
-"c_reglcarte": "Impostazioni › Mappa e offline: mappa di base, opacità dei livelli, poi i livelli per sezione.",
+"c_reglcarte": "Impostazioni › Mappa: mappa di base, opacità dei livelli, poi i livelli per sezione.",
 "idx_h": "L'indice delle condizioni di crescita",
 "idx_t1": "SnapSpot analizza il meteo dei giorni passati e futuri nel luogo scelto: pioggia, umidità e temperatura del suolo, stagione, ambiente. Ne ricava un **indice delle condizioni di crescita** su 100, suddiviso in quattro criteri (acqua ricevuta, momento della pioggia, umidità del suolo, temperatura del suolo), con i bonus e i malus del luogo.",
 "idx_t2": "L'**IA del telefono** (Apple Intelligence su iPhone, Gemini Nano o un modello scaricato su Android) scrive poi un'interpretazione in linguaggio corrente: le condizioni sono favorevoli, perché, e quando tornare a uscire.",

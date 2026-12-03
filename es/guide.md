@@ -35,7 +35,7 @@ Los mapas del IGN se descargan de antemano: fotografías aéreas, plano, relieve
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="La hoja Capas: opacidad global, mapa base y luego las capas del IGN por sección, cada una con su transparencia." loading="lazy"><figcaption>La hoja Capas: opacidad global, mapa base y luego las capas del IGN por sección, cada una con su transparencia.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Una pulsación larga: lo que muestran las capas aquí (bosque, estatus, suelo, pendiente), la lluvia en 7 días, «Crecimiento: poco favorable» e «Ir»." loading="lazy"><figcaption>Una pulsación larga: lo que muestran las capas aquí (bosque, estatus, suelo, pendiente), la lluvia en 7 días, «Crecimiento: poco favorable» e «Ir».</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Ajustes › Mapa y sin conexión: mapa base, opacidad de las capas y luego las capas por sección." loading="lazy"><figcaption>Ajustes › Mapa y sin conexión: mapa base, opacidad de las capas y luego las capas por sección.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Ajustes › Mapa: mapa base, opacidad de las capas y luego las capas por sección." loading="lazy"><figcaption>Ajustes › Mapa: mapa base, opacidad de las capas y luego las capas por sección.</figcaption></figure>
 </div>
 
 ### El índice de condiciones de crecimiento

@@ -35,7 +35,7 @@ IGN maps can be downloaded in advance: aerial photos, plan, relief, forest map, 
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="The Layers sheet: global opacity, base map, then IGN layers by section, each with its own transparency." loading="lazy"><figcaption>The Layers sheet: global opacity, base map, then IGN layers by section, each with its own transparency.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="A long press: what the layers show here (forest, status, soil, slope), rain over 7 days, “Growth: unfavourable” and “Go there”." loading="lazy"><figcaption>A long press: what the layers show here (forest, status, soil, slope), rain over 7 days, “Growth: unfavourable” and “Go there”.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Settings › Map and offline: base map, layer opacity, then layers by section." loading="lazy"><figcaption>Settings › Map and offline: base map, layer opacity, then layers by section.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Settings › Map: base map, layer opacity, then layers by section." loading="lazy"><figcaption>Settings › Map: base map, layer opacity, then layers by section.</figcaption></figure>
 </div>
 
 ### The growth-conditions index

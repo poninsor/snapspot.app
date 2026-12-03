@@ -35,7 +35,7 @@ Die IGN-Karten lassen sich vorab herunterladen: Luftbilder, Plan, Relief, Waldka
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="Das Blatt Ebenen: globale Deckkraft, Grundkarte, dann die IGN-Ebenen nach Rubrik, jede mit eigener Transparenz." loading="lazy"><figcaption>Das Blatt Ebenen: globale Deckkraft, Grundkarte, dann die IGN-Ebenen nach Rubrik, jede mit eigener Transparenz.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Ein langer Druck: was die Ebenen hier zeigen (Wald, Status, Boden, Hang), Regen über 7 Tage, „Wachstum: wenig günstig“ und „Hingehen“." loading="lazy"><figcaption>Ein langer Druck: was die Ebenen hier zeigen (Wald, Status, Boden, Hang), Regen über 7 Tage, „Wachstum: wenig günstig“ und „Hingehen“.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Einstellungen › Karte und offline: Grundkarte, Deckkraft der Ebenen, dann die Ebenen nach Rubrik." loading="lazy"><figcaption>Einstellungen › Karte und offline: Grundkarte, Deckkraft der Ebenen, dann die Ebenen nach Rubrik.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Einstellungen › Karte: Grundkarte, Deckkraft der Ebenen, dann die Ebenen nach Rubrik." loading="lazy"><figcaption>Einstellungen › Karte: Grundkarte, Deckkraft der Ebenen, dann die Ebenen nach Rubrik.</figcaption></figure>
 </div>
 
 ### Der Wachstumsindex

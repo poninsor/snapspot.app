@@ -16,7 +16,7 @@ O [guia](guide) explica todas as funções. As autorizações (localização, fo
 <details markdown="1">
 <summary>Como adiciono fotografias?</summary>
 
-No separador Fotografias: a câmara da app, a importação da sua fototeca ou o botão **Partilhar** de outra app. Só as fotografias com posição GPS são colocadas no mapa; a app avisa-o das outras.
+No separador Apanhas: a câmara da app, a importação da sua fototeca (Mais ações) ou o botão **Partilhar** de outra app. Só as fotografias com posição GPS são colocadas no mapa; a app avisa-o das outras.
 </details>
 
 <details markdown="1">
@@ -82,19 +82,19 @@ Autorize a localização pelo menos «Durante a utilização da app». No Androi
 <details markdown="1">
 <summary>A orientação fica em silêncio com o ecrã bloqueado.</summary>
 
-A orientação mantém a localização 4 minutos após o bloqueio (de 1 a 30 minutos em Definições › Orientação até um spot). Verifique também que o botão de som do ecrã de orientação não está desligado.
+A orientação mantém a localização 4 minutos após o bloqueio (de 1 a 30 minutos em Definições › Orientação). Verifique também que o botão de som do ecrã de orientação não está desligado.
 </details>
 
 <details markdown="1">
 <summary>Como funcionam os sons da orientação?</summary>
 
-Um bipe de rumo indica se vai na direção certa (mais agudo quando se afasta, em estéreo com auscultadores), e depois um sonar acelera à medida que se aproxima. Definições › Orientação até um spot › «Compreender os sons» explica-os a brincar.
+Um bipe de rumo indica se vai na direção certa (mais agudo quando se afasta, em estéreo com auscultadores), e depois um sonar acelera à medida que se aproxima. Definições › Orientação › «Compreender os sons» explica-os a brincar.
 </details>
 
 <details markdown="1">
 <summary>A realidade aumentada não arranca.</summary>
 
-Autorize a câmara. Caso contrário, passe para o modo bússola em Definições › Orientação até um spot.
+Autorize a câmara. Caso contrário, passe para o modo bússola em Definições › Orientação.
 </details>
 
 ## Os seus dados
@@ -102,13 +102,13 @@ Autorize a câmara. Caso contrário, passe para o modo bússola em Definições 
 <details markdown="1">
 <summary>Como passo os meus dados para outro telemóvel?</summary>
 
-Separador Fotografias › Importar ou exportar › Transferir para outro telemóvel: prepare o ficheiro e envie-o (AirDrop no iPhone, partilha do sistema no Android). Abre-se no SnapSpot no outro telemóvel. Um percurso também se exporta sozinho, com as suas fotografias ou em GPX.
+Definições › Cópia de segurança e transferência: prepare o ficheiro e envie-o (AirDrop no iPhone, partilha do sistema no Android). Abre-se no SnapSpot no outro telemóvel. Um passeio também se exporta sozinho, com as suas fotografias ou em GPX.
 </details>
 
 <details markdown="1">
 <summary>Como elimino os meus dados?</summary>
 
-Na app (separadores Fotografias e Percursos, Definições › Armazenamento), ou eliminando a app, o que apaga tudo. Veja a [política de privacidade](privacy).
+Na app (separadores Apanhas e Passeios, Definições › Armazenamento), ou eliminando a app, o que apaga tudo. Veja a [política de privacidade](privacy).
 </details>
 
 ## Segurança

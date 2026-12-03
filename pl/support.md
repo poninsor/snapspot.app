@@ -16,7 +16,7 @@ title: Pomoc
 <details markdown="1">
 <summary>Jak dodać zdjęcia?</summary>
 
-Z karty Zdjęcia: aparat aplikacji, import z biblioteki zdjęć lub przycisk **Udostępnij** w innej aplikacji. Na mapie umieszczane są tylko zdjęcia z pozycją GPS; o pozostałych aplikacja Cię informuje.
+Z karty Znaleziska: aparat aplikacji, import z biblioteki zdjęć (Więcej działań) lub przycisk **Udostępnij** w innej aplikacji. Na mapie umieszczane są tylko zdjęcia z pozycją GPS; o pozostałych aplikacja Cię informuje.
 </details>
 
 <details markdown="1">
@@ -82,19 +82,19 @@ Zezwól na lokalizację co najmniej „Podczas używania aplikacji”. Na Androi
 <details markdown="1">
 <summary>Nawigacja milknie przy zablokowanym ekranie.</summary>
 
-Nawigacja utrzymuje lokalizację przez 4 minuty po zablokowaniu (od 1 do 30 minut w Ustawienia › Nawigacja do miejsca). Sprawdź też, czy przycisk dźwięku na ekranie nawigacji nie jest wyciszony.
+Nawigacja utrzymuje lokalizację przez 4 minuty po zablokowaniu (od 1 do 30 minut w Ustawienia › Nawigacja). Sprawdź też, czy przycisk dźwięku na ekranie nawigacji nie jest wyciszony.
 </details>
 
 <details markdown="1">
 <summary>Jak działają dźwięki nawigacji?</summary>
 
-Sygnał kursu mówi, czy idziesz we właściwym kierunku (wyższy, gdy zbaczasz, w stereo w słuchawkach), a potem sonar przyspiesza, gdy się zbliżasz. Ustawienia › Nawigacja do miejsca › „Zrozumieć dźwięki” wyjaśnia je w formie zabawy.
+Sygnał kursu mówi, czy idziesz we właściwym kierunku (wyższy, gdy zbaczasz, w stereo w słuchawkach), a potem sonar przyspiesza, gdy się zbliżasz. Ustawienia › Nawigacja › „Zrozumieć dźwięki” wyjaśnia je w formie zabawy.
 </details>
 
 <details markdown="1">
 <summary>Rzeczywistość rozszerzona się nie uruchamia.</summary>
 
-Zezwól na aparat. W przeciwnym razie przełącz się na tryb kompasu w Ustawienia › Nawigacja do miejsca.
+Zezwól na aparat. W przeciwnym razie przełącz się na tryb kompasu w Ustawienia › Nawigacja.
 </details>
 
 ## Twoje dane
@@ -102,13 +102,13 @@ Zezwól na aparat. W przeciwnym razie przełącz się na tryb kompasu w Ustawien
 <details markdown="1">
 <summary>Jak przenieść dane na inny telefon?</summary>
 
-Karta Zdjęcia › Import lub eksport › Przenieś na inny telefon: przygotuj plik, a potem go wyślij (AirDrop na iPhonie, udostępnianie systemowe na Androidzie). Otworzy się w SnapSpot na drugim telefonie. Trasę można też wyeksportować osobno, ze zdjęciami lub jako GPX.
+Ustawienia › Kopia zapasowa i przenoszenie: przygotuj plik, a potem go wyślij (AirDrop na iPhonie, udostępnianie systemowe na Androidzie). Otworzy się w SnapSpot na drugim telefonie. Wycieczkę można też wyeksportować osobno, ze zdjęciami lub jako GPX.
 </details>
 
 <details markdown="1">
 <summary>Jak usunąć moje dane?</summary>
 
-W aplikacji (karty Zdjęcia i Trasy, Ustawienia › Pamięć) lub usuwając aplikację, co kasuje wszystko. Zobacz [politykę prywatności](privacy).
+W aplikacji (karty Znaleziska i Wycieczki, Ustawienia › Pamięć) lub usuwając aplikację, co kasuje wszystko. Zobacz [politykę prywatności](privacy).
 </details>
 
 ## Bezpieczeństwo

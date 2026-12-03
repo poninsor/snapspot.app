@@ -35,7 +35,7 @@ De IGN-kaarten zijn vooraf te downloaden: luchtfoto's, plattegrond, reliëf, bos
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="Het blad Lagen: algemene dekking, basiskaart, dan de IGN-lagen per rubriek, elk met een eigen transparantie." loading="lazy"><figcaption>Het blad Lagen: algemene dekking, basiskaart, dan de IGN-lagen per rubriek, elk met een eigen transparantie.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Lang drukken: wat de lagen hier tonen (bos, status, bodem, helling), de regen over 7 dagen, „Groei: weinig gunstig” en „Erheen”." loading="lazy"><figcaption>Lang drukken: wat de lagen hier tonen (bos, status, bodem, helling), de regen over 7 dagen, „Groei: weinig gunstig” en „Erheen”.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Instellingen › Kaart en offline: basiskaart, dekking van de lagen, dan de lagen per rubriek." loading="lazy"><figcaption>Instellingen › Kaart en offline: basiskaart, dekking van de lagen, dan de lagen per rubriek.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Instellingen › Kaart: basiskaart, dekking van de lagen, dan de lagen per rubriek." loading="lazy"><figcaption>Instellingen › Kaart: basiskaart, dekking van de lagen, dan de lagen per rubriek.</figcaption></figure>
 </div>
 
 ### De groei-index

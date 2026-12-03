@@ -35,7 +35,7 @@ Mapy IGN można pobrać z wyprzedzeniem: zdjęcia lotnicze, plan, rzeźba terenu
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="Arkusz Warstwy: krycie ogólne, mapa bazowa, potem warstwy IGN według działów, każda z własną przezroczystością." loading="lazy"><figcaption>Arkusz Warstwy: krycie ogólne, mapa bazowa, potem warstwy IGN według działów, każda z własną przezroczystością.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Długie naciśnięcie: co pokazują tu warstwy (las, status, gleba, nachylenie), opady z 7 dni, „Wzrost: mało sprzyjający” i „Idź tam”." loading="lazy"><figcaption>Długie naciśnięcie: co pokazują tu warstwy (las, status, gleba, nachylenie), opady z 7 dni, „Wzrost: mało sprzyjający” i „Idź tam”.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Ustawienia › Mapa i offline: mapa bazowa, krycie warstw, potem warstwy według działów." loading="lazy"><figcaption>Ustawienia › Mapa i offline: mapa bazowa, krycie warstw, potem warstwy według działów.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Ustawienia › Mapa: mapa bazowa, krycie warstw, potem warstwy według działów." loading="lazy"><figcaption>Ustawienia › Mapa: mapa bazowa, krycie warstw, potem warstwy według działów.</figcaption></figure>
 </div>
 
 ### Wskaźnik warunków wzrostu

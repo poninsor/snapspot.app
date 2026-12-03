@@ -16,7 +16,7 @@ Die [Anleitung](guide) erklärt alle Funktionen. Berechtigungen (Standort, Fotos
 <details markdown="1">
 <summary>Wie füge ich Fotos hinzu?</summary>
 
-Über den Reiter Fotos: die Kamera der App, den Import aus Ihrer Mediathek oder die Taste **Teilen** einer anderen App. Nur Fotos mit GPS-Position kommen auf die Karte; die App weist Sie auf die anderen hin.
+Über den Reiter Funde: die Kamera der App, den Import aus Ihrer Mediathek (Weitere Aktionen) oder die Taste **Teilen** einer anderen App. Nur Fotos mit GPS-Position kommen auf die Karte; die App weist Sie auf die anderen hin.
 </details>
 
 <details markdown="1">
@@ -82,19 +82,19 @@ Erlauben Sie den Standort mindestens „Beim Verwenden der App“. Unter Android
 <details markdown="1">
 <summary>Die Navigation verstummt bei gesperrtem Bildschirm.</summary>
 
-Die Navigation behält den Standort 4 Minuten nach dem Sperren (1 bis 30 Minuten in Einstellungen › Navigation zu einem Spot). Prüfen Sie auch, dass die Ton-Taste des Navigationsbildschirms nicht stummgeschaltet ist.
+Die Navigation behält den Standort 4 Minuten nach dem Sperren (1 bis 30 Minuten in Einstellungen › Navigation). Prüfen Sie auch, dass die Ton-Taste des Navigationsbildschirms nicht stummgeschaltet ist.
 </details>
 
 <details markdown="1">
 <summary>Wie funktionieren die Navigationstöne?</summary>
 
-Ein Kurs-Piepton zeigt, ob Sie in die richtige Richtung gehen (höher, wenn Sie abweichen, in Stereo mit Kopfhörern), dann wird ein Sonar beim Näherkommen schneller. Einstellungen › Navigation zu einem Spot › „Die Töne verstehen“ erklärt sie spielerisch.
+Ein Kurs-Piepton zeigt, ob Sie in die richtige Richtung gehen (höher, wenn Sie abweichen, in Stereo mit Kopfhörern), dann wird ein Sonar beim Näherkommen schneller. Einstellungen › Navigation › „Die Töne verstehen“ erklärt sie spielerisch.
 </details>
 
 <details markdown="1">
 <summary>Die Augmented Reality startet nicht.</summary>
 
-Erlauben Sie die Kamera. Andernfalls wechseln Sie in Einstellungen › Navigation zu einem Spot in den Kompassmodus.
+Erlauben Sie die Kamera. Andernfalls wechseln Sie in Einstellungen › Navigation in den Kompassmodus.
 </details>
 
 ## Ihre Daten
@@ -102,13 +102,13 @@ Erlauben Sie die Kamera. Andernfalls wechseln Sie in Einstellungen › Navigatio
 <details markdown="1">
 <summary>Wie übertrage ich meine Daten auf ein anderes Telefon?</summary>
 
-Reiter Fotos › Importieren oder exportieren › Auf ein anderes Telefon übertragen: Bereiten Sie die Datei vor und senden Sie sie (AirDrop auf dem iPhone, Teilen des Systems unter Android). Sie öffnet sich in SnapSpot auf dem anderen Telefon. Eine Tour lässt sich auch einzeln exportieren, mit ihren Fotos oder als GPX.
+Einstellungen › Sicherung und Übertragung: Bereiten Sie die Datei vor und senden Sie sie (AirDrop auf dem iPhone, Teilen des Systems unter Android). Sie öffnet sich in SnapSpot auf dem anderen Telefon. Eine Tour lässt sich auch einzeln exportieren, mit ihren Fotos oder als GPX.
 </details>
 
 <details markdown="1">
 <summary>Wie lösche ich meine Daten?</summary>
 
-In der App (Reiter Fotos und Touren, Einstellungen › Speicher) oder durch Löschen der App, was alles entfernt. Siehe die [Datenschutzerklärung](privacy).
+In der App (Reiter Funde und Touren, Einstellungen › Speicher) oder durch Löschen der App, was alles entfernt. Siehe die [Datenschutzerklärung](privacy).
 </details>
 
 ## Sicherheit

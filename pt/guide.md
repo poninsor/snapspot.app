@@ -35,7 +35,7 @@ Os mapas do IGN descarregam-se antecipadamente: fotografias aéreas, planta, rel
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="A folha Camadas: opacidade global, mapa de base, depois as camadas do IGN por secção, cada uma com a sua transparência." loading="lazy"><figcaption>A folha Camadas: opacidade global, mapa de base, depois as camadas do IGN por secção, cada uma com a sua transparência.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Um toque prolongado: o que as camadas mostram aqui (floresta, estatuto, solo, declive), a chuva em 7 dias, «Crescimento: pouco favorável» e «Ir»." loading="lazy"><figcaption>Um toque prolongado: o que as camadas mostram aqui (floresta, estatuto, solo, declive), a chuva em 7 dias, «Crescimento: pouco favorável» e «Ir».</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Definições › Mapa e sem rede: mapa de base, opacidade das camadas, depois as camadas por secção." loading="lazy"><figcaption>Definições › Mapa e sem rede: mapa de base, opacidade das camadas, depois as camadas por secção.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Definições › Mapa: mapa de base, opacidade das camadas, depois as camadas por secção." loading="lazy"><figcaption>Definições › Mapa: mapa de base, opacidade das camadas, depois as camadas por secção.</figcaption></figure>
 </div>
 
 ### O índice de condições de crescimento

@@ -35,7 +35,7 @@ IGN-kartorna kan laddas ned i förväg: flygfoton, plan, terräng, skogskarta, a
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="Bladet Lager: global opacitet, baskarta, sedan IGN-lagren per avsnitt, var och en med egen genomskinlighet." loading="lazy"><figcaption>Bladet Lager: global opacitet, baskarta, sedan IGN-lagren per avsnitt, var och en med egen genomskinlighet.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="En lång tryckning: vad lagren visar här (skog, status, jord, lutning), regnet under 7 dagar, ”Tillväxt: föga gynnsam” och ”Gå dit”." loading="lazy"><figcaption>En lång tryckning: vad lagren visar här (skog, status, jord, lutning), regnet under 7 dagar, ”Tillväxt: föga gynnsam” och ”Gå dit”.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Inställningar › Karta och offline: baskarta, lagrens opacitet, sedan lagren per avsnitt." loading="lazy"><figcaption>Inställningar › Karta och offline: baskarta, lagrens opacitet, sedan lagren per avsnitt.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" alt="Inställningar › Karta: baskarta, lagrens opacitet, sedan lagren per avsnitt." loading="lazy"><figcaption>Inställningar › Karta: baskarta, lagrens opacitet, sedan lagren per avsnitt.</figcaption></figure>
 </div>
 
 ### Tillväxtindexet

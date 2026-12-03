@@ -16,7 +16,7 @@ La [guida](guide) spiega tutte le funzioni. Le autorizzazioni (posizione, foto, 
 <details markdown="1">
 <summary>Come aggiungo delle foto?</summary>
 
-Dalla scheda Foto: la fotocamera dell'app, l'importazione dalla tua libreria o il pulsante **Condividi** di un'altra app. Solo le foto con una posizione GPS vengono collocate sulla mappa; l'app ti segnala le altre.
+Dalla scheda Raccolte: la fotocamera dell'app, l'importazione dalla tua libreria (Altre azioni) o il pulsante **Condividi** di un'altra app. Solo le foto con una posizione GPS vengono collocate sulla mappa; l'app ti segnala le altre.
 </details>
 
 <details markdown="1">
@@ -82,19 +82,19 @@ Autorizza la posizione almeno «Durante l'uso». Su Android, l'ottimizzazione de
 <details markdown="1">
 <summary>La guida tace con lo schermo bloccato.</summary>
 
-La guida mantiene la posizione per 4 minuti dopo il blocco (da 1 a 30 minuti in Impostazioni › Guida verso uno spot). Controlla anche che il pulsante dei suoni della schermata di guida non sia disattivato.
+La guida mantiene la posizione per 4 minuti dopo il blocco (da 1 a 30 minuti in Impostazioni › Guida). Controlla anche che il pulsante dei suoni della schermata di guida non sia disattivato.
 </details>
 
 <details markdown="1">
 <summary>Come funzionano i suoni della guida?</summary>
 
-Un bip di rotta indica se vai nella direzione giusta (più acuto quando ti allontani, in stereo con le cuffie), poi un sonar accelera avvicinandoti. Impostazioni › Guida verso uno spot › «Capire i suoni» li spiega giocando.
+Un bip di rotta indica se vai nella direzione giusta (più acuto quando ti allontani, in stereo con le cuffie), poi un sonar accelera avvicinandoti. Impostazioni › Guida › «Capire i suoni» li spiega giocando.
 </details>
 
 <details markdown="1">
 <summary>La realtà aumentata non parte.</summary>
 
-Autorizza la fotocamera. Altrimenti passa alla modalità bussola in Impostazioni › Guida verso uno spot.
+Autorizza la fotocamera. Altrimenti passa alla modalità bussola in Impostazioni › Guida.
 </details>
 
 ## I tuoi dati
@@ -102,13 +102,13 @@ Autorizza la fotocamera. Altrimenti passa alla modalità bussola in Impostazioni
 <details markdown="1">
 <summary>Come trasferisco i miei dati su un altro telefono?</summary>
 
-Scheda Foto › Importa o esporta › Trasferisci su un altro telefono: prepara il file, poi invialo (AirDrop su iPhone, condivisione di sistema su Android). Si apre in SnapSpot sull'altro telefono. Un percorso si può anche esportare da solo, con le sue foto o in GPX.
+Impostazioni › Backup e trasferimento: prepara il file, poi invialo (AirDrop su iPhone, condivisione di sistema su Android). Si apre in SnapSpot sull'altro telefono. Un'uscita si può anche esportare da sola, con le sue foto o in GPX.
 </details>
 
 <details markdown="1">
 <summary>Come elimino i miei dati?</summary>
 
-Nell'app (schede Foto e Percorsi, Impostazioni › Archiviazione), oppure eliminando l'app, che cancella tutto. Vedi l'[informativa sulla privacy](privacy).
+Nell'app (schede Raccolte e Uscite, Impostazioni › Archiviazione), oppure eliminando l'app, che cancella tutto. Vedi l'[informativa sulla privacy](privacy).
 </details>
 
 ## Sicurezza

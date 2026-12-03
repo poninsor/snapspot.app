@@ -74,7 +74,7 @@
 "pros_maps_b4": "**Regn och måne**: regnet de senaste 14 dagarna och markfuktigheten på kortet ”Här”, och dagens månfas, som vägledning.",
 "c_couches": "Bladet Lager: global opacitet, baskarta, sedan IGN-lagren per avsnitt, var och en med egen genomskinlighet.",
 "c_ici": "En lång tryckning: vad lagren visar här (skog, status, jord, lutning), regnet under 7 dagar, ”Tillväxt: föga gynnsam” och ”Gå dit”.",
-"c_reglcarte": "Inställningar › Karta och offline: baskarta, lagrens opacitet, sedan lagren per avsnitt.",
+"c_reglcarte": "Inställningar › Karta: baskarta, lagrens opacitet, sedan lagren per avsnitt.",
 "idx_h": "Tillväxtindexet",
 "idx_t1": "SnapSpot analyserar vädret de senaste och kommande dagarna på den valda platsen: regn, markfuktighet och marktemperatur, säsong, livsmiljö. Ur det får den ett **tillväxtindex** av 100, uppdelat i fyra kriterier (mottaget vatten, regnets tidpunkt, markfuktighet, marktemperatur), med platsens plus och minus.",
 "idx_t2": "**Telefonens AI** (Apple Intelligence på iPhone, Gemini Nano eller en nedladdad modell på Android) skriver sedan en tolkning på vardagligt språk: är förhållandena gynnsamma, varför, och när ska du gå ut igen.",

@@ -18,8 +18,8 @@ réglages du téléphone : Réglages › Apps › SnapSpot sur iPhone, Paramètr
 <details markdown="1">
 <summary>Comment ajouter des photos ?</summary>
 
-Depuis l'onglet Photos : l'appareil photo de l'app, l'import depuis votre photothèque, ou le bouton **Partager** d'une
-autre app. Seules les photos qui ont une position GPS sont placées sur la carte ; l'app vous signale les autres.
+Depuis l'onglet Cueillettes : l'appareil photo de l'app, l'import depuis votre photothèque (Plus d'actions), ou le bouton
+**Partager** d'une autre app. Seules les photos qui ont une position GPS sont placées sur la carte ; l'app vous signale les autres.
 </details>
 
 <details markdown="1">
@@ -95,7 +95,7 @@ SnapSpot › Batterie. Si l'enregistrement semble interrompu, ouvrez l'app : le 
 <details markdown="1">
 <summary>Le guidage se tait quand l'écran est verrouillé.</summary>
 
-Le guidage garde la position 4 minutes après le verrouillage (de 1 à 30 minutes dans Réglages › Guidage vers un spot).
+Le guidage garde la position 4 minutes après le verrouillage (de 1 à 30 minutes dans Réglages › Guidage).
 Vérifiez aussi que le bouton des sons de l'écran de guidage n'est pas coupé.
 </details>
 
@@ -103,13 +103,13 @@ Vérifiez aussi que le bouton des sons de l'écran de guidage n'est pas coupé.
 <summary>Comment fonctionnent les sons du guidage ?</summary>
 
 Un bip de cap indique si vous allez dans la bonne direction (plus aigu quand vous vous écartez, en stéréo au casque),
-puis un sonar accélère à l'approche. Réglages › Guidage vers un spot › « Comprendre les sons » les explique par le jeu.
+puis un sonar accélère à l'approche. Réglages › Guidage › « Comprendre les sons » les explique par le jeu.
 </details>
 
 <details markdown="1">
 <summary>La réalité augmentée ne démarre pas.</summary>
 
-Autorisez la caméra. À défaut, passez au mode boussole dans Réglages › Guidage vers un spot.
+Autorisez la caméra. À défaut, passez au mode boussole dans Réglages › Guidage.
 </details>
 
 ## Vos données
@@ -117,15 +117,15 @@ Autorisez la caméra. À défaut, passez au mode boussole dans Réglages › Gui
 <details markdown="1">
 <summary>Comment passer mes données sur un autre téléphone ?</summary>
 
-Onglet Photos › Importer ou exporter › Transférer vers un autre téléphone : préparez le fichier, puis envoyez-le
-(AirDrop sur iPhone, partage du système sur Android). Il s'ouvre dans SnapSpot sur l'autre téléphone. Un parcours
-s'exporte aussi seul, avec ses photos ou en GPX.
+Réglages › Sauvegarde et transfert : préparez le fichier, puis envoyez-le
+(AirDrop sur iPhone, partage du système sur Android). Il s'ouvre dans SnapSpot sur l'autre téléphone. Une balade
+s'exporte aussi seule, avec ses photos ou en GPX.
 </details>
 
 <details markdown="1">
 <summary>Comment supprimer mes données ?</summary>
 
-Dans l'app (onglets Photos et Parcours, Réglages › Stockage), ou en supprimant l'app, ce qui efface tout. Voir la
+Dans l'app (onglets Cueillettes et Balades, Réglages › Stockage), ou en supprimant l'app, ce qui efface tout. Voir la
 [politique de confidentialité](confidentialite).
 </details>
 

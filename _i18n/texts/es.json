@@ -74,7 +74,7 @@
 "pros_maps_b4": "**Lluvia y luna**: la lluvia de los últimos 14 días y la humedad del suelo en la ficha «Aquí», y la fase lunar del día, a título orientativo.",
 "c_couches": "La hoja Capas: opacidad global, mapa base y luego las capas del IGN por sección, cada una con su transparencia.",
 "c_ici": "Una pulsación larga: lo que muestran las capas aquí (bosque, estatus, suelo, pendiente), la lluvia en 7 días, «Crecimiento: poco favorable» e «Ir».",
-"c_reglcarte": "Ajustes › Mapa y sin conexión: mapa base, opacidad de las capas y luego las capas por sección.",
+"c_reglcarte": "Ajustes › Mapa: mapa base, opacidad de las capas y luego las capas por sección.",
 "idx_h": "El índice de condiciones de crecimiento",
 "idx_t1": "SnapSpot analiza el tiempo de los días pasados y venideros en el lugar elegido: lluvia, humedad y temperatura del suelo, temporada, hábitat. De ahí obtiene un **índice de condiciones de crecimiento** sobre 100, desglosado en cuatro criterios (agua recibida, momento de la lluvia, humedad del suelo, temperatura del suelo), con las bonificaciones y penalizaciones del lugar.",
 "idx_t2": "La **IA del teléfono** (Apple Intelligence en iPhone, Gemini Nano o un modelo descargado en Android) redacta después una interpretación en lenguaje corriente: ¿son propicias las condiciones, por qué, y cuándo volver a salir?",

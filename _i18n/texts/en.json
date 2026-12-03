@@ -74,7 +74,7 @@
 "pros_maps_b4": "**Rain and moon**: rain over the last 14 days and soil moisture on the “Here” sheet, and the moon phase of the day, as a guide only.",
 "c_couches": "The Layers sheet: global opacity, base map, then IGN layers by section, each with its own transparency.",
 "c_ici": "A long press: what the layers show here (forest, status, soil, slope), rain over 7 days, “Growth: unfavourable” and “Go there”.",
-"c_reglcarte": "Settings › Map and offline: base map, layer opacity, then layers by section.",
+"c_reglcarte": "Settings › Map: base map, layer opacity, then layers by section.",
 "idx_h": "The growth-conditions index",
 "idx_t1": "SnapSpot analyses the weather of the past and coming days at the chosen place: rain, soil moisture and temperature, season, habitat. It derives a **growth-conditions index** out of 100, broken down into four criteria (water received, timing of the rain, soil moisture, soil temperature), with the bonuses and penalties of the place.",
 "idx_t2": "The **phone's AI** (Apple Intelligence on iPhone, Gemini Nano or a downloaded model on Android) then writes an interpretation in plain language: are conditions favourable, why, and when to go out again.",
