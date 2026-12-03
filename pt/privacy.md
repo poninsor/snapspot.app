@@ -9,124 +9,64 @@ title: Política de privacidade
 
 *Última atualização: 2 de dezembro de 2026*
 
-O SnapSpot é uma app para iPhone (iOS) e Android, desenvolvida por Ponin Sor («nós»). Esta página explica que dados a app utiliza, onde
-ficam e que serviços contacta.
+O SnapSpot, para iPhone e Android, é desenvolvido por Ponin Sor («nós»). Esta página explica que dados a app utiliza, onde ficam e que serviços contacta.
 
 ## Em resumo
 
-- **Não recolhemos nenhum dado.** Não há conta, nem publicidade, nem rastreio, nem estatísticas de utilização, nem
-  ferramenta de análise de terceiros.
-- As suas fotografias, spots, percursos, marcadores e fichas ficam **no seu iPhone**.
-- Nada nos é enviado: não temos servidor.
+- **Não recolhemos quaisquer dados**: sem conta, sem publicidade, sem rastreio, sem estatísticas de utilização.
+- As suas fotos, spots, percursos, marcadores e fichas ficam **no seu telemóvel**. Não temos servidor.
+- Para algumas funções (mapas, meteorologia), a app consulta serviços públicos, sem nunca lhes enviar as suas fotos.
 
-## Dados utilizados no seu iPhone
+## No seu telemóvel
 
-Estes dados são tratados unicamente no dispositivo, para fazer funcionar a app. Cada acesso está sujeito à sua
-autorização, que pode retirar a qualquer momento em Definições › Apps › SnapSpot.
+Estes dados são tratados apenas no dispositivo. Cada acesso requer a sua autorização, que pode retirar a qualquer momento nas definições do telemóvel.
 
-**Localização**
-Para mostrar a sua posição no mapa, guiá-lo até um spot, colocar um spot e gravar os seus percursos. Em segundo
-plano, a localização só é utilizada durante a gravação de um percurso que iniciou (e para o avisar se parecer que se
-esqueceu de o parar).
+- **Localização**: mapa, orientação até um spot, colocação de um spot, gravação de percursos. Em segundo plano, apenas durante um percurso que tenha iniciado (no Android, uma notificação indica-o) e para o avisar se parecer ter-se esquecido de o parar.
+- **Fotos**: a data e a localização das suas fotos de apanha servem para as colocar no mapa; a app guarda miniaturas. As fotos tiradas no SnapSpot são adicionadas à sua fototeca, se aceitar.
+- **Câmara**: foto de apanha, identificação em direto, realidade aumentada. As imagens são analisadas no telemóvel e não são guardadas, exceto a foto que tirar.
+- **Movimento**: o barómetro e o pedómetro medem o desnível e os passos. No Android, o reconhecimento de atividade e o Bluetooth, opcionais, detetam uma viagem de carro para propor parar o percurso.
+- **Saúde** (HealthKit no iPhone, Health Connect no Android): se ativar a opção, os seus passeios são aí registados como caminhadas (traçado, distância, desnível). O SnapSpot **não lê quaisquer dados de saúde**; o que escreve nunca é usado para publicidade nem comunicado a ninguém.
+- **Notificações**: criadas no telemóvel (percurso em curso, viagem de carro, alertas de crescimento); nenhuma passa por um servidor.
+- **Som**: os bipes de orientação e a voz do copiloto são produzidos no telemóvel. O microfone não é utilizado.
 
-**Fotografias**
-O SnapSpot lê a data e a localização das suas fotografias de colheita para as colocar no mapa, e guarda miniaturas na
-app. As fotografias tiradas no SnapSpot são adicionadas à sua fototeca se o aceitar. Se enviar fotografias para o
-SnapSpot a partir da folha de partilha do iPhone, estas passam por uma pasta partilhada entre a extensão de partilha
-e a app, no dispositivo, e são depois importadas para a app.
+## Inteligência artificial
 
-**Câmara**
-Para fotografar um achado, identificar um cogumelo em direto e mostrar a orientação em realidade aumentada. As
-imagens da câmara são analisadas no iPhone e não são conservadas, exceto a fotografia que tirar.
+Todas as análises são feitas **no telemóvel**; nenhuma foto é enviada para a Internet.
 
-**Reconhecimento de espécies e Apple Intelligence**
-O reconhecimento de espécies utiliza um modelo leve integrado na app; um modelo mais preciso pode ser descarregado uma só vez, a seu pedido (por predefinição, apenas por Wi-Fi). Nos dois casos, a fotografia é analisada no iPhone e não é enviada a ninguém. A descrição das fotografias utiliza a Apple
-Intelligence no dispositivo. Nenhuma imagem é enviada para a Internet para estas análises.
+- **Reconhecimento de espécies**: um modelo leve está integrado na app; um modelo mais preciso pode ser descarregado uma vez, a seu pedido.
+- **Textos redigidos** (descrição de uma foto, índice de crescimento): Apple Intelligence no iPhone; no Android, Gemini Nano (gerido pelo sistema, Google AICore) ou um modelo descarregado a seu pedido.
 
-**Movimento e condição física**
-O barómetro e o pedómetro medem o desnível e o número de passos dos seus percursos.
+Por predefinição, os modelos são descarregados por Wi-Fi.
 
-**Saúde (HealthKit)**
-Se ativar a opção, as suas caminhadas são registadas na app Saúde como caminhadas, com o seu traçado. O SnapSpot
-**não lê nenhum dado do Saúde**. Os dados escritos no Saúde nunca são utilizados para fins publicitários nem
-comunicados a terceiros.
+## Serviços contactados
 
-**Notificações**
-Notificações locais, criadas no iPhone, lembram-no de um percurso ainda em curso ou de uma possível viagem de carro
-com um percurso ativo. Nenhuma notificação passa por um servidor. O ecrã bloqueado mostra o progresso do percurso
-numa Live Activity, gerida pelo iPhone.
+Como em qualquer página web, estes serviços veem o seu endereço IP e o pedido; não recebem mais nada.
 
-**Som e voz**
-Os bipes de orientação e a voz do copiloto são produzidos no iPhone. O SnapSpot não utiliza o microfone.
+- **IGN – Géoplateforme** (data.geopf.fr): mapas, fotos aéreas, florestas, cadastro, geologia, declives. Recebe também a posição do ponto tocado (ficha «Aqui»), as de um itinerário se optar por seguir trilhos e pontos do traçado de uma caminhada cuja altitude falta. No Android, responde também à pesquisa de moradas e indica o nome dos locais. A pesquisa de caminhadas, essa, é feita na app, sem rede.
+- **Open-Meteo** (open-meteo.com): meteorologia dos últimos 14 dias e previsão, para a ficha «Aqui», o detalhe de uma apanha e os alertas de crescimento. Recebe a posição arredondada a cerca de 1 km (e a data da apanha); para os alertas, o pedido pode ocorrer em segundo plano.
+- **Mapas da Apple** (iPhone): mapas base, pesquisa de moradas e nomes dos locais das suas fotos e percursos, segundo a política de privacidade da Apple.
+- **OpenStreetMap, OpenTopoMap**: apenas se escolher estes mapas base.
+- **GitHub, Hugging Face**: descarga, a seu pedido, de um modelo de IA ou das fotos da galeria de espécies. Nenhum dado da app é enviado.
+- **Serviços Google Play** (Android): localização, deteção de viagens em veículo, realidade aumentada (ARCore) e Gemini Nano, como em qualquer app Android. O SnapSpot não envia à Google nem fotos nem localização, e não usa nenhum serviço de mapas da Google.
+- **Wikipédia**: apenas se tocar na ligação de um artigo.
 
-## Serviços contactados pela app
+Os mapas consultados e as zonas descarregadas ficam no telemóvel para utilização sem rede.
 
-Para algumas funções, a app consulta serviços públicos. Como em qualquer página web, estes serviços veem o seu
-endereço IP e a zona pedida; não recebem nenhuma outra informação sobre si.
+## Partilha, cópia de segurança e eliminação
 
-- **IGN – Géoplateforme** (data.geopf.fr): mapas, fotografias aéreas, camadas florestais, cadastro, geologia (BRGM) e
-  declives. A função «Aqui» (toque longo no mapa) envia a posição do ponto tocado para saber o que a camada mostra
-  nesse local.
-- **Caminhadas (catálogo integrado)**: a pesquisa de caminhadas é feita no dispositivo, com um catálogo integrado na app (OpenStreetMap, IGN): nada é enviado. Só quando falta a altitude de uma caminhada no catálogo (fora da França continental) é pedida a altitude ao IGN, a partir de pontos do percurso.
-- **IGN – cálculo de itinerário** (data.geopf.fr): apenas se escolher «Pelos trilhos» para regressar, ou ativar «Privilegiar caminhos e trilhos» (itinerário por pontos ou orientação em curso), as posições envolvidas (a sua posição atual, o destino ou os pontos do itinerário) são enviadas ao IGN para calcular um percurso a pé. A app não guarda nada.
-- **OpenStreetMap** e **OpenTopoMap**: apenas se escolher estes fundos de mapa.
-- **Mapas da Apple**: fundos de mapa da Apple, e nomes de locais (floresta, concelho) deduzidos da localização das
-  suas fotografias e percursos, bem como os locais e moradas que escreve na pesquisa do mapa. Estes pedidos são
-  tratados pela Apple de acordo com a sua própria política de privacidade.
-- **Open-Meteo** (open-meteo.com): meteorologia dos últimos 14 dias (chuva, temperaturas, humidade e temperatura do
-  solo), mostrada na ficha «Aqui» do mapa e no detalhe de um achado. A posição do ponto tocado ou do achado,
-  arredondada a cerca de 1 km, e a data do achado são enviadas apenas quando há rede; a última meteorologia consultada
-  é guardada no dispositivo. Os alertas de crescimento pedem também ao Open-Meteo o tempo dos últimos 14 dias e a previsão no local de cada alerta (posição arredondada a cerca de 1 km); o pedido pode ser feito em segundo plano.
-- **GitHub** (github.com) : Se descarregar um modelo de identificação mais preciso (a seu pedido, uma só vez), o ficheiro é obtido do GitHub (repositório público do site do SnapSpot): o GitHub vê o pedido do ficheiro, como em qualquer descarregamento, mas nenhum dado da app é enviado. O mesmo acontece se descarregar as fotos da galeria das fichas de espécies (a seu pedido, em vários blocos).
-- **Wikipédia**: um artigo só se abre no seu navegador se tocar na sua ligação.
-
-Os mapas já consultados e as zonas descarregadas ficam no iPhone para utilização sem rede.
-
-## No Android
-
-Tudo o que precede vale também para a versão Android (onde esta página diz «iPhone», leia «telemóvel»). Eis o que muda:
-
-- **Sem serviços Apple**: nem Apple Mapas nem Apple Intelligence. A pesquisa de um local ou de uma morada, e o nome do local de um spot, de um percurso ou de uma zona descarregada, são pedidos ao IGN (Géoplateforme) a partir das coordenadas em causa. A app não usa nenhum serviço de mapas da Google.
-- **Serviços Google Play**: como qualquer app Android, o SnapSpot apoia-se nos Serviços Google Play do dispositivo para a localização, a deteção de uma viagem de veículo, a realidade aumentada (ARCore) e o Gemini Nano (ver abaixo). O SnapSpot não envia à Google nem fotografias nem localização.
-- **Textos redigidos (índice de crescimento, parecer sobre uma fotografia)**: são produzidos no telemóvel, quer pelo Gemini Nano, gerido pelo sistema Android (Google AICore) quando o telemóvel o oferece (nada a descarregar), quer por um modelo de linguagem descarregado do **Hugging Face** (huggingface.co), apenas por ação sua ou se aceitar a oferta apresentada: o Hugging Face vê o pedido do ficheiro, como em qualquer descarregamento, mas nenhum dado da app é enviado. Nenhuma fotografia é enviada.
-- **Descarregamentos de modelos** (GitHub, Hugging Face): por predefinição por Wi-Fi ou numa ligação sem tarifa por consumo; uma caixa permite autorizar os dados móveis.
-- **Saúde**: o Health Connect substitui o HealthKit. Se ativar a opção e conceder a autorização, a app escreve lá as suas caminhadas (percurso, distância, desnível); não lê nenhum dado de saúde.
-- **Autorizações**: câmara; localização precisa ou aproximada (durante a gravação de um percurso é usada por um serviço em primeiro plano, assinalado por uma notificação); fotografias que escolher, com a sua localização; notificações; vibração. Facultativas: Bluetooth (para saber se o telemóvel está ligado a um carro) e reconhecimento de atividade (para detetar uma viagem de veículo e propor parar um percurso); sem elas, a deteção de carro fica simplesmente desativada. Estas informações ficam no telemóvel.
-- **Cópia de segurança**: os dados da app (spots, percursos, marcadores, definições, miniaturas) são incluídos na cópia de segurança automática do Android e na transferência para um telemóvel novo, ambas geridas pela Google. Define-se nas definições do telemóvel, não no SnapSpot.
-
-## Este site
-
-Este site está alojado no GitHub Pages. Como qualquer alojamento, o GitHub pode registar dados técnicos (endereço IP,
-página pedida) quando o consulta. O SnapSpot não lhe acrescenta nenhum rastreio nem cookies.
-
-## Partilha
-
-Um spot, um percurso ou uma cópia de segurança só sai do seu iPhone se o partilhar você mesmo (AirDrop, Mensagens,
-Ficheiros…), com a pessoa ou a app que escolher.
-
-## Conservação, cópia de segurança e eliminação
-
-- Os seus dados ficam no iPhone enquanto não os eliminar, na app ou desinstalando-a. **Eliminar a app apaga todos os
-  seus dados do dispositivo.**
-- Estão incluídos na cópia de segurança do iCloud do iPhone, se a utilizar, gerida pela Apple. As caches que se
-  podem recalcular não estão incluídas.
-- As caminhadas registadas no Saúde eliminam-se a partir da app Saúde.
+- Um spot, um percurso ou uma cópia de segurança só sai do telemóvel se o partilhar.
+- Os dados da app estão incluídos na cópia de segurança do telemóvel, se a utilizar (iCloud no iPhone; cópia de segurança Google e transferência para um novo telemóvel no Android). Configura-se nas definições do telemóvel.
+- **Eliminar a app apaga todos os seus dados do telemóvel.** As caminhadas registadas na Saúde ou no Health Connect eliminam-se nessas apps.
 
 ## Os seus direitos
 
-Não detemos nenhum dado a seu respeito: os seus direitos de acesso, retificação e apagamento (Regulamento Geral
-sobre a Proteção de Dados) exercem-se diretamente no seu iPhone, modificando ou eliminando os seus dados na app. Pode
-retirar cada autorização em Definições › Apps › SnapSpot. Para qualquer questão, escreva-nos (ver abaixo). Pode também
-contactar a sua autoridade de proteção de dados (em Portugal, a CNPD: www.cnpd.pt).
+Não detemos quaisquer dados sobre si: os seus direitos de acesso, retificação e apagamento (RGPD) exercem-se diretamente na app, alterando ou eliminando os seus dados. Pode também recorrer à autoridade francesa de proteção de dados, a CNIL (www.cnil.fr). O SnapSpot não recolhe quaisquer dados, incluindo de crianças.
 
-## Crianças
+## Este site
 
-O SnapSpot não recolhe nenhum dado, incluindo de crianças.
+Está alojado no GitHub Pages, que pode guardar registos técnicos (endereço IP, página pedida). O SnapSpot não acrescenta rastreio nem cookies.
 
-## Alterações
+## Alterações e contacto
 
-Se a app evoluir (nova função, novo serviço contactado), esta página será atualizada e a sua data alterada.
-
-## Contacto
-
-snapspot.app@outlook.com
+Se a app mudar (nova função, novo serviço contactado), esta página e a sua data são atualizadas.
+Para qualquer pergunta: snapspot.app@outlook.com

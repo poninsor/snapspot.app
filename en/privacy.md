@@ -9,122 +9,64 @@ title: Privacy policy
 
 *Last updated: 2 December 2026*
 
-SnapSpot is an app for iPhone (iOS) and Android, developed by Ponin Sor (“we”). This page explains which data the app uses, where it stays,
-and which services it contacts.
+SnapSpot, for iPhone and Android, is developed by Ponin Sor (“we”). This page explains which data the app uses, where it stays and which services it contacts.
 
 ## In short
 
-- **We collect no data.** There is no account, no advertising, no tracking, no usage statistics and no third-party
-  analytics tool.
-- Your photos, spots, tracks, markers and sheets stay **on your iPhone**.
-- Nothing is sent to us: we have no server.
+- **We collect no data**: no account, no advertising, no tracking, no usage statistics.
+- Your photos, spots, walks, markers and species sheets stay **on your phone**. We have no server.
+- For some features (maps, weather), the app queries public services, but never sends them your photos.
 
-## Data used on your iPhone
+## On your phone
 
-This data is processed only on the device, to make the app work. Each access is subject to your permission, which you
-can withdraw at any time in Settings › Apps › SnapSpot.
+This data is processed only on the device. Each access requires your permission, which you can withdraw at any time in the phone's settings.
 
-**Location**
-To show your position on the map, guide you to a spot, place a spot and record your tracks. In the background,
-location is used only while recording a track you started (and to warn you if you seem to have forgotten to stop it).
+- **Location**: map, guidance to a spot, placing a spot, recording walks. In the background, only during a walk you started (on Android, a notification shows it), and to warn you if you seem to have forgotten to stop it.
+- **Photos**: the date and location of your foraging photos are used to place them on the map; the app keeps thumbnails. Photos taken in SnapSpot are added to your photo library if you agree.
+- **Camera**: foraging photos, live identification, augmented reality. Images are analysed on the phone and not kept, except the photo you take.
+- **Motion**: the barometer and pedometer measure elevation and steps. On Android, activity recognition and Bluetooth, both optional, detect a car journey to offer to stop the walk.
+- **Health** (HealthKit on iPhone, Health Connect on Android): if you turn the option on, your walks are saved there as hikes (track, distance, elevation). SnapSpot **reads no health data**; what it writes is never used for advertising and never shared with anyone.
+- **Notifications**: created on the phone (walk in progress, car journey, growth alerts); none goes through a server.
+- **Sound**: guidance beeps and the co-pilot voice are produced on the phone. The microphone is not used.
 
-**Photos**
-SnapSpot reads the date and location of your foraging photos to place them on the map, and keeps thumbnails in the
-app. Photos taken in SnapSpot are added to your photo library if you agree. If you send photos to SnapSpot from the
-iPhone share sheet, they pass through a folder shared between the share extension and the app, on the device, and are
-then imported into the app.
+## Artificial intelligence
 
-**Camera**
-To photograph a find, identify a mushroom live and display augmented reality guidance. Camera images are analysed on
-the iPhone and are not kept, except the photo you take.
+All analyses happen **on the phone**; no photo is sent over the Internet.
 
-**Species recognition and Apple Intelligence**
-Species recognition uses a light model built into the app; a more accurate model can be downloaded once, at your request (Wi-Fi only by default). Either way, the photo is analysed on the iPhone and sent to no one. Photo description uses Apple Intelligence on the device. No image
-is sent over the Internet for these analyses.
+- **Species recognition**: a light model is built into the app; a more accurate model can be downloaded once, at your request.
+- **Written texts** (photo description, growth index): Apple Intelligence on iPhone; on Android, Gemini Nano (managed by the system, Google AICore) or a model downloaded at your request.
 
-**Motion and fitness**
-The barometer and pedometer measure the elevation gain and step count of your tracks.
+Models are downloaded over Wi-Fi by default.
 
-**Health (HealthKit)**
-If you enable the option, your walks are saved in the Health app as hikes, with their route. SnapSpot **reads no
-Health data**. Data written to Health is never used for advertising or shared with third parties.
+## Services contacted
 
-**Notifications**
-Local notifications, created on the iPhone, remind you of a track still running or a possible car trip with an active
-track. No notification goes through a server. The lock screen shows the progress of the track in a Live Activity,
-managed by the iPhone.
+As with any web page, these services see your IP address and the request; they receive nothing else.
 
-**Sound and voice**
-Guidance beeps and the voice of the co-pilot are produced on the iPhone. SnapSpot does not use the microphone.
+- **IGN – Géoplateforme** (data.geopf.fr): maps, aerial photos, forests, land registry, geology, slopes. It also receives the position of the point you touch (“Here” sheet), those of a route if you choose to follow trails, and points of a hike's track when its altitude is missing. On Android, it also handles address search and gives place names. Hike search itself happens in the app, without a network.
+- **Open-Meteo** (open-meteo.com): weather for the last 14 days and forecast, for the “Here” sheet, a harvest's details and growth alerts. It receives the position rounded to about 1 km (and the harvest date); for alerts, the request may happen in the background.
+- **Apple Maps** (iPhone): base maps, address search and place names for your photos and walks, under Apple's privacy policy.
+- **OpenStreetMap, OpenTopoMap**: only if you choose these base maps.
+- **GitHub, Hugging Face**: download, at your request, of an AI model or of the species gallery photos. No app data is sent.
+- **Google Play services** (Android): location, vehicle journey detection, augmented reality (ARCore) and Gemini Nano, as for any Android app. SnapSpot sends Google neither photos nor location, and uses no Google map service.
+- **Wikipedia**: only if you tap an article link.
 
-## Services contacted by the app
+Maps you have viewed and downloaded areas stay on the phone for offline use.
 
-For some features, the app queries public services. As with any web page, these services see your IP address and the
-requested area; they receive no other information about you.
+## Sharing, backup and deletion
 
-- **IGN – Géoplateforme** (data.geopf.fr): maps, aerial photographs, forest layers, cadastre, geology (BRGM) and
-  slopes. The “Here” feature (long press on the map) sends the position of the touched point to find out what the
-  layer shows there.
-- **Hikes (built-in catalogue)**: hike search runs on the device, from a catalogue built into the app (OpenStreetMap, IGN): nothing is sent. Only a hike whose elevation is missing from the catalogue (outside mainland France) has its elevation requested from IGN, using points of its route.
-- **IGN – route calculation** (data.geopf.fr): only if you choose “By trails” to head back, or turn on “Prefer paths and trails” (point-by-point route or guidance in progress), the positions involved (your current position, the destination or the route's points) are sent to the IGN to compute a walking route. The app keeps nothing.
-- **OpenStreetMap** and **OpenTopoMap**: only if you choose these map backgrounds.
-- **Apple Maps**: Apple map backgrounds, and place names (forest, municipality) derived from the location of your
-  photos and tracks, as well as the places and addresses you type in the map search. These requests are handled by
-  Apple according to its own privacy policy.
-- **Open-Meteo** (open-meteo.com): weather for the last 14 days (rain, temperatures, soil moisture and temperature),
-  shown on the map's “Here” sheet and in the detail of a find. The position of the touched point or of the find,
-  rounded to about 1 km, and the date of the find are sent, only when a network is available; the last weather
-  consulted is kept on the device. Growth alerts also ask Open-Meteo for the last 14 days of weather and the forecast at each alert's place (position rounded to about 1 km); the request may happen in the background.
-- **GitHub** (github.com) : If you download a more accurate identification model (at your request, once), the file is fetched from GitHub (the public repository of the SnapSpot website): GitHub sees the request for the file, as with any download, but no data from the app is sent. The same applies if you download the photos of the species sheet gallery (at your request, in several blocks).
-- **Wikipedia**: an article opens in your browser only if you tap its link.
-
-Maps already viewed and downloaded areas stay on the iPhone for offline use.
-
-## On Android
-
-Everything above also applies to the Android version (where this page says “iPhone”, read “phone”). Here is what differs:
-
-- **No Apple services**: neither Apple Maps nor Apple Intelligence. A search for a place or address, and the place name of a spot, a track or a downloaded area, are requested from IGN (Géoplateforme) using the coordinates concerned. The app uses no Google map service.
-- **Google Play services**: like any Android app, SnapSpot relies on the device's Google Play services for location, detection of a trip in a vehicle, augmented reality (ARCore) and Gemini Nano (see below). SnapSpot sends Google no photo and no location.
-- **Written texts (growth index, opinion on a photo)**: they are produced on the phone, either by Gemini Nano, run by the Android system (Google AICore) when the phone offers it (nothing to download), or by a language model downloaded from **Hugging Face** (huggingface.co), only on your action or if you accept the offer shown: Hugging Face sees the request for the file, as with any download, but no data from the app is sent. No photo is sent.
-- **Model downloads** (GitHub, Hugging Face): over Wi-Fi, or an unmetered connection, by default; a checkbox lets you allow mobile data.
-- **Health**: Health Connect replaces HealthKit. If you turn the option on and grant permission, the app writes your hikes there (route, distance, elevation); it reads no health data.
-- **Permissions**: camera; precise or approximate location (while a track is being recorded, it is used by a foreground service, shown by a notification); photos you choose, with their location; notifications; vibration. Optional: Bluetooth (to know whether the phone is connected to a car) and activity recognition (to detect a trip in a vehicle, in order to offer to stop a track); without them, car detection is simply turned off. This information stays on the phone.
-- **Backup**: the app's data (spots, tracks, markers, settings, thumbnails) is included in Android's automatic backup and in the transfer to a new phone, both managed by Google. It is set in the phone's settings, not in SnapSpot.
-
-## This website
-
-This website is hosted by GitHub Pages. Like any host, GitHub may record technical logs (IP address, requested page)
-when you visit it. SnapSpot adds no tracking and no cookies there.
-
-## Sharing
-
-A spot, a track or a backup leaves your iPhone only if you share it yourself (AirDrop, Messages, Files…), with the
-person or app of your choice.
-
-## Retention, backup and deletion
-
-- Your data stays on the iPhone until you delete it, in the app or by uninstalling it. **Deleting the app erases all
-  its data from the device.**
-- It is included in the iPhone's iCloud backup, if you use one, managed by Apple. Caches that can be recomputed are not
-  included.
-- Hikes saved in Health are deleted from the Health app.
+- A spot, a walk or a backup only leaves the phone if you share it yourself.
+- App data is included in the phone's backup, if you use it (iCloud on iPhone; Google backup and transfer to a new phone on Android). It is set in the phone's settings.
+- **Deleting the app erases all its data from the phone.** Hikes saved in Health or Health Connect are deleted from those apps.
 
 ## Your rights
 
-We hold no data about you: your rights of access, rectification and erasure (General Data Protection Regulation) are
-exercised directly on your iPhone, by editing or deleting your data in the app. You can withdraw each permission in
-Settings › Apps › SnapSpot. For any question, write to us (see below). You can also contact your data protection
-authority (in France, the CNIL: www.cnil.fr).
+We hold no data about you: your rights of access, rectification and erasure (GDPR) are exercised directly in the app, by editing or deleting your data. You can also contact the French data protection authority, the CNIL (www.cnil.fr). SnapSpot collects no data, including from children.
 
-## Children
+## This site
 
-SnapSpot collects no data, including from children.
+It is hosted by GitHub Pages, which may keep technical logs (IP address, page requested). SnapSpot adds no tracking and no cookies.
 
-## Changes
+## Changes and contact
 
-If the app changes (new feature, new service contacted), this page will be updated and its date changed.
-
-## Contact
-
-snapspot.app@outlook.com
+If the app changes (new feature, new service contacted), this page and its date are updated.
+Any questions: snapspot.app@outlook.com

@@ -9,125 +9,64 @@ title: Privacybeleid
 
 *Laatst bijgewerkt: 2 december 2026*
 
-SnapSpot is een app voor iPhone (iOS) en Android, ontwikkeld door Ponin Sor (“wij”). Deze pagina legt uit welke gegevens de app gebruikt,
-waar ze blijven en welke diensten de app benadert.
+SnapSpot, voor iPhone en Android, wordt ontwikkeld door Ponin Sor (‘wij’). Deze pagina legt uit welke gegevens de app gebruikt, waar ze blijven en welke diensten ze benadert.
 
-## Kort samengevat
+## In het kort
 
-- **Wij verzamelen geen enkel gegeven.** Er is geen account, geen reclame, geen tracking, geen gebruiksstatistiek en
-  geen analysetool van derden.
-- Je foto's, spots, routes, markeringen en kaarten blijven **op je iPhone**.
-- Er wordt ons niets verzonden: wij hebben geen server.
+- **Wij verzamelen geen gegevens**: geen account, geen advertenties, geen tracking, geen gebruiksstatistieken.
+- Je foto's, spots, tochten, markeringen en soortenkaarten blijven **op je telefoon**. Wij hebben geen server.
+- Voor sommige functies (kaarten, weer) raadpleegt de app openbare diensten, zonder ze ooit je foto's te sturen.
 
-## Gegevens die op je iPhone worden gebruikt
+## Op je telefoon
 
-Deze gegevens worden uitsluitend op het apparaat verwerkt, om de app te laten werken. Elke toegang is onderworpen aan
-jouw toestemming, die je op elk moment kunt intrekken via Instellingen › Apps › SnapSpot.
+Deze gegevens worden alleen op het apparaat verwerkt. Elke toegang vraagt je toestemming, die je op elk moment kunt intrekken in de instellingen van de telefoon.
 
-**Locatie**
-Om je positie op de kaart te tonen, je naar een spot te navigeren, een spot te plaatsen en je routes op te nemen. Op
-de achtergrond wordt de locatie alleen gebruikt tijdens het opnemen van een route die je hebt gestart (en om je te
-waarschuwen als je lijkt te zijn vergeten hem te stoppen).
+- **Locatie**: kaart, begeleiding naar een spot, een spot plaatsen, tochten opnemen. Op de achtergrond alleen tijdens een tocht die je zelf hebt gestart (op Android meldt een melding dat) en om je te waarschuwen als je die lijkt te zijn vergeten te stoppen.
+- **Foto's**: de datum en locatie van je pluk-foto's dienen om ze op de kaart te plaatsen; de app bewaart miniaturen. Foto's die je in SnapSpot maakt, worden aan je fotobibliotheek toegevoegd als je dat goedkeurt.
+- **Camera**: pluk-foto, live herkenning, augmented reality. De beelden worden op de telefoon geanalyseerd en niet bewaard, behalve de foto die je maakt.
+- **Beweging**: de barometer en stappenteller meten hoogteverschil en stappen. Op Android detecteren activiteitsherkenning en Bluetooth, beide optioneel, een autorit om voor te stellen de tocht te stoppen.
+- **Gezondheid** (HealthKit op iPhone, Health Connect op Android): als je de optie inschakelt, worden je wandelingen daar opgeslagen als hikes (route, afstand, hoogteverschil). SnapSpot **leest geen gezondheidsgegevens**; wat de app schrijft wordt nooit voor advertenties gebruikt en met niemand gedeeld.
+- **Meldingen**: op de telefoon aangemaakt (lopende tocht, autorit, groeimeldingen); geen enkele gaat via een server.
+- **Geluid**: de begeleidingspiepjes en de stem van de copiloot worden op de telefoon gemaakt. De microfoon wordt niet gebruikt.
 
-**Foto's**
-SnapSpot leest de datum en locatie van je plukfoto's om ze op de kaart te plaatsen, en bewaart miniaturen in de app.
-Foto's die in SnapSpot zijn genomen, worden aan je fotobibliotheek toegevoegd als je dat accepteert. Als je foto's
-vanuit het deelvenster van de iPhone naar SnapSpot stuurt, gaan ze op het apparaat via een map die wordt gedeeld
-tussen de deelextensie en de app, en worden daarna in de app geïmporteerd.
+## Kunstmatige intelligentie
 
-**Camera**
-Om een vondst te fotograferen, een paddenstoel live te determineren en de navigatie in augmented reality te tonen. De
-camerabeelden worden op de iPhone geanalyseerd en niet bewaard, behalve de foto die je neemt.
+Alle analyses gebeuren **op de telefoon**; er wordt geen enkele foto via internet verstuurd.
 
-**Soortherkenning en Apple Intelligence**
-De soortherkenning gebruikt een licht, in de app ingebouwd model; een nauwkeuriger model kan op uw verzoek eenmalig worden gedownload (standaard alleen via wifi). In beide gevallen wordt de foto op de iPhone geanalyseerd en aan niemand doorgegeven. De beschrijving van foto's gebruikt Apple Intelligence op
-het apparaat. Voor deze analyses wordt geen enkele afbeelding het internet op gestuurd.
+- **Soortherkenning**: een licht model zit in de app; een nauwkeuriger model kan eenmalig, op jouw verzoek, worden gedownload.
+- **Geschreven teksten** (beschrijving van een foto, groei-index): Apple Intelligence op iPhone; op Android Gemini Nano (beheerd door het systeem, Google AICore) of een op jouw verzoek gedownload model.
 
-**Beweging en fitness**
-De barometer en de stappenteller meten het hoogteverschil en het aantal stappen van je routes.
+Modellen worden standaard via wifi gedownload.
 
-**Gezondheid (HealthKit)**
-Als je de optie inschakelt, worden je wandelingen met hun route in de Gezondheid-app opgeslagen als wandeltochten.
-SnapSpot **leest geen enkel gezondheidsgegeven**. Gegevens die naar Gezondheid worden geschreven, worden nooit voor
-reclamedoeleinden gebruikt of aan derden doorgegeven.
+## Benaderde diensten
 
-**Meldingen**
-Lokale meldingen, aangemaakt op de iPhone, herinneren je aan een nog lopende route of een mogelijke autorit met een
-actieve route. Geen enkele melding gaat via een server. Het vergrendelscherm toont de voortgang van de route in een
-Live Activity, beheerd door de iPhone.
+Zoals bij elke webpagina zien deze diensten je IP-adres en het verzoek; verder ontvangen ze niets.
 
-**Geluid en stem**
-De navigatiepiepjes en de stem van de copiloot worden op de iPhone geproduceerd. SnapSpot gebruikt de microfoon niet.
+- **IGN – Géoplateforme** (data.geopf.fr): kaarten, luchtfoto's, bossen, kadaster, geologie, hellingen. De dienst ontvangt ook de positie van het aangetikte punt (kaart ‘Hier’), die van een route als je via paden wilt gaan, en punten van het spoor van een wandeling waarvan de hoogte ontbreekt. Op Android beantwoordt hij ook het zoeken naar adressen en geeft hij plaatsnamen. Het zoeken naar wandelingen gebeurt zelf in de app, zonder netwerk.
+- **Open-Meteo** (open-meteo.com): weer van de afgelopen 14 dagen en verwachting, voor de kaart ‘Hier’, de details van een vondst en de groeimeldingen. De dienst ontvangt de positie afgerond op ongeveer 1 km (en de datum van de vondst); voor de meldingen kan het verzoek op de achtergrond plaatsvinden.
+- **Apple Kaarten** (iPhone): basiskaarten, zoeken naar adressen en plaatsnamen van je foto's en tochten, volgens het privacybeleid van Apple.
+- **OpenStreetMap, OpenTopoMap**: alleen als je deze basiskaarten kiest.
+- **GitHub, Hugging Face**: download, op jouw verzoek, van een AI-model of van de foto's van de soortengalerij. Er worden geen app-gegevens verstuurd.
+- **Google Play-services** (Android): locatie, detectie van ritten in een voertuig, augmented reality (ARCore) en Gemini Nano, zoals bij elke Android-app. SnapSpot stuurt Google geen foto's en geen locatie, en gebruikt geen kaartdienst van Google.
+- **Wikipedia**: alleen als je op de link van een artikel tikt.
 
-## Diensten die de app benadert
+Bekeken kaarten en gedownloade gebieden blijven op de telefoon voor offline gebruik.
 
-Voor sommige functies raadpleegt de app openbare diensten. Zoals bij elke webpagina zien deze diensten je IP-adres en
-het opgevraagde gebied; ze ontvangen geen andere informatie over jou.
+## Delen, back-up en verwijderen
 
-- **IGN – Géoplateforme** (data.geopf.fr): kaarten, luchtfoto's, boslagen, kadaster, geologie (BRGM) en hellingen. De
-  functie “Hier” (lange druk op de kaart) verstuurt de positie van het aangeraakte punt om te weten wat de laag daar
-  toont.
-- **Wandelingen (ingebouwde catalogus)**: het zoeken naar wandelingen gebeurt op het toestel met een in de app ingebouwde catalogus (OpenStreetMap, IGN): er wordt niets verzonden. Alleen als de hoogte van een wandeling in de catalogus ontbreekt (buiten Frankrijk zelf), wordt de hoogte bij het IGN opgevraagd op basis van punten van de route.
-- **IGN – routeberekening** (data.geopf.fr): alleen als u voor de terugweg ‘Via de paden’ kiest, of ‘Paden en wegen verkiezen’ inschakelt (route met punten of lopende geleiding), worden de betrokken posities (uw huidige positie, de bestemming of de punten van de route) naar het IGN gestuurd om een wandelroute te berekenen. De app bewaart niets.
-- **OpenStreetMap** en **OpenTopoMap**: alleen als je deze kaartachtergronden kiest.
-- **Apple Kaarten**: Apple-kaartachtergronden, en plaatsnamen (bos, gemeente) afgeleid van de locatie van je foto's en
-  routes, evenals de plaatsen en adressen die je in het zoekveld van de kaart typt. Deze verzoeken worden door Apple
-  verwerkt volgens het eigen privacybeleid.
-- **Open-Meteo** (open-meteo.com): het weer van de afgelopen 14 dagen (regen, temperaturen, bodemvochtigheid en
-  bodemtemperatuur), getoond op de kaart “Hier” en in de details van een vondst. De positie van het aangeraakte punt
-  of van de vondst, afgerond op ongeveer 1 km, en de datum van de vondst worden alleen verstuurd wanneer er een
-  netwerk is; het laatst geraadpleegde weer wordt op het apparaat bewaard. De groeimeldingen vragen ook bij Open-Meteo het weer van de afgelopen 14 dagen en de voorspelling op de plaats van elke melding op (positie afgerond op ongeveer 1 km); het verzoek kan op de achtergrond plaatsvinden.
-- **GitHub** (github.com) : Als u een nauwkeuriger herkenningsmodel downloadt (op uw verzoek, eenmalig), wordt het bestand opgehaald bij GitHub (openbare repository van de SnapSpot-website): GitHub ziet het verzoek om het bestand, zoals bij elke download, maar er worden geen gegevens van de app verstuurd. Hetzelfde geldt als u de foto's van de soortengalerij downloadt (op uw verzoek, in meerdere blokken).
-- **Wikipedia**: een artikel opent alleen in je browser als je op de link tikt.
-
-Reeds bekeken kaarten en gedownloade gebieden blijven op de iPhone voor gebruik zonder netwerk.
-
-## Op Android
-
-Alles hierboven geldt ook voor de Android-versie (waar deze pagina ‘iPhone’ zegt, lees ‘telefoon’). Dit verschilt:
-
-- **Geen Apple-diensten**: geen Apple Kaarten en geen Apple Intelligence. Het zoeken naar een plaats of adres, en de plaatsnaam van een spot, een route of een gedownload gebied, worden bij IGN (Géoplateforme) opgevraagd aan de hand van de betreffende coördinaten. De app gebruikt geen kaartdienst van Google.
-- **Google Play-services**: zoals elke Android-app steunt SnapSpot op de Google Play-services van het toestel voor de locatie, het herkennen van een rit in een voertuig, augmented reality (ARCore) en Gemini Nano (zie hieronder). SnapSpot stuurt Google geen foto's en geen locatie.
-- **Geschreven teksten (groei-index, oordeel over een foto)**: ze worden op de telefoon gemaakt, door Gemini Nano, uitgevoerd door het Android-systeem (Google AICore) als de telefoon het aanbiedt (niets te downloaden), of door een taalmodel van **Hugging Face** (huggingface.co), alleen op uw actie of als u het getoonde aanbod accepteert: Hugging Face ziet het verzoek om het bestand, zoals bij elke download, maar er worden geen gegevens van de app verstuurd. Er wordt geen foto verstuurd.
-- **Modeldownloads** (GitHub, Hugging Face): standaard via wifi of een onbeperkte verbinding; met een selectievakje kunt u mobiele data toestaan.
-- **Gezondheid**: Health Connect vervangt HealthKit. Als u de optie inschakelt en toestemming geeft, schrijft de app uw wandelingen daar weg (route, afstand, hoogteverschil); ze leest geen gezondheidsgegevens.
-- **Toestemmingen**: camera; nauwkeurige of geschatte locatie (tijdens het opnemen van een route wordt ze gebruikt door een voorgrondservice, aangegeven met een melding); foto's die u kiest, met hun locatie; meldingen; trillen. Optioneel: Bluetooth (om te weten of de telefoon met een auto is verbonden) en activiteitsherkenning (om een rit in een voertuig te herkennen en voor te stellen een route te stoppen); zonder deze is de autodetectie gewoon uitgeschakeld. Deze informatie blijft op de telefoon.
-- **Back-up**: de gegevens van de app (spots, routes, markeringen, instellingen, miniaturen) zijn opgenomen in de automatische Android-back-up en in de overdracht naar een nieuwe telefoon, beide beheerd door Google. Dit stelt u in via de instellingen van de telefoon, niet in SnapSpot.
-
-## Deze website
-
-Deze website wordt gehost door GitHub Pages. Zoals elke hostingpartij kan GitHub technische logs (IP-adres,
-opgevraagde pagina) bijhouden wanneer je de site bezoekt. SnapSpot voegt daar geen tracking en geen cookies aan toe.
-
-## Delen
-
-Een spot, een route of een back-up verlaat je iPhone alleen als je die zelf deelt (AirDrop, Berichten, Bestanden…),
-met de persoon of app van je keuze.
-
-## Bewaring, back-up en verwijdering
-
-- Je gegevens blijven op de iPhone zolang je ze niet verwijdert, in de app of door de app te verwijderen.
-  **Het verwijderen van de app wist al haar gegevens van het apparaat.**
-- Ze zijn opgenomen in de iCloud-back-up van de iPhone, als je die gebruikt, beheerd door Apple. Opnieuw te berekenen
-  caches zijn niet opgenomen.
-- Wandelingen die in Gezondheid zijn opgeslagen, verwijder je via de Gezondheid-app.
+- Een spot, een tocht of een back-up verlaat de telefoon alleen als je die zelf deelt.
+- De gegevens van de app zitten in de back-up van de telefoon, als je die gebruikt (iCloud op iPhone; Google-back-up en overzetten naar een nieuwe telefoon op Android). Dit stel je in bij de instellingen van de telefoon.
+- **Als je de app verwijdert, worden al haar gegevens van de telefoon gewist.** Wandelingen die in Gezondheid of Health Connect zijn opgeslagen, verwijder je in die apps.
 
 ## Je rechten
 
-Wij beschikken over geen enkel gegeven over jou: je rechten op inzage, rectificatie en wissing (Algemene
-verordening gegevensbescherming) oefen je rechtstreeks op je iPhone uit, door je gegevens in de app te wijzigen of te
-verwijderen. Je kunt elke toestemming intrekken via Instellingen › Apps › SnapSpot. Voor vragen kun je ons schrijven
-(zie hieronder). Je kunt ook contact opnemen met je toezichthouder voor gegevensbescherming (in Nederland de
-Autoriteit Persoonsgegevens: autoriteitpersoonsgegevens.nl).
+Wij bezitten geen gegevens over jou: je rechten op inzage, rectificatie en wissing (AVG) oefen je rechtstreeks in de app uit, door je gegevens te wijzigen of te verwijderen. Je kunt je ook wenden tot de Franse toezichthouder, de CNIL (www.cnil.fr). SnapSpot verzamelt geen gegevens, ook niet van kinderen.
 
-## Kinderen
+## Deze website
 
-SnapSpot verzamelt geen enkel gegeven, ook niet van kinderen.
+Ze wordt gehost door GitHub Pages, dat technische logboeken (IP-adres, opgevraagde pagina) kan bijhouden. SnapSpot voegt geen tracking en geen cookies toe.
 
-## Wijzigingen
+## Wijzigingen en contact
 
-Als de app verandert (nieuwe functie, nieuwe benaderde dienst), wordt deze pagina bijgewerkt en haar datum gewijzigd.
-
-## Contact
-
-snapspot.app@outlook.com
+Als de app verandert (nieuwe functie, nieuwe benaderde dienst), worden deze pagina en haar datum bijgewerkt.
+Vragen: snapspot.app@outlook.com
