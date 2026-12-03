@@ -1,6 +1,6 @@
-"""Génère {lang}/index.md, guide.md et privacy.md depuis les gabarits et les textes de texts/.
+"""Génère {lang}/index.md, guide.md, privacy.md et support.md depuis les gabarits et les textes de texts/.
 Usage (depuis la racine du site) : python3 -I _i18n/build.py [LANG ...]
-Sans langue : toutes. Le français (index.md, guide.md, confidentialite.md à la racine) s'édite à la main."""
+Sans langue : toutes. Le français (index.md, guide.md, confidentialite.md, assistance.md à la racine) s'édite à la main."""
 import json, re, sys, pathlib
 
 here = pathlib.Path(__file__).resolve().parent
@@ -9,7 +9,8 @@ CODES = {"en": "en", "de": "de", "es": "es", "it": "it", "pt": "pt-PT", "nl": "n
 # gabarit, page produite, fichier de textes ({lang} remplacé)
 PAGES = (("index.tpl", "index.md", "{lang}.json"),
          ("guide.tpl", "guide.md", "{lang}.json"),
-         ("privacy.tpl", "privacy.md", "privacy-{lang}.json"))
+         ("privacy.tpl", "privacy.md", "privacy-{lang}.json"),
+         ("support.tpl", "support.md", "support-{lang}.json"))
 
 for lang in sys.argv[1:] or CODES:
     for tpl, out, texts in PAGES:

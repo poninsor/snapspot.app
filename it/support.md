@@ -7,88 +7,114 @@ title: Assistenza
 
 # Assistenza SnapSpot
 
-**Contatto**: snapspot.app@outlook.com. Indica il modello del tuo iPhone, la versione di iOS e, se possibile, che cosa
-stavi facendo quando si è verificato il problema.
+**Una domanda, un problema?** Scrivi a snapspot.app@outlook.com indicando il tuo telefono (modello, versione di iOS o di Android) e cosa stavi facendo in quel momento.
+
+La [guida](guide) spiega tutte le funzioni. Le autorizzazioni (posizione, foto, fotocamera) si gestiscono nelle impostazioni del telefono: Impostazioni › App › SnapSpot su iPhone, Impostazioni › App › SnapSpot su Android.
 
 ## Per iniziare
 
-**Come aggiungo delle foto?**
-Dalla scheda Foto: la fotocamera dell'app, l'importazione dalla tua libreria foto o da un album, oppure il pulsante
-**Condividi** dell'app Foto o File, che propone SnapSpot. Solo le foto con una posizione GPS vengono collocate sulla
-mappa; una foto ricevuta dal foglio di condivisione senza posizione viene scartata, e l'app te lo dice.
+<details markdown="1">
+<summary>Come aggiungo delle foto?</summary>
 
-**Le mie foto non compaiono sulla mappa.**
-Verifica che SnapSpot abbia accesso alle tue foto (Impostazioni › App › SnapSpot › Foto) e che la fotocamera registri
-la posizione (Impostazioni › Privacy e sicurezza › Localizzazione › Fotocamera).
+Dalla scheda Foto: la fotocamera dell'app, l'importazione dalla tua libreria o il pulsante **Condividi** di un'altra app. Solo le foto con una posizione GPS vengono collocate sulla mappa; l'app ti segnala le altre.
+</details>
 
-**A cosa serve la mappa di calore?**
-Ogni zona raggruppa foto vicine. Più è scura, più ritrovamenti hai lì. Sono i tuoi ritrovamenti, non quelli degli
-altri: SnapSpot non fornisce zone di raccolta.
+<details markdown="1">
+<summary>Le mie foto non compaiono sulla mappa.</summary>
 
-## Mappe e senza rete
+Controlla che SnapSpot abbia accesso alle tue foto e che la fotocamera del telefono registri la posizione (impostazione di localizzazione della fotocamera).
+</details>
 
-**L'app funziona senza rete?**
-Sì: le mappe già scaricate, i percorsi, la guida, le schede e l'identificazione funzionano senza rete. I nomi dei
-luoghi vengono aggiunti al ritorno della rete.
+<details markdown="1">
+<summary>A cosa serve la mappa di calore?</summary>
 
-**Come ho le carte IGN nel bosco?**
-Scaricale prima di partire, di preferenza in Wi-Fi: Impostazioni › Mappa › Mappe offline. Scegli lo sfondo e i livelli
-(carta forestale, foreste pubbliche, foreste antiche…), poi la zona: la zona visibile o «Intorno ai miei spot».
+Ogni zona raggruppa foto vicine: più è scura, più raccolte hai lì. Sono le tue: SnapSpot non fornisce zone di raccolta.
+</details>
 
-**Che cosa mostrano i livelli?**
-Una pressione prolungata sulla mappa indica che cosa mostra il livello in quel punto. Gli sfondi OpenStreetMap e
-OpenTopoMap non si possono scaricare in anticipo: restano disponibili solo le zone già visualizzate.
+## Mappe e offline
+
+<details markdown="1">
+<summary>L'app funziona senza rete?</summary>
+
+Sì: le mappe scaricate, i percorsi, la guida, le schede e l'identificazione funzionano offline. I nomi dei luoghi vengono aggiunti al ritorno della rete.
+</details>
+
+<details markdown="1">
+<summary>Come avere le mappe IGN nel bosco?</summary>
+
+Scaricale prima di partire, meglio in Wi-Fi: Impostazioni › Mappa › Mappe offline. Scegli la mappa di base, i livelli, poi la zona (quella visibile o «Intorno ai miei spot»). OpenStreetMap e OpenTopoMap non si possono scaricare: restano disponibili solo le zone già visualizzate.
+</details>
+
+<details markdown="1">
+<summary>Cosa mostrano i livelli?</summary>
+
+Una pressione prolungata sulla mappa indica cosa mostra il livello in quel punto.
+</details>
 
 ## Identificazione
 
-**L'identificazione è affidabile?**
-È **indicativa**. Il modello dà più proposte con una percentuale, e l'app segnala le specie tossiche o mortali e le
-loro somiglianze. Non conosce tutte le specie, e alcune specie mortali mancano. Non mangiare mai un fungo basandoti
-sull'app.
+<details markdown="1">
+<summary>L'identificazione è affidabile?</summary>
 
-**Che cosa fa Apple Intelligence?**
-Descrive ciò che mostra la foto (colori, forma, gambo…) sugli iPhone compatibili. Non nomina mai la specie. Senza Apple
-Intelligence, l'identificazione funziona comunque.
+È **indicativa**. Il modello dà diverse proposte con una percentuale, e l'app segnala le specie tossiche o mortali e i loro sosia. Non conosce tutte le specie, e alcune specie mortali mancano.
+</details>
 
-**La fotocamera non si apre.**
-Autorizzala in Impostazioni › App › SnapSpot › Fotocamera.
+<details markdown="1">
+<summary>Cosa fa l'IA del telefono?</summary>
+
+Descrive ciò che mostra la foto (colori, forma, gambo…): Apple Intelligence sugli iPhone compatibili, Gemini Nano o un modello scaricato su Android. Non nomina mai la specie. Senza di essa, l'identificazione funziona comunque.
+</details>
+
+<details markdown="1">
+<summary>La fotocamera non si apre.</summary>
+
+Autorizza la fotocamera per SnapSpot nelle impostazioni del telefono.
+</details>
 
 ## Guida e percorsi
 
-**Il percorso si ferma quando lo schermo è bloccato.**
-Autorizza la posizione (Impostazioni › App › SnapSpot › Posizione) su «Durante l'uso» o «Sempre». Se la Live Activity
-mostra «Registrazione interrotta?», apri l'app: il percorso viene recuperato.
+<details markdown="1">
+<summary>Il percorso si ferma quando lo schermo è bloccato.</summary>
 
-**La guida non emette più suoni a schermo bloccato.**
-La guida mantiene la posizione per 4 minuti per impostazione predefinita dopo il blocco (regolabile da 1 a 30 minuti
-in Impostazioni › Guida verso uno spot). Verifica anche che il pulsante dei suoni della schermata di guida non sia
-disattivato.
+Autorizza la posizione almeno «Durante l'uso». Se la registrazione sembra interrotta, apri l'app: il percorso viene recuperato.
+</details>
 
-**Come funzionano i suoni della guida?**
-Un bip di rotta ti indica se vai nella direzione giusta (più acuto quando ti allontani; stereo o suono spaziale con
-AirPods compatibili), poi un sonar di avvicinamento accelera quando ti avvicini. Impostazioni › Guida verso uno spot ›
-«Capire i suoni» li spiega giocando.
+<details markdown="1">
+<summary>La guida tace con lo schermo bloccato.</summary>
 
-**La realtà aumentata non si avvia.**
-Autorizza la fotocamera. In alternativa, passa alla modalità bussola: Impostazioni › Guida verso uno spot.
+La guida mantiene la posizione per 4 minuti dopo il blocco (da 1 a 30 minuti in Impostazioni › Guida verso uno spot). Controlla anche che il pulsante dei suoni della schermata di guida non sia disattivato.
+</details>
+
+<details markdown="1">
+<summary>Come funzionano i suoni della guida?</summary>
+
+Un bip di rotta indica se vai nella direzione giusta (più acuto quando ti allontani, in stereo con le cuffie), poi un sonar accelera avvicinandoti. Impostazioni › Guida verso uno spot › «Capire i suoni» li spiega giocando.
+</details>
+
+<details markdown="1">
+<summary>La realtà aumentata non parte.</summary>
+
+Autorizza la fotocamera. Altrimenti passa alla modalità bussola in Impostazioni › Guida verso uno spot.
+</details>
 
 ## I tuoi dati
 
-**Come trasferisco i miei dati su un altro iPhone?**
-Scheda Foto › menu Importa o esporta › Trasferisci su un altro iPhone: prepara il file, poi invialo con AirDrop. Si
-apre in SnapSpot sull'altro iPhone. Un percorso può anche essere esportato con le sue foto (dettaglio del percorso ›
-Azioni) o in GPX.
+<details markdown="1">
+<summary>Come trasferisco i miei dati su un altro telefono?</summary>
 
-**Come elimino i miei dati?**
-Nell'app (schede Foto e Percorsi, Impostazioni › Archiviazione), oppure eliminando l'app, che cancella tutto. Vedi
-l'[informativa sulla privacy](privacy).
+Scheda Foto › Importa o esporta › Trasferisci su un altro telefono: prepara il file, poi invialo (AirDrop su iPhone, condivisione di sistema su Android). Si apre in SnapSpot sull'altro telefono. Un percorso si può anche esportare da solo, con le sue foto o in GPX.
+</details>
+
+<details markdown="1">
+<summary>Come elimino i miei dati?</summary>
+
+Nell'app (schede Foto e Percorsi, Impostazioni › Archiviazione), oppure eliminando l'app, che cancella tutto. Vedi l'[informativa sulla privacy](privacy).
+</details>
 
 ## Sicurezza
 
-L'identificazione è **indicativa** e può sbagliare, anche tra una specie commestibile e una mortale. Non mangiare mai
-un fungo basandoti sull'app: fallo controllare da un farmacista o da un'associazione micologica.
+L'identificazione è **indicativa** e può sbagliare, anche tra una specie commestibile e una mortale. **Non mangiare mai un fungo sulla base dell'app**: fallo controllare da un farmacista o da un'associazione micologica.
 
-In caso di malessere dopo aver mangiato funghi: chiama il **112** o un centro antiveleni. Conserva gli avanzi e una
-foto del ritrovamento.
+In caso di malessere dopo aver mangiato funghi: chiama il **112** o un centro antiveleni. Conserva gli avanzi e una foto del ritrovamento.
 
-[Home](.) · [Informativa sulla privacy](privacy)
+<p class="footer-links"><a href=".">Home</a> · <a href="guide">Guida</a> · <a href="privacy">Privacy</a></p>

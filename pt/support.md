@@ -7,88 +7,114 @@ title: Assistência
 
 # Assistência SnapSpot
 
-**Contacto**: snapspot.app@outlook.com. Indique o modelo do seu iPhone, a versão do iOS e, se possível, o que estava a
-fazer quando surgiu o problema.
+**Uma pergunta, um problema?** Escreva para snapspot.app@outlook.com indicando o seu telemóvel (modelo, versão do iOS ou do Android) e o que estava a fazer nesse momento.
+
+O [guia](guide) explica todas as funções. As autorizações (localização, fotografias, câmara) gerem-se nas definições do telemóvel: Definições › Apps › SnapSpot no iPhone, Definições › Aplicações › SnapSpot no Android.
 
 ## Para começar
 
-**Como adiciono fotografias?**
-No separador Fotografias: a câmara da app, a importação a partir da sua fototeca ou de um álbum, ou o botão
-**Partilhar** da app Fotografias ou Ficheiros, que propõe o SnapSpot. Só as fotografias com localização GPS são
-colocadas no mapa; uma fotografia recebida pela folha de partilha sem localização é descartada, e a app diz-lho.
+<details markdown="1">
+<summary>Como adiciono fotografias?</summary>
 
-**As minhas fotografias não aparecem no mapa.**
-Verifique se o SnapSpot tem acesso às suas fotografias (Definições › Apps › SnapSpot › Fotografias) e se a câmara
-regista a localização (Definições › Privacidade e segurança › Serviços de localização › Câmara).
+No separador Fotografias: a câmara da app, a importação da sua fototeca ou o botão **Partilhar** de outra app. Só as fotografias com posição GPS são colocadas no mapa; a app avisa-o das outras.
+</details>
 
-**Para que serve o mapa de calor?**
-Cada zona agrupa fotografias próximas. Quanto mais escura, mais achados tem aí. São os seus achados, não os dos
-outros: o SnapSpot não fornece zonas de colheita.
+<details markdown="1">
+<summary>As minhas fotografias não aparecem no mapa.</summary>
+
+Verifique se o SnapSpot tem acesso às suas fotografias e se a câmara do telemóvel regista a localização (definição de localização da câmara).
+</details>
+
+<details markdown="1">
+<summary>Para que serve o mapa de calor?</summary>
+
+Cada zona agrupa fotografias próximas: quanto mais escura, mais apanhas tem lá. São as suas: o SnapSpot não fornece zonas de apanha.
+</details>
 
 ## Mapas e sem rede
 
-**A app funciona sem rede?**
-Sim: os mapas já descarregados, os percursos, a orientação, as fichas e a identificação funcionam sem rede. Os nomes
-de locais são acrescentados quando a rede regressa.
+<details markdown="1">
+<summary>A app funciona sem rede?</summary>
 
-**Como tenho as cartas do IGN na floresta?**
-Descarregue-as antes de partir, de preferência em Wi-Fi: Definições › Mapa › Mapas offline. Escolha o fundo e as
-camadas (carta florestal, florestas públicas, florestas antigas…), depois a zona: a zona visível ou «À volta dos meus
-spots».
+Sim: os mapas descarregados, os percursos, a orientação, as fichas e a identificação funcionam sem rede. Os nomes dos locais são acrescentados quando a rede volta.
+</details>
 
-**O que mostram as camadas?**
-Um toque longo no mapa indica o que a camada mostra nesse local. Os fundos OpenStreetMap e OpenTopoMap não se podem
-descarregar com antecedência: só ficam disponíveis as zonas já visualizadas.
+<details markdown="1">
+<summary>Como ter os mapas do IGN na floresta?</summary>
+
+Descarregue-os antes de sair, de preferência por Wi-Fi: Definições › Mapa › Mapas offline. Escolha o mapa base, as camadas e depois a zona (a zona visível ou «À volta dos meus spots»). O OpenStreetMap e o OpenTopoMap não se descarregam: só ficam disponíveis as zonas já vistas.
+</details>
+
+<details markdown="1">
+<summary>O que mostram as camadas?</summary>
+
+Um toque longo no mapa indica o que a camada mostra nesse local.
+</details>
 
 ## Identificação
 
-**A identificação é fiável?**
-É **indicativa**. O modelo dá várias propostas com uma percentagem, e a app assinala as espécies tóxicas ou mortais e
-as suas semelhanças. Não conhece todas as espécies, e algumas espécies mortais não constam. Nunca consuma um cogumelo
-com base na app.
+<details markdown="1">
+<summary>A identificação é fiável?</summary>
 
-**O que faz a Apple Intelligence?**
-Descreve o que a fotografia mostra (cores, forma, pé…) nos iPhone compatíveis. Nunca nomeia a espécie. Sem a Apple
-Intelligence, a identificação funciona na mesma.
+É **indicativa**. O modelo dá várias propostas com uma percentagem, e a app assinala as espécies tóxicas ou mortais e as suas parecenças. Não conhece todas as espécies, e faltam-lhe algumas espécies mortais.
+</details>
 
-**A câmara não abre.**
-Autorize-a em Definições › Apps › SnapSpot › Câmara.
+<details markdown="1">
+<summary>O que faz a IA do telemóvel?</summary>
+
+Descreve o que a fotografia mostra (cores, forma, pé…): Apple Intelligence nos iPhone compatíveis, Gemini Nano ou um modelo descarregado no Android. Nunca nomeia a espécie. Sem ela, a identificação funciona na mesma.
+</details>
+
+<details markdown="1">
+<summary>A câmara não abre.</summary>
+
+Autorize a câmara para o SnapSpot nas definições do telemóvel.
+</details>
 
 ## Orientação e percursos
 
-**O percurso pára quando o ecrã está bloqueado.**
-Autorize a localização (Definições › Apps › SnapSpot › Localização) em «Durante a utilização da app» ou «Sempre». Se a
-Live Activity mostrar «Gravação interrompida?», abra a app: o percurso é recuperado.
+<details markdown="1">
+<summary>O percurso para quando o ecrã está bloqueado.</summary>
 
-**A orientação deixou de fazer barulho com o ecrã bloqueado.**
-A orientação mantém a posição durante 4 minutos por predefinição após o bloqueio (ajustável de 1 a 30 minutos em
-Definições › Orientação até um spot). Verifique também se o botão dos sons do ecrã de orientação não está silenciado.
+Autorize a localização pelo menos «Durante a utilização da app». Se a gravação parecer interrompida, abra a app: o percurso é recuperado.
+</details>
 
-**Como funcionam os sons da orientação?**
-Um bipe de rumo indica-lhe se segue na direção certa (mais agudo quando se desvia; estéreo ou som espacial com AirPods
-compatíveis), depois um sonar de aproximação acelera à medida que se aproxima. Definições › Orientação até um spot ›
-«Compreender os sons» explica-os a jogar.
+<details markdown="1">
+<summary>A orientação fica em silêncio com o ecrã bloqueado.</summary>
 
-**A realidade aumentada não arranca.**
-Autorize a câmara. Caso contrário, passe ao modo bússola: Definições › Orientação até um spot.
+A orientação mantém a localização 4 minutos após o bloqueio (de 1 a 30 minutos em Definições › Orientação até um spot). Verifique também que o botão de som do ecrã de orientação não está desligado.
+</details>
+
+<details markdown="1">
+<summary>Como funcionam os sons da orientação?</summary>
+
+Um bipe de rumo indica se vai na direção certa (mais agudo quando se afasta, em estéreo com auscultadores), e depois um sonar acelera à medida que se aproxima. Definições › Orientação até um spot › «Compreender os sons» explica-os a brincar.
+</details>
+
+<details markdown="1">
+<summary>A realidade aumentada não arranca.</summary>
+
+Autorize a câmara. Caso contrário, passe para o modo bússola em Definições › Orientação até um spot.
+</details>
 
 ## Os seus dados
 
-**Como passo os meus dados para outro iPhone?**
-Separador Fotografias › menu Importar ou exportar › Transferir para outro iPhone: prepare o ficheiro e envie-o por
-AirDrop. Abre-se no SnapSpot no outro iPhone. Um percurso também pode ser exportado com as suas fotografias (detalhe
-do percurso › Ações) ou em GPX.
+<details markdown="1">
+<summary>Como passo os meus dados para outro telemóvel?</summary>
 
-**Como elimino os meus dados?**
-Na app (separadores Fotografias e Percursos, Definições › Armazenamento), ou eliminando a app, o que apaga tudo.
-Consulte a [política de privacidade](privacy).
+Separador Fotografias › Importar ou exportar › Transferir para outro telemóvel: prepare o ficheiro e envie-o (AirDrop no iPhone, partilha do sistema no Android). Abre-se no SnapSpot no outro telemóvel. Um percurso também se exporta sozinho, com as suas fotografias ou em GPX.
+</details>
+
+<details markdown="1">
+<summary>Como elimino os meus dados?</summary>
+
+Na app (separadores Fotografias e Percursos, Definições › Armazenamento), ou eliminando a app, o que apaga tudo. Veja a [política de privacidade](privacy).
+</details>
 
 ## Segurança
 
-A identificação é **indicativa** e pode estar errada, mesmo entre uma espécie comestível e uma mortal. Nunca consuma
-um cogumelo com base na app: mande-o verificar por um farmacêutico ou por uma associação micológica.
+A identificação é **indicativa** e pode enganar-se, inclusive entre uma espécie comestível e uma espécie mortal. **Nunca consuma um cogumelo com base na app**: peça a um farmacêutico ou a uma associação micológica que o verifique.
 
-Em caso de mal-estar após comer cogumelos: ligue para o **112** ou para o Centro de Informação Antivenenos (CIAV).
-Guarde as sobras e uma fotografia do achado.
+Em caso de mal-estar após comer cogumelos: ligue para o **112** ou para o Centro de Informação Antivenenos (CIAV). Guarde as sobras e uma fotografia do achado.
 
-[Início](.) · [Política de privacidade](privacy)
+<p class="footer-links"><a href=".">Início</a> · <a href="guide">Guia</a> · <a href="privacy">Privacidade</a></p>

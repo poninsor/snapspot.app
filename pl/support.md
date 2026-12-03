@@ -7,88 +7,114 @@ title: Pomoc
 
 # Pomoc SnapSpot
 
-**Kontakt**: snapspot.app@outlook.com. Podaj model iPhone'a, wersję iOS i, jeśli to możliwe, co robiłeś w chwili
-wystąpienia problemu.
+**Pytanie, problem?** Napisz na snapspot.app@outlook.com, podając swój telefon (model, wersję iOS lub Androida) i to, co wtedy robiłeś.
+
+[Przewodnik](guide) wyjaśnia wszystkie funkcje. Uprawnieniami (lokalizacja, zdjęcia, aparat) zarządzasz w ustawieniach telefonu: Ustawienia › Aplikacje › SnapSpot na iPhonie, Ustawienia › Aplikacje › SnapSpot na Androidzie.
 
 ## Na początek
 
-**Jak dodać zdjęcia?**
-Z karty Zdjęcia: aparat aplikacji, import z biblioteki zdjęć lub albumu albo przycisk **Udostępnij** w aplikacji
-Zdjęcia lub Pliki, który proponuje SnapSpot. Na mapie umieszczane są tylko zdjęcia z lokalizacją GPS; zdjęcie
-otrzymane przez arkusz udostępniania bez lokalizacji jest odrzucane, a aplikacja Ci o tym mówi.
+<details markdown="1">
+<summary>Jak dodać zdjęcia?</summary>
 
-**Moje zdjęcia nie pojawiają się na mapie.**
-Sprawdź, czy SnapSpot ma dostęp do Twoich zdjęć (Ustawienia › Aplikacje › SnapSpot › Zdjęcia) i czy aparat zapisuje
-lokalizację (Ustawienia › Prywatność i bezpieczeństwo › Usługi lokalizacji › Aparat).
+Z karty Zdjęcia: aparat aplikacji, import z biblioteki zdjęć lub przycisk **Udostępnij** w innej aplikacji. Na mapie umieszczane są tylko zdjęcia z pozycją GPS; o pozostałych aplikacja Cię informuje.
+</details>
 
-**Do czego służy mapa cieplna?**
-Każdy obszar grupuje bliskie zdjęcia. Im ciemniejszy, tym więcej masz tam znalezisk. To Twoje znaleziska, nie cudze:
-SnapSpot nie podaje miejsc zbioru.
+<details markdown="1">
+<summary>Moje zdjęcia nie pojawiają się na mapie.</summary>
+
+Sprawdź, czy SnapSpot ma dostęp do Twoich zdjęć i czy aparat telefonu zapisuje lokalizację (ustawienie lokalizacji aparatu).
+</details>
+
+<details markdown="1">
+<summary>Do czego służy mapa cieplna?</summary>
+
+Każda strefa grupuje bliskie zdjęcia: im ciemniejsza, tym więcej masz tam zbiorów. To Twoje zbiory: SnapSpot nie dostarcza miejsc grzybobrania.
+</details>
 
 ## Mapy i tryb offline
 
-**Czy aplikacja działa bez sieci?**
-Tak: pobrane już mapy, trasy, nawigacja, karty i rozpoznawanie działają offline. Nazwy miejsc są dodawane po powrocie
-sieci.
+<details markdown="1">
+<summary>Czy aplikacja działa bez sieci?</summary>
 
-**Jak mieć mapy IGN w lesie?**
-Pobierz je przed wyjściem, najlepiej przez Wi-Fi: Ustawienia › Mapa › Mapy offline. Wybierz tło i warstwy (mapa
-leśna, lasy publiczne, lasy dawne…), a następnie obszar: widoczny obszar lub „Wokół moich miejsc”.
+Tak: pobrane mapy, trasy, nawigacja, karty gatunków i rozpoznawanie działają offline. Nazwy miejsc są dodawane po powrocie sieci.
+</details>
 
-**Co pokazują warstwy?**
-Długie przytrzymanie na mapie wskazuje, co pokazuje warstwa w tym miejscu. Teł OpenStreetMap i OpenTopoMap nie można
-pobrać z wyprzedzeniem: dostępne pozostają tylko obszary, które już oglądałeś.
+<details markdown="1">
+<summary>Jak mieć mapy IGN w lesie?</summary>
+
+Pobierz je przed wyjściem, najlepiej przez Wi-Fi: Ustawienia › Mapa › Mapy offline. Wybierz mapę bazową, warstwy, a potem obszar (widoczny obszar lub „Wokół moich miejsc”). OpenStreetMap i OpenTopoMap nie dają się pobrać: dostępne pozostają tylko obszary już oglądane.
+</details>
+
+<details markdown="1">
+<summary>Co pokazują warstwy?</summary>
+
+Długie naciśnięcie mapy pokazuje, co warstwa przedstawia w tym miejscu.
+</details>
 
 ## Rozpoznawanie
 
-**Czy rozpoznawanie jest wiarygodne?**
-Ma charakter **orientacyjny**. Model podaje kilka propozycji z wartością procentową, a aplikacja oznacza gatunki
-trujące lub śmiertelnie trujące i ich sobowtóry. Nie zna wszystkich gatunków, a niektórych śmiertelnie trujących
-brakuje. Nigdy nie jedz grzyba na podstawie aplikacji.
+<details markdown="1">
+<summary>Czy rozpoznawanie jest wiarygodne?</summary>
 
-**Co robi Apple Intelligence?**
-Opisuje, co pokazuje zdjęcie (kolory, kształt, trzon…), na zgodnych iPhone'ach. Nigdy nie podaje nazwy gatunku. Bez
-Apple Intelligence rozpoznawanie i tak działa.
+Jest **orientacyjne**. Model podaje kilka propozycji z procentem, a aplikacja oznacza gatunki trujące lub śmiertelne i ich sobowtóry. Nie zna wszystkich gatunków, a niektórych śmiertelnych w nim brakuje.
+</details>
 
-**Aparat się nie otwiera.**
-Zezwól na niego w Ustawienia › Aplikacje › SnapSpot › Aparat.
+<details markdown="1">
+<summary>Co robi AI telefonu?</summary>
+
+Opisuje, co pokazuje zdjęcie (kolory, kształt, trzon…): Apple Intelligence na zgodnych iPhone'ach, Gemini Nano lub pobrany model na Androidzie. Nigdy nie podaje nazwy gatunku. Bez niej rozpoznawanie i tak działa.
+</details>
+
+<details markdown="1">
+<summary>Aparat się nie otwiera.</summary>
+
+Zezwól SnapSpot na dostęp do aparatu w ustawieniach telefonu.
+</details>
 
 ## Nawigacja i trasy
 
-**Trasa zatrzymuje się, gdy ekran jest zablokowany.**
-Zezwól na lokalizację (Ustawienia › Aplikacje › SnapSpot › Lokalizacja) w trybie „Podczas używania” lub „Zawsze”. Jeśli
-Live Activity pokazuje „Nagrywanie przerwane?”, otwórz aplikację: trasa zostanie odzyskana.
+<details markdown="1">
+<summary>Trasa zatrzymuje się, gdy ekran jest zablokowany.</summary>
 
-**Nawigacja nie wydaje dźwięków przy zablokowanym ekranie.**
-Nawigacja domyślnie zachowuje pozycję przez 4 minuty po zablokowaniu (do ustawienia od 1 do 30 minut w Ustawienia ›
-Nawigacja do miejsca). Sprawdź też, czy przycisk dźwięków na ekranie nawigacji nie jest wyciszony.
+Zezwól na lokalizację co najmniej „Podczas używania aplikacji”. Jeśli nagrywanie wydaje się przerwane, otwórz aplikację: trasa zostanie odzyskana.
+</details>
 
-**Jak działają dźwięki nawigacji?**
-Sygnał kursu mówi, czy idziesz w dobrym kierunku (wyższy, gdy zbaczasz; stereo lub dźwięk przestrzenny ze zgodnymi
-AirPods), potem sonar zbliżania przyspiesza w miarę zbliżania się. Ustawienia › Nawigacja do miejsca › „Zrozumieć
-dźwięki” wyjaśnia je w formie zabawy.
+<details markdown="1">
+<summary>Nawigacja milknie przy zablokowanym ekranie.</summary>
 
-**Rzeczywistość rozszerzona się nie uruchamia.**
-Zezwól na aparat. W przeciwnym razie przełącz się na tryb kompasu: Ustawienia › Nawigacja do miejsca.
+Nawigacja utrzymuje lokalizację przez 4 minuty po zablokowaniu (od 1 do 30 minut w Ustawienia › Nawigacja do miejsca). Sprawdź też, czy przycisk dźwięku na ekranie nawigacji nie jest wyciszony.
+</details>
+
+<details markdown="1">
+<summary>Jak działają dźwięki nawigacji?</summary>
+
+Sygnał kursu mówi, czy idziesz we właściwym kierunku (wyższy, gdy zbaczasz, w stereo w słuchawkach), a potem sonar przyspiesza, gdy się zbliżasz. Ustawienia › Nawigacja do miejsca › „Zrozumieć dźwięki” wyjaśnia je w formie zabawy.
+</details>
+
+<details markdown="1">
+<summary>Rzeczywistość rozszerzona się nie uruchamia.</summary>
+
+Zezwól na aparat. W przeciwnym razie przełącz się na tryb kompasu w Ustawienia › Nawigacja do miejsca.
+</details>
 
 ## Twoje dane
 
-**Jak przenieść dane na inny iPhone?**
-Karta Zdjęcia › menu Import lub eksport › Przenieś na inny iPhone: przygotuj plik, a następnie wyślij go przez
-AirDrop. Otworzy się w SnapSpot na drugim iPhonie. Trasę można też wyeksportować wraz ze zdjęciami (szczegóły trasy ›
-Czynności) lub jako GPX.
+<details markdown="1">
+<summary>Jak przenieść dane na inny telefon?</summary>
 
-**Jak usunąć moje dane?**
-W aplikacji (karty Zdjęcia i Trasy, Ustawienia › Pamięć) lub usuwając aplikację, co kasuje wszystko. Zob.
-[politykę prywatności](privacy).
+Karta Zdjęcia › Import lub eksport › Przenieś na inny telefon: przygotuj plik, a potem go wyślij (AirDrop na iPhonie, udostępnianie systemowe na Androidzie). Otworzy się w SnapSpot na drugim telefonie. Trasę można też wyeksportować osobno, ze zdjęciami lub jako GPX.
+</details>
+
+<details markdown="1">
+<summary>Jak usunąć moje dane?</summary>
+
+W aplikacji (karty Zdjęcia i Trasy, Ustawienia › Pamięć) lub usuwając aplikację, co kasuje wszystko. Zobacz [politykę prywatności](privacy).
+</details>
 
 ## Bezpieczeństwo
 
-Rozpoznawanie ma charakter **orientacyjny** i może być błędne, także między gatunkiem jadalnym a śmiertelnie
-trującym. Nigdy nie jedz grzyba na podstawie aplikacji: daj go do sprawdzenia farmaceucie lub towarzystwu
-mykologicznemu.
+Rozpoznawanie jest **orientacyjne** i może się mylić, także między gatunkiem jadalnym a śmiertelnym. **Nigdy nie jedz grzyba na podstawie aplikacji**: daj go do sprawdzenia farmaceucie lub stowarzyszeniu mykologicznemu.
 
-W razie złego samopoczucia po zjedzeniu grzybów: zadzwoń pod numer **112** lub do ośrodka toksykologicznego. Zachowaj
-resztki i zdjęcie znaleziska.
+W razie złego samopoczucia po zjedzeniu grzybów: zadzwoń pod numer **112** lub do ośrodka toksykologicznego. Zachowaj resztki i zdjęcie znaleziska.
 
-[Strona główna](.) · [Polityka prywatności](privacy)
+<p class="footer-links"><a href=".">Strona główna</a> · <a href="guide">Przewodnik</a> · <a href="privacy">Prywatność</a></p>

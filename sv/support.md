@@ -7,87 +7,114 @@ title: Support
 
 # SnapSpot-support
 
-**Kontakt**: snapspot.app@outlook.com. Ange din iPhone-modell, iOS-versionen och, om möjligt, vad du gjorde när
-problemet uppstod.
+**En fråga, ett problem?** Skriv till snapspot.app@outlook.com och ange din telefon (modell, version av iOS eller Android) och vad du gjorde just då.
 
-## Komma igång
+[Guiden](guide) förklarar alla funktioner. Behörigheter (plats, bilder, kamera) hanteras i telefonens inställningar: Inställningar › Appar › SnapSpot på iPhone, Inställningar › Appar › SnapSpot på Android.
 
-**Hur lägger jag till bilder?**
-Från fliken Bilder: appens kamera, import från ditt bildbibliotek eller ett album, eller knappen **Dela** i appen
-Bilder eller Filer, som erbjuder SnapSpot. Bara bilder med GPS-position placeras på kartan; en bild som tas emot via
-delningsarket utan position förkastas, och appen talar om det.
+## Kom igång
 
-**Mina bilder syns inte på kartan.**
-Kontrollera att SnapSpot har åtkomst till dina bilder (Inställningar › Appar › SnapSpot › Bilder) och att kameran
-sparar positionen (Inställningar › Integritet och säkerhet › Platstjänster › Kamera).
+<details markdown="1">
+<summary>Hur lägger jag till bilder?</summary>
 
-**Vad är värmekartan till för?**
-Varje område samlar bilder som ligger nära varandra. Ju mörkare, desto fler fynd har du där. Det är dina fynd, inte
-andras: SnapSpot tillhandahåller inga plockområden.
+Från fliken Bilder: appens kamera, import från ditt bildbibliotek eller knappen **Dela** i en annan app. Bara bilder med GPS-position placeras på kartan; appen talar om vilka som saknar den.
+</details>
+
+<details markdown="1">
+<summary>Mina bilder syns inte på kartan.</summary>
+
+Kontrollera att SnapSpot har åtkomst till dina bilder och att telefonens kamera sparar platsen (kamerans platsinställning).
+</details>
+
+<details markdown="1">
+<summary>Vad är värmekartan till för?</summary>
+
+Varje zon samlar bilder som ligger nära varandra: ju mörkare, desto fler fynd har du där. Det är dina egna: SnapSpot tillhandahåller inga plockområden.
+</details>
 
 ## Kartor och offline
 
-**Fungerar appen utan nät?**
-Ja: redan nedladdade kartor, rutter, vägledning, artkort och bestämning fungerar offline. Ortnamn läggs till när nätet
-kommer tillbaka.
+<details markdown="1">
+<summary>Fungerar appen utan nät?</summary>
 
-**Hur får jag IGN:s kartor i skogen?**
-Ladda ner dem innan du ger dig av, helst över wifi: Inställningar › Karta › Offlinekartor. Välj bakgrund och lager
-(skogskarta, allmänna skogar, gamla skogar …), sedan området: det synliga området eller ”Runt mina ställen”.
+Ja: nedladdade kartor, turer, vägledning, artblad och artbestämning fungerar offline. Ortnamn läggs till när nätet är tillbaka.
+</details>
 
-**Vad visar lagren?**
-Ett långt tryck på kartan visar vad lagret visar just där. Bakgrunderna OpenStreetMap och OpenTopoMap kan inte
-laddas ner i förväg: bara områden du redan tittat på finns kvar.
+<details markdown="1">
+<summary>Hur får jag IGN-kartorna i skogen?</summary>
 
-## Bestämning
+Ladda ner dem innan du ger dig av, helst via wifi: Inställningar › Karta › Offlinekartor. Välj baskarta, lager och sedan område (det synliga området eller ”Runt mina ställen”). OpenStreetMap och OpenTopoMap går inte att ladda ner: bara områden du redan har tittat på finns kvar.
+</details>
 
-**Är bestämningen pålitlig?**
-Den är **vägledande**. Modellen ger flera förslag med en procentsats, och appen markerar giftiga eller dödliga arter
-och deras förväxlingar. Den känner inte till alla arter, och vissa dödliga arter saknas. Ät aldrig en svamp på
-grundval av appen.
+<details markdown="1">
+<summary>Vad visar lagren?</summary>
 
-**Vad gör Apple Intelligence?**
-Den beskriver vad bilden visar (färger, form, fot …) på kompatibla iPhone. Den namnger aldrig arten. Utan Apple
-Intelligence fungerar bestämningen ändå.
+Ett långt tryck på kartan visar vad lagret visar på just den platsen.
+</details>
 
-**Kameran öppnas inte.**
-Tillåt den i Inställningar › Appar › SnapSpot › Kamera.
+## Artbestämning
 
-## Vägledning och rutter
+<details markdown="1">
+<summary>Är artbestämningen pålitlig?</summary>
 
-**Rutten stannar när skärmen är låst.**
-Tillåt positionen (Inställningar › Appar › SnapSpot › Position) som ”Under användning” eller ”Alltid”. Om Live
-Activity visar ”Inspelningen avbruten?” öppnar du appen: rutten återställs.
+Den är **vägledande**. Modellen ger flera förslag med procentsats, och appen markerar giftiga eller dödliga arter och deras förväxlingsarter. Den känner inte till alla arter, och vissa dödliga arter saknas.
+</details>
 
-**Vägledningen låter inte längre när skärmen är låst.**
-Vägledningen behåller positionen i 4 minuter som standard efter låsning (kan ställas in från 1 till 30 minuter i
-Inställningar › Vägledning till ett ställe). Kontrollera också att ljudknappen på vägledningsskärmen inte är avstängd.
+<details markdown="1">
+<summary>Vad gör telefonens AI?</summary>
 
-**Hur fungerar vägledningens ljud?**
-Ett kurspip talar om ifall du går åt rätt håll (högre när du avviker; stereo eller rumsligt ljud med kompatibla
-AirPods), därefter blir en närmandesonar snabbare ju närmare du kommer. Inställningar › Vägledning till ett ställe ›
-”Förstå ljuden” förklarar dem genom lek.
+Den beskriver vad bilden visar (färger, form, fot …): Apple Intelligence på kompatibla iPhone, Gemini Nano eller en nedladdad modell på Android. Den namnger aldrig arten. Utan den fungerar artbestämningen ändå.
+</details>
 
-**Förstärkt verklighet startar inte.**
-Tillåt kameran. Annars byter du till kompassläge: Inställningar › Vägledning till ett ställe.
+<details markdown="1">
+<summary>Kameran öppnas inte.</summary>
+
+Ge SnapSpot tillgång till kameran i telefonens inställningar.
+</details>
+
+## Vägledning och turer
+
+<details markdown="1">
+<summary>Turen stoppas när skärmen är låst.</summary>
+
+Tillåt platsen minst ”Under användning”. Om inspelningen verkar avbruten, öppna appen: turen återställs.
+</details>
+
+<details markdown="1">
+<summary>Vägledningen tystnar när skärmen är låst.</summary>
+
+Vägledningen behåller platsen i 4 minuter efter låsning (1 till 30 minuter i Inställningar › Vägledning till ett ställe). Kontrollera också att ljudknappen på vägledningsskärmen inte är avstängd.
+</details>
+
+<details markdown="1">
+<summary>Hur fungerar vägledningsljuden?</summary>
+
+Ett kurspip visar om du går åt rätt håll (ljusare när du viker av, i stereo med hörlurar), sedan går ett ekolod snabbare när du närmar dig. Inställningar › Vägledning till ett ställe › ”Förstå ljuden” förklarar dem på ett lekfullt sätt.
+</details>
+
+<details markdown="1">
+<summary>Förstärkt verklighet startar inte.</summary>
+
+Tillåt kameran. Byt annars till kompassläge i Inställningar › Vägledning till ett ställe.
+</details>
 
 ## Dina data
 
-**Hur flyttar jag mina data till en annan iPhone?**
-Fliken Bilder › menyn Importera eller exportera › Överför till en annan iPhone: förbered filen och skicka den sedan
-via AirDrop. Den öppnas i SnapSpot på den andra iPhone. En rutt kan också exporteras med sina bilder (ruttinformation
-› Åtgärder) eller som GPX.
+<details markdown="1">
+<summary>Hur flyttar jag mina data till en annan telefon?</summary>
 
-**Hur raderar jag mina data?**
-I appen (flikarna Bilder och Rutter, Inställningar › Lagring), eller genom att radera appen, vilket tar bort allt. Se
-[integritetspolicyn](privacy).
+Fliken Bilder › Importera eller exportera › Överför till en annan telefon: förbered filen och skicka den (AirDrop på iPhone, systemets delning på Android). Den öppnas i SnapSpot på den andra telefonen. En tur kan också exporteras för sig, med sina bilder eller som GPX.
+</details>
+
+<details markdown="1">
+<summary>Hur raderar jag mina data?</summary>
+
+I appen (flikarna Bilder och Rutter, Inställningar › Lagring) eller genom att ta bort appen, vilket raderar allt. Se [integritetspolicyn](privacy).
+</details>
 
 ## Säkerhet
 
-Bestämningen är **vägledande** och kan vara fel, även mellan en ätlig och en dödlig art. Ät aldrig en svamp på
-grundval av appen: låt en apotekare eller en svampförening kontrollera den.
+Artbestämningen är **vägledande** och kan ta fel, även mellan en ätlig och en dödlig art. **Ät aldrig en svamp bara på appens ord**: låt ett apotek eller en svampförening kontrollera den.
 
-Vid illamående efter att ha ätit svamp: ring **112** eller Giftinformationscentralen. Spara resterna och en bild av
-fyndet.
+Vid illamående efter att ha ätit svamp: ring **112** eller Giftinformationscentralen. Spara resterna och en bild av fyndet.
 
-[Startsida](.) · [Integritetspolicy](privacy)
+<p class="footer-links"><a href=".">Start</a> · <a href="guide">Guide</a> · <a href="privacy">Integritet</a></p>

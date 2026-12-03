@@ -7,90 +7,114 @@ title: Support
 
 # SnapSpot-Support
 
-**Kontakt**: snapspot.app@outlook.com. Nennen Sie das Modell Ihres iPhones, die iOS-Version und, wenn möglich, was
-Sie beim Auftreten des Problems getan haben.
+**Eine Frage, ein Problem?** Schreiben Sie an snapspot.app@outlook.com und nennen Sie Ihr Telefon (Modell, iOS- oder Android-Version) und was Sie gerade gemacht haben.
+
+Die [Anleitung](guide) erklärt alle Funktionen. Berechtigungen (Standort, Fotos, Kamera) verwalten Sie in den Einstellungen des Telefons: Einstellungen › Apps › SnapSpot auf dem iPhone, Einstellungen › Apps › SnapSpot unter Android.
 
 ## Erste Schritte
 
-**Wie füge ich Fotos hinzu?**
-Im Reiter Fotos: die Kamera der App, der Import aus Ihrer Fotomediathek oder einem Album oder die Schaltfläche
-**Teilen** der Fotos- oder Dateien-App, die SnapSpot anbietet. Nur Fotos mit GPS-Standort werden auf der Karte
-platziert; ein über das Teilen-Blatt empfangenes Foto ohne Standort wird verworfen, und die App sagt es Ihnen.
+<details markdown="1">
+<summary>Wie füge ich Fotos hinzu?</summary>
 
-**Meine Fotos erscheinen nicht auf der Karte.**
-Prüfen Sie, ob SnapSpot Zugriff auf Ihre Fotos hat (Einstellungen › Apps › SnapSpot › Fotos) und ob die Kamera den
-Standort speichert (Einstellungen › Datenschutz & Sicherheit › Ortungsdienste › Kamera).
+Über den Reiter Fotos: die Kamera der App, den Import aus Ihrer Mediathek oder die Taste **Teilen** einer anderen App. Nur Fotos mit GPS-Position kommen auf die Karte; die App weist Sie auf die anderen hin.
+</details>
 
-**Wozu dient die Heatmap?**
-Jedes Gebiet fasst nahe beieinander liegende Fotos zusammen. Je dunkler es ist, desto mehr Funde haben Sie dort. Es
-sind Ihre Funde, nicht die anderer: SnapSpot liefert keine Sammelgebiete.
+<details markdown="1">
+<summary>Meine Fotos erscheinen nicht auf der Karte.</summary>
+
+Prüfen Sie, ob SnapSpot Zugriff auf Ihre Fotos hat und ob die Kamera des Telefons den Standort speichert (Standorteinstellung der Kamera).
+</details>
+
+<details markdown="1">
+<summary>Wozu dient die Heatmap?</summary>
+
+Jede Zone fasst nahe beieinander liegende Fotos zusammen: Je dunkler sie ist, desto mehr Funde haben Sie dort. Es sind Ihre eigenen: SnapSpot liefert keine Sammelgebiete.
+</details>
 
 ## Karten und offline
 
-**Funktioniert die App ohne Netz?**
-Ja: bereits heruntergeladene Karten, Touren, Navigation, Steckbriefe und Bestimmung funktionieren offline. Ortsnamen
-werden ergänzt, sobald das Netz zurückkehrt.
+<details markdown="1">
+<summary>Funktioniert die App ohne Netz?</summary>
 
-**Wie bekomme ich die IGN-Karten im Wald?**
-Laden Sie sie vor dem Aufbruch herunter, am besten per WLAN: Einstellungen › Karte › Offline-Karten. Wählen Sie den
-Hintergrund und die Ebenen (Waldkarte, öffentliche Wälder, alte Wälder …), dann das Gebiet: das sichtbare Gebiet oder
-„Rund um meine Spots“.
+Ja: heruntergeladene Karten, Touren, Navigation, Steckbriefe und Bestimmung funktionieren offline. Ortsnamen werden ergänzt, sobald wieder Netz da ist.
+</details>
 
-**Was zeigen die Ebenen?**
-Ein langer Druck auf die Karte zeigt, was die Ebene an dieser Stelle darstellt. Die Hintergründe OpenStreetMap und
-OpenTopoMap können nicht im Voraus heruntergeladen werden: Nur bereits angesehene Gebiete bleiben verfügbar.
+<details markdown="1">
+<summary>Wie bekomme ich die IGN-Karten im Wald?</summary>
+
+Laden Sie sie vor dem Aufbruch herunter, am besten über WLAN: Einstellungen › Karte › Offline-Karten. Wählen Sie die Kartengrundlage, die Ebenen und dann das Gebiet (den sichtbaren Bereich oder „Rund um meine Spots“). OpenStreetMap und OpenTopoMap lassen sich nicht herunterladen: Nur bereits angesehene Bereiche bleiben verfügbar.
+</details>
+
+<details markdown="1">
+<summary>Was zeigen die Ebenen?</summary>
+
+Langes Drücken auf die Karte zeigt, was die Ebene an dieser Stelle darstellt.
+</details>
 
 ## Bestimmung
 
-**Ist die Bestimmung zuverlässig?**
-Sie ist **unverbindlich**. Das Modell gibt mehrere Vorschläge mit einem Prozentwert, und die App markiert giftige oder
-tödlich giftige Arten und ihre Verwechslungspartner. Es kennt nicht alle Arten, und einige tödlich giftige Arten
-fehlen. Verzehren Sie niemals einen Pilz allein auf Grundlage der App.
+<details markdown="1">
+<summary>Ist die Bestimmung zuverlässig?</summary>
 
-**Was macht Apple Intelligence?**
-Es beschreibt auf kompatiblen iPhones, was das Foto zeigt (Farben, Form, Stiel …). Es nennt nie die Art. Ohne Apple
-Intelligence funktioniert die Bestimmung trotzdem.
+Sie ist **ein Hinweis**. Das Modell liefert mehrere Vorschläge mit Prozentangabe, und die App kennzeichnet giftige oder tödliche Arten und ihre Doppelgänger. Es kennt nicht alle Arten, und einige tödliche Arten fehlen darin.
+</details>
 
-**Die Kamera öffnet sich nicht.**
-Erlauben Sie sie in Einstellungen › Apps › SnapSpot › Kamera.
+<details markdown="1">
+<summary>Was macht die KI des Telefons?</summary>
+
+Sie beschreibt, was das Foto zeigt (Farben, Form, Stiel …): Apple Intelligence auf kompatiblen iPhones, Gemini Nano oder ein heruntergeladenes Modell unter Android. Sie nennt nie die Art. Auch ohne sie funktioniert die Bestimmung.
+</details>
+
+<details markdown="1">
+<summary>Die Kamera öffnet sich nicht.</summary>
+
+Erlauben Sie SnapSpot die Kamera in den Einstellungen des Telefons.
+</details>
 
 ## Navigation und Touren
 
-**Die Tour stoppt, wenn der Bildschirm gesperrt ist.**
-Erlauben Sie den Standort (Einstellungen › Apps › SnapSpot › Standort) mit „Beim Verwenden der App“ oder „Immer“.
-Zeigt die Live Activity „Aufzeichnung unterbrochen?“, öffnen Sie die App: Die Tour wird wiederhergestellt.
+<details markdown="1">
+<summary>Die Tour stoppt, wenn der Bildschirm gesperrt ist.</summary>
 
-**Die Navigation macht bei gesperrtem Bildschirm keine Geräusche mehr.**
-Die Navigation behält die Position standardmäßig 4 Minuten nach dem Sperren (einstellbar von 1 bis 30 Minuten unter
-Einstellungen › Navigation zu einem Spot). Prüfen Sie auch, dass die Ton-Schaltfläche des Navigationsbildschirms nicht
-stummgeschaltet ist.
+Erlauben Sie den Standort mindestens „Beim Verwenden der App“. Wenn die Aufzeichnung unterbrochen scheint, öffnen Sie die App: Die Tour wird wiederhergestellt.
+</details>
 
-**Wie funktionieren die Navigationstöne?**
-Ein Kurspiepton zeigt, ob Sie in die richtige Richtung gehen (höher, wenn Sie abweichen; Stereo oder Raumklang mit
-kompatiblen AirPods), danach beschleunigt ein Annäherungssonar, je näher Sie kommen. Einstellungen › Navigation zu
-einem Spot › „Die Töne verstehen“ erklärt sie spielerisch.
+<details markdown="1">
+<summary>Die Navigation verstummt bei gesperrtem Bildschirm.</summary>
 
-**Augmented Reality startet nicht.**
-Erlauben Sie die Kamera. Andernfalls wechseln Sie in den Kompassmodus: Einstellungen › Navigation zu einem Spot.
+Die Navigation behält den Standort 4 Minuten nach dem Sperren (1 bis 30 Minuten in Einstellungen › Navigation zu einem Spot). Prüfen Sie auch, dass die Ton-Taste des Navigationsbildschirms nicht stummgeschaltet ist.
+</details>
+
+<details markdown="1">
+<summary>Wie funktionieren die Navigationstöne?</summary>
+
+Ein Kurs-Piepton zeigt, ob Sie in die richtige Richtung gehen (höher, wenn Sie abweichen, in Stereo mit Kopfhörern), dann wird ein Sonar beim Näherkommen schneller. Einstellungen › Navigation zu einem Spot › „Die Töne verstehen“ erklärt sie spielerisch.
+</details>
+
+<details markdown="1">
+<summary>Die Augmented Reality startet nicht.</summary>
+
+Erlauben Sie die Kamera. Andernfalls wechseln Sie in Einstellungen › Navigation zu einem Spot in den Kompassmodus.
+</details>
 
 ## Ihre Daten
 
-**Wie übertrage ich meine Daten auf ein anderes iPhone?**
-Reiter Fotos › Menü Importieren oder exportieren › Auf ein anderes iPhone übertragen: Bereiten Sie die Datei vor und
-senden Sie sie dann per AirDrop. Sie öffnet sich in SnapSpot auf dem anderen iPhone. Eine Tour kann auch mit ihren
-Fotos (Tourdetails › Aktionen) oder als GPX exportiert werden.
+<details markdown="1">
+<summary>Wie übertrage ich meine Daten auf ein anderes Telefon?</summary>
 
-**Wie lösche ich meine Daten?**
-In der App (Reiter Fotos und Touren, Einstellungen › Speicher) oder durch Löschen der App, was alles entfernt. Siehe
-die [Datenschutzerklärung](privacy).
+Reiter Fotos › Importieren oder exportieren › Auf ein anderes Telefon übertragen: Bereiten Sie die Datei vor und senden Sie sie (AirDrop auf dem iPhone, Teilen des Systems unter Android). Sie öffnet sich in SnapSpot auf dem anderen Telefon. Eine Tour lässt sich auch einzeln exportieren, mit ihren Fotos oder als GPX.
+</details>
+
+<details markdown="1">
+<summary>Wie lösche ich meine Daten?</summary>
+
+In der App (Reiter Fotos und Touren, Einstellungen › Speicher) oder durch Löschen der App, was alles entfernt. Siehe die [Datenschutzerklärung](privacy).
+</details>
 
 ## Sicherheit
 
-Die Bestimmung ist **unverbindlich** und kann falsch sein, auch zwischen einer essbaren und einer tödlich giftigen
-Art. Verzehren Sie niemals einen Pilz allein auf Grundlage der App: Lassen Sie ihn von einem Apotheker oder einem
-Pilzverein prüfen.
+Die Bestimmung ist **ein Hinweis** und kann sich irren, auch zwischen einer essbaren und einer tödlichen Art. **Essen Sie nie einen Pilz allein aufgrund der App**: Lassen Sie ihn von einer Apotheke oder einem Pilzsachverständigen prüfen.
 
-Bei Unwohlsein nach dem Verzehr von Pilzen: Rufen Sie den Notruf (**112**) oder eine Giftnotrufzentrale an. Bewahren
-Sie die Reste und ein Foto des Fundes auf.
+Bei Unwohlsein nach dem Verzehr von Pilzen: Rufen Sie den Notruf (**112**) oder eine Giftnotrufzentrale an. Bewahren Sie die Reste und ein Foto des Fundes auf.
 
-[Startseite](.) · [Datenschutzerklärung](privacy)
+<p class="footer-links"><a href=".">Startseite</a> · <a href="guide">Anleitung</a> · <a href="privacy">Datenschutz</a></p>

@@ -7,87 +7,114 @@ title: Ondersteuning
 
 # SnapSpot-ondersteuning
 
-**Contact**: snapspot.app@outlook.com. Vermeld het model van je iPhone, de iOS-versie en, indien mogelijk, wat je deed
-toen het probleem zich voordeed.
+**Een vraag, een probleem?** Schrijf naar snapspot.app@outlook.com en vermeld je telefoon (model, versie van iOS of Android) en wat je op dat moment deed.
 
-## Aan de slag
+De [handleiding](guide) legt alle functies uit. Toestemmingen (locatie, foto's, camera) beheer je in de instellingen van de telefoon: Instellingen › Apps › SnapSpot op iPhone, Instellingen › Apps › SnapSpot op Android.
 
-**Hoe voeg ik foto's toe?**
-Via het tabblad Foto's: de camera van de app, het importeren uit je fotobibliotheek of een album, of de knop
-**Deel** van de app Foto's of Bestanden, die SnapSpot aanbiedt. Alleen foto's met een gps-locatie worden op de kaart
-geplaatst; een foto die via het deelvenster zonder locatie binnenkomt, wordt afgewezen en de app meldt dat.
+## Om te beginnen
 
-**Mijn foto's verschijnen niet op de kaart.**
-Controleer of SnapSpot toegang heeft tot je foto's (Instellingen › Apps › SnapSpot › Foto's) en of de camera de
-locatie vastlegt (Instellingen › Privacy en beveiliging › Locatievoorzieningen › Camera).
+<details markdown="1">
+<summary>Hoe voeg ik foto's toe?</summary>
 
-**Waar dient de heatmap voor?**
-Elk gebied groepeert nabije foto's. Hoe donkerder, hoe meer vondsten je daar hebt. Het zijn jouw vondsten, niet die
-van anderen: SnapSpot levert geen plukgebieden.
+Via het tabblad Foto's: de camera van de app, importeren uit je fotobibliotheek, of de knop **Deel** van een andere app. Alleen foto's met een gps-positie komen op de kaart; de app meldt je de andere.
+</details>
+
+<details markdown="1">
+<summary>Mijn foto's verschijnen niet op de kaart.</summary>
+
+Controleer of SnapSpot toegang heeft tot je foto's en of de camera van de telefoon de locatie opslaat (locatie-instelling van de camera).
+</details>
+
+<details markdown="1">
+<summary>Waarvoor dient de heatmap?</summary>
+
+Elke zone groepeert foto's die dicht bij elkaar liggen: hoe donkerder, hoe meer vondsten je daar hebt. Het zijn de jouwe: SnapSpot levert geen plukgebieden.
+</details>
 
 ## Kaarten en offline
 
-**Werkt de app zonder netwerk?**
-Ja: reeds gedownloade kaarten, routes, navigatie, soortkaarten en determinatie werken offline. Plaatsnamen worden
-toegevoegd zodra het netwerk terugkomt.
+<details markdown="1">
+<summary>Werkt de app zonder netwerk?</summary>
 
-**Hoe heb ik de IGN-kaarten in het bos?**
-Download ze voordat je vertrekt, bij voorkeur via wifi: Instellingen › Kaart › Offline kaarten. Kies de achtergrond en
-de lagen (boskaart, openbare bossen, oude bossen…), en daarna het gebied: het zichtbare gebied of “Rond mijn spots”.
+Ja: gedownloade kaarten, tochten, navigatie, soortenkaarten en herkenning werken offline. Plaatsnamen worden toegevoegd zodra er weer netwerk is.
+</details>
 
-**Wat tonen de lagen?**
-Een lange druk op de kaart geeft aan wat de laag op die plek toont. De achtergronden OpenStreetMap en OpenTopoMap zijn
-niet vooraf te downloaden: alleen reeds bekeken gebieden blijven beschikbaar.
+<details markdown="1">
+<summary>Hoe heb ik de IGN-kaarten in het bos?</summary>
 
-## Determinatie
+Download ze voor vertrek, bij voorkeur via wifi: Instellingen › Kaart › Offline kaarten. Kies de basiskaart, de lagen en dan het gebied (het zichtbare gebied of ‘Rond mijn spots’). OpenStreetMap en OpenTopoMap kun je niet downloaden: alleen al bekeken gebieden blijven beschikbaar.
+</details>
 
-**Is de determinatie betrouwbaar?**
-Ze is **indicatief**. Het model geeft meerdere voorstellen met een percentage, en de app geeft giftige of dodelijke
-soorten en hun verwisselingen aan. Het kent niet alle soorten, en sommige dodelijke soorten ontbreken. Eet nooit een
-paddenstoel op basis van de app.
+<details markdown="1">
+<summary>Wat tonen de lagen?</summary>
 
-**Wat doet Apple Intelligence?**
-Het beschrijft wat de foto toont (kleuren, vorm, steel…) op compatibele iPhones. Het noemt nooit de soort. Zonder
-Apple Intelligence werkt de determinatie toch.
+Lang drukken op de kaart laat zien wat de laag op die plek toont.
+</details>
 
-**De camera gaat niet open.**
-Geef toestemming via Instellingen › Apps › SnapSpot › Camera.
+## Herkenning
 
-## Navigatie en routes
+<details markdown="1">
+<summary>Is de herkenning betrouwbaar?</summary>
 
-**De route stopt als het scherm vergrendeld is.**
-Sta locatie toe (Instellingen › Apps › SnapSpot › Locatie) op “Tijdens gebruik” of “Altijd”. Als de Live Activity
-“Opname onderbroken?” toont, open dan de app: de route wordt teruggevonden.
+Ze is **indicatief**. Het model geeft meerdere voorstellen met een percentage, en de app markeert giftige of dodelijke soorten en hun dubbelgangers. Het kent niet alle soorten, en sommige dodelijke soorten ontbreken.
+</details>
 
-**De navigatie maakt geen geluid meer bij vergrendeld scherm.**
-De navigatie houdt de positie standaard 4 minuten na het vergrendelen vast (instelbaar van 1 tot 30 minuten in
-Instellingen › Navigatie naar een spot). Controleer ook of de geluidsknop van het navigatiescherm niet is gedempt.
+<details markdown="1">
+<summary>Wat doet de AI van de telefoon?</summary>
 
-**Hoe werken de navigatiegeluiden?**
-Een koerspiep zegt of je de goede kant op gaat (hoger als je afwijkt; stereo of ruimtelijk geluid met compatibele
-AirPods), daarna versnelt een naderingssonar naarmate je dichterbij komt. Instellingen › Navigatie naar een spot ›
-“De geluiden begrijpen” legt ze al spelend uit.
+Ze beschrijft wat de foto toont (kleuren, vorm, steel…): Apple Intelligence op compatibele iPhones, Gemini Nano of een gedownload model op Android. Ze noemt nooit de soort. Zonder haar werkt de herkenning toch.
+</details>
 
-**Augmented reality start niet.**
-Geef toestemming voor de camera. Schakel anders over naar de kompasmodus: Instellingen › Navigatie naar een spot.
+<details markdown="1">
+<summary>De camera gaat niet open.</summary>
+
+Geef SnapSpot toegang tot de camera in de instellingen van de telefoon.
+</details>
+
+## Navigatie en tochten
+
+<details markdown="1">
+<summary>De tocht stopt als het scherm vergrendeld is.</summary>
+
+Sta locatie minstens ‘Tijdens gebruik’ toe. Als de opname onderbroken lijkt, open de app: de tocht wordt teruggevonden.
+</details>
+
+<details markdown="1">
+<summary>De navigatie zwijgt bij een vergrendeld scherm.</summary>
+
+De navigatie houdt de locatie 4 minuten na het vergrendelen vast (1 tot 30 minuten in Instellingen › Navigatie naar een spot). Controleer ook dat de geluidsknop van het navigatiescherm niet gedempt is.
+</details>
+
+<details markdown="1">
+<summary>Hoe werken de navigatiegeluiden?</summary>
+
+Een koerspiep geeft aan of je de goede kant op gaat (hoger als je afwijkt, in stereo met een koptelefoon), daarna versnelt een sonar naarmate je dichterbij komt. Instellingen › Navigatie naar een spot › ‘De geluiden begrijpen’ legt ze spelenderwijs uit.
+</details>
+
+<details markdown="1">
+<summary>Augmented reality start niet.</summary>
+
+Sta de camera toe. Schakel anders over op de kompasmodus in Instellingen › Navigatie naar een spot.
+</details>
 
 ## Je gegevens
 
-**Hoe breng ik mijn gegevens over naar een andere iPhone?**
-Tabblad Foto's › menu Importeer of exporteer › Overdragen naar een andere iPhone: maak het bestand klaar en stuur het
-via AirDrop. Het opent in SnapSpot op de andere iPhone. Een route kan ook met zijn foto's worden geëxporteerd
-(routedetails › Acties) of als GPX.
+<details markdown="1">
+<summary>Hoe zet ik mijn gegevens over naar een andere telefoon?</summary>
 
-**Hoe verwijder ik mijn gegevens?**
-In de app (tabbladen Foto's en Routes, Instellingen › Opslag), of door de app te verwijderen, wat alles wist. Zie het
-[privacybeleid](privacy).
+Tabblad Foto's › Importeer of exporteer › Overzetten naar een andere telefoon: bereid het bestand voor en verstuur het (AirDrop op iPhone, delen via het systeem op Android). Het opent in SnapSpot op de andere telefoon. Een tocht kun je ook los exporteren, met zijn foto's of als GPX.
+</details>
+
+<details markdown="1">
+<summary>Hoe verwijder ik mijn gegevens?</summary>
+
+In de app (tabbladen Foto's en Routes, Instellingen › Opslag), of door de app te verwijderen, wat alles wist. Zie het [privacybeleid](privacy).
+</details>
 
 ## Veiligheid
 
-De determinatie is **indicatief** en kan fout zijn, ook tussen een eetbare en een dodelijke soort. Eet nooit een
-paddenstoel op basis van de app: laat hem controleren door een apotheker of een mycologische vereniging.
+De herkenning is **indicatief** en kan zich vergissen, ook tussen een eetbare en een dodelijke soort. **Eet nooit een paddenstoel op basis van de app**: laat hem controleren door een apotheker of een mycologische vereniging.
 
-Bij onwel worden na het eten van paddenstoelen: bel **112** of het Nationaal Vergiftigingen Informatie Centrum (NVIC).
-Bewaar de resten en een foto van de vondst.
+Bij onwel worden na het eten van paddenstoelen: bel **112** of het Nationaal Vergiftigingen Informatie Centrum (NVIC). Bewaar de resten en een foto van de vondst.
 
-[Home](.) · [Privacybeleid](privacy)
+<p class="footer-links"><a href=".">Home</a> · <a href="guide">Handleiding</a> · <a href="privacy">Privacy</a></p>
