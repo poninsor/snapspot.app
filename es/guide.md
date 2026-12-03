@@ -167,7 +167,7 @@ El guiado te lleva a pie hasta un spot: distancia, dirección, tiempo a pie, y e
 - **Salud**: tus paseos pueden guardarse como caminatas en Salud (iPhone) o Health Connect (Android), solo en escritura.
 
 <div class="shots">
-<figure><img src="../images/balades-parcours.jpg" alt="Paseos: tus recorridos por fecha, con el balance del período." loading="lazy"><figcaption>Paseos: tus recorridos por fecha, con el balance del período.</figcaption></figure>
+<figure><img src="../images/balades-parcours.jpg" alt="Salidas: tus recorridos por fecha, con el balance del período." loading="lazy"><figcaption>Salidas: tus recorridos por fecha, con el balance del período.</figcaption></figure>
 <figure><img src="../images/balade-detail.jpg" alt="Un paseo: trazado coloreado según la velocidad, fotos tomadas, cifras y perfil." loading="lazy"><figcaption>Un paseo: trazado coloreado según la velocidad, fotos tomadas, cifras y perfil.</figcaption></figure>
 <figure><img src="../images/enregistrement-detaille.jpg" alt="La grabación en curso: duración, distancia, velocidad, desnivel y «Volver al inicio»." loading="lazy"><figcaption>La grabación en curso: duración, distancia, velocidad, desnivel y «Volver al inicio».</figcaption></figure>
 </div>
@@ -196,7 +196,7 @@ Un catálogo de casi 38.000 rutas en Francia (OpenStreetMap, IGN) está integrad
 
 La interfaz de SnapSpot está pensada para la forma en que se usa un teléfono en el bosque: una mano, poco tiempo, a veces poca red.
 
-- **Cinco pestañas**: Mapa, Hallazgos, Identificar (el gran botón central), Paseos y Especies.
+- **Cinco pestañas**: Mapa, Recolecciones, Identificar (el gran botón central), Salidas y Especies.
 - **Sencillo o Experto**: en Sencillo, los detalles se pliegan tras un pequeño botón; en Experto, se despliegan. Todas las funciones y todos los datos siguen disponibles en ambos, y las advertencias de seguridad nunca se pliegan. Puedes cambiar en cualquier momento.
 - **Claro u oscuro, vertical u horizontal**: la interfaz sigue al teléfono, y la orientación de la pantalla puede fijarse en los ajustes.
 - **Ayuda integrada**: una visita guiada, un centro de ayuda por temas con ilustraciones, y consejos que solo aparecen una vez.
@@ -210,7 +210,7 @@ La interfaz de SnapSpot está pensada para la forma en que se usa un teléfono e
 
 <div class="wide">
 <figure><img src="../images/paysage-carte.jpg" alt="El mapa en horizontal: pestañas en barra a la izquierda, botones a la derecha." loading="lazy"><figcaption>El mapa en horizontal: pestañas en barra a la izquierda, botones a la derecha.</figcaption></figure>
-<figure><img src="../images/paysage-cueillettes.jpg" alt="La pestaña Hallazgos en horizontal, con sus filtros en chips." loading="lazy"><figcaption>La pestaña Hallazgos en horizontal, con sus filtros en chips.</figcaption></figure>
+<figure><img src="../images/paysage-cueillettes.jpg" alt="La pestaña Recolecciones en horizontal, con sus filtros en chips." loading="lazy"><figcaption>La pestaña Recolecciones en horizontal, con sus filtros en chips.</figcaption></figure>
 </div>
 
 [← Volver al inicio](./) · [Política de privacidad](privacy) · [Asistencia](support) · Contacto: snapspot.app@outlook.com

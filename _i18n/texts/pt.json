@@ -60,7 +60,6 @@
 "foot_priv": "Política de privacidade",
 "foot_support": "Assistência",
 "contact": "Contacto:",
-
 "g_title": "Guia do SnapSpot",
 "g_intro": "Todas as funções da app, em detalhe. O SnapSpot existe em iPhone e em Android, com as mesmas funções: as capturas, feitas em iPhone, são quase idênticas em Android. A app segue o modo claro ou escuro do telemóvel, e as capturas alternam os dois.",
 "back": "Voltar ao início",
@@ -162,7 +161,7 @@
 "c_randogo": "Caminhada guiada: indicação «Vire à esquerda» e caminho até ao próximo ponto.",
 "s_ui": "A interface",
 "ui_t": "A interface do SnapSpot foi pensada para a forma como se usa um telemóvel na floresta: uma mão, pouco tempo, por vezes pouca rede.",
-"ui_b1": "**Cinco separadores**: Mapa, Colheitas, Identificar (o grande botão do meio), Passeios e Espécies.",
+"ui_b1": "**Cinco separadores**: Mapa, Apanhas, Identificar (o grande botão do meio), Passeios e Espécies.",
 "ui_b2": "**Simples ou Especialista**: em Simples, os detalhes ficam recolhidos atrás de um pequeno botão; em Especialista, ficam abertos. Todas as funções e todos os dados continuam disponíveis em ambos, e os avisos de segurança nunca são recolhidos. Pode mudar a qualquer momento.",
 "ui_b3": "**Claro ou escuro, vertical ou horizontal**: a interface segue o telemóvel, e a orientação do ecrã pode ser imposta nas definições.",
 "ui_b4": "**Ajuda integrada**: uma visita guiada, um centro de ajuda por temas com ilustrações, e dicas que só aparecem uma vez.",
@@ -171,5 +170,5 @@
 "c_aide": "O centro de ajuda: visita guiada e temas.",
 "c_sombre": "O modo escuro no mapa.",
 "c_paycarte": "O mapa em horizontal: separadores em barra à esquerda, botões à direita.",
-"c_paycueil": "O separador Colheitas em horizontal, com os seus filtros em etiquetas."
+"c_paycueil": "O separador Apanhas em horizontal, com os seus filtros em etiquetas."
 }

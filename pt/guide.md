@@ -196,7 +196,7 @@ Um catálogo de quase 38 000 percursos em França (OpenStreetMap, IGN) está int
 
 A interface do SnapSpot foi pensada para a forma como se usa um telemóvel na floresta: uma mão, pouco tempo, por vezes pouca rede.
 
-- **Cinco separadores**: Mapa, Colheitas, Identificar (o grande botão do meio), Passeios e Espécies.
+- **Cinco separadores**: Mapa, Apanhas, Identificar (o grande botão do meio), Passeios e Espécies.
 - **Simples ou Especialista**: em Simples, os detalhes ficam recolhidos atrás de um pequeno botão; em Especialista, ficam abertos. Todas as funções e todos os dados continuam disponíveis em ambos, e os avisos de segurança nunca são recolhidos. Pode mudar a qualquer momento.
 - **Claro ou escuro, vertical ou horizontal**: a interface segue o telemóvel, e a orientação do ecrã pode ser imposta nas definições.
 - **Ajuda integrada**: uma visita guiada, um centro de ajuda por temas com ilustrações, e dicas que só aparecem uma vez.
@@ -210,7 +210,7 @@ A interface do SnapSpot foi pensada para a forma como se usa um telemóvel na fl
 
 <div class="wide">
 <figure><img src="../images/paysage-carte.jpg" alt="O mapa em horizontal: separadores em barra à esquerda, botões à direita." loading="lazy"><figcaption>O mapa em horizontal: separadores em barra à esquerda, botões à direita.</figcaption></figure>
-<figure><img src="../images/paysage-cueillettes.jpg" alt="O separador Colheitas em horizontal, com os seus filtros em etiquetas." loading="lazy"><figcaption>O separador Colheitas em horizontal, com os seus filtros em etiquetas.</figcaption></figure>
+<figure><img src="../images/paysage-cueillettes.jpg" alt="O separador Apanhas em horizontal, com os seus filtros em etiquetas." loading="lazy"><figcaption>O separador Apanhas em horizontal, com os seus filtros em etiquetas.</figcaption></figure>
 </div>
 
 [← Voltar ao início](./) · [Política de privacidade](privacy) · [Assistência](support) · Contacto: snapspot.app@outlook.com

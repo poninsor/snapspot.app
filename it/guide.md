@@ -196,7 +196,7 @@ Un catalogo di quasi 38.000 itinerari in Francia (OpenStreetMap, IGN) è integra
 
 L'interfaccia di SnapSpot è pensata per il modo in cui si usa un telefono nel bosco: una mano, poco tempo, a volte poca rete.
 
-- **Cinque schede**: Mappa, Ritrovamenti, Identifica (il grande pulsante centrale), Uscite e Specie.
+- **Cinque schede**: Mappa, Raccolte, Identifica (il grande pulsante centrale), Uscite e Specie.
 - **Semplice o Esperto**: in Semplice, i dettagli sono ripiegati dietro un piccolo pulsante; in Esperto, sono aperti. Tutte le funzioni e tutti i dati restano disponibili in entrambi, e le avvertenze di sicurezza non sono mai ripiegate. Puoi cambiare in qualsiasi momento.
 - **Chiaro o scuro, verticale o orizzontale**: l'interfaccia segue il telefono, e l'orientamento dello schermo può essere imposto nelle impostazioni.
 - **Aiuto integrato**: una visita guidata, un centro assistenza per temi con illustrazioni, e suggerimenti che compaiono una sola volta.
@@ -210,7 +210,7 @@ L'interfaccia di SnapSpot è pensata per il modo in cui si usa un telefono nel b
 
 <div class="wide">
 <figure><img src="../images/paysage-carte.jpg" alt="La mappa in orizzontale: schede in barra a sinistra, pulsanti a destra." loading="lazy"><figcaption>La mappa in orizzontale: schede in barra a sinistra, pulsanti a destra.</figcaption></figure>
-<figure><img src="../images/paysage-cueillettes.jpg" alt="La scheda Ritrovamenti in orizzontale, con i suoi filtri a pillole." loading="lazy"><figcaption>La scheda Ritrovamenti in orizzontale, con i suoi filtri a pillole.</figcaption></figure>
+<figure><img src="../images/paysage-cueillettes.jpg" alt="La scheda Raccolte in orizzontale, con i suoi filtri a pillole." loading="lazy"><figcaption>La scheda Raccolte in orizzontale, con i suoi filtri a pillole.</figcaption></figure>
 </div>
 
 [← Torna alla home](./) · [Informativa sulla privacy](privacy) · [Assistenza](support) · Contatto: snapspot.app@outlook.com

@@ -149,14 +149,14 @@ Prowadzenie zabiera Cię pieszo do miejsca: odległość, kierunek, czas marszu,
 <div class="shots">
 <figure><img src="../images/guidage-colonne-depliee.jpg" alt="Rozwinięta kolumna przycisków: wibracje, dźwięki, znacznik, rozpoznawanie, nagrywanie." loading="lazy"><figcaption>Rozwinięta kolumna przycisków: wibracje, dźwięki, znacznik, rozpoznawanie, nagrywanie.</figcaption></figure>
 <figure><img src="../images/guidage-carte-minimise.jpg" alt="Zminimalizowane prowadzenie: zwykły pasek u góry." loading="lazy"><figcaption>Zminimalizowane prowadzenie: zwykły pasek u góry.</figcaption></figure>
-<figure><img src="../images/11-live-activity.jpg" alt="Twoja wędrówka na ekranie blokady." loading="lazy"><figcaption>Twoja wędrówka na ekranie blokady.</figcaption></figure>
+<figure><img src="../images/11-live-activity.jpg" alt="Twoja wycieczka na ekranie blokady." loading="lazy"><figcaption>Twoja wycieczka na ekranie blokady.</figcaption></figure>
 </div>
 
 *Zrzuty ekranu wykonane na danych demonstracyjnych.*
 
 ## Wędrować {#marcher}
 
-### Twoje wędrówki i trasy
+### Twoje wycieczki i trasy
 
 - **Śledzenie GPS** wędrówek: dystans, przewyższenie, prędkość, przerwy i znaczniki, nawet przy zablokowanym ekranie.
 - **Własne trasy**: połącz swoje znaleziska albo postaw punkty na mapie, SnapSpot prowadzi Cię od punktu do punktu.
@@ -164,18 +164,18 @@ Prowadzenie zabiera Cię pieszo do miejsca: odległość, kierunek, czas marszu,
 - **Szuflada nagrywania**: czas, dystans, prędkość i znaczniki w jednym spojrzeniu, pauza, stop i „Powrót do startu” pod kciukiem.
 - **Wykrywanie samochodu**: jeśli zapomnisz zatrzymać nagrywanie w samochodzie, SnapSpot proponuje obciąć koniec trasy.
 - **Przypomnienie o zachodzie słońca**: alert, gdy czas wracać, żeby noc Cię nie zaskoczyła.
-- **Zdrowie**: wędrówki można zapisywać jako piesze wycieczki w Zdrowiu (iPhone) lub Health Connect (Android), tylko zapis.
+- **Zdrowie**: wycieczki można zapisywać jako piesze wędrówki w Zdrowiu (iPhone) lub Health Connect (Android), tylko zapis.
 
 <div class="shots">
-<figure><img src="../images/balades-parcours.jpg" alt="Wędrówki: Twoje trasy według daty, z podsumowaniem okresu." loading="lazy"><figcaption>Wędrówki: Twoje trasy według daty, z podsumowaniem okresu.</figcaption></figure>
+<figure><img src="../images/balades-parcours.jpg" alt="Wycieczki: Twoje trasy według daty, z podsumowaniem okresu." loading="lazy"><figcaption>Wycieczki: Twoje trasy według daty, z podsumowaniem okresu.</figcaption></figure>
 <figure><img src="../images/balade-detail.jpg" alt="Wędrówka: ślad kolorowany prędkością, zrobione zdjęcia, liczby i profil." loading="lazy"><figcaption>Wędrówka: ślad kolorowany prędkością, zrobione zdjęcia, liczby i profil.</figcaption></figure>
 <figure><img src="../images/enregistrement-detaille.jpg" alt="Trwające nagrywanie: czas, dystans, prędkość, przewyższenie i „Powrót do startu”." loading="lazy"><figcaption>Trwające nagrywanie: czas, dystans, prędkość, przewyższenie i „Powrót do startu”.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/fin-de-parcours.jpg" alt="Koniec wędrówki: zapisz, wznów lub usuń." loading="lazy"><figcaption>Koniec wędrówki: zapisz, wznów lub usuń.</figcaption></figure>
+<figure><img src="../images/fin-de-parcours.jpg" alt="Koniec wycieczki: zapisz, wznów lub usuń." loading="lazy"><figcaption>Koniec wycieczki: zapisz, wznów lub usuń.</figcaption></figure>
 <figure><img src="../images/balades-mes-itineraires.jpg" alt="Moje trasy: utwórz, narysuj palcem lub zaimportuj plik .snapspot." loading="lazy"><figcaption>Moje trasy: utwórz, narysuj palcem lub zaimportuj plik .snapspot.</figcaption></figure>
-<figure><img src="../images/balade-actions.jpg" alt="Działania wędrówki: zmień nazwę, dodaj notatkę, przytnij, scal GPX, przekształć w trasę." loading="lazy"><figcaption>Działania wędrówki: zmień nazwę, dodaj notatkę, przytnij, scal GPX, przekształć w trasę.</figcaption></figure>
+<figure><img src="../images/balade-actions.jpg" alt="Działania wycieczki: zmień nazwę, dodaj notatkę, przytnij, scal GPX, przekształć w trasę." loading="lazy"><figcaption>Działania wycieczki: zmień nazwę, dodaj notatkę, przytnij, scal GPX, przekształć w trasę.</figcaption></figure>
 </div>
 
 ### Trasy piesze
@@ -183,7 +183,7 @@ Prowadzenie zabiera Cię pieszo do miejsca: odległość, kierunek, czas marszu,
 Katalog prawie 38 000 tras we Francji (OpenStreetMap, IGN) jest wbudowany w aplikację i dostępny offline: dystans, przewyższenie, profil wysokości, czas i trudność, obliczone przez aplikację i podane orientacyjnie.
 
 - **Wyszukiwanie według miejsca i filtry** tras w danym obszarze, na mapie i na liście.
-- **Start**: SnapSpot nagrywa Twoją wędrówkę i prowadzi Cię wzdłuż trasy, z komunikatami głosowymi na zakrętach i alertem, gdy zejdziesz ze szlaku. Nagrywanie można wyłączyć.
+- **Start**: SnapSpot nagrywa Twoją wycieczkę i prowadzi Cię wzdłuż trasy, z komunikatami głosowymi na zakrętach i alertem, gdy zejdziesz ze szlaku. Nagrywanie można wyłączyć.
 - **Moje trasy**: narysuj własną ręcznie lub punkt po punkcie, przyciąganą do sieci szlaków IGN (wymaga sieci), a potem udostępnij ją na inny telefon lub wyeksportuj do GPX.
 
 <div class="shots">
@@ -196,7 +196,7 @@ Katalog prawie 38 000 tras we Francji (OpenStreetMap, IGN) jest wbudowany w apli
 
 Interfejs SnapSpot zaprojektowano z myślą o tym, jak używa się telefonu w lesie: jedna ręka, mało czasu, czasem słaby zasięg.
 
-- **Pięć kart**: Mapa, Zbiory, Rozpoznaj (duży przycisk pośrodku), Wędrówki i Gatunki.
+- **Pięć kart**: Mapa, Znaleziska, Identyfikuj (duży przycisk pośrodku), Wycieczki i Gatunki.
 - **Prosty lub Ekspert**: w trybie Prosty szczegóły są zwinięte za małym przyciskiem; w trybie Ekspert są rozwinięte. Wszystkie funkcje i dane pozostają dostępne w obu, a ostrzeżenia bezpieczeństwa nigdy nie są zwijane. Możesz zmienić w każdej chwili.
 - **Jasny lub ciemny, pionowo lub poziomo**: interfejs podąża za telefonem, a orientację ekranu można wymusić w ustawieniach.
 - **Wbudowana pomoc**: przewodnik po aplikacji, centrum pomocy według tematów z ilustracjami i wskazówki, które pojawiają się tylko raz.
@@ -210,7 +210,7 @@ Interfejs SnapSpot zaprojektowano z myślą o tym, jak używa się telefonu w le
 
 <div class="wide">
 <figure><img src="../images/paysage-carte.jpg" alt="Mapa w poziomie: karty w pasku po lewej, przyciski po prawej." loading="lazy"><figcaption>Mapa w poziomie: karty w pasku po lewej, przyciski po prawej.</figcaption></figure>
-<figure><img src="../images/paysage-cueillettes.jpg" alt="Karta Zbiory w poziomie, z filtrami w etykietach." loading="lazy"><figcaption>Karta Zbiory w poziomie, z filtrami w etykietach.</figcaption></figure>
+<figure><img src="../images/paysage-cueillettes.jpg" alt="Karta Znaleziska w poziomie, z filtrami w etykietach." loading="lazy"><figcaption>Karta Znaleziska w poziomie, z filtrami w etykietach.</figcaption></figure>
 </div>
 
 [← Powrót do strony głównej](./) · [Polityka prywatności](privacy) · [Pomoc](support) · Kontakt: snapspot.app@outlook.com

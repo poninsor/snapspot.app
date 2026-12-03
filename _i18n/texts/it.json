@@ -60,7 +60,6 @@
 "foot_priv": "Informativa sulla privacy",
 "foot_support": "Assistenza",
 "contact": "Contatto:",
-
 "g_title": "Guida di SnapSpot",
 "g_intro": "Tutte le funzioni dell'app, nel dettaglio. SnapSpot esiste su iPhone e su Android, con le stesse funzioni: le schermate, fatte su iPhone, sono quasi identiche su Android. L'app segue la modalità chiara o scura del telefono, e le schermate alternano le due.",
 "back": "Torna alla home",
@@ -162,7 +161,7 @@
 "c_randogo": "Escursione guidata: indicazione «Gira a sinistra» e percorso fino al prossimo punto.",
 "s_ui": "L'interfaccia",
 "ui_t": "L'interfaccia di SnapSpot è pensata per il modo in cui si usa un telefono nel bosco: una mano, poco tempo, a volte poca rete.",
-"ui_b1": "**Cinque schede**: Mappa, Ritrovamenti, Identifica (il grande pulsante centrale), Uscite e Specie.",
+"ui_b1": "**Cinque schede**: Mappa, Raccolte, Identifica (il grande pulsante centrale), Uscite e Specie.",
 "ui_b2": "**Semplice o Esperto**: in Semplice, i dettagli sono ripiegati dietro un piccolo pulsante; in Esperto, sono aperti. Tutte le funzioni e tutti i dati restano disponibili in entrambi, e le avvertenze di sicurezza non sono mai ripiegate. Puoi cambiare in qualsiasi momento.",
 "ui_b3": "**Chiaro o scuro, verticale o orizzontale**: l'interfaccia segue il telefono, e l'orientamento dello schermo può essere imposto nelle impostazioni.",
 "ui_b4": "**Aiuto integrato**: una visita guidata, un centro assistenza per temi con illustrazioni, e suggerimenti che compaiono una sola volta.",
@@ -171,5 +170,5 @@
 "c_aide": "Il centro assistenza: visita guidata e temi.",
 "c_sombre": "La modalità scura sulla mappa.",
 "c_paycarte": "La mappa in orizzontale: schede in barra a sinistra, pulsanti a destra.",
-"c_paycueil": "La scheda Ritrovamenti in orizzontale, con i suoi filtri a pillole."
+"c_paycueil": "La scheda Raccolte in orizzontale, con i suoi filtri a pillole."
 }

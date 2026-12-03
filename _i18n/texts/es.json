@@ -60,7 +60,6 @@
 "foot_priv": "Política de privacidad",
 "foot_support": "Asistencia",
 "contact": "Contacto:",
-
 "g_title": "Guía de SnapSpot",
 "g_intro": "Todas las funciones de la app, en detalle. SnapSpot existe en iPhone y en Android, con las mismas funciones: las capturas, hechas en iPhone, son casi idénticas en Android. La app sigue el modo claro u oscuro del teléfono, y las capturas alternan ambos.",
 "back": "Volver al inicio",
@@ -146,7 +145,7 @@
 "wk_b5": "**Detección del coche**: si olvidas detener la grabación en el coche, SnapSpot propone cortar el final del recorrido.",
 "wk_b6": "**Aviso de la puesta de sol**: una alerta cuando es hora de volver, para que no te sorprenda la noche.",
 "wk_b7": "**Salud**: tus paseos pueden guardarse como caminatas en Salud (iPhone) o Health Connect (Android), solo en escritura.",
-"c_parcours": "Paseos: tus recorridos por fecha, con el balance del período.",
+"c_parcours": "Salidas: tus recorridos por fecha, con el balance del período.",
 "c_balade": "Un paseo: trazado coloreado según la velocidad, fotos tomadas, cifras y perfil.",
 "c_enreg": "La grabación en curso: duración, distancia, velocidad, desnivel y «Volver al inicio».",
 "c_fin": "Fin de un paseo: guardar, reanudar o eliminar.",
@@ -162,7 +161,7 @@
 "c_randogo": "Ruta guiada: indicación «Gira a la izquierda» y camino hasta el próximo punto.",
 "s_ui": "La interfaz",
 "ui_t": "La interfaz de SnapSpot está pensada para la forma en que se usa un teléfono en el bosque: una mano, poco tiempo, a veces poca red.",
-"ui_b1": "**Cinco pestañas**: Mapa, Hallazgos, Identificar (el gran botón central), Paseos y Especies.",
+"ui_b1": "**Cinco pestañas**: Mapa, Recolecciones, Identificar (el gran botón central), Salidas y Especies.",
 "ui_b2": "**Sencillo o Experto**: en Sencillo, los detalles se pliegan tras un pequeño botón; en Experto, se despliegan. Todas las funciones y todos los datos siguen disponibles en ambos, y las advertencias de seguridad nunca se pliegan. Puedes cambiar en cualquier momento.",
 "ui_b3": "**Claro u oscuro, vertical u horizontal**: la interfaz sigue al teléfono, y la orientación de la pantalla puede fijarse en los ajustes.",
 "ui_b4": "**Ayuda integrada**: una visita guiada, un centro de ayuda por temas con ilustraciones, y consejos que solo aparecen una vez.",
@@ -171,5 +170,5 @@
 "c_aide": "El centro de ayuda: visita guiada y temas.",
 "c_sombre": "El modo oscuro en el mapa.",
 "c_paycarte": "El mapa en horizontal: pestañas en barra a la izquierda, botones a la derecha.",
-"c_paycueil": "La pestaña Hallazgos en horizontal, con sus filtros en chips."
+"c_paycueil": "La pestaña Recolecciones en horizontal, con sus filtros en chips."
 }
