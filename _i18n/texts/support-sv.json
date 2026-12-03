@@ -26,7 +26,7 @@
 "a_camera": "Ge SnapSpot tillgång till kameran i telefonens inställningar.",
 "h_guid": "Vägledning och turer",
 "q_lock": "Turen stoppas när skärmen är låst.",
-"a_lock": "Tillåt platsen minst ”Under användning”. Om inspelningen verkar avbruten, öppna appen: turen återställs.",
+"a_lock": "Tillåt platsen minst ”Under användning”. På Android kan batterioptimeringen på vissa telefoner stoppa inspelningen: välj ”Obegränsad” i Inställningar › Appar › SnapSpot › Batteri. Om inspelningen verkar avbruten, öppna appen: turen återställs.",
 "q_silent": "Vägledningen tystnar när skärmen är låst.",
 "a_silent": "Vägledningen behåller platsen i 4 minuter efter låsning (1 till 30 minuter i Inställningar › Vägledning till ett ställe). Kontrollera också att ljudknappen på vägledningsskärmen inte är avstängd.",
 "q_sounds": "Hur fungerar vägledningsljuden?",

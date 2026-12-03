@@ -26,7 +26,7 @@
 "a_camera": "Allow the camera for SnapSpot in the phone's settings.",
 "h_guid": "Guidance and walks",
 "q_lock": "The walk stops when the screen is locked.",
-"a_lock": "Allow location at least “While Using the App”. If recording seems interrupted, open the app: the walk is recovered.",
+"a_lock": "Allow location at least “While Using the App”. On Android, some phones' battery optimisation can stop recording: choose “Unrestricted” in Settings › Apps › SnapSpot › Battery. If recording seems interrupted, open the app: the walk is recovered.",
 "q_silent": "Guidance goes quiet when the screen is locked.",
 "a_silent": "Guidance keeps the location for 4 minutes after locking (1 to 30 minutes in Settings › Guidance to a spot). Also check that the sound button on the guidance screen is not muted.",
 "q_sounds": "How do the guidance sounds work?",

@@ -76,7 +76,7 @@ Ge SnapSpot tillgång till kameran i telefonens inställningar.
 <details markdown="1">
 <summary>Turen stoppas när skärmen är låst.</summary>
 
-Tillåt platsen minst ”Under användning”. Om inspelningen verkar avbruten, öppna appen: turen återställs.
+Tillåt platsen minst ”Under användning”. På Android kan batterioptimeringen på vissa telefoner stoppa inspelningen: välj ”Obegränsad” i Inställningar › Appar › SnapSpot › Batteri. Om inspelningen verkar avbruten, öppna appen: turen återställs.
 </details>
 
 <details markdown="1">

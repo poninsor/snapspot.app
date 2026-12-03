@@ -76,7 +76,7 @@ Zezwól SnapSpot na dostęp do aparatu w ustawieniach telefonu.
 <details markdown="1">
 <summary>Trasa zatrzymuje się, gdy ekran jest zablokowany.</summary>
 
-Zezwól na lokalizację co najmniej „Podczas używania aplikacji”. Jeśli nagrywanie wydaje się przerwane, otwórz aplikację: trasa zostanie odzyskana.
+Zezwól na lokalizację co najmniej „Podczas używania aplikacji”. Na Androidzie optymalizacja baterii w niektórych telefonach może zatrzymać nagrywanie: wybierz „Bez ograniczeń” w Ustawienia › Aplikacje › SnapSpot › Bateria. Jeśli nagrywanie wydaje się przerwane, otwórz aplikację: trasa zostanie odzyskana.
 </details>
 
 <details markdown="1">

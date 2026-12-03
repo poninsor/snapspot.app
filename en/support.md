@@ -76,7 +76,7 @@ Allow the camera for SnapSpot in the phone's settings.
 <details markdown="1">
 <summary>The walk stops when the screen is locked.</summary>
 
-Allow location at least “While Using the App”. If recording seems interrupted, open the app: the walk is recovered.
+Allow location at least “While Using the App”. On Android, some phones' battery optimisation can stop recording: choose “Unrestricted” in Settings › Apps › SnapSpot › Battery. If recording seems interrupted, open the app: the walk is recovered.
 </details>
 
 <details markdown="1">

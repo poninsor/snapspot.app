@@ -26,7 +26,7 @@
 "a_camera": "Autorize a câmara para o SnapSpot nas definições do telemóvel.",
 "h_guid": "Orientação e percursos",
 "q_lock": "O percurso para quando o ecrã está bloqueado.",
-"a_lock": "Autorize a localização pelo menos «Durante a utilização da app». Se a gravação parecer interrompida, abra a app: o percurso é recuperado.",
+"a_lock": "Autorize a localização pelo menos «Durante a utilização da app». No Android, a otimização da bateria de alguns telemóveis pode parar a gravação: escolha «Sem restrições» em Definições › Aplicações › SnapSpot › Bateria. Se a gravação parecer interrompida, abra a app: o percurso é recuperado.",
 "q_silent": "A orientação fica em silêncio com o ecrã bloqueado.",
 "a_silent": "A orientação mantém a localização 4 minutos após o bloqueio (de 1 a 30 minutos em Definições › Orientação até um spot). Verifique também que o botão de som do ecrã de orientação não está desligado.",
 "q_sounds": "Como funcionam os sons da orientação?",

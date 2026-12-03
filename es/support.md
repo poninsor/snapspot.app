@@ -76,7 +76,7 @@ Permite la cámara para SnapSpot en los ajustes del teléfono.
 <details markdown="1">
 <summary>El recorrido se detiene cuando la pantalla está bloqueada.</summary>
 
-Permite la ubicación al menos «Al usar la app». Si la grabación parece interrumpida, abre la app: el recorrido se recupera.
+Permite la ubicación al menos «Al usar la app». En Android, la optimización de batería de algunos teléfonos puede detener la grabación: elige «Sin restricciones» en Ajustes › Aplicaciones › SnapSpot › Batería. Si la grabación parece interrumpida, abre la app: el recorrido se recupera.
 </details>
 
 <details markdown="1">

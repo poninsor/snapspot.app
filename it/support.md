@@ -76,7 +76,7 @@ Autorizza la fotocamera per SnapSpot nelle impostazioni del telefono.
 <details markdown="1">
 <summary>Il percorso si ferma quando lo schermo è bloccato.</summary>
 
-Autorizza la posizione almeno «Durante l'uso». Se la registrazione sembra interrotta, apri l'app: il percorso viene recuperato.
+Autorizza la posizione almeno «Durante l'uso». Su Android, l'ottimizzazione della batteria di alcuni telefoni può interrompere la registrazione: scegli «Senza restrizioni» in Impostazioni › App › SnapSpot › Batteria. Se la registrazione sembra interrotta, apri l'app: il percorso viene recuperato.
 </details>
 
 <details markdown="1">

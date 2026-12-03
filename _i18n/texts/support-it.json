@@ -26,7 +26,7 @@
 "a_camera": "Autorizza la fotocamera per SnapSpot nelle impostazioni del telefono.",
 "h_guid": "Guida e percorsi",
 "q_lock": "Il percorso si ferma quando lo schermo è bloccato.",
-"a_lock": "Autorizza la posizione almeno «Durante l'uso». Se la registrazione sembra interrotta, apri l'app: il percorso viene recuperato.",
+"a_lock": "Autorizza la posizione almeno «Durante l'uso». Su Android, l'ottimizzazione della batteria di alcuni telefoni può interrompere la registrazione: scegli «Senza restrizioni» in Impostazioni › App › SnapSpot › Batteria. Se la registrazione sembra interrotta, apri l'app: il percorso viene recuperato.",
 "q_silent": "La guida tace con lo schermo bloccato.",
 "a_silent": "La guida mantiene la posizione per 4 minuti dopo il blocco (da 1 a 30 minuti in Impostazioni › Guida verso uno spot). Controlla anche che il pulsante dei suoni della schermata di guida non sia disattivato.",
 "q_sounds": "Come funzionano i suoni della guida?",

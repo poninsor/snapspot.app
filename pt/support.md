@@ -76,7 +76,7 @@ Autorize a câmara para o SnapSpot nas definições do telemóvel.
 <details markdown="1">
 <summary>O percurso para quando o ecrã está bloqueado.</summary>
 
-Autorize a localização pelo menos «Durante a utilização da app». Se a gravação parecer interrompida, abra a app: o percurso é recuperado.
+Autorize a localização pelo menos «Durante a utilização da app». No Android, a otimização da bateria de alguns telemóveis pode parar a gravação: escolha «Sem restrições» em Definições › Aplicações › SnapSpot › Bateria. Se a gravação parecer interrompida, abra a app: o percurso é recuperado.
 </details>
 
 <details markdown="1">

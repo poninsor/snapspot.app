@@ -76,7 +76,7 @@ Erlauben Sie SnapSpot die Kamera in den Einstellungen des Telefons.
 <details markdown="1">
 <summary>Die Tour stoppt, wenn der Bildschirm gesperrt ist.</summary>
 
-Erlauben Sie den Standort mindestens „Beim Verwenden der App“. Wenn die Aufzeichnung unterbrochen scheint, öffnen Sie die App: Die Tour wird wiederhergestellt.
+Erlauben Sie den Standort mindestens „Beim Verwenden der App“. Unter Android kann die Akku-Optimierung mancher Telefone die Aufzeichnung beenden: Wählen Sie „Nicht eingeschränkt“ unter Einstellungen › Apps › SnapSpot › Akku. Wenn die Aufzeichnung unterbrochen scheint, öffnen Sie die App: Die Tour wird wiederhergestellt.
 </details>
 
 <details markdown="1">

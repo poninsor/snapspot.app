@@ -26,7 +26,7 @@
 "a_camera": "Zezwól SnapSpot na dostęp do aparatu w ustawieniach telefonu.",
 "h_guid": "Nawigacja i trasy",
 "q_lock": "Trasa zatrzymuje się, gdy ekran jest zablokowany.",
-"a_lock": "Zezwól na lokalizację co najmniej „Podczas używania aplikacji”. Jeśli nagrywanie wydaje się przerwane, otwórz aplikację: trasa zostanie odzyskana.",
+"a_lock": "Zezwól na lokalizację co najmniej „Podczas używania aplikacji”. Na Androidzie optymalizacja baterii w niektórych telefonach może zatrzymać nagrywanie: wybierz „Bez ograniczeń” w Ustawienia › Aplikacje › SnapSpot › Bateria. Jeśli nagrywanie wydaje się przerwane, otwórz aplikację: trasa zostanie odzyskana.",
 "q_silent": "Nawigacja milknie przy zablokowanym ekranie.",
 "a_silent": "Nawigacja utrzymuje lokalizację przez 4 minuty po zablokowaniu (od 1 do 30 minut w Ustawienia › Nawigacja do miejsca). Sprawdź też, czy przycisk dźwięku na ekranie nawigacji nie jest wyciszony.",
 "q_sounds": "Jak działają dźwięki nawigacji?",

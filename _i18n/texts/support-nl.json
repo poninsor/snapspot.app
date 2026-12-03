@@ -26,7 +26,7 @@
 "a_camera": "Geef SnapSpot toegang tot de camera in de instellingen van de telefoon.",
 "h_guid": "Navigatie en tochten",
 "q_lock": "De tocht stopt als het scherm vergrendeld is.",
-"a_lock": "Sta locatie minstens ‘Tijdens gebruik’ toe. Als de opname onderbroken lijkt, open de app: de tocht wordt teruggevonden.",
+"a_lock": "Sta locatie minstens ‘Tijdens gebruik’ toe. Op Android kan de batterijoptimalisatie van sommige telefoons de opname stoppen: kies ‘Onbeperkt’ bij Instellingen › Apps › SnapSpot › Batterij. Als de opname onderbroken lijkt, open de app: de tocht wordt teruggevonden.",
 "q_silent": "De navigatie zwijgt bij een vergrendeld scherm.",
 "a_silent": "De navigatie houdt de locatie 4 minuten na het vergrendelen vast (1 tot 30 minuten in Instellingen › Navigatie naar een spot). Controleer ook dat de geluidsknop van het navigatiescherm niet gedempt is.",
 "q_sounds": "Hoe werken de navigatiegeluiden?",

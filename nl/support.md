@@ -76,7 +76,7 @@ Geef SnapSpot toegang tot de camera in de instellingen van de telefoon.
 <details markdown="1">
 <summary>De tocht stopt als het scherm vergrendeld is.</summary>
 
-Sta locatie minstens ‘Tijdens gebruik’ toe. Als de opname onderbroken lijkt, open de app: de tocht wordt teruggevonden.
+Sta locatie minstens ‘Tijdens gebruik’ toe. Op Android kan de batterijoptimalisatie van sommige telefoons de opname stoppen: kies ‘Onbeperkt’ bij Instellingen › Apps › SnapSpot › Batterij. Als de opname onderbroken lijkt, open de app: de tocht wordt teruggevonden.
 </details>
 
 <details markdown="1">

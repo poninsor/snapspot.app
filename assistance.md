@@ -87,8 +87,9 @@ Autorisez la caméra pour SnapSpot dans les réglages du téléphone.
 <details markdown="1">
 <summary>Le parcours s'arrête quand l'écran est verrouillé.</summary>
 
-Autorisez la position au moins « Pendant l'utilisation de l'app ». Si l'enregistrement semble interrompu, ouvrez l'app :
-le parcours est retrouvé.
+Autorisez la position au moins « Pendant l'utilisation de l'app ». Sur Android, l'optimisation de la batterie de
+certains téléphones peut arrêter l'enregistrement : choisissez « Sans restriction » dans Paramètres › Applications ›
+SnapSpot › Batterie. Si l'enregistrement semble interrompu, ouvrez l'app : le parcours est retrouvé.
 </details>
 
 <details markdown="1">
