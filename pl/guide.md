@@ -107,6 +107,8 @@ Ponad 200 kart, dostępnych bez sieci: sezony, siedliska, jadalność, niebezpie
 
 Każde zdjęcie z lokalizacją staje się miejscem. Przeglądaj je w siatce lub na liście, filtruj według okresu, gatunku, roku lub jadalności, grupuj zdjęcia tego samego grzyba, dodawaj znaczniki (samochód, punkt wody, chata, wyjątkowe drzewo, punkt widokowy) i zdjęcia z biblioteki, albumu lub innego telefonu. Każde zdjęcie zachowuje miejsce, datę, pogodę z poprzednich dni i orientacyjny wskaźnik warunków wzrostu.
 
+**A miejsce w pamięci?** SnapSpot nie kopiuje Twoich zdjęć: korzysta z tych w bibliotece telefonu (Zdjęcia na iPhonie, galeria na Androidzie) i przechowuje tylko małe miniatury. W SnapSpot zostają tylko zdjęcia, których nie ma w bibliotece (zrobione w aplikacji bez zapisania ich tam lub otrzymane z innej aplikacji).
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="Lista: zdjęcie, data, miejsce, gatunek i jadalność każdego znaleziska." loading="lazy"><figcaption>Lista: zdjęcie, data, miejsce, gatunek i jadalność każdego znaleziska.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Więcej działań: dodaj zdjęcia i posprzątaj (duplikaty, zdjęcia bez grzyba)." loading="lazy"><figcaption>Więcej działań: dodaj zdjęcia i posprzątaj (duplikaty, zdjęcia bez grzyba).</figcaption></figure>

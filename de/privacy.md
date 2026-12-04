@@ -7,7 +7,7 @@ title: Datenschutzerklärung
 
 # Datenschutzerklärung von SnapSpot
 
-*Zuletzt aktualisiert: 2. Dezember 2026*
+*Zuletzt aktualisiert: 4. Dezember 2026*
 
 SnapSpot für iPhone und Android wird von Ponin Sor („wir“) entwickelt. Diese Seite erklärt, welche Daten die App nutzt, wo sie bleiben und welche Dienste sie kontaktiert.
 
@@ -22,7 +22,7 @@ SnapSpot für iPhone und Android wird von Ponin Sor („wir“) entwickelt. Dies
 Diese Daten werden ausschließlich auf dem Gerät verarbeitet. Jeder Zugriff erfordert Ihre Erlaubnis, die Sie jederzeit in den Einstellungen des Telefons widerrufen können.
 
 - **Standort**: Karte, Führung zu einem Spot, Setzen eines Spots, Aufzeichnung von Touren. Im Hintergrund nur während einer Tour, die Sie gestartet haben (unter Android zeigt eine Mitteilung das an), und um Sie zu warnen, wenn Sie offenbar vergessen haben, sie zu beenden.
-- **Fotos**: Datum und Ort Ihrer Sammelfotos dienen dazu, sie auf der Karte zu platzieren; die App behält Miniaturen. In SnapSpot aufgenommene Fotos werden Ihrer Mediathek hinzugefügt, wenn Sie zustimmen.
+- **Fotos**: Datum und Ort Ihrer Sammelfotos dienen dazu, sie auf der Karte zu platzieren. Die App liest die Fotos Ihrer Mediathek, ohne sie zu kopieren, und behält nur Miniaturen. In SnapSpot aufgenommene Fotos werden Ihrer Mediathek hinzugefügt, wenn Sie zustimmen.
 - **Kamera**: Sammelfoto, Live-Bestimmung, Augmented Reality. Die Bilder werden auf dem Telefon analysiert und nicht gespeichert, außer dem Foto, das Sie aufnehmen.
 - **Bewegung**: Barometer und Schrittzähler messen Höhenmeter und Schritte. Unter Android erkennen die Aktivitätserkennung und Bluetooth, beide optional, eine Autofahrt, um das Beenden der Tour vorzuschlagen.
 - **Gesundheit** (HealthKit auf dem iPhone, Health Connect unter Android): Wenn Sie die Option aktivieren, werden Ihre Touren dort als Wanderungen gespeichert (Strecke, Distanz, Höhenmeter). SnapSpot **liest keine Gesundheitsdaten**; was die App schreibt, wird nie für Werbung genutzt und an niemanden weitergegeben.

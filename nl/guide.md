@@ -107,6 +107,8 @@ Meer dan 200 fiches, zonder netwerk te raadplegen: seizoenen, leefgebieden, eetb
 
 Elke foto met locatie wordt een spot. Blader in raster of lijst, filter op periode, soort, jaar of eetbaarheid, groepeer de foto's van eenzelfde paddenstoel, zet markeringen (auto, waterpunt, hut, opmerkelijke boom, uitzicht) en voeg foto's toe uit je fotobibliotheek, een album of een andere telefoon. Elke foto bewaart plaats, datum, het weer van de dagen ervoor en een indicatieve groei-index.
 
+**En de opslagruimte?** SnapSpot kopieert je foto's niet: de app gebruikt die uit de fotobibliotheek van de telefoon (Foto's op iPhone, galerij op Android) en bewaart alleen kleine miniaturen. Alleen foto's die niet in de bibliotheek staan (in de app gemaakt zonder ze daar te bewaren, of uit een andere app), blijven in SnapSpot.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="De lijst: foto, datum, plaats, soort en eetbaarheid van elke vondst." loading="lazy"><figcaption>De lijst: foto, datum, plaats, soort en eetbaarheid van elke vondst.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Meer acties: foto's toevoegen en opruimen (dubbele, foto's zonder paddenstoel)." loading="lazy"><figcaption>Meer acties: foto's toevoegen en opruimen (dubbele, foto's zonder paddenstoel).</figcaption></figure>

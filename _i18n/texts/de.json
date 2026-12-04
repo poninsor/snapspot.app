@@ -60,7 +60,6 @@
 "foot_priv": "Datenschutzerklärung",
 "foot_support": "Support",
 "contact": "Kontakt:",
-
 "g_title": "SnapSpot-Leitfaden",
 "g_intro": "Alle Funktionen der App im Detail. SnapSpot gibt es für iPhone und Android mit denselben Funktionen: Die auf dem iPhone erstellten Bildschirmfotos sehen auf Android fast gleich aus. Die App folgt dem hellen oder dunklen Modus des Telefons, und die Bildschirmfotos wechseln zwischen beiden.",
 "back": "Zurück zur Startseite",
@@ -171,5 +170,6 @@
 "c_aide": "Das Hilfezentrum: geführte Tour und Themen.",
 "c_sombre": "Der dunkle Modus auf der Karte.",
 "c_paycarte": "Die Karte im Querformat: Tabs als Leiste links, Knöpfe rechts.",
-"c_paycueil": "Der Tab Funde im Querformat, mit seinen Filterchips."
+"c_paycueil": "Der Tab Funde im Querformat, mit seinen Filterchips.",
+"mem_store": "**Und der Speicherplatz?** SnapSpot kopiert Ihre Fotos nicht: Die App nutzt die Fotos der Mediathek des Telefons (Fotos auf dem iPhone, Galerie unter Android) und behält nur kleine Miniaturen. Nur Fotos, die nicht in der Mediathek sind (in der App aufgenommen, ohne dort gesichert zu werden, oder aus einer anderen App), bleiben in SnapSpot."
 }

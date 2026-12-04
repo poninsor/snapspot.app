@@ -7,7 +7,7 @@ title: Integritetspolicy
 
 # SnapSpots integritetspolicy
 
-*Senast uppdaterad: 2 december 2026*
+*Senast uppdaterad: 4 december 2026*
 
 SnapSpot, för iPhone och Android, utvecklas av Ponin Sor (”vi”). Den här sidan förklarar vilka data appen använder, var de stannar och vilka tjänster den kontaktar.
 
@@ -22,7 +22,7 @@ SnapSpot, för iPhone och Android, utvecklas av Ponin Sor (”vi”). Den här s
 Dessa data behandlas bara på enheten. Varje åtkomst kräver ditt tillstånd, som du när som helst kan dra tillbaka i telefonens inställningar.
 
 - **Plats**: karta, vägledning till ett ställe, placering av ett ställe, inspelning av turer. I bakgrunden bara under en tur som du har startat (på Android visas det med en notis), och för att varna dig om du verkar ha glömt att stoppa den.
-- **Foton**: datum och plats för dina plockfoton används för att placera dem på kartan; appen sparar miniatyrer. Foton som tas i SnapSpot läggs till i ditt bildbibliotek om du godkänner det.
+- **Foton**: datum och plats för dina plockfoton används för att placera dem på kartan. Appen läser fotona i ditt bildbibliotek utan att kopiera dem och sparar bara miniatyrer. Foton som tas i SnapSpot läggs till i ditt bildbibliotek om du godkänner det.
 - **Kamera**: plockfoto, artbestämning i realtid, förstärkt verklighet. Bilderna analyseras på telefonen och sparas inte, utom fotot du tar.
 - **Rörelse**: barometern och stegräknaren mäter höjdskillnad och steg. På Android upptäcker aktivitetsigenkänning och Bluetooth, båda valfria, en bilresa för att föreslå att turen stoppas.
 - **Hälsa** (HealthKit på iPhone, Health Connect på Android): om du slår på alternativet sparas dina promenader där som vandringar (spår, sträcka, höjdskillnad). SnapSpot **läser inga hälsodata**; det appen skriver används aldrig för reklam och delas inte med någon.

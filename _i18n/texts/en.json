@@ -60,7 +60,6 @@
 "foot_priv": "Privacy policy",
 "foot_support": "Support",
 "contact": "Contact:",
-
 "g_title": "SnapSpot guide",
 "g_intro": "Every feature of the app, in detail. SnapSpot is available on iPhone and Android with the same features: the screenshots, taken on iPhone, look almost identical on Android. The app follows the phone's light or dark mode, and the screenshots alternate between the two.",
 "back": "Back to home",
@@ -171,5 +170,6 @@
 "c_aide": "The help centre: guided tour and topics.",
 "c_sombre": "Dark mode on the map.",
 "c_paycarte": "The map in landscape: tabs as a rail on the left, buttons on the right.",
-"c_paycueil": "The Finds tab in landscape, with its filter chips."
+"c_paycueil": "The Finds tab in landscape, with its filter chips.",
+"mem_store": "**What about storage space?** SnapSpot does not copy your photos: it uses the ones in the phone's photo library (Photos on iPhone, gallery on Android) and keeps only small thumbnails. Only photos that are not in the library (taken in the app without being saved there, or received from another app) are kept in SnapSpot."
 }

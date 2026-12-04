@@ -107,6 +107,8 @@ Más de 200 fichas, consultables sin red: temporadas, hábitats, comestibilidad,
 
 Cada foto geolocalizada se convierte en un spot. Recórrelos en cuadrícula o en lista, filtra por período, especie, año o comestibilidad, agrupa las fotos de una misma seta, añade marcas (coche, punto de agua, cabaña, árbol notable, mirador) y añade fotos desde tu fototeca, un álbum u otro teléfono. Cada foto conserva su lugar, su fecha, el tiempo de los días anteriores y un índice orientativo de condiciones de crecimiento.
 
+**¿Y el espacio ocupado?** SnapSpot no copia tus fotos: usa las de la fototeca del teléfono (Fotos en iPhone, galería en Android) y solo guarda pequeñas miniaturas. Solo se guardan en SnapSpot las fotos que no están en la fototeca (tomadas en la app sin guardarlas allí, o recibidas de otra app).
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="La lista: foto, fecha, lugar, especie y comestibilidad de cada hallazgo." loading="lazy"><figcaption>La lista: foto, fecha, lugar, especie y comestibilidad de cada hallazgo.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Más acciones: añadir fotos y limpiar (duplicados, fotos sin seta)." loading="lazy"><figcaption>Más acciones: añadir fotos y limpiar (duplicados, fotos sin seta).</figcaption></figure>

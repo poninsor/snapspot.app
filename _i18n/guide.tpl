@@ -107,6 +107,8 @@ title: "{{g_title}}"
 
 {{mem_t}}
 
+{{mem_store}}
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="{{c_liste}}" loading="lazy"><figcaption>{{c_liste}}</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="{{c_plus}}" loading="lazy"><figcaption>{{c_plus}}</figcaption></figure>

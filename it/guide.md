@@ -107,6 +107,8 @@ Oltre 200 schede, consultabili senza rete: stagioni, habitat, commestibilità, s
 
 Ogni foto geolocalizzata diventa uno spot. Sfogliali a griglia o in elenco, filtra per periodo, specie, anno o commestibilità, raggruppa le foto di uno stesso fungo, aggiungi punti di riferimento (auto, punto d'acqua, capanna, albero notevole, panorama) e aggiungi foto dalla tua libreria, da un album o da un altro telefono. Ogni foto conserva il luogo, la data, il meteo dei giorni precedenti e un indice indicativo delle condizioni di crescita.
 
+**E lo spazio occupato?** SnapSpot non copia le tue foto: usa quelle della libreria del telefono (Foto su iPhone, galleria su Android) e ne conserva solo piccole miniature. Restano in SnapSpot solo le foto assenti dalla libreria (scattate nell'app senza salvarle lì, o ricevute da un'altra app).
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="L'elenco: foto, data, luogo, specie e commestibilità di ogni ritrovamento." loading="lazy"><figcaption>L'elenco: foto, data, luogo, specie e commestibilità di ogni ritrovamento.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Altre azioni: aggiungere foto e fare pulizia (doppioni, foto senza funghi)." loading="lazy"><figcaption>Altre azioni: aggiungere foto e fare pulizia (doppioni, foto senza funghi).</figcaption></figure>

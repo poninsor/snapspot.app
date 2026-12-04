@@ -107,6 +107,8 @@ Mais de 200 fichas, consultáveis sem rede: épocas, habitats, comestibilidade, 
 
 Cada foto geolocalizada torna-se um spot. Percorra-os em grelha ou em lista, filtre por período, espécie, ano ou comestibilidade, agrupe as fotos de um mesmo cogumelo, coloque marcas (carro, ponto de água, cabana, árvore notável, miradouro) e adicione fotos da sua fototeca, de um álbum ou de outro telemóvel. Cada foto guarda o local, a data, a meteorologia dos dias anteriores e um índice indicativo de condições de crescimento.
 
+**E o espaço ocupado?** O SnapSpot não copia as suas fotografias: usa as da fototeca do telemóvel (Fotografias no iPhone, galeria no Android) e só guarda pequenas miniaturas. Só ficam guardadas no SnapSpot as fotografias que não estão na fototeca (tiradas na app sem serem gravadas lá, ou recebidas de outra app).
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="A lista: foto, data, local, espécie e comestibilidade de cada colheita." loading="lazy"><figcaption>A lista: foto, data, local, espécie e comestibilidade de cada colheita.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Mais ações: adicionar fotos e limpar (duplicados, fotos sem cogumelo)." loading="lazy"><figcaption>Mais ações: adicionar fotos e limpar (duplicados, fotos sem cogumelo).</figcaption></figure>

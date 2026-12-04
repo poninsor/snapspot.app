@@ -107,6 +107,8 @@ Die Bestimmung beruht auf einem **spezialisierten Modell**, trainiert mit Tausen
 
 Jedes Foto mit Ortsangabe wird zum Spot. Blättern Sie im Raster oder in der Liste, filtern Sie nach Zeitraum, Art, Jahr oder Essbarkeit, gruppieren Sie die Fotos desselben Pilzes, setzen Sie Markierungen (Auto, Wasserstelle, Hütte, markanter Baum, Aussicht) und fügen Sie Fotos aus Ihrer Mediathek, einem Album oder von einem anderen Telefon hinzu. Jedes Foto behält Ort, Datum, das Wetter der Vortage und einen Wachstumsindex als Hinweis.
 
+**Und der Speicherplatz?** SnapSpot kopiert Ihre Fotos nicht: Die App nutzt die Fotos der Mediathek des Telefons (Fotos auf dem iPhone, Galerie unter Android) und behält nur kleine Miniaturen. Nur Fotos, die nicht in der Mediathek sind (in der App aufgenommen, ohne dort gesichert zu werden, oder aus einer anderen App), bleiben in SnapSpot.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="Die Liste: Foto, Datum, Ort, Art und Essbarkeit jedes Fundes." loading="lazy"><figcaption>Die Liste: Foto, Datum, Ort, Art und Essbarkeit jedes Fundes.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Weitere Aktionen: Fotos hinzufügen und aufräumen (Duplikate, Fotos ohne Pilz)." loading="lazy"><figcaption>Weitere Aktionen: Fotos hinzufügen und aufräumen (Duplikate, Fotos ohne Pilz).</figcaption></figure>

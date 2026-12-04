@@ -170,5 +170,6 @@
 "c_aide": "Centrum pomocy: przewodnik i tematy.",
 "c_sombre": "Tryb ciemny na mapie.",
 "c_paycarte": "Mapa w poziomie: karty w pasku po lewej, przyciski po prawej.",
-"c_paycueil": "Karta Znaleziska w poziomie, z filtrami w etykietach."
+"c_paycueil": "Karta Znaleziska w poziomie, z filtrami w etykietach.",
+"mem_store": "**A miejsce w pamięci?** SnapSpot nie kopiuje Twoich zdjęć: korzysta z tych w bibliotece telefonu (Zdjęcia na iPhonie, galeria na Androidzie) i przechowuje tylko małe miniatury. W SnapSpot zostają tylko zdjęcia, których nie ma w bibliotece (zrobione w aplikacji bez zapisania ich tam lub otrzymane z innej aplikacji)."
 }

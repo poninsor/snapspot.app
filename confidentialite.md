@@ -7,7 +7,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité de SnapSpot
 
-*Dernière mise à jour : 2 décembre 2026*
+*Dernière mise à jour : 4 décembre 2026*
 
 SnapSpot, pour iPhone et Android, est développée par Ponin Sor (« nous »). Cette page indique quelles données l'app
 utilise, où elles restent et quels services elle contacte.
@@ -26,8 +26,8 @@ Ces données sont traitées uniquement sur l'appareil. Chaque accès demande vot
 - **Position** : carte, guidage vers un spot, placement d'un spot, enregistrement des parcours. En arrière-plan,
   seulement pendant un parcours que vous avez démarré (sur Android, une notification le signale), et pour vous prévenir
   si vous semblez avoir oublié de l'arrêter.
-- **Photos** : la date et la position de vos photos de cueillette servent à les placer sur la carte ; l'app en garde
-  des miniatures. Les photos prises dans SnapSpot sont ajoutées à votre photothèque si vous l'acceptez.
+- **Photos** : la date et la position de vos photos de cueillette servent à les placer sur la carte. L'app lit les
+  photos de votre photothèque sans les copier et n'en garde que des miniatures. Les photos prises dans SnapSpot sont ajoutées à votre photothèque si vous l'acceptez.
 - **Caméra** : photo de cueillette, identification en direct, réalité augmentée. Les images sont analysées sur le
   téléphone et ne sont pas conservées, sauf la photo que vous prenez.
 - **Mouvement** : le baromètre et le podomètre mesurent le dénivelé et les pas. Sur Android, la reconnaissance

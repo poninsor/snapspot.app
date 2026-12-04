@@ -7,7 +7,7 @@ title: Política de privacidad
 
 # Política de privacidad de SnapSpot
 
-*Última actualización: 2 de diciembre de 2026*
+*Última actualización: 4 de diciembre de 2026*
 
 SnapSpot, para iPhone y Android, está desarrollada por Ponin Sor («nosotros»). Esta página explica qué datos usa la app, dónde se quedan y qué servicios contacta.
 
@@ -22,7 +22,7 @@ SnapSpot, para iPhone y Android, está desarrollada por Ponin Sor («nosotros»)
 Estos datos se tratan únicamente en el dispositivo. Cada acceso requiere tu permiso, que puedes retirar en cualquier momento en los ajustes del teléfono.
 
 - **Ubicación**: mapa, guiado hacia un spot, colocación de un spot, grabación de recorridos. En segundo plano, solo durante un recorrido que hayas iniciado (en Android, una notificación lo indica) y para avisarte si parece que has olvidado detenerlo.
-- **Fotos**: la fecha y la ubicación de tus fotos de recolección sirven para situarlas en el mapa; la app guarda miniaturas. Las fotos tomadas en SnapSpot se añaden a tu fototeca si lo aceptas.
+- **Fotos**: la fecha y la ubicación de tus fotos de recolección sirven para situarlas en el mapa. La app lee las fotos de tu fototeca sin copiarlas y solo guarda miniaturas. Las fotos tomadas en SnapSpot se añaden a tu fototeca si lo aceptas.
 - **Cámara**: foto de recolección, identificación en directo, realidad aumentada. Las imágenes se analizan en el teléfono y no se conservan, salvo la foto que tomas.
 - **Movimiento**: el barómetro y el podómetro miden el desnivel y los pasos. En Android, el reconocimiento de actividad y el Bluetooth, opcionales, detectan un trayecto en coche para proponer detener el recorrido.
 - **Salud** (HealthKit en iPhone, Health Connect en Android): si activas la opción, tus paseos se guardan allí como senderismo (trazado, distancia, desnivel). SnapSpot **no lee ningún dato de salud**; lo que escribe nunca se usa para publicidad ni se comunica a nadie.

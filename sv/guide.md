@@ -107,6 +107,8 @@ Artbestämningen bygger på en **specialiserad modell**, tränad på tusentals f
 
 Varje geotaggat foto blir ett ställe. Bläddra i rutnät eller lista, filtrera på period, art, år eller ätlighet, gruppera fotona av samma svamp, sätt ut markeringar (bil, vattenpunkt, stuga, märkligt träd, utsikt) och lägg till foton från ditt bildbibliotek, ett album eller en annan telefon. Varje foto behåller plats, datum, vädret dagarna före och ett vägledande tillväxtindex.
 
+**Och lagringsutrymmet?** SnapSpot kopierar inte dina bilder: appen använder dem i telefonens bildbibliotek (Bilder på iPhone, galleriet på Android) och sparar bara små miniatyrer. Bara bilder som inte finns i biblioteket (tagna i appen utan att sparas där, eller från en annan app) sparas i SnapSpot.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="Listan: foto, datum, plats, art och ätlighet för varje fynd." loading="lazy"><figcaption>Listan: foto, datum, plats, art och ätlighet för varje fynd.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Fler åtgärder: lägg till foton och städa (dubbletter, foton utan svamp)." loading="lazy"><figcaption>Fler åtgärder: lägg till foton och städa (dubbletter, foton utan svamp).</figcaption></figure>

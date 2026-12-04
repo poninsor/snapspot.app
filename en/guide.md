@@ -107,6 +107,8 @@ Over 200 sheets, available offline: seasons, habitats, edibility, dangerous look
 
 Every geotagged photo becomes a spot. Browse them in a grid or a list, filter by period, species, year or edibility, group the photos of the same mushroom, add markers (car, water point, hut, remarkable tree, viewpoint) and add photos from your photo library, an album or another phone. Each photo keeps its place, its date, the weather of the previous days and an indicative growth-conditions index.
 
+**What about storage space?** SnapSpot does not copy your photos: it uses the ones in the phone's photo library (Photos on iPhone, gallery on Android) and keeps only small thumbnails. Only photos that are not in the library (taken in the app without being saved there, or received from another app) are kept in SnapSpot.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="The list: photo, date, place, species and edibility of each find." loading="lazy"><figcaption>The list: photo, date, place, species and edibility of each find.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="More actions: add photos and clean up (duplicates, photos without a mushroom)." loading="lazy"><figcaption>More actions: add photos and clean up (duplicates, photos without a mushroom).</figcaption></figure>

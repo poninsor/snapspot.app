@@ -135,6 +135,10 @@ comestibilité, regroupez les photos d'un même champignon, posez des repères (
 remarquable, panorama) et ajoutez des photos depuis votre photothèque, un album ou un autre téléphone. Chaque photo
 garde son lieu, sa date, la météo des jours précédents et un indice indicatif de conditions de pousse.
 
+**Et la place occupée ?** SnapSpot ne copie pas vos photos : il utilise celles de la photothèque du téléphone (app
+Photos sur iPhone, galerie sur Android) et n'en garde que de petites miniatures. Seules les photos absentes de la
+photothèque (prises dans l'app sans y être enregistrées, ou reçues d'une autre app) sont gardées dans SnapSpot.
+
 <div class="shots">
 <figure><img src="images/cueillettes-liste.jpg" alt="La liste : photo, date, lieu, espèce et comestibilité de chaque cueillette" loading="lazy"><figcaption>La liste : photo, date, lieu, espèce et comestibilité de chaque cueillette.</figcaption></figure>
 <figure><img src="images/cueillettes-plus.jpg" alt="Plus d'actions : ajouter des photos et nettoyer (doublons, photos sans champignon)" loading="lazy"><figcaption>Plus d'actions : ajouter des photos et nettoyer (doublons, photos sans champignon).</figcaption></figure>

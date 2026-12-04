@@ -170,5 +170,6 @@
 "c_aide": "Il centro assistenza: visita guidata e temi.",
 "c_sombre": "La modalità scura sulla mappa.",
 "c_paycarte": "La mappa in orizzontale: schede in barra a sinistra, pulsanti a destra.",
-"c_paycueil": "La scheda Raccolte in orizzontale, con i suoi filtri a pillole."
+"c_paycueil": "La scheda Raccolte in orizzontale, con i suoi filtri a pillole.",
+"mem_store": "**E lo spazio occupato?** SnapSpot non copia le tue foto: usa quelle della libreria del telefono (Foto su iPhone, galleria su Android) e ne conserva solo piccole miniature. Restano in SnapSpot solo le foto assenti dalla libreria (scattate nell'app senza salvarle lì, o ricevute da un'altra app)."
 }

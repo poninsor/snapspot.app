@@ -7,7 +7,7 @@ title: Polityka prywatności
 
 # Polityka prywatności SnapSpot
 
-*Ostatnia aktualizacja: 2 grudnia 2026*
+*Ostatnia aktualizacja: 4 grudnia 2026*
 
 SnapSpot na iPhone'a i Androida rozwija Ponin Sor („my”). Ta strona wyjaśnia, jakich danych używa aplikacja, gdzie one pozostają i z jakimi usługami się łączy.
 
@@ -22,7 +22,7 @@ SnapSpot na iPhone'a i Androida rozwija Ponin Sor („my”). Ta strona wyjaśni
 Te dane są przetwarzane wyłącznie na urządzeniu. Każdy dostęp wymaga Twojej zgody, którą możesz w każdej chwili wycofać w ustawieniach telefonu.
 
 - **Lokalizacja**: mapa, prowadzenie do miejsca, dodawanie miejsca, nagrywanie tras. W tle tylko podczas trasy, którą rozpocząłeś (na Androidzie sygnalizuje to powiadomienie), oraz by ostrzec Cię, jeśli wygląda na to, że zapomniałeś ją zatrzymać.
-- **Zdjęcia**: data i lokalizacja zdjęć ze zbiorów służą do umieszczenia ich na mapie; aplikacja przechowuje miniatury. Zdjęcia zrobione w SnapSpot są dodawane do Twojej biblioteki, jeśli się zgodzisz.
+- **Zdjęcia**: data i lokalizacja zdjęć ze zbiorów służą do umieszczenia ich na mapie. Aplikacja odczytuje zdjęcia z Twojej biblioteki bez ich kopiowania i przechowuje tylko miniatury. Zdjęcia zrobione w SnapSpot są dodawane do Twojej biblioteki, jeśli się zgodzisz.
 - **Aparat**: zdjęcie zbiorów, rozpoznawanie na żywo, rzeczywistość rozszerzona. Obrazy są analizowane na telefonie i nie są zachowywane, z wyjątkiem zrobionego przez Ciebie zdjęcia.
 - **Ruch**: barometr i krokomierz mierzą przewyższenie i kroki. Na Androidzie rozpoznawanie aktywności i Bluetooth, oba opcjonalne, wykrywają jazdę samochodem, by zaproponować zatrzymanie trasy.
 - **Zdrowie** (HealthKit na iPhonie, Health Connect na Androidzie): jeśli włączysz tę opcję, Twoje spacery są tam zapisywane jako wędrówki (ślad, dystans, przewyższenie). SnapSpot **nie odczytuje żadnych danych o zdrowiu**; to, co zapisuje, nigdy nie służy reklamie i nie jest nikomu przekazywane.

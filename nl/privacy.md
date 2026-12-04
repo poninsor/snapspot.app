@@ -7,7 +7,7 @@ title: Privacybeleid
 
 # Privacybeleid van SnapSpot
 
-*Laatst bijgewerkt: 2 december 2026*
+*Laatst bijgewerkt: 4 december 2026*
 
 SnapSpot, voor iPhone en Android, wordt ontwikkeld door Ponin Sor (‘wij’). Deze pagina legt uit welke gegevens de app gebruikt, waar ze blijven en welke diensten ze benadert.
 
@@ -22,7 +22,7 @@ SnapSpot, voor iPhone en Android, wordt ontwikkeld door Ponin Sor (‘wij’). D
 Deze gegevens worden alleen op het apparaat verwerkt. Elke toegang vraagt je toestemming, die je op elk moment kunt intrekken in de instellingen van de telefoon.
 
 - **Locatie**: kaart, begeleiding naar een spot, een spot plaatsen, tochten opnemen. Op de achtergrond alleen tijdens een tocht die je zelf hebt gestart (op Android meldt een melding dat) en om je te waarschuwen als je die lijkt te zijn vergeten te stoppen.
-- **Foto's**: de datum en locatie van je pluk-foto's dienen om ze op de kaart te plaatsen; de app bewaart miniaturen. Foto's die je in SnapSpot maakt, worden aan je fotobibliotheek toegevoegd als je dat goedkeurt.
+- **Foto's**: de datum en locatie van je pluk-foto's dienen om ze op de kaart te plaatsen. De app leest de foto's in je bibliotheek zonder ze te kopiëren en bewaart alleen miniaturen. Foto's die je in SnapSpot maakt, worden aan je fotobibliotheek toegevoegd als je dat goedkeurt.
 - **Camera**: pluk-foto, live herkenning, augmented reality. De beelden worden op de telefoon geanalyseerd en niet bewaard, behalve de foto die je maakt.
 - **Beweging**: de barometer en stappenteller meten hoogteverschil en stappen. Op Android detecteren activiteitsherkenning en Bluetooth, beide optioneel, een autorit om voor te stellen de tocht te stoppen.
 - **Gezondheid** (HealthKit op iPhone, Health Connect op Android): als je de optie inschakelt, worden je wandelingen daar opgeslagen als hikes (route, afstand, hoogteverschil). SnapSpot **leest geen gezondheidsgegevens**; wat de app schrijft wordt nooit voor advertenties gebruikt en met niemand gedeeld.

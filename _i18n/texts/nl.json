@@ -60,7 +60,6 @@
 "foot_priv": "Privacybeleid",
 "foot_support": "Ondersteuning",
 "contact": "Contact:",
-
 "g_title": "Gids van SnapSpot",
 "g_intro": "Alle functies van de app, in detail. SnapSpot bestaat op iPhone en Android, met dezelfde functies: de schermafbeeldingen, gemaakt op iPhone, zien er op Android vrijwel hetzelfde uit. De app volgt de lichte of donkere modus van de telefoon, en de schermafbeeldingen wisselen beide af.",
 "back": "Terug naar de startpagina",
@@ -171,5 +170,6 @@
 "c_aide": "Het hulpcentrum: rondleiding en thema's.",
 "c_sombre": "De donkere modus op de kaart.",
 "c_paycarte": "De kaart liggend: tabbladen als balk links, knoppen rechts.",
-"c_paycueil": "Het tabblad Vondsten liggend, met zijn filterchips."
+"c_paycueil": "Het tabblad Vondsten liggend, met zijn filterchips.",
+"mem_store": "**En de opslagruimte?** SnapSpot kopieert je foto's niet: de app gebruikt die uit de fotobibliotheek van de telefoon (Foto's op iPhone, galerij op Android) en bewaart alleen kleine miniaturen. Alleen foto's die niet in de bibliotheek staan (in de app gemaakt zonder ze daar te bewaren, of uit een andere app), blijven in SnapSpot."
 }

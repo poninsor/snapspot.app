@@ -170,5 +170,6 @@
 "c_aide": "El centro de ayuda: visita guiada y temas.",
 "c_sombre": "El modo oscuro en el mapa.",
 "c_paycarte": "El mapa en horizontal: pestañas en barra a la izquierda, botones a la derecha.",
-"c_paycueil": "La pestaña Recolecciones en horizontal, con sus filtros en chips."
+"c_paycueil": "La pestaña Recolecciones en horizontal, con sus filtros en chips.",
+"mem_store": "**¿Y el espacio ocupado?** SnapSpot no copia tus fotos: usa las de la fototeca del teléfono (Fotos en iPhone, galería en Android) y solo guarda pequeñas miniaturas. Solo se guardan en SnapSpot las fotos que no están en la fototeca (tomadas en la app sin guardarlas allí, o recibidas de otra app)."
 }

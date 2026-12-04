@@ -60,7 +60,6 @@
 "foot_priv": "Integritetspolicy",
 "foot_support": "Support",
 "contact": "Kontakt:",
-
 "g_title": "Guide till SnapSpot",
 "g_intro": "Alla appens funktioner, i detalj. SnapSpot finns för iPhone och Android, med samma funktioner: skärmbilderna, tagna på iPhone, ser nästan likadana ut på Android. Appen följer telefonens ljusa eller mörka läge, och skärmbilderna växlar mellan båda.",
 "back": "Tillbaka till startsidan",
@@ -171,5 +170,6 @@
 "c_aide": "Hjälpcentret: guidad rundtur och ämnen.",
 "c_sombre": "Mörkt läge på kartan.",
 "c_paycarte": "Kartan liggande: flikar som list till vänster, knappar till höger.",
-"c_paycueil": "Fliken Fynd liggande, med sina filterchips."
+"c_paycueil": "Fliken Fynd liggande, med sina filterchips.",
+"mem_store": "**Och lagringsutrymmet?** SnapSpot kopierar inte dina bilder: appen använder dem i telefonens bildbibliotek (Bilder på iPhone, galleriet på Android) och sparar bara små miniatyrer. Bara bilder som inte finns i biblioteket (tagna i appen utan att sparas där, eller från en annan app) sparas i SnapSpot."
 }

@@ -1,7 +1,7 @@
 {
 "title": "Informativa sulla privacy",
 "h1": "Informativa sulla privacy di SnapSpot",
-"updated": "Ultimo aggiornamento: 2 dicembre 2026",
+"updated": "Ultimo aggiornamento: 4 dicembre 2026",
 "intro": "SnapSpot, per iPhone e Android, è sviluppata da Ponin Sor («noi»). Questa pagina spiega quali dati usa l'app, dove restano e quali servizi contatta.",
 "h_brief": "In breve",
 "b1": "**Non raccogliamo alcun dato**: niente account, pubblicità, tracciamento o statistiche d'uso.",
@@ -10,7 +10,7 @@
 "h_phone": "Sul tuo telefono",
 "phone_intro": "Questi dati sono trattati solo sul dispositivo. Ogni accesso richiede la tua autorizzazione, che puoi revocare in qualsiasi momento nelle impostazioni del telefono.",
 "p_pos": "**Posizione**: mappa, guida verso uno spot, posizionamento di uno spot, registrazione dei percorsi. In background, solo durante un percorso che hai avviato (su Android lo segnala una notifica) e per avvisarti se sembra che tu abbia dimenticato di fermarlo.",
-"p_photos": "**Foto**: la data e la posizione delle tue foto di raccolta servono a collocarle sulla mappa; l'app ne conserva le miniature. Le foto scattate in SnapSpot vengono aggiunte alla tua libreria se accetti.",
+"p_photos": "**Foto**: la data e la posizione delle tue foto di raccolta servono a collocarle sulla mappa. L'app legge le foto della tua libreria senza copiarle e ne conserva solo le miniature. Le foto scattate in SnapSpot vengono aggiunte alla tua libreria se accetti.",
 "p_cam": "**Fotocamera**: foto di raccolta, identificazione dal vivo, realtà aumentata. Le immagini sono analizzate sul telefono e non vengono conservate, tranne la foto che scatti.",
 "p_move": "**Movimento**: il barometro e il contapassi misurano il dislivello e i passi. Su Android, il riconoscimento dell'attività e il Bluetooth, facoltativi, rilevano un tragitto in auto per proporre di fermare il percorso.",
 "p_health": "**Salute** (HealthKit su iPhone, Health Connect su Android): se attivi l'opzione, le tue passeggiate vi sono registrate come escursioni (tracciato, distanza, dislivello). SnapSpot **non legge alcun dato sanitario**; ciò che scrive non è mai usato per la pubblicità né comunicato a nessuno.",
