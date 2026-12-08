@@ -1,6 +1,7 @@
 title: "SnapSpot : Champis & Randos"
-description: L'app des cueilleurs de champignons, même sans réseau.
+description: "L'app des cueilleurs de champignons, même sans réseau."
 lang: fr
 theme: jekyll-theme-minimal
 url: https://poninsor.github.io
 baseurl: /snapspot.app
+# Titre, description et en-tête par langue : _data/langs.yml, utilisés par _layouts/default.html.

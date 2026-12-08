@@ -1,0 +1,60 @@
+{%- comment -%}
+  Modèle de page propre au site (base : _layouts/default.html de jekyll-theme-minimal v0.2.0). Différences : langue,
+  titre, description, aperçus de partage et en-tête pris dans la langue de la page (_data/langs.yml) ; balises
+  canonical, hreflang et x-default calculées par _includes/page-path.html ; pas de lien vers le dépôt ni de pseudo.
+{%- endcomment -%}
+{%- assign pid = page.page_id | default: "home" -%}
+{%- assign plang = page.lang | default: site.lang -%}
+{%- assign L = site.data.langs | where: "code", plang | first -%}
+{%- assign FR = site.data.langs | first -%}
+{%- if page.title contains "SnapSpot" -%}{%- assign full_title = page.title -%}{%- else -%}{%- assign full_title = page.title | append: " | SnapSpot" -%}{%- endif -%}
+{%- assign desc = page.description | default: L.desc[pid] | default: L.tagline -%}
+{%- include page-path.html lang=L pid=pid -%}{%- assign self_url = path | absolute_url -%}
+{%- include page-path.html lang=L pid="home" -%}{%- assign home_url = path | relative_url -%}
+<!DOCTYPE html>
+<html lang="{{ plang }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ full_title | escape }}</title>
+    <meta name="description" content="{{ desc | escape }}">
+    <link rel="canonical" href="{{ self_url }}">
+{%- for l in site.data.langs %}
+{%- include page-path.html lang=l pid=pid %}
+    <link rel="alternate" hreflang="{{ l.code }}" href="{{ path | absolute_url }}">
+{%- endfor %}
+{%- include page-path.html lang=FR pid=pid %}
+    <link rel="alternate" hreflang="x-default" href="{{ path | absolute_url }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ L.app | escape }}">
+    <meta property="og:title" content="{{ full_title | escape }}">
+    <meta property="og:description" content="{{ desc | escape }}">
+    <meta property="og:url" content="{{ self_url }}">
+    <meta property="og:locale" content="{{ L.locale }}">
+    <meta property="og:image" content="{{ '/images/app-icon.png' | absolute_url }}">
+    <meta property="og:image:width" content="256">
+    <meta property="og:image:height" content="256">
+    <meta name="twitter:card" content="summary">
+    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+    <link rel="icon" type="image/png" href="{{ '/images/favicon.png' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1><a href="{{ home_url }}">{{ L.app }}</a></h1>
+        <p>{{ L.tagline }}</p>
+      </header>
+      <section>
+
+      {{ content }}
+
+      </section>
+      <footer>
+        <p><small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
+      </footer>
+    </div>
+    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
+  </body>
+</html>

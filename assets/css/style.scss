@@ -19,9 +19,6 @@
 .steps img { width: 100%; border-radius: 14px; border: 1px solid #ddd; }
 .steps figcaption { font-size: 0.9em; margin-top: 6px; line-height: 1.35; }
 
-/* Le dépôt ne contient que les pages du site : ni lien vers lui, ni pseudo GitHub. */
-header p.view, footer p:first-child { display: none; }
-
 .langs { font-size: 0.85em; margin: 0 0 14px; color: #666; }
 
 .wide { display: flex; flex-wrap: wrap; gap: 14px; margin: 18px 0; }

@@ -1,9 +1,111 @@
-- {code: fr, name: Français, prefix: ""}
-- {code: en, name: English, prefix: "/en"}
-- {code: de, name: Deutsch, prefix: "/de"}
-- {code: es, name: Español, prefix: "/es"}
-- {code: it, name: Italiano, prefix: "/it"}
-- {code: pt-PT, name: Português, prefix: "/pt"}
-- {code: nl, name: Nederlands, prefix: "/nl"}
-- {code: pl, name: Polski, prefix: "/pl"}
-- {code: sv, name: Svenska, prefix: "/sv"}
+# Une entrée par langue : code (hreflang, lang), nom affiché, préfixe d'adresse, locale Open Graph, nom de l'app,
+# slogan (en-tête de page) et description de chaque page (balise meta description, aperçus de partage).
+# Les adresses des pages se calculent une seule fois, dans _includes/page-path.html.
+
+- code: fr
+  name: Français
+  prefix: ""
+  locale: fr_FR
+  app: "SnapSpot : Champis & Randos"
+  tagline: "L'app des cueilleurs de champignons, même sans réseau."
+  desc:
+    home: "Prospecter, identifier, mémoriser et retrouver vos coins à champignons, sur iPhone et Android, même sans réseau. Vos données restent sur votre téléphone."
+    guide: "Le guide complet de SnapSpot : cartes et indice de pousse, identification hors ligne, cueillettes, guidage en réalité augmentée, balades et randonnées."
+    privacy: "Politique de confidentialité de SnapSpot : ce qui reste sur votre téléphone et les services publics que l'app contacte."
+    support: "Assistance SnapSpot : réponses aux questions fréquentes, dépannage, sécurité et contact."
+
+- code: en
+  name: English
+  prefix: "/en"
+  locale: en_GB
+  app: "SnapSpot: Mushrooms & Hikes"
+  tagline: "The mushroom forager's app, even without a network."
+  desc:
+    home: "Scout, identify, record and find your mushroom spots again, on iPhone and Android, even without a network. Your data stays on your phone."
+    guide: "The complete SnapSpot guide: maps and growth index, offline identification, finds, augmented-reality guidance, walks and hikes."
+    privacy: "SnapSpot privacy policy: what stays on your phone and the public services the app contacts."
+    support: "SnapSpot support: answers to common questions, troubleshooting, safety and contact."
+
+- code: de
+  name: Deutsch
+  prefix: "/de"
+  locale: de_DE
+  app: "SnapSpot: Pilze & Wandern"
+  tagline: "Die App für Pilzsammler, auch ohne Netz."
+  desc:
+    home: "Erkunden, bestimmen, festhalten und Ihre Pilzplätze wiederfinden, auf iPhone und Android, auch ohne Netz. Ihre Daten bleiben auf Ihrem Telefon."
+    guide: "Die vollständige SnapSpot-Anleitung: Karten und Wachstumsindex, Offline-Bestimmung, Funde, Navigation mit Augmented Reality, Touren und Wanderungen."
+    privacy: "Datenschutzerklärung von SnapSpot: was auf Ihrem Telefon bleibt und welche öffentlichen Dienste die App kontaktiert."
+    support: "SnapSpot-Support: Antworten auf häufige Fragen, Fehlerbehebung, Sicherheit und Kontakt."
+
+- code: es
+  name: Español
+  prefix: "/es"
+  locale: es_ES
+  app: "SnapSpot: Setas y Rutas"
+  tagline: "La app de los recolectores de setas, incluso sin cobertura."
+  desc:
+    home: "Explora, identifica, guarda y vuelve a encontrar tus rincones de setas, en iPhone y Android, incluso sin cobertura. Tus datos se quedan en tu teléfono."
+    guide: "La guía completa de SnapSpot: mapas e índice de crecimiento, identificación sin conexión, recolecciones, guiado en realidad aumentada, salidas y rutas."
+    privacy: "Política de privacidad de SnapSpot: lo que se queda en tu teléfono y los servicios públicos que contacta la app."
+    support: "Asistencia de SnapSpot: respuestas a preguntas frecuentes, solución de problemas, seguridad y contacto."
+
+- code: it
+  name: Italiano
+  prefix: "/it"
+  locale: it_IT
+  app: "SnapSpot: Funghi e Sentieri"
+  tagline: "L'app dei cercatori di funghi, anche senza rete."
+  desc:
+    home: "Esplora, identifica, memorizza e ritrova i tuoi posti dei funghi, su iPhone e Android, anche senza rete. I tuoi dati restano sul tuo telefono."
+    guide: "La guida completa di SnapSpot: mappe e indice di crescita, identificazione offline, raccolte, guida in realtà aumentata, uscite ed escursioni."
+    privacy: "Informativa sulla privacy di SnapSpot: cosa resta sul tuo telefono e quali servizi pubblici contatta l'app."
+    support: "Assistenza SnapSpot: risposte alle domande frequenti, risoluzione dei problemi, sicurezza e contatti."
+
+- code: pt-PT
+  name: Português
+  prefix: "/pt"
+  locale: pt_PT
+  app: "SnapSpot: Cogumelos e Trilhos"
+  tagline: "A app dos apanhadores de cogumelos, mesmo sem rede."
+  desc:
+    home: "Explore, identifique, memorize e reencontre os seus cantinhos de cogumelos, no iPhone e no Android, mesmo sem rede. Os seus dados ficam no seu telemóvel."
+    guide: "O guia completo do SnapSpot: mapas e índice de crescimento, identificação sem rede, apanhas, orientação em realidade aumentada, passeios e caminhadas."
+    privacy: "Política de privacidade do SnapSpot: o que fica no seu telemóvel e os serviços públicos que a app contacta."
+    support: "Assistência SnapSpot: respostas às perguntas frequentes, resolução de problemas, segurança e contacto."
+
+- code: nl
+  name: Nederlands
+  prefix: "/nl"
+  locale: nl_NL
+  app: "SnapSpot: Paddenstoelen"
+  tagline: "De app voor paddenstoelenplukkers, ook zonder netwerk."
+  desc:
+    home: "Verken, herken, bewaar en vind je paddenstoelenplekken terug, op iPhone en Android, ook zonder netwerk. Je gegevens blijven op je telefoon."
+    guide: "De volledige SnapSpot-handleiding: kaarten en groei-index, offline herkenning, vondsten, navigatie met augmented reality, tochten en wandelingen."
+    privacy: "Privacybeleid van SnapSpot: wat op je telefoon blijft en welke openbare diensten de app benadert."
+    support: "SnapSpot-ondersteuning: antwoorden op veelgestelde vragen, probleemoplossing, veiligheid en contact."
+
+- code: pl
+  name: Polski
+  prefix: "/pl"
+  locale: pl_PL
+  app: "SnapSpot: Grzyby i Szlaki"
+  tagline: "Aplikacja dla grzybiarzy, także bez sieci."
+  desc:
+    home: "Szukaj, rozpoznawaj, zapamiętuj i odnajduj swoje miejsca grzybowe, na iPhonie i Androidzie, także bez sieci. Twoje dane zostają na Twoim telefonie."
+    guide: "Pełny przewodnik po SnapSpot: mapy i wskaźnik wzrostu, rozpoznawanie offline, znaleziska, nawigacja w rzeczywistości rozszerzonej, wycieczki i wędrówki."
+    privacy: "Polityka prywatności SnapSpot: co zostaje na Twoim telefonie i z jakimi usługami publicznymi łączy się aplikacja."
+    support: "Pomoc SnapSpot: odpowiedzi na częste pytania, rozwiązywanie problemów, bezpieczeństwo i kontakt."
+
+- code: sv
+  name: Svenska
+  prefix: "/sv"
+  locale: sv_SE
+  app: "SnapSpot: Svamp & Vandring"
+  tagline: "Appen för svampplockare, även utan nät."
+  desc:
+    home: "Spana, artbestäm, spara och hitta tillbaka till dina svampställen, på iPhone och Android, även utan nät. Dina data stannar på din telefon."
+    guide: "Den kompletta SnapSpot-guiden: kartor och tillväxtindex, artbestämning offline, fynd, vägledning med förstärkt verklighet, turer och vandringar."
+    privacy: "SnapSpots integritetspolicy: vad som stannar på din telefon och vilka offentliga tjänster appen kontaktar."
+    support: "SnapSpot-support: svar på vanliga frågor, felsökning, säkerhet och kontakt."

@@ -1,0 +1,21 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- comment -%} Plan du site : 4 pages × 9 langues, mêmes adresses que canonical et hreflang (_includes/page-path.html). {%- endcomment %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- assign pids = "home,guide,privacy,support" | split: "," -%}
+{%- for pid in pids -%}
+{%- for l in site.data.langs %}
+{%- include page-path.html lang=l pid=pid %}
+  <url>
+    <loc>{{ path | absolute_url }}</loc>
+{%- for a in site.data.langs %}
+{%- include page-path.html lang=a pid=pid %}
+    <xhtml:link rel="alternate" hreflang="{{ a.code }}" href="{{ path | absolute_url }}"/>
+{%- endfor %}
+  </url>
+{%- endfor -%}
+{%- endfor %}
+</urlset>

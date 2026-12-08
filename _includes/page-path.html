@@ -1,0 +1,20 @@
+{%- comment -%}
+  Seule table des adresses du site. Entrées : include.lang (une entrée de site.data.langs), include.pid (home, guide,
+  privacy, support). Sortie : la variable path (sans baseurl), utilisée par le sélecteur de langue, les hreflang, la
+  balise canonical et le sitemap. Une nouvelle page s'ajoute ici et nulle part ailleurs.
+{%- endcomment -%}
+{%- if include.lang.code == "fr" -%}
+  {%- case include.pid -%}
+    {%- when "guide" -%}{%- assign path = "/guide" -%}
+    {%- when "privacy" -%}{%- assign path = "/confidentialite" -%}
+    {%- when "support" -%}{%- assign path = "/assistance" -%}
+    {%- else -%}{%- assign path = "/" -%}
+  {%- endcase -%}
+{%- else -%}
+  {%- case include.pid -%}
+    {%- when "guide" -%}{%- assign path = include.lang.prefix | append: "/guide" -%}
+    {%- when "privacy" -%}{%- assign path = include.lang.prefix | append: "/privacy" -%}
+    {%- when "support" -%}{%- assign path = include.lang.prefix | append: "/support" -%}
+    {%- else -%}{%- assign path = include.lang.prefix | append: "/" -%}
+  {%- endcase -%}
+{%- endif -%}
