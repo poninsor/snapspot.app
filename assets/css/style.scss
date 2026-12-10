@@ -59,3 +59,8 @@ details { border-bottom: 1px solid rgba(127,127,127,.25); padding: 10px 0; }
 details summary { cursor: pointer; font-weight: 600; }
 details p { margin: 8px 0 4px; }
 .footer-links { margin-top: 30px; font-size: 0.9em; }
+.shots.watch figure { max-width: 210px; }
+.shots.watch img { border-radius: 32px; border: none; background: #000; }
+.pro-note { font-size: 0.9em; color: #666; margin: -12px 0 26px; }
+details table { font-size: 0.85em; margin-top: 10px; }
+details table td:first-child { font-weight: 600; }

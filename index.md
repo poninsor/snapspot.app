@@ -7,10 +7,11 @@ title: "SnapSpot : Champis & Randos"
 
 # <img class="app-icon" src="images/app-icon.png" alt=""> SnapSpot : Champis & Randos
 
-<p class="hero">Vos coins. Vos cueillettes.<br>À vous seuls.</p>
+<p class="hero">Apprenez la cueillette.<br>Gardez vos coins.</p>
 
-<p class="lead"><b>Prospecter, identifier, mémoriser et retrouver.</b> Le compagnon de terrain du cueilleur de
-champignons, sur iPhone et Android. Même sans réseau.</p>
+<p class="lead"><b>Le guide pour bien débuter, le carnet pour ne rien oublier.</b> SnapSpot vous apprend à chercher et
+à reconnaître les champignons, puis garde vos meilleurs coins et vous y ramène, même au poignet. Sur iPhone et Android,
+même sans réseau.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="images/stores/appstore-fr.svg" alt="Télécharger sur l'App Store"></a>
@@ -29,12 +30,29 @@ champignons, sur iPhone et Android. Même sans réseau.</p>
 
 <p class="caption">Retrouver un ancien spot en réalité augmentée : le sonar s'élargit au sol, à la taille réelle de la zone.</p>
 
+## Apprenez à cueillir sans danger
+
+Le **guide du cueilleur** reprend tout depuis le début : où et quand chercher, comment lire une forêt, et les règles
+d'or pour ne jamais se mettre en danger. **96 espèces à connaître**, de « facile » à « avec un expert », chacune avec
+trois gestes pour la reconnaître, son milieu, sa saison et ses sosies en face-à-face. Les **espèces dangereuses** ont
+leur chapitre, avec les confusions qui causent le plus d'accidents.
+
+Puis testez-vous : **plus de 500 questions** de quiz, une question du jour si vous le souhaitez, et un niveau qui
+grimpe de Débutant à Expert au fil des parties.
+
+<div class="shots">
+<figure><img src="images/guide-a-connaitre.jpg" alt="Le guide du cueilleur, onglet « À connaître » : les espèces de saison, avec leur comestibilité et leur difficulté" loading="lazy"><figcaption>Les espèces à chercher ce mois-ci.</figcaption></figure>
+<figure><img src="images/guide-duels.jpg" alt="Les duels à connaître : à gauche le bon champignon, à droite le piège, avec ce qui les distingue" loading="lazy"><figcaption>Les duels : le bon, et le piège.</figcaption></figure>
+<figure><img src="images/quiz-resultat.jpg" alt="Résultat d'une partie de quiz : 8 sur 10, et les espèces à réviser" loading="lazy"><figcaption>Le quiz, pour progresser.</figcaption></figure>
+</div>
+
 ## Sachez quand et où y aller
 
 Les champignons reviennent d'une année à l'autre, au même endroit et à la même période. SnapSpot vous dit **si c'est le
 bon moment** : un indice de conditions de pousse tiré de la pluie, de l'humidité et de la température du sol, que l'IA
 du téléphone explique en quelques phrases. Créez une **alerte** sur vos lieux préférés : le vendredi matin, un bulletin
-vous dit où les conditions seront favorables ce week-end, et rien n'arrive s'il n'y a rien à espérer.
+vous dit où les conditions seront favorables ce week-end, et rien n'arrive s'il n'y a rien à espérer. Et quand vous
+hésitez, **« Où aller ? »** désigne parmi vos coins celui qui s'annonce le mieux.
 
 Pour découvrir de nouveaux coins, les **cartes IGN** (forêts, essences, sols, pentes, relief) se téléchargent avant de
 partir et se lisent d'un appui long.
@@ -50,8 +68,8 @@ partir et se lisent d'un appui long.
 
 Un **modèle fait pour les champignons**, entraîné sur des milliers de photos d'espèces de France, tourne directement sur
 le téléphone, même en mode avion. Visez avec la caméra : l'app propose les espèces les plus probables, **signale les
-ressemblances dangereuses** et crée le spot. Sur nos photos de test, la bonne espèce arrive en tête **9 fois sur 10**,
-et parmi les trois premières dans près de 98 % des cas.
+ressemblances dangereuses** et crée le spot. Elle ne vous dit jamais qu'un champignon se mange : elle vous donne des
+pistes et les critères à vérifier, puis vous faites valider votre récolte.
 
 <p class="video"><video src="images/identification-direct.mp4" poster="images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -60,7 +78,8 @@ et parmi les trois premières dans près de 98 % des cas.
 ## Gardez vos coins pour vous
 
 Chaque photo devient un **spot** : lieu, date, espèce, météo des jours précédents. Retrouvez-les par espèce, par saison
-ou par année, et posez vos repères (voiture, entrée de forêt, passage). Les coins d'hier préparent la saison de demain.
+ou par année, et posez vos repères (voiture, entrée de forêt, passage). Les coins d'hier préparent la saison de demain,
+et le **bilan de saison** résume vos sorties en quelques cartes à partager.
 
 Et ils restent **à vous seuls** : aucun compte, aucun serveur SnapSpot, aucune publicité, aucun suivi. Vos photos et
 vos spots ne quittent jamais votre téléphone, sauf si vous les partagez vous-même.
@@ -85,6 +104,17 @@ la bonne direction, et une voix peut corriger votre cap.
 
 <p class="more"><a href="guide#retrouver">Tout sur le guidage →</a></p>
 
+## Et au poignet
+
+Sur **Apple Watch** et les **montres Wear OS**, le téléphone reste dans la poche. La montre vous mène au coin par des
+vibrations et des bips qui disent de quel côté tourner, affiche la carte IGN hors ligne avec votre trajet en cours, et
+pose un repère dicté d'un simple toucher. Elle peut aussi lancer l'identification.
+
+<div class="shots two watch">
+<figure><img src="images/montre-radar.jpg" alt="Sur la montre, le radar de guidage : le coin est droit devant, à 230 m" loading="lazy"><figcaption>Le radar : droit devant, à 230 m.</figcaption></figure>
+<figure><img src="images/montre-carte.jpg" alt="Sur la montre, la carte satellite IGN hors ligne, avec les spots et le trajet en cours" loading="lazy"><figcaption>La carte IGN, même sans réseau.</figcaption></figure>
+</div>
+
 ## Et aussi
 
 <ul class="tiles">
@@ -96,7 +126,48 @@ la bonne direction, et une voix peut corriger votre cap.
 <li><a href="guide#interface"><b>Simple ou Expert</b>Une interface à une main, en neuf langues, claire ou sombre.</a></li>
 </ul>
 
+<p class="pro-note">SnapSpot est gratuit. Quelques fonctions avancées font partie de <b>SnapSpot Pro</b>, un achat
+unique, sans abonnement (voir « Qu'est-ce qui est gratuit ? » ci-dessous).</p>
+
 ## Questions fréquentes
+
+<details markdown="1">
+<summary>Je débute : c'est pour moi ?</summary>
+
+Oui. Le guide du cueilleur part de zéro : où et quand chercher, les règles d'or, les espèces faciles à reconnaître et
+celles à ne jamais toucher. Le quiz vous fait progresser à votre rythme. Et quand vous aurez vos coins, SnapSpot les
+gardera pour vous.
+</details>
+
+<details markdown="1">
+<summary>Qu'est-ce qui est gratuit ?</summary>
+
+L'essentiel, sans limite de durée : le guide et le quiz, l'identification, les fiches d'espèces, vos photos et vos
+spots, la météo, le guidage, les randonnées. **SnapSpot Pro**, un achat unique sans abonnement, ajoute des fonctions
+avancées. La sécurité (comestibilité, sosies, avertissements) et vos données (sauvegarde, transfert, exports) ne sont
+jamais réservées au Pro.
+
+| | Gratuit | SnapSpot Pro |
+|---|---|---|
+| Guide du cueilleur et quiz | Complets | |
+| Identification et fiches d'espèces | Complètes, avec comestibilité et sosies | Avis rédigé par l'IA du téléphone, indices de terrain |
+| Photos, spots, sauvegarde et exports | Illimités | |
+| Météo et indice de pousse | Complets | Vos conditions idéales, espèce par espèce |
+| Alertes de pousse | 1 alerte, avec son bulletin | Jusqu'à 30 alertes |
+| « Où aller ? » | Le coin le plus prometteur | Classement complet, filtres |
+| Cartes | Carte, position, parcours | Sols, LiDAR, forêts anciennes, relief 3D, ombre selon l'heure |
+| Cartes hors ligne | 2 zones | Zones illimitées, partage de zones |
+| Guidage | Carte et boussole | Réalité augmentée, copilote vocal, bips de direction |
+| Randonnées et balades | Catalogue, suivi, guidage | Itinéraires personnels, plusieurs parcours affichés |
+| Montre | Suivi du guidage, bouton Identifier | Carte hors ligne, vibrations et sons, GPS autonome, repères |
+| Bilan de saison | Complet | |
+</details>
+
+<details markdown="1">
+<summary>Faut-il une montre ?</summary>
+
+Non, tout se fait avec le téléphone. La montre (Apple Watch ou Wear OS) est un plus pour marcher téléphone en poche.
+</details>
 
 <details markdown="1">
 <summary>Ça marche sans réseau ?</summary>

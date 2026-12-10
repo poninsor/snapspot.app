@@ -7,9 +7,9 @@
   prefix: ""
   locale: fr_FR
   app: "SnapSpot : Champis & Randos"
-  tagline: "L'app des cueilleurs de champignons, même sans réseau."
+  tagline: "De la première cueillette à vos coins secrets, même sans réseau."
   desc:
-    home: "Prospecter, identifier, mémoriser et retrouver vos coins à champignons, sur iPhone et Android, même sans réseau. Vos données restent sur votre téléphone."
+    home: "Apprenez à chercher et à reconnaître les champignons avec un guide et un quiz, puis gardez vos coins et retrouvez-les, même au poignet. iPhone et Android, même sans réseau."
     guide: "Le guide complet de SnapSpot : cartes et indice de pousse, identification hors ligne, cueillettes, guidage en réalité augmentée, balades et randonnées."
     privacy: "Politique de confidentialité de SnapSpot : ce qui reste sur votre téléphone et les services publics que l'app contacte."
     support: "Assistance SnapSpot : réponses aux questions fréquentes, dépannage, sécurité et contact."
