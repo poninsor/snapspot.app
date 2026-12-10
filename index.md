@@ -147,20 +147,23 @@ spots, la météo, le guidage, les randonnées. **SnapSpot Pro**, un achat uniqu
 avancées. La sécurité (comestibilité, sosies, avertissements) et vos données (sauvegarde, transfert, exports) ne sont
 jamais réservées au Pro.
 
-| | Gratuit | SnapSpot Pro |
-|---|---|---|
-| Guide du cueilleur et quiz | Complets | |
-| Identification et fiches d'espèces | Complètes, avec comestibilité et sosies | Avis rédigé par l'IA du téléphone, indices de terrain |
-| Photos, spots, sauvegarde et exports | Illimités | |
-| Météo et indice de pousse | Complets | Vos conditions idéales, espèce par espèce |
-| Alertes de pousse | 1 alerte, avec son bulletin | Jusqu'à 30 alertes |
-| « Où aller ? » | Le coin le plus prometteur | Classement complet, filtres |
-| Cartes | Carte, position, parcours | Sols, LiDAR, forêts anciennes, relief 3D, ombre selon l'heure |
-| Cartes hors ligne | 2 zones | Zones illimitées, partage de zones |
-| Guidage | Carte et boussole | Réalité augmentée, copilote vocal, bips de direction |
-| Randonnées et balades | Catalogue, suivi, guidage | Itinéraires personnels, plusieurs parcours affichés |
-| Montre | Suivi du guidage, bouton Identifier | Carte hors ligne, vibrations et sons, GPS autonome, repères |
-| Bilan de saison | Complet | |
+<table class="pro-table">
+<thead><tr><th>Fonction</th><th>Gratuit</th><th>SnapSpot Pro</th></tr></thead>
+<tbody>
+<tr><td>Guide du cueilleur et quiz</td><td>Complets</td><td>—</td></tr>
+<tr><td>Identification et fiches d'espèces</td><td>Complètes, avec comestibilité et sosies</td><td>Avis rédigé par l'IA du téléphone, indices de terrain</td></tr>
+<tr><td>Photos, spots, sauvegarde et exports</td><td>Illimités</td><td>—</td></tr>
+<tr><td>Météo et indice de pousse</td><td>Complets</td><td>Vos conditions idéales, espèce par espèce</td></tr>
+<tr><td>Alertes de pousse</td><td>1 alerte, avec son bulletin</td><td>Jusqu'à 30 alertes</td></tr>
+<tr><td>« Où aller ? »</td><td>Le coin le plus prometteur</td><td>Classement complet, filtres</td></tr>
+<tr><td>Cartes</td><td>Carte, position, parcours</td><td>Sols, LiDAR, forêts anciennes, relief 3D, ombre selon l'heure</td></tr>
+<tr><td>Cartes hors ligne</td><td>2 zones</td><td>Zones illimitées, partage de zones</td></tr>
+<tr><td>Guidage</td><td>Carte et boussole</td><td>Réalité augmentée, copilote vocal, bips de direction</td></tr>
+<tr><td>Randonnées et balades</td><td>Catalogue, suivi, guidage</td><td>Itinéraires personnels, plusieurs parcours affichés</td></tr>
+<tr><td>Montre</td><td>Suivi du guidage, bouton Identifier</td><td>Carte hors ligne, vibrations et sons, GPS autonome, repères</td></tr>
+<tr><td>Bilan de saison</td><td>Complet</td><td>—</td></tr>
+</tbody>
+</table>
 </details>
 
 <details markdown="1">
