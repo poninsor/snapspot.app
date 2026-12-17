@@ -51,6 +51,12 @@ Descarregue-os antes de sair, de preferência por Wi-Fi: Definições › Mapa �
 Um toque longo no mapa indica o que a camada mostra nesse local.
 </details>
 
+<details markdown="1">
+<summary>Como vejo o mapa em 3D?</summary>
+
+Abra a coluna direita do mapa (seta em baixo) e toque em **3D** (SnapSpot Pro); «Vista 2D» volta ao mapa plano. A cápsula do sol ajusta a hora da sombra e o exagero do relevo. Para o ter na floresta, mantenha «Relevo 3D (altitudes)» assinalado ao descarregar uma zona.
+</details>
+
 ## Identificação
 
 <details markdown="1">
@@ -88,7 +94,7 @@ A orientação mantém a localização 4 minutos após o bloqueio (de 1 a 30 min
 <details markdown="1">
 <summary>Como funcionam os sons da orientação?</summary>
 
-Um bipe de rumo indica se vai na direção certa (mais agudo quando se afasta, em estéreo com auscultadores), e depois um sonar acelera à medida que se aproxima. Definições › Orientação › «Compreender os sons» explica-os a brincar.
+Um bipe de rumo indica se vai na direção certa (mais agudo no rumo certo, mais grave quando se afasta, em estéreo com auscultadores), e depois um sonar acelera à medida que se aproxima. Vibrações também lhe dizem para que lado virar. Definições › Orientação › «Compreender os sons» explica-os a brincar.
 </details>
 
 <details markdown="1">
@@ -97,12 +103,38 @@ Um bipe de rumo indica se vai na direção certa (mais agudo quando se afasta, e
 Autorize a câmara. Caso contrário, passe para o modo bússola em Definições › Orientação.
 </details>
 
+<details markdown="1">
+<summary>Como instalo o SnapSpot no meu relógio?</summary>
+
+No iPhone, a partir da app Watch; no Android, a partir da Play Store do relógio Wear OS. Depois, a app abre-se sozinha no relógio quando inicia uma orientação ou um percurso. O telemóvel tem de ficar ao alcance.
+</details>
+
+## SnapSpot Pro
+
+<details markdown="1">
+<summary>Como experimento o SnapSpot Pro?</summary>
+
+Toque numa função assinalada Pro: o ecrã SnapSpot Pro propõe a compra, uma compra única sem subscrição, ou um período experimental gratuito de 14 dias, uma vez por telemóvel. No fim, o que criou continua utilizável.
+</details>
+
+<details markdown="1">
+<summary>Mudei de telemóvel: como recupero o Pro?</summary>
+
+No ecrã SnapSpot Pro, toque em **Restaurar compras**, com a mesma conta App Store ou Google Play usada na compra. Depois, o Pro funciona mesmo sem rede.
+</details>
+
 ## Os seus dados
 
 <details markdown="1">
 <summary>Como passo os meus dados para outro telemóvel?</summary>
 
 Definições › Cópia de segurança e transferência: prepare o ficheiro e envie-o (AirDrop no iPhone, partilha do sistema no Android). Abre-se no SnapSpot no outro telemóvel. Um passeio também se exporta sozinho, com as suas fotografias ou em GPX.
+</details>
+
+<details markdown="1">
+<summary>Recebo demasiadas notificações.</summary>
+
+Definições › Lembretes e notificações reúne os alertas de crescimento, a pergunta do dia, o balanço da época e os lembretes, com uma pausa que os suspende todos.
 </details>
 
 <details markdown="1">
@@ -115,6 +147,6 @@ Na app (separadores Apanhas e Passeios, Definições › Armazenamento), ou elim
 
 A identificação é **indicativa** e pode enganar-se, inclusive entre uma espécie comestível e uma espécie mortal. **Nunca consuma um cogumelo com base na app**: peça a um farmacêutico ou a uma associação micológica que o verifique.
 
-Em caso de mal-estar após comer cogumelos: ligue para o **112** ou para o Centro de Informação Antivenenos (CIAV). Guarde as sobras e uma fotografia do achado.
+Em caso de mal-estar após comer cogumelos: ligue para o **112** ou para o Centro de Informação Antivenenos (CIAV). Guarde as sobras e uma fotografia do achado. Na app, a **ficha de emergência** dá estes números offline, e a **ficha da refeição**, preparada antes de cozinhar, ajuda o profissional que lhe responde.
 
 <p class="footer-links"><a href=".">Início</a> · <a href="guide">Guia</a> · <a href="privacy">Privacidade</a></p>

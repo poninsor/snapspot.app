@@ -30,7 +30,7 @@
 "q_silent": "De navigatie zwijgt bij een vergrendeld scherm.",
 "a_silent": "De navigatie houdt de locatie 4 minuten na het vergrendelen vast (1 tot 30 minuten in Instellingen › Navigatie). Controleer ook dat de geluidsknop van het navigatiescherm niet gedempt is.",
 "q_sounds": "Hoe werken de navigatiegeluiden?",
-"a_sounds": "Een koerspiep geeft aan of je de goede kant op gaat (hoger als je afwijkt, in stereo met een koptelefoon), daarna versnelt een sonar naarmate je dichterbij komt. Instellingen › Navigatie › ‘De geluiden begrijpen’ legt ze spelenderwijs uit.",
+"a_sounds": "Een koerspiep geeft aan of je de goede kant op gaat (hoger op de goede koers, lager als je afwijkt, in stereo met een koptelefoon), daarna versnelt een sonar naarmate je dichterbij komt. Trillingen zeggen ook welke kant je op moet. Instellingen › Navigatie › ‘De geluiden begrijpen’ legt ze spelenderwijs uit.",
 "q_ar": "Augmented reality start niet.",
 "a_ar": "Sta de camera toe. Schakel anders over op de kompasmodus in Instellingen › Navigatie.",
 "h_data": "Je gegevens",
@@ -43,5 +43,17 @@
 "safety2": "Bij onwel worden na het eten van paddenstoelen: bel **112** of het Nationaal Vergiftigingen Informatie Centrum (NVIC). Bewaar de resten en een foto van de vondst.",
 "home": "Home",
 "guide": "Handleiding",
-"privacy": "Privacy"
+"privacy": "Privacy",
+"q_3d": "Hoe zie ik de kaart in 3D?",
+"a_3d": "Klap de rechterkolom van de kaart uit (pijl onderaan) en tik op **3D** (SnapSpot Pro); ‘2D-weergave’ brengt de platte kaart terug. De zonnecapsule stelt het tijdstip van de schaduw en de reliëfoverdrijving in. Om het in het bos te hebben, laat je ‘3D-reliëf (hoogtegegevens)’ aangevinkt bij het downloaden van een gebied.",
+"q_watch": "Hoe installeer ik SnapSpot op mijn horloge?",
+"a_watch": "Op iPhone via de Watch-app; op Android via de Play Store op het Wear OS-horloge. Daarna opent de app vanzelf op het horloge als je een navigatie of een tocht start. De telefoon moet binnen bereik blijven.",
+"h_pro": "SnapSpot Pro",
+"q_trial": "Hoe probeer ik SnapSpot Pro uit?",
+"a_trial": "Tik op een functie met Pro: het scherm SnapSpot Pro biedt de aankoop aan, een eenmalige aankoop zonder abonnement, of een gratis proefperiode van 14 dagen, één keer per telefoon. Na de proefperiode blijft wat je hebt gemaakt bruikbaar.",
+"q_restore": "Ik heb een andere telefoon: hoe krijg ik Pro terug?",
+"a_restore": "Tik op het scherm SnapSpot Pro op **Aankopen herstellen**, met hetzelfde App Store- of Google Play-account als bij de aankoop. Daarna werkt Pro ook zonder netwerk.",
+"q_notif": "Ik krijg te veel meldingen.",
+"a_notif": "Instellingen › Herinneringen en meldingen bundelt groeimeldingen, vraag van de dag, seizoensterugblik en herinneringen, met een pauze die ze allemaal stilzet.",
+"safety3": "In de app geeft de **noodfiche** deze nummers ook offline, en de **maaltijdkaart**, ingevuld vóór het koken, helpt de hulpverlener die je te woord staat."
 }

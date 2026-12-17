@@ -7,9 +7,9 @@ title: "SnapSpot: Mushrooms & Hikes"
 
 # <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Mushrooms & Hikes
 
-<p class="hero">Your spots. Your finds.<br>Yours alone.</p>
+<p class="hero">Learn to forage.<br>Keep your spots.</p>
 
-<p class="lead"><b>Scout, identify, remember and return.</b> The field companion for mushroom foragers, on iPhone and Android. Even without a network.</p>
+<p class="lead"><b>The guide to get started, the notebook to forget nothing.</b> SnapSpot teaches you to search for and recognise mushrooms, then keeps your best spots and takes you back to them, even from your wrist. On iPhone and Android, even without a network.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-en.svg" alt="Download on the App Store"></a>
@@ -28,22 +28,37 @@ title: "SnapSpot: Mushrooms & Hikes"
 
 <p class="caption">Finding an old spot in augmented reality: the sonar spreads across the ground, at the real size of the area.</p>
 
+## Learn to forage safely
+
+The **forager's guide** starts from scratch: where and when to look, how to read a forest, and the golden rules that keep you out of danger. **96 species to know**, from “easy” to “with an expert”, each with three checks to recognise it, its habitat, its season and its look-alikes side by side. **Dangerous species** have their own chapter, with the mix-ups that cause the most accidents.
+
+Then test yourself: **more than 500 quiz questions**, a question of the day if you like, and a level that climbs from Beginner to Expert as you play.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="The species to look for this month." loading="lazy"><figcaption>The species to look for this month.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="The duels: the good one, and the trap." loading="lazy"><figcaption>The duels: the good one, and the trap.</figcaption></figure>
+<figure><img src="../images/quiz-resultat.jpg" alt="The quiz, to make progress." loading="lazy"><figcaption>The quiz, to make progress.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#apprendre">All about the forager's guide and the quiz →</a></p>
+
 ## Know when and where to go
 
-Mushrooms come back year after year, in the same place and at the same time. SnapSpot tells you **whether it is the right moment**: a growth-conditions index based on rain, soil moisture and soil temperature, which the phone's AI explains in a few sentences. Create an **alert** on your favourite places: on Friday morning, a bulletin tells you where conditions will be favourable this weekend, and nothing arrives when there is nothing to hope for.
+Mushrooms come back year after year, in the same place and at the same time. SnapSpot tells you **whether it is the right moment**: a growth-condition index based on rain, soil moisture and soil temperature, explained in a few sentences by the phone's AI. Create an **alert** for your favourite places: on Friday morning, a bulletin tells you where conditions will be favourable this weekend, and nothing arrives if there is nothing to hope for. And when you hesitate, **“Where to go?”** picks the most promising of your spots.
 
-To discover new spots, the **IGN maps** (forests, tree species, soils, slopes, relief) can be downloaded before you leave and read with a long press.
+To discover new spots, **IGN maps** (forests, tree species, soils, slopes, relief) can be downloaded before you leave and read with a long press. In **3D**, the relief takes shape before your eyes, and the shade by time of day shows the cool slopes where the soil stays moist.
 
-<div class="shots two">
+<div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="The growth index, explained by the phone's AI." loading="lazy"><figcaption>The growth index, explained by the phone's AI.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="The Friday bulletin: the best day for each place." loading="lazy"><figcaption>The Friday bulletin: the best day for each place.</figcaption></figure>
+<figure><img src="../images/carte-3d.jpg" alt="The 3D map (Pro): relief and shade by time of day." loading="lazy"><figcaption>The 3D map (Pro): relief and shade by time of day.</figcaption></figure>
 </div>
 
 <p class="more"><a href="guide#prospecter">All about maps, the index and alerts →</a></p>
 
 ## Identify deep in the forest, without a network
 
-A **model made for mushrooms**, trained on thousands of photos of French species, runs right on the phone, even in airplane mode. Aim the camera: the app suggests the most likely species, **flags dangerous look-alikes** and creates the spot. On our test photos, the right species comes first **9 times out of 10**, and among the top three in almost 98 % of cases.
+A **model made for mushrooms**, trained on thousands of photos of French species, runs right on the phone, even in airplane mode. Aim the camera: the app suggests the most likely species, **flags dangerous look-alikes** and creates the spot. It never tells you a mushroom is edible: it gives you leads and the features to check, then you have your harvest checked.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -51,7 +66,7 @@ A **model made for mushrooms**, trained on thousands of photos of French species
 
 ## Keep your spots to yourself
 
-Every photo becomes a **spot**: place, date, species, weather of the previous days. Find them by species, season or year, and add your own markers (car, forest entrance, path). Yesterday's spots prepare tomorrow's season.
+Every photo becomes a **spot**: place, date, species, weather of the previous days. Find them by species, season or year, and add your own markers (car, forest entrance, crossing). Yesterday's spots prepare tomorrow's season, and the **season recap** sums up your outings in a few cards to share.
 
 And they stay **yours alone**: no account, no SnapSpot server, no ads, no tracking. Your photos and spots never leave your phone, unless you share them yourself.
 
@@ -73,6 +88,17 @@ A year later, the undergrowth has changed. SnapSpot takes you back to the spot: 
 
 <p class="more"><a href="guide#retrouver">All about guidance →</a></p>
 
+## And on your wrist
+
+On **Apple Watch** and **Wear OS watches**, the phone stays in your pocket. The watch leads you to the spot with vibrations and beeps that tell you which way to turn, shows the offline IGN map with your current track, and places a dictated marker with a single tap. It can also start identification.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="The radar: straight ahead, 230 m." loading="lazy"><figcaption>The radar: straight ahead, 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="The IGN map, even without a network." loading="lazy"><figcaption>The IGN map, even without a network.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#montre">All about the watch →</a></p>
+
 ## And also
 
 <ul class="tiles">
@@ -84,7 +110,45 @@ A year later, the undergrowth has changed. SnapSpot takes you back to the spot: 
 <li><a href="guide#interface"><b>Simple or Expert</b>A one-handed interface, in nine languages, light or dark.</a></li>
 </ul>
 
-## Frequently asked questions
+<p class="pro-note">SnapSpot is free. A few advanced features are part of <b>SnapSpot Pro</b>, a one-time purchase with no subscription, which you can try free for 14 days (see “What is free?” below).</p>
+
+## Frequently asked questions {#faq}
+
+<details markdown="1">
+<summary>I'm a beginner: is it for me?</summary>
+
+Yes. The forager's guide starts from zero: where and when to look, the golden rules, the species that are easy to recognise and those you must never touch. The quiz helps you progress at your own pace. And once you have your spots, SnapSpot will keep them for you.
+</details>
+
+<details markdown="1">
+<summary>What is free?</summary>
+
+The essentials, with no time limit: the guide and the quiz, identification, species sheets, your photos and spots, weather, guidance, hikes. **SnapSpot Pro**, a one-time purchase with no subscription, adds advanced features; you can try it free for 14 days. When the trial ends, what you created remains usable. Safety (edibility, look-alikes, warnings) and your data (backup, transfer, exports) are never reserved for Pro.
+
+<table class="pro-table">
+<thead><tr><th>Feature</th><th>Free</th><th>SnapSpot Pro</th></tr></thead>
+<tbody>
+<tr><td>Forager's guide and quiz</td><td>Complete</td><td>—</td></tr>
+<tr><td>Identification and species sheets</td><td>Complete, with edibility, look-alikes and field clues</td><td>Comparative opinion written by the phone's AI</td></tr>
+<tr><td>Photos, spots, backup and exports</td><td>Unlimited</td><td>—</td></tr>
+<tr><td>Weather and growth index</td><td>Complete</td><td>Your ideal conditions, species by species</td></tr>
+<tr><td>Growth alerts</td><td>1 alert, with its bulletin</td><td>Up to 30 alerts</td></tr>
+<tr><td>“Where to go?”</td><td>The most promising spot</td><td>Full ranking, filters</td></tr>
+<tr><td>Maps</td><td>Map, location, tracks, IGN layers</td><td>3D view (relief, shade by time of day), soils, LiDAR, ancient forests</td></tr>
+<tr><td>Offline maps</td><td>2 areas</td><td>Unlimited areas, area sharing</td></tr>
+<tr><td>Guidance</td><td>Map, compass, voice co-pilot, direction beeps and vibrations</td><td>Augmented reality, 3D guidance</td></tr>
+<tr><td>Hikes and walks</td><td>Catalogue, tracking, guidance</td><td>Your own routes, several tracks displayed</td></tr>
+<tr><td>Watch</td><td>Follows guidance, Identify button</td><td>Offline map, vibrations and sounds, standalone GPS, markers</td></tr>
+<tr><td>Season recap</td><td>Complete</td><td>—</td></tr>
+</tbody>
+</table>
+</details>
+
+<details markdown="1">
+<summary>Do I need a watch?</summary>
+
+No, everything works with the phone. The watch (Apple Watch or Wear OS) is a plus for walking with your phone in your pocket.
+</details>
 
 <details markdown="1">
 <summary>Does it work without a network?</summary>

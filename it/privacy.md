@@ -7,7 +7,7 @@ title: Informativa sulla privacy
 
 # Informativa sulla privacy di SnapSpot
 
-*Ultimo aggiornamento: 4 dicembre 2026*
+*Ultimo aggiornamento: 17 dicembre 2026*
 
 SnapSpot, per iPhone e Android, è sviluppata da Ponin Sor («noi»). Questa pagina spiega quali dati usa l'app, dove restano e quali servizi contatta.
 
@@ -26,8 +26,10 @@ Questi dati sono trattati solo sul dispositivo. Ogni accesso richiede la tua aut
 - **Fotocamera**: foto di raccolta, identificazione dal vivo, realtà aumentata. Le immagini sono analizzate sul telefono e non vengono conservate, tranne la foto che scatti.
 - **Movimento**: il barometro e il contapassi misurano il dislivello e i passi. Su Android, il riconoscimento dell'attività e il Bluetooth, facoltativi, rilevano un tragitto in auto per proporre di fermare il percorso.
 - **Salute** (HealthKit su iPhone, Health Connect su Android): se attivi l'opzione, le tue passeggiate vi sono registrate come escursioni (tracciato, distanza, dislivello). SnapSpot **non legge alcun dato sanitario**; ciò che scrive non è mai usato per la pubblicità né comunicato a nessuno.
-- **Notifiche**: create sul telefono (percorso in corso, tragitto in auto, avvisi di crescita); nessuna passa da un server.
+- **Notifiche**: create sul telefono (percorso in corso, tragitto in auto, avvisi di crescita, domanda del giorno del quiz, riepilogo della stagione); nessuna passa da un server. Una pausa le sospende tutte.
 - **Suono**: i bip di guida e la voce del copilota sono prodotti sul telefono. Il microfono non è usato.
+- **Orologio** (Apple Watch, Wear OS): il telefono e l'orologio si scambiano direttamente lo stato della guida, i tuoi spot, i tuoi segnaposti e le mappe scaricate, senza passare da Internet. La nota di un segnaposto dettata al polso è trascritta dalla dettatura dell'orologio.
+- **Quiz, guida, schede del pasto e di emergenza, riepilogo della stagione**: i tuoi risultati, le tue schede e i tuoi riepiloghi restano sul telefono. Una scheda del riepilogo condivisa è un'immagine senza posizione né coordinate.
 
 ## Intelligenza artificiale
 
@@ -42,13 +44,15 @@ I modelli si scaricano via Wi-Fi per impostazione predefinita.
 
 Come per qualsiasi pagina web, questi servizi vedono il tuo indirizzo IP e la richiesta; non ricevono nient'altro.
 
-- **IGN – Géoplateforme** (data.geopf.fr): mappe, foto aeree, foreste, catasto, geologia, pendenze. Riceve anche la posizione del punto toccato (scheda «Qui»), quelle di un itinerario se scegli di passare dai sentieri e punti del tracciato di un'escursione di cui manca l'altitudine. Su Android risponde anche alla ricerca di indirizzi e fornisce il nome dei luoghi. La ricerca delle escursioni, invece, avviene nell'app, senza rete.
-- **Open-Meteo** (open-meteo.com): meteo degli ultimi 14 giorni e previsioni, per la scheda «Qui», il dettaglio di una raccolta e gli avvisi di crescita. Riceve la posizione arrotondata a circa 1 km (e la data della raccolta); per gli avvisi, la richiesta può avvenire in background.
+- **IGN – Géoplateforme** (data.geopf.fr): mappe, foto aeree, foreste, catasto, geologia, pendenze, altitudini della mappa in 3D. Riceve anche la posizione del punto toccato (scheda «Qui»), quelle di un itinerario se scegli di passare dai sentieri e punti del tracciato di un'escursione di cui manca l'altitudine. Su Android risponde anche alla ricerca di indirizzi e fornisce il nome dei luoghi. La ricerca delle escursioni, invece, avviene nell'app, senza rete.
+- **Open-Meteo** (open-meteo.com): meteo degli ultimi 14 giorni e previsioni, per la scheda «Qui», il dettaglio di una raccolta, gli avvisi di crescita, «Dove andare?» e «Le mie condizioni ideali» (il meteo dei 14 giorni precedenti ogni uscita, richiesto una sola volta). Riceve la posizione arrotondata a circa 1 km (e la data della raccolta); per gli avvisi, la richiesta può avvenire in background.
 - **Mappe di Apple** (iPhone): mappe di base, ricerca di indirizzi e nomi dei luoghi delle tue foto e dei tuoi percorsi, secondo l'informativa sulla privacy di Apple.
 - **OpenStreetMap, OpenTopoMap**: solo se scegli queste mappe di base.
 - **GitHub, Hugging Face**: download, su tua richiesta, di un modello di IA o delle foto della galleria delle specie. Nessun dato dell'app viene inviato.
 - **Servizi Google Play** (Android): posizione, rilevamento dei tragitti in veicolo, realtà aumentata (ARCore) e Gemini Nano, come per qualsiasi app Android. SnapSpot non invia a Google né foto né posizione, e non usa alcun servizio di mappe di Google.
-- **Wikipedia**: solo se tocchi il link di un articolo.
+- **Mappe di Apple, Google Maps, Waze**: solo se scegli di farti guidare da una di queste app (pressione prolungata su «Vai»); riceve la destinazione, mai la tua posizione né i tuoi spot.
+- **App Store, Google Play**: l'acquisto di SnapSpot Pro è gestito dallo store, secondo la sua informativa sulla privacy. Non riceviamo né il tuo nome né il tuo metodo di pagamento; l'app verifica l'acquisto sul telefono, anche senza rete.
+- **Wikipedia e fonti citate**: solo se tocchi il link di un articolo o di una fonte («Lo sapevi?»).
 
 Le mappe consultate e le zone scaricate restano sul telefono per l'uso offline.
 
@@ -56,7 +60,7 @@ Le mappe consultate e le zone scaricate restano sul telefono per l'uso offline.
 
 - Uno spot, un percorso o un backup lascia il telefono solo se lo condividi tu.
 - I dati dell'app sono inclusi nel backup del telefono, se lo usi (iCloud su iPhone; backup Google e trasferimento a un nuovo telefono su Android). Si regola nelle impostazioni del telefono.
-- **Eliminare l'app cancella tutti i suoi dati dal telefono.** Le escursioni registrate in Salute o Health Connect si eliminano da quelle app.
+- **Eliminare l'app cancella i suoi dati dal telefono.** Le escursioni salvate in Salute o Health Connect si eliminano da quelle app.
 
 ## I tuoi diritti
 

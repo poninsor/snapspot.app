@@ -30,7 +30,7 @@
 "q_silent": "La guida tace con lo schermo bloccato.",
 "a_silent": "La guida mantiene la posizione per 4 minuti dopo il blocco (da 1 a 30 minuti in Impostazioni › Guida). Controlla anche che il pulsante dei suoni della schermata di guida non sia disattivato.",
 "q_sounds": "Come funzionano i suoni della guida?",
-"a_sounds": "Un bip di rotta indica se vai nella direzione giusta (più acuto quando ti allontani, in stereo con le cuffie), poi un sonar accelera avvicinandoti. Impostazioni › Guida › «Capire i suoni» li spiega giocando.",
+"a_sounds": "Un bip di rotta indica se vai nella direzione giusta (più acuto sulla rotta giusta, più grave quando ti allontani, in stereo con le cuffie), poi un sonar accelera avvicinandoti. Anche delle vibrazioni ti dicono da che parte girare. Impostazioni › Guida › «Capire i suoni» li spiega giocando.",
 "q_ar": "La realtà aumentata non parte.",
 "a_ar": "Autorizza la fotocamera. Altrimenti passa alla modalità bussola in Impostazioni › Guida.",
 "h_data": "I tuoi dati",
@@ -43,5 +43,17 @@
 "safety2": "In caso di malessere dopo aver mangiato funghi: chiama il **112** o un centro antiveleni. Conserva gli avanzi e una foto del ritrovamento.",
 "home": "Home",
 "guide": "Guida",
-"privacy": "Privacy"
+"privacy": "Privacy",
+"q_3d": "Come vedo la mappa in 3D?",
+"a_3d": "Apri la colonna di destra della mappa (freccia in basso), poi tocca **3D** (SnapSpot Pro); «Vista 2D» riporta alla mappa piatta. La capsula del sole regola l'ora dell'ombra e l'esagerazione del rilievo. Per averlo nel bosco, lascia selezionato «Rilievo 3D (altitudini)» quando scarichi una zona.",
+"q_watch": "Come installo SnapSpot sul mio orologio?",
+"a_watch": "Su iPhone, dall'app Watch; su Android, dal Play Store dell'orologio Wear OS. Poi l'app si apre da sola sull'orologio quando avvii una guida o un percorso. Il telefono deve restare a portata.",
+"h_pro": "SnapSpot Pro",
+"q_trial": "Come provo SnapSpot Pro?",
+"a_trial": "Tocca una funzione contrassegnata Pro: la schermata SnapSpot Pro propone l'acquisto, un acquisto unico senza abbonamento, o una prova gratuita di 14 giorni, una volta per telefono. Alla fine della prova, ciò che hai creato resta utilizzabile.",
+"q_restore": "Ho cambiato telefono: come recupero il Pro?",
+"a_restore": "Nella schermata SnapSpot Pro, tocca **Ripristina acquisti**, con lo stesso account App Store o Google Play usato per l'acquisto. Poi il Pro funziona anche senza rete.",
+"q_notif": "Ricevo troppe notifiche.",
+"a_notif": "Impostazioni › Promemoria e notifiche riunisce gli avvisi di crescita, la domanda del giorno, il riepilogo della stagione e i promemoria, con una pausa che li sospende tutti.",
+"safety3": "Nell'app, la **scheda di emergenza** dà questi numeri anche offline, e la **scheda del pasto**, preparata prima di cucinare, aiuta il professionista che ti risponde."
 }

@@ -51,6 +51,12 @@ Download them before you leave, preferably over Wi-Fi: Settings › Map › Offl
 A long press on the map tells you what the layer shows at that spot.
 </details>
 
+<details markdown="1">
+<summary>How do I see the map in 3D?</summary>
+
+Unfold the map's right-hand column (bottom arrow), then tap **3D** (SnapSpot Pro); “2D view” brings back the flat map. The sun capsule sets the time of the shade and the relief exaggeration. To have it in the forest, keep “3D relief (elevation data)” checked when downloading an area.
+</details>
+
 ## Identification
 
 <details markdown="1">
@@ -88,7 +94,7 @@ Guidance keeps the location for 4 minutes after locking (1 to 30 minutes in Sett
 <details markdown="1">
 <summary>How do the guidance sounds work?</summary>
 
-A heading beep tells you whether you are going the right way (higher-pitched as you drift off, in stereo with headphones), then a sonar speeds up as you get closer. Settings › Guidance › “Understanding the sounds” explains them through play.
+A heading beep tells you whether you are going the right way (higher-pitched on the right heading, lower as you drift off, in stereo with headphones), then a sonar speeds up as you get closer. Vibrations also tell you which way to turn. Settings › Guidance › “Understand the sounds” explains them through play.
 </details>
 
 <details markdown="1">
@@ -97,12 +103,38 @@ A heading beep tells you whether you are going the right way (higher-pitched as 
 Allow the camera. Otherwise, switch to compass mode in Settings › Guidance.
 </details>
 
+<details markdown="1">
+<summary>How do I install SnapSpot on my watch?</summary>
+
+On iPhone, from the Watch app; on Android, from the Play Store on the Wear OS watch. The app then opens by itself on the watch when you start guidance or a walk. The phone must stay within range.
+</details>
+
+## SnapSpot Pro
+
+<details markdown="1">
+<summary>How do I try SnapSpot Pro?</summary>
+
+Tap a feature marked Pro: the SnapSpot Pro screen offers the purchase, a one-time purchase with no subscription, or a 14-day free trial, once per phone. When the trial ends, what you created remains usable.
+</details>
+
+<details markdown="1">
+<summary>I changed phones: how do I get Pro back?</summary>
+
+On the SnapSpot Pro screen, tap **Restore purchases**, with the same App Store or Google Play account as for the purchase. Pro then works even without a network.
+</details>
+
 ## Your data
 
 <details markdown="1">
 <summary>How do I move my data to another phone?</summary>
 
 Settings › Backup and transfer: prepare the file, then send it (AirDrop on iPhone, system sharing on Android). It opens in SnapSpot on the other phone. A walk can also be exported on its own, with its photos or as GPX.
+</details>
+
+<details markdown="1">
+<summary>I get too many notifications.</summary>
+
+Settings › Reminders and notifications gathers growth alerts, the question of the day, the season recap and reminders, with a pause that suspends them all.
 </details>
 
 <details markdown="1">
@@ -115,6 +147,6 @@ In the app (Finds and Walks tabs, Settings › Storage), or by deleting the app,
 
 Identification is **indicative** and can be wrong, including between an edible and a deadly species. **Never eat a mushroom on the strength of the app**: have it checked by a pharmacist or a mycological society.
 
-If you feel unwell after eating mushrooms: call your local emergency number (**112** in Europe, **15** in France) or a poison control centre. Keep the leftovers and a photo of the find.
+If you feel unwell after eating mushrooms: call your local emergency number (**112** in Europe, **15** in France) or a poison control centre. Keep the leftovers and a photo of the find. In the app, the **emergency sheet** gives these numbers offline, and the **meal sheet**, prepared before cooking, helps the professional who answers you.
 
 <p class="footer-links"><a href=".">Home</a> · <a href="guide">Guide</a> · <a href="privacy">Privacy</a></p>

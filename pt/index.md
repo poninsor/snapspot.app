@@ -7,9 +7,9 @@ title: "SnapSpot: Cogumelos e Trilhos"
 
 # <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Cogumelos e Trilhos
 
-<p class="hero">Os seus cantinhos. As suas colheitas.<br>Só seus.</p>
+<p class="hero">Aprenda a apanhar cogumelos.<br>Guarde os seus cantinhos.</p>
 
-<p class="lead"><b>Explorar, identificar, memorizar e reencontrar.</b> O companheiro de terreno do apanhador de cogumelos, em iPhone e Android. Mesmo sem rede.</p>
+<p class="lead"><b>O guia para começar bem, o caderno para não esquecer nada.</b> O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. No iPhone e no Android, mesmo sem rede.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-pt.svg" alt="Transferir na App Store"></a>
@@ -28,22 +28,37 @@ title: "SnapSpot: Cogumelos e Trilhos"
 
 <p class="caption">Reencontrar um antigo spot em realidade aumentada: o sonar alarga-se no chão, ao tamanho real da zona.</p>
 
+## Aprenda a apanhar sem perigo
+
+O **guia do apanhador** começa do início: onde e quando procurar, como ler uma floresta, e as regras de ouro para nunca se pôr em perigo. **96 espécies a conhecer**, de «fácil» a «com um especialista», cada uma com três verificações para a reconhecer, o seu habitat, a sua época e as suas sósias lado a lado. As **espécies perigosas** têm um capítulo próprio, com as confusões que causam mais acidentes.
+
+Depois teste-se: **mais de 500 perguntas** de quiz, uma pergunta do dia se quiser, e um nível que sobe de Principiante a Especialista à medida que joga.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="As espécies a procurar este mês." loading="lazy"><figcaption>As espécies a procurar este mês.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="Os duelos: o bom e a armadilha." loading="lazy"><figcaption>Os duelos: o bom e a armadilha.</figcaption></figure>
+<figure><img src="../images/quiz-resultat.jpg" alt="O quiz, para progredir." loading="lazy"><figcaption>O quiz, para progredir.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#apprendre">Tudo sobre o guia do apanhador e o quiz →</a></p>
+
 ## Saiba quando e onde ir
 
-Os cogumelos voltam ano após ano, no mesmo sítio e na mesma época. O SnapSpot diz-lhe **se é o momento certo**: um índice de condições de crescimento baseado na chuva, na humidade e na temperatura do solo, que a IA do telemóvel explica em poucas frases. Crie um **alerta** nos seus sítios preferidos: à sexta-feira de manhã, um boletim diz-lhe onde as condições serão favoráveis no fim de semana, e não chega nada se não houver nada a esperar.
+Os cogumelos voltam ano após ano, no mesmo sítio e na mesma época. O SnapSpot diz-lhe **se é o momento certo**: um índice de condições de crescimento baseado na chuva, na humidade e na temperatura do solo, que a IA do telemóvel explica em poucas frases. Crie um **alerta** para os seus locais preferidos: na sexta-feira de manhã, um boletim diz-lhe onde as condições vão ser favoráveis no fim de semana, e não chega nada se não houver nada a esperar. E quando hesitar, **«Para onde ir?»** indica o mais promissor dos seus cantinhos.
 
-Para descobrir novos cantinhos, os **mapas do IGN** (florestas, espécies de árvores, solos, declives, relevo) descarregam-se antes de partir e leem-se com um toque prolongado.
+Para descobrir novos cantinhos, os **mapas do IGN** (florestas, espécies de árvores, solos, declives, relevo) descarregam-se antes de sair e leem-se com um toque prolongado. Em **3D**, o relevo desenha-se diante dos seus olhos, e a sombra conforme a hora mostra as encostas frescas onde o solo se mantém húmido.
 
-<div class="shots two">
+<div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="O índice de crescimento, explicado pela IA do telemóvel." loading="lazy"><figcaption>O índice de crescimento, explicado pela IA do telemóvel.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="O boletim de sexta-feira: o melhor dia para cada sítio." loading="lazy"><figcaption>O boletim de sexta-feira: o melhor dia para cada sítio.</figcaption></figure>
+<figure><img src="../images/carte-3d.jpg" alt="O mapa em 3D (Pro): o relevo e a sombra conforme a hora." loading="lazy"><figcaption>O mapa em 3D (Pro): o relevo e a sombra conforme a hora.</figcaption></figure>
 </div>
 
 <p class="more"><a href="guide#prospecter">Tudo sobre os mapas, o índice e os alertas →</a></p>
 
 ## Identifique em plena floresta, sem rede
 
-Um **modelo feito para cogumelos**, treinado com milhares de fotos de espécies de França, funciona diretamente no telemóvel, mesmo em modo de avião. Aponte a câmara: a app propõe as espécies mais prováveis, **assinala as semelhanças perigosas** e cria o spot. Nas nossas fotos de teste, a espécie certa surge em primeiro lugar **9 vezes em 10**, e entre as três primeiras em quase 98 % dos casos.
+Um **modelo feito para cogumelos**, treinado com milhares de fotografias de espécies de França, funciona diretamente no telemóvel, mesmo em modo de voo. Aponte a câmara: a app propõe as espécies mais prováveis, **assinala as sósias perigosas** e cria o spot. Nunca lhe diz que um cogumelo é comestível: dá-lhe pistas e os critérios a verificar, e depois mande verificar a sua apanha.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -51,7 +66,7 @@ Um **modelo feito para cogumelos**, treinado com milhares de fotos de espécies 
 
 ## Guarde os seus cantinhos para si
 
-Cada foto torna-se um **spot**: local, data, espécie, meteorologia dos dias anteriores. Encontre-os por espécie, por estação ou por ano, e coloque as suas marcas (carro, entrada da floresta, passagem). Os cantinhos de ontem preparam a época de amanhã.
+Cada foto torna-se um **spot**: local, data, espécie, meteorologia dos dias anteriores. Encontre-os por espécie, por estação ou por ano, e coloque as suas marcas (carro, entrada da floresta, passagem). Os cantinhos de ontem preparam a época de amanhã, e o **balanço da época** resume as suas saídas em alguns cartões para partilhar.
 
 E continuam **só seus**: sem conta, sem servidor SnapSpot, sem publicidade, sem rastreio. As suas fotos e os seus spots nunca saem do telemóvel, a não ser que os partilhe.
 
@@ -73,6 +88,17 @@ Um ano depois, o sub-bosque mudou. O SnapSpot leva-o de volta ao spot: **mapa, b
 
 <p class="more"><a href="guide#retrouver">Tudo sobre a orientação →</a></p>
 
+## E no pulso
+
+Com o **Apple Watch** e os **relógios Wear OS**, o telemóvel fica no bolso. O relógio leva-o ao cantinho com vibrações e bipes que lhe dizem para que lado virar, mostra o mapa do IGN offline com o seu percurso em curso e coloca uma marca ditada com um simples toque. Também pode iniciar a identificação.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="O radar: sempre em frente, a 230 m." loading="lazy"><figcaption>O radar: sempre em frente, a 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="O mapa do IGN, mesmo sem rede." loading="lazy"><figcaption>O mapa do IGN, mesmo sem rede.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#montre">Tudo sobre o relógio →</a></p>
+
 ## E ainda
 
 <ul class="tiles">
@@ -84,7 +110,45 @@ Um ano depois, o sub-bosque mudou. O SnapSpot leva-o de volta ao spot: **mapa, b
 <li><a href="guide#interface"><b>Simples ou Especialista</b>Uma interface para uma só mão, em nove línguas, clara ou escura.</a></li>
 </ul>
 
-## Perguntas frequentes
+<p class="pro-note">O SnapSpot é gratuito. Algumas funções avançadas fazem parte do <b>SnapSpot Pro</b>, uma compra única sem subscrição, que pode experimentar gratuitamente durante 14 dias (ver «O que é gratuito?» abaixo).</p>
+
+## Perguntas frequentes {#faq}
+
+<details markdown="1">
+<summary>Sou principiante: é para mim?</summary>
+
+Sim. O guia do apanhador parte do zero: onde e quando procurar, as regras de ouro, as espécies fáceis de reconhecer e as que nunca se devem tocar. O quiz fá-lo progredir ao seu ritmo. E quando tiver os seus cantinhos, o SnapSpot guarda-os por si.
+</details>
+
+<details markdown="1">
+<summary>O que é gratuito?</summary>
+
+O essencial, sem limite de tempo: o guia e o quiz, a identificação, as fichas das espécies, as suas fotos e os seus spots, a meteorologia, a orientação, as caminhadas. O **SnapSpot Pro**, uma compra única sem subscrição, acrescenta funções avançadas; pode experimentá-lo gratuitamente durante 14 dias. No fim do período experimental, o que criou continua utilizável. A segurança (comestibilidade, sósias, avisos) e os seus dados (cópia de segurança, transferência, exportações) nunca estão reservados ao Pro.
+
+<table class="pro-table">
+<thead><tr><th>Função</th><th>Gratuito</th><th>SnapSpot Pro</th></tr></thead>
+<tbody>
+<tr><td>Guia do apanhador e quiz</td><td>Completos</td><td>—</td></tr>
+<tr><td>Identificação e fichas das espécies</td><td>Completas, com comestibilidade, sósias e indícios de terreno</td><td>Parecer comparativo redigido pela IA do telemóvel</td></tr>
+<tr><td>Fotos, spots, cópia de segurança e exportações</td><td>Ilimitados</td><td>—</td></tr>
+<tr><td>Meteorologia e índice de crescimento</td><td>Completos</td><td>As suas condições ideais, espécie a espécie</td></tr>
+<tr><td>Alertas de crescimento</td><td>1 alerta, com o seu boletim</td><td>Até 30 alertas</td></tr>
+<tr><td>«Para onde ir?»</td><td>O cantinho mais promissor</td><td>Classificação completa, filtros</td></tr>
+<tr><td>Mapas</td><td>Mapa, posição, percursos, camadas do IGN</td><td>Vista 3D (relevo, sombra conforme a hora), solos, LiDAR, florestas antigas</td></tr>
+<tr><td>Mapas offline</td><td>2 zonas</td><td>Zonas ilimitadas, partilha de zonas</td></tr>
+<tr><td>Orientação</td><td>Mapa, bússola, copiloto de voz, bipes e vibrações de direção</td><td>Realidade aumentada, orientação em 3D</td></tr>
+<tr><td>Caminhadas e passeios</td><td>Catálogo, registo, orientação</td><td>Percursos próprios, vários percursos apresentados</td></tr>
+<tr><td>Relógio</td><td>Segue a orientação, botão Identificar</td><td>Mapa offline, vibrações e sons, GPS autónomo, marcas</td></tr>
+<tr><td>Balanço da época</td><td>Completo</td><td>—</td></tr>
+</tbody>
+</table>
+</details>
+
+<details markdown="1">
+<summary>É preciso um relógio?</summary>
+
+Não, tudo funciona com o telemóvel. O relógio (Apple Watch ou Wear OS) é um extra para caminhar com o telemóvel no bolso.
+</details>
 
 <details markdown="1">
 <summary>Funciona sem rede?</summary>

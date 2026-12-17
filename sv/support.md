@@ -51,6 +51,12 @@ Ladda ner dem innan du ger dig av, helst via wifi: Inställningar › Karta › 
 Ett långt tryck på kartan visar vad lagret visar på just den platsen.
 </details>
 
+<details markdown="1">
+<summary>Hur ser jag kartan i 3D?</summary>
+
+Fäll ut kartans högra kolumn (pilen längst ned) och tryck på **3D** (SnapSpot Pro); ”2D-vy” tar tillbaka den platta kartan. Solkapseln ställer in skuggans tid och terrängöverdriften. För att ha den i skogen, låt ”3D-relief (höjddata)” vara ikryssat när du laddar ned ett område.
+</details>
+
 ## Artbestämning
 
 <details markdown="1">
@@ -88,7 +94,7 @@ Vägledningen behåller platsen i 4 minuter efter låsning (1 till 30 minuter i 
 <details markdown="1">
 <summary>Hur fungerar vägledningsljuden?</summary>
 
-Ett kurspip visar om du går åt rätt håll (ljusare när du viker av, i stereo med hörlurar), sedan går ett ekolod snabbare när du närmar dig. Inställningar › Vägledning › ”Förstå ljuden” förklarar dem på ett lekfullt sätt.
+Ett kurspip visar om du går åt rätt håll (ljusare på rätt kurs, mörkare när du viker av, i stereo med hörlurar), sedan går ett ekolod snabbare när du närmar dig. Vibrationer säger också åt vilket håll du ska svänga. Inställningar › Vägledning › ”Förstå ljuden” förklarar dem på ett lekfullt sätt.
 </details>
 
 <details markdown="1">
@@ -97,12 +103,38 @@ Ett kurspip visar om du går åt rätt håll (ljusare när du viker av, i stereo
 Tillåt kameran. Byt annars till kompassläge i Inställningar › Vägledning.
 </details>
 
+<details markdown="1">
+<summary>Hur installerar jag SnapSpot på min klocka?</summary>
+
+På iPhone från appen Watch; på Android från Play Butik på Wear OS-klockan. Sedan öppnas appen av sig själv på klockan när du startar en vägledning eller en tur. Telefonen måste vara inom räckhåll.
+</details>
+
+## SnapSpot Pro
+
+<details markdown="1">
+<summary>Hur provar jag SnapSpot Pro?</summary>
+
+Tryck på en funktion märkt Pro: skärmen SnapSpot Pro erbjuder köpet, ett engångsköp utan abonnemang, eller en gratis provperiod på 14 dagar, en gång per telefon. När provperioden är slut går det du skapat fortfarande att använda.
+</details>
+
+<details markdown="1">
+<summary>Jag har bytt telefon: hur får jag tillbaka Pro?</summary>
+
+Tryck på **Återställ köp** på skärmen SnapSpot Pro, med samma App Store- eller Google Play-konto som vid köpet. Sedan fungerar Pro även utan nät.
+</details>
+
 ## Dina data
 
 <details markdown="1">
 <summary>Hur flyttar jag mina data till en annan telefon?</summary>
 
 Inställningar › Säkerhetskopiering och överföring: förbered filen och skicka den (AirDrop på iPhone, systemets delning på Android). Den öppnas i SnapSpot på den andra telefonen. En tur kan också exporteras för sig, med sina bilder eller som GPX.
+</details>
+
+<details markdown="1">
+<summary>Jag får för många aviseringar.</summary>
+
+Inställningar › Påminnelser och aviseringar samlar tillväxtaviseringar, dagens fråga, säsongssammanfattningen och påminnelser, med en paus som stänger av alla.
 </details>
 
 <details markdown="1">
@@ -115,6 +147,6 @@ I appen (flikarna Fynd och Turer, Inställningar › Lagring) eller genom att ta
 
 Artbestämningen är **vägledande** och kan ta fel, även mellan en ätlig och en dödlig art. **Ät aldrig en svamp bara på appens ord**: låt ett apotek eller en svampförening kontrollera den.
 
-Vid illamående efter att ha ätit svamp: ring **112** eller Giftinformationscentralen. Spara resterna och en bild av fyndet.
+Vid illamående efter att ha ätit svamp: ring **112** eller Giftinformationscentralen. Spara resterna och en bild av fyndet. I appen ger **nödbladet** dessa nummer offline, och **måltidsbladet**, ifyllt före matlagningen, hjälper den som svarar dig i vården.
 
 <p class="footer-links"><a href=".">Start</a> · <a href="guide">Guide</a> · <a href="privacy">Integritet</a></p>

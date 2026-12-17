@@ -30,7 +30,7 @@
 "q_silent": "A orientação fica em silêncio com o ecrã bloqueado.",
 "a_silent": "A orientação mantém a localização 4 minutos após o bloqueio (de 1 a 30 minutos em Definições › Orientação). Verifique também que o botão de som do ecrã de orientação não está desligado.",
 "q_sounds": "Como funcionam os sons da orientação?",
-"a_sounds": "Um bipe de rumo indica se vai na direção certa (mais agudo quando se afasta, em estéreo com auscultadores), e depois um sonar acelera à medida que se aproxima. Definições › Orientação › «Compreender os sons» explica-os a brincar.",
+"a_sounds": "Um bipe de rumo indica se vai na direção certa (mais agudo no rumo certo, mais grave quando se afasta, em estéreo com auscultadores), e depois um sonar acelera à medida que se aproxima. Vibrações também lhe dizem para que lado virar. Definições › Orientação › «Compreender os sons» explica-os a brincar.",
 "q_ar": "A realidade aumentada não arranca.",
 "a_ar": "Autorize a câmara. Caso contrário, passe para o modo bússola em Definições › Orientação.",
 "h_data": "Os seus dados",
@@ -43,5 +43,17 @@
 "safety2": "Em caso de mal-estar após comer cogumelos: ligue para o **112** ou para o Centro de Informação Antivenenos (CIAV). Guarde as sobras e uma fotografia do achado.",
 "home": "Início",
 "guide": "Guia",
-"privacy": "Privacidade"
+"privacy": "Privacidade",
+"q_3d": "Como vejo o mapa em 3D?",
+"a_3d": "Abra a coluna direita do mapa (seta em baixo) e toque em **3D** (SnapSpot Pro); «Vista 2D» volta ao mapa plano. A cápsula do sol ajusta a hora da sombra e o exagero do relevo. Para o ter na floresta, mantenha «Relevo 3D (altitudes)» assinalado ao descarregar uma zona.",
+"q_watch": "Como instalo o SnapSpot no meu relógio?",
+"a_watch": "No iPhone, a partir da app Watch; no Android, a partir da Play Store do relógio Wear OS. Depois, a app abre-se sozinha no relógio quando inicia uma orientação ou um percurso. O telemóvel tem de ficar ao alcance.",
+"h_pro": "SnapSpot Pro",
+"q_trial": "Como experimento o SnapSpot Pro?",
+"a_trial": "Toque numa função assinalada Pro: o ecrã SnapSpot Pro propõe a compra, uma compra única sem subscrição, ou um período experimental gratuito de 14 dias, uma vez por telemóvel. No fim, o que criou continua utilizável.",
+"q_restore": "Mudei de telemóvel: como recupero o Pro?",
+"a_restore": "No ecrã SnapSpot Pro, toque em **Restaurar compras**, com a mesma conta App Store ou Google Play usada na compra. Depois, o Pro funciona mesmo sem rede.",
+"q_notif": "Recebo demasiadas notificações.",
+"a_notif": "Definições › Lembretes e notificações reúne os alertas de crescimento, a pergunta do dia, o balanço da época e os lembretes, com uma pausa que os suspende todos.",
+"safety3": "Na app, a **ficha de emergência** dá estes números offline, e a **ficha da refeição**, preparada antes de cozinhar, ajuda o profissional que lhe responde."
 }

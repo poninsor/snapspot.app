@@ -8,7 +8,7 @@ title: "{{g_title}}"
 # {{g_title}}
 {:.no_toc}
 
-{{g_intro}}
+{{g_intro}} {{g_pro}}
 
 [← {{back}}](./)
 
@@ -21,6 +21,46 @@ title: "{{g_title}}"
 
 </nav>
 
+## {{s_learn}} {#apprendre}
+
+### {{gc_h}}
+
+{{gc_t}}
+
+- {{gc_b1}}
+- {{gc_b2}}
+- {{gc_b3}}
+- {{gc_b4}}
+
+{{gc_t2}}
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="{{c_gac}}" loading="lazy"><figcaption>{{c_gac}}</figcaption></figure>
+<figure><img src="../images/guide-espece.jpg" alt="{{c_gesp}}" loading="lazy"><figcaption>{{c_gesp}}</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="{{l_c2}}" loading="lazy"><figcaption>{{l_c2}}</figcaption></figure>
+</div>
+
+### {{qz_h}}
+
+{{qz_t}}
+
+- {{qz_b1}}
+- {{qz_b2}}
+- {{qz_b3}}
+
+<div class="shots one">
+<figure><img src="../images/quiz-resultat.jpg" alt="{{c_quiz}}" loading="lazy"><figcaption>{{c_quiz}}</figcaption></figure>
+</div>
+
+### {{sf_h}}
+
+- {{sf_b1}}
+- {{sf_b2}}
+- {{sf_b3}}
+- {{sf_b4}}
+
+{{sf_t}}
+
 ## {{s_pros}} {#prospecter}
 
 ### {{pros_maps_h}}
@@ -31,11 +71,25 @@ title: "{{g_title}}"
 - {{pros_maps_b2}}
 - {{pros_maps_b3}}
 - {{pros_maps_b4}}
+- {{pros_maps_b5}}
 
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="{{c_couches}}" loading="lazy"><figcaption>{{c_couches}}</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="{{c_ici}}" loading="lazy"><figcaption>{{c_ici}}</figcaption></figure>
 <figure><img src="../images/reglages-carte.jpg" alt="{{c_reglcarte}}" loading="lazy"><figcaption>{{c_reglcarte}}</figcaption></figure>
+</div>
+
+### {{d3_h}} <span class="pro">Pro</span>
+
+{{d3_t}}
+
+- {{d3_b1}}
+- {{d3_b2}}
+- {{d3_b3}}
+- {{d3_b4}}
+
+<div class="shots one">
+<figure><img src="../images/carte-3d.jpg" alt="{{c_3d}}" loading="lazy"><figcaption>{{c_3d}}</figcaption></figure>
 </div>
 
 ### {{idx_h}}
@@ -47,6 +101,7 @@ title: "{{g_title}}"
 - {{idx_b1}}
 - {{idx_b2}}
 - {{idx_b3}}
+- {{idx_b4}}
 
 <div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="{{c_indice}}" loading="lazy"><figcaption>{{c_indice}}</figcaption></figure>
@@ -62,11 +117,17 @@ title: "{{g_title}}"
 - {{al_b2}}
 - {{al_b3}}
 - {{al_b4}}
+- {{al_b5}}
+- {{al_b6}}
 
 <div class="shots">
 <figure><img src="../images/alertes-pousse-reglages.jpg" alt="{{c_alertes}}" loading="lazy"><figcaption>{{c_alertes}}</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="{{c_bulletin}}" loading="lazy"><figcaption>{{c_bulletin}}</figcaption></figure>
 </div>
+
+### {{go_h}}
+
+{{go_t}}
 
 ## {{s_id}} {#identifier}
 
@@ -109,6 +170,8 @@ title: "{{g_title}}"
 
 {{mem_store}}
 
+{{mem_recap}}
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="{{c_liste}}" loading="lazy"><figcaption>{{c_liste}}</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="{{c_plus}}" loading="lazy"><figcaption>{{c_plus}}</figcaption></figure>
@@ -135,6 +198,8 @@ title: "{{g_title}}"
 - {{ret_b1}}
 - {{ret_b2}}
 - {{ret_b3}}
+- {{ret_b4}}
+- {{ret_b5}}
 
 <div class="shots">
 <figure><img src="../images/guidage-carte-chemin.jpg" alt="{{c_chemin}}" loading="lazy"><figcaption>{{c_chemin}}</figcaption></figure>
@@ -155,6 +220,23 @@ title: "{{g_title}}"
 </div>
 
 *{{demo}}*
+
+## {{s_watch}} {#montre}
+
+{{wt_t}}
+
+- {{wt_b1}}
+- {{wt_b2}}
+- {{wt_b3}}
+- {{wt_b4}}
+- {{wt_b5}}
+
+{{wt_t2}}
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="{{w_c1}}" loading="lazy"><figcaption>{{w_c1}}</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="{{w_c2}}" loading="lazy"><figcaption>{{w_c2}}</figcaption></figure>
+</div>
 
 ## {{s_walk}} {#marcher}
 
@@ -202,6 +284,9 @@ title: "{{g_title}}"
 - {{ui_b2}}
 - {{ui_b3}}
 - {{ui_b4}}
+- {{ui_b6}}
+- {{ui_b7}}
+- {{ui_b8}}
 - {{ui_b5}}
 
 <div class="shots">

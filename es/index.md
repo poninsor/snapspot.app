@@ -7,9 +7,9 @@ title: "SnapSpot: Setas y Rutas"
 
 # <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Setas y Rutas
 
-<p class="hero">Tus rincones. Tus hallazgos.<br>Solo tuyos.</p>
+<p class="hero">Aprende a recolectar.<br>Guarda tus rincones.</p>
 
-<p class="lead"><b>Explorar, identificar, memorizar y volver.</b> El compañero de campo del recolector de setas, en iPhone y Android. Incluso sin red.</p>
+<p class="lead"><b>La guía para empezar bien, el cuaderno para no olvidar nada.</b> SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. En iPhone y Android, incluso sin cobertura.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-es.svg" alt="Descargar en el App Store"></a>
@@ -28,22 +28,37 @@ title: "SnapSpot: Setas y Rutas"
 
 <p class="caption">Volver a un antiguo spot en realidad aumentada: el sónar se extiende por el suelo, al tamaño real de la zona.</p>
 
+## Aprende a recolectar sin peligro
+
+La **guía del recolector** empieza desde cero: dónde y cuándo buscar, cómo leer un bosque y las reglas de oro para no ponerte nunca en peligro. **96 especies que conviene conocer**, de «fácil» a «con un experto», cada una con tres gestos para reconocerla, su hábitat, su temporada y sus parecidas cara a cara. Las **especies peligrosas** tienen su propio capítulo, con las confusiones que causan más accidentes.
+
+Luego ponte a prueba: **más de 500 preguntas** de quiz, una pregunta del día si quieres, y un nivel que sube de Principiante a Experto a medida que juegas.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="Las especies que buscar este mes." loading="lazy"><figcaption>Las especies que buscar este mes.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="Los duelos: la buena y la trampa." loading="lazy"><figcaption>Los duelos: la buena y la trampa.</figcaption></figure>
+<figure><img src="../images/quiz-resultat.jpg" alt="El quiz, para progresar." loading="lazy"><figcaption>El quiz, para progresar.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#apprendre">Todo sobre la guía del recolector y el quiz →</a></p>
+
 ## Sabe cuándo y adónde ir
 
-Las setas vuelven año tras año, en el mismo lugar y en la misma época. SnapSpot te dice **si es el buen momento**: un índice de condiciones de crecimiento basado en la lluvia, la humedad y la temperatura del suelo, que la IA del teléfono explica en pocas frases. Crea una **alerta** en tus lugares favoritos: el viernes por la mañana, un boletín te dice dónde serán favorables las condiciones este fin de semana, y no llega nada si no hay nada que esperar.
+Las setas vuelven año tras año, en el mismo lugar y en la misma época. SnapSpot te dice **si es el buen momento**: un índice de condiciones de crecimiento basado en la lluvia, la humedad y la temperatura del suelo, que la IA del teléfono explica en pocas frases. Crea una **alerta** para tus lugares favoritos: el viernes por la mañana, un boletín te dice dónde serán favorables las condiciones este fin de semana, y no llega nada si no hay nada que esperar. Y cuando dudes, **«¿Adónde ir?»** señala el más prometedor de tus rincones.
 
-Para descubrir nuevos rincones, los **mapas del IGN** (bosques, especies de árboles, suelos, pendientes, relieve) se descargan antes de salir y se leen con una pulsación larga.
+Para descubrir rincones nuevos, los **mapas del IGN** (bosques, especies de árboles, suelos, pendientes, relieve) se descargan antes de salir y se leen con una pulsación larga. En **3D**, el relieve se dibuja ante tus ojos, y la sombra según la hora muestra las laderas frescas donde el suelo conserva la humedad.
 
-<div class="shots two">
+<div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="El índice de crecimiento, explicado por la IA del teléfono." loading="lazy"><figcaption>El índice de crecimiento, explicado por la IA del teléfono.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="El boletín del viernes: el mejor día para cada lugar." loading="lazy"><figcaption>El boletín del viernes: el mejor día para cada lugar.</figcaption></figure>
+<figure><img src="../images/carte-3d.jpg" alt="El mapa en 3D (Pro): el relieve y la sombra según la hora." loading="lazy"><figcaption>El mapa en 3D (Pro): el relieve y la sombra según la hora.</figcaption></figure>
 </div>
 
 <p class="more"><a href="guide#prospecter">Todo sobre los mapas, el índice y las alertas →</a></p>
 
 ## Identifica en pleno bosque, sin red
 
-Un **modelo hecho para las setas**, entrenado con miles de fotos de especies de Francia, funciona directamente en el teléfono, incluso en modo avión. Apunta con la cámara: la app propone las especies más probables, **señala los parecidos peligrosos** y crea el spot. En nuestras fotos de prueba, la especie correcta sale primera **9 veces de cada 10**, y entre las tres primeras en casi el 98 % de los casos.
+Un **modelo hecho para las setas**, entrenado con miles de fotos de especies de Francia, funciona directamente en el teléfono, incluso en modo avión. Apunta con la cámara: la app propone las especies más probables, **señala los parecidos peligrosos** y crea el spot. Nunca te dice que una seta se puede comer: te da pistas y los criterios que comprobar, y luego haces validar tu recolección.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -51,7 +66,7 @@ Un **modelo hecho para las setas**, entrenado con miles de fotos de especies de 
 
 ## Guarda tus rincones para ti
 
-Cada foto se convierte en un **spot**: lugar, fecha, especie, tiempo de los días anteriores. Encuéntralos por especie, por temporada o por año, y añade tus marcas (coche, entrada del bosque, paso). Los rincones de ayer preparan la temporada de mañana.
+Cada foto se convierte en un **spot**: lugar, fecha, especie, tiempo de los días anteriores. Encuéntralos por especie, por temporada o por año, y añade tus marcas (coche, entrada del bosque, paso). Los rincones de ayer preparan la temporada de mañana, y el **balance de temporada** resume tus salidas en unas cuantas tarjetas para compartir.
 
 Y siguen siendo **solo tuyos**: sin cuenta, sin servidor de SnapSpot, sin publicidad, sin seguimiento. Tus fotos y tus spots nunca salen de tu teléfono, salvo que los compartas tú.
 
@@ -73,6 +88,17 @@ Un año después, el sotobosque ha cambiado. SnapSpot te lleva de vuelta al spot
 
 <p class="more"><a href="guide#retrouver">Todo sobre el guiado →</a></p>
 
+## Y en la muñeca
+
+Con **Apple Watch** y los **relojes Wear OS**, el teléfono se queda en el bolsillo. El reloj te lleva al rincón con vibraciones y pitidos que te dicen hacia qué lado girar, muestra el mapa del IGN sin conexión con tu recorrido en curso y coloca una marca dictada con un simple toque. También puede iniciar la identificación.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="El radar: todo recto, a 230 m." loading="lazy"><figcaption>El radar: todo recto, a 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="El mapa del IGN, incluso sin cobertura." loading="lazy"><figcaption>El mapa del IGN, incluso sin cobertura.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#montre">Todo sobre el reloj →</a></p>
+
 ## Y además
 
 <ul class="tiles">
@@ -84,7 +110,45 @@ Un año después, el sotobosque ha cambiado. SnapSpot te lleva de vuelta al spot
 <li><a href="guide#interface"><b>Sencillo o Experto</b>Una interfaz para una sola mano, en nueve idiomas, clara u oscura.</a></li>
 </ul>
 
-## Preguntas frecuentes
+<p class="pro-note">SnapSpot es gratis. Algunas funciones avanzadas forman parte de <b>SnapSpot Pro</b>, una compra única sin suscripción, que puedes probar gratis durante 14 días (consulta «¿Qué es gratis?» más abajo).</p>
+
+## Preguntas frecuentes {#faq}
+
+<details markdown="1">
+<summary>Soy principiante: ¿es para mí?</summary>
+
+Sí. La guía del recolector parte de cero: dónde y cuándo buscar, las reglas de oro, las especies fáciles de reconocer y las que nunca hay que tocar. El quiz te hace progresar a tu ritmo. Y cuando tengas tus rincones, SnapSpot los guardará por ti.
+</details>
+
+<details markdown="1">
+<summary>¿Qué es gratis?</summary>
+
+Lo esencial, sin límite de tiempo: la guía y el quiz, la identificación, las fichas de especies, tus fotos y tus spots, el tiempo, la guía hasta el spot, las rutas de senderismo. **SnapSpot Pro**, una compra única sin suscripción, añade funciones avanzadas; puedes probarlo gratis durante 14 días. Al terminar la prueba, lo que hayas creado sigue utilizable. La seguridad (comestibilidad, parecidas, advertencias) y tus datos (copia de seguridad, transferencia, exportaciones) nunca están reservados al Pro.
+
+<table class="pro-table">
+<thead><tr><th>Función</th><th>Gratis</th><th>SnapSpot Pro</th></tr></thead>
+<tbody>
+<tr><td>Guía del recolector y quiz</td><td>Completos</td><td>—</td></tr>
+<tr><td>Identificación y fichas de especies</td><td>Completas, con comestibilidad, parecidas e indicios de campo</td><td>Opinión comparativa redactada por la IA del teléfono</td></tr>
+<tr><td>Fotos, spots, copia de seguridad y exportaciones</td><td>Ilimitados</td><td>—</td></tr>
+<tr><td>Tiempo e índice de crecimiento</td><td>Completos</td><td>Tus condiciones ideales, especie por especie</td></tr>
+<tr><td>Alertas de crecimiento</td><td>1 alerta, con su boletín</td><td>Hasta 30 alertas</td></tr>
+<tr><td>«¿Adónde ir?»</td><td>El rincón más prometedor</td><td>Clasificación completa, filtros</td></tr>
+<tr><td>Mapas</td><td>Mapa, posición, recorridos, capas del IGN</td><td>Vista 3D (relieve, sombra según la hora), suelos, LiDAR, bosques antiguos</td></tr>
+<tr><td>Mapas sin conexión</td><td>2 zonas</td><td>Zonas ilimitadas, compartir zonas</td></tr>
+<tr><td>Guía</td><td>Mapa, brújula, copiloto de voz, pitidos y vibraciones de dirección</td><td>Realidad aumentada, guía en 3D</td></tr>
+<tr><td>Rutas y salidas</td><td>Catálogo, seguimiento, guía</td><td>Itinerarios propios, varios recorridos mostrados</td></tr>
+<tr><td>Reloj</td><td>Sigue la guía, botón Identificar</td><td>Mapa sin conexión, vibraciones y sonidos, GPS autónomo, marcas</td></tr>
+<tr><td>Balance de temporada</td><td>Completo</td><td>—</td></tr>
+</tbody>
+</table>
+</details>
+
+<details markdown="1">
+<summary>¿Hace falta un reloj?</summary>
+
+No, todo se hace con el teléfono. El reloj (Apple Watch o Wear OS) es un extra para caminar con el teléfono en el bolsillo.
+</details>
 
 <details markdown="1">
 <summary>¿Funciona sin red?</summary>

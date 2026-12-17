@@ -8,7 +8,7 @@ title: "Gids van SnapSpot"
 # Gids van SnapSpot
 {:.no_toc}
 
-Alle functies van de app, in detail. SnapSpot bestaat op iPhone en Android, met dezelfde functies: de schermafbeeldingen, gemaakt op iPhone, zien er op Android vrijwel hetzelfde uit. De app volgt de lichte of donkere modus van de telefoon, en de schermafbeeldingen wisselen beide af.
+Alle functies van de app, in detail. SnapSpot bestaat op iPhone en Android, met dezelfde functies: de schermafbeeldingen, gemaakt op iPhone, zien er op Android vrijwel hetzelfde uit. De app volgt de lichte of donkere modus van de telefoon, en de schermafbeeldingen wisselen beide af. Functies met <span class="pro">Pro</span> horen bij SnapSpot Pro, een eenmalige aankoop zonder abonnement ([wat gratis is](./#faq)).
 
 [← Terug naar de startpagina](./)
 
@@ -21,6 +21,46 @@ Alle functies van de app, in detail. SnapSpot bestaat op iPhone en Android, met 
 
 </nav>
 
+## Leren {#apprendre}
+
+### De plukkersgids
+
+Een geïllustreerde cursus, offline beschikbaar, om goed te beginnen en beter te worden. Hij opent vanuit de soortencatalogus of het beginscherm van de hulp, in vier pagina's:
+
+- **Verkennen**: waar en wanneer zoeken, hoe je een bos leest, en een hoofdstuk ‘De paddenstoel lezen’ (hoed, plaatjes, steel, vlees) met verklarende woordenlijst.
+- **Om te kennen**: 96 soorten, elk met moeilijkheidsgraad, drie controles om ze te herkennen, leefgebied, seizoen, ideale groeiomstandigheden en dubbelgangers naast elkaar. Een filter toont de soorten om deze maand te zoeken, en ‘Ken ik’ markeert de soorten die je beheerst.
+- **De gevaarlijke**: de 5 valkuilen om te vermijden, de gouden regels, de giftige en dodelijke soorten, en de duels die de meeste ongelukken veroorzaken (links de goede, rechts de valkuil).
+- **Quiz**: zie hieronder.
+
+Elk hoofdstuk leidt rechtstreeks naar de bijbehorende functie van de app, en mycologische verenigingen worden genoemd om je vangst te laten controleren. Kaarten ‘Wist je dat?’ met bronnen vertellen een weetje over paddenstoelen.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="‘Om te kennen’: de soorten om deze maand te zoeken." loading="lazy"><figcaption>‘Om te kennen’: de soorten om deze maand te zoeken.</figcaption></figure>
+<figure><img src="../images/guide-espece.jpg" alt="Een soort: het niveau en drie controles om hem te herkennen." loading="lazy"><figcaption>Een soort: het niveau en drie controles om hem te herkennen.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="De duels: de goede en de valkuil." loading="lazy"><figcaption>De duels: de goede en de valkuil.</figcaption></figure>
+</div>
+
+### De quiz en de vraag van de dag
+
+**Meer dan 500 vragen** op basis van de foto's uit de gids: goed of te vermijden, naam van de soort, aanwijzingen, duels tussen dubbelgangers en waar of niet waar. Soorten die je mist, komen vaker terug, en je niveau groeit met elk spel: Beginner, Leerling, Gevorderd, Expert.
+
+- **Vraag van de dag**: één vraag, met je reeks opeenvolgende dagen. Hij kan als melding komen, met foto: je antwoordt vanuit de melding, zonder de app te openen.
+- **Test jezelf op deze soort**: een korte quiz over één soort en haar dubbelgangers.
+- **Je resultaten blijven op de telefoon** en wis je met één tik.
+
+<div class="shots one">
+<figure><img src="../images/quiz-resultat.jpg" alt="Einde van een spel: de score en de soorten om te herhalen." loading="lazy"><figcaption>Einde van een spel: de score en de soorten om te herhalen.</figcaption></figure>
+</div>
+
+### Veiligheid, voor en na het plukken
+
+- **Nooit een oordeel**: de app zegt nooit dat een paddenstoel eetbaar is. Hij stelt aanwijzingen voor en leert je ze te controleren; de controle blijft menselijk (sommige apothekers, mycologische verenigingen).
+- **Maaltijdkaart**: noteer vóór het koken het tijdstip, de tafelgenoten, de hoeveelheden en foto's van de paddenstoelen. Word je onwel, dan helpt het de hulpverlener die je te woord staat. Je laatste kaarten blijven beschikbaar.
+- **Noodfiche**: wat te doen als je onwel wordt, met noodnummers en vergiftigingencentra, offline beschikbaar.
+- **Vóór vertrek**: een lijst ‘Klaar voor het bos?’ en een herinnering aan de plukregels (openbaar of privébos, lokale verordeningen).
+
+Deze kaarten blijven op de telefoon; je deelt ze zelf als dat nodig is.
+
 ## Verkennen {#prospecter}
 
 ### Kaarten om de juiste leefgebieden te vinden
@@ -31,11 +71,25 @@ De IGN-kaarten zijn vooraf te downloaden: luchtfoto's, plattegrond, reliëf, bos
 - **Elke laag heeft een eigen transparantie**, en een algemene schuifregelaar laat de satellietfoto erdoorheen zien.
 - **Zoeken op de kaart**: een plaats, een adres, coördinaten, of een van je vondsten, een tocht, een markering.
 - **Regen en maan**: de regen van de afgelopen 14 dagen en de bodemvochtigheid op het blad „Hier”, en de maanfase van de dag, ter indicatie.
+- **Expertlagen** <span class="pro">Pro</span>: bodems, LiDAR (fijn reliëf onder de bomen) en oude bossen.
 
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="Het blad Lagen: algemene dekking, basiskaart, dan de IGN-lagen per rubriek, elk met een eigen transparantie." loading="lazy"><figcaption>Het blad Lagen: algemene dekking, basiskaart, dan de IGN-lagen per rubriek, elk met een eigen transparantie.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Lang drukken: wat de lagen hier tonen (bos, status, bodem, helling), de regen over 7 dagen, „Groei: weinig gunstig” en „Erheen”." loading="lazy"><figcaption>Lang drukken: wat de lagen hier tonen (bos, status, bodem, helling), de regen over 7 dagen, „Groei: weinig gunstig” en „Erheen”.</figcaption></figure>
 <figure><img src="../images/reglages-carte.jpg" alt="Instellingen › Kaart: basiskaart, dekking van de lagen, dan de lagen per rubriek." loading="lazy"><figcaption>Instellingen › Kaart: basiskaart, dekking van de lagen, dan de lagen per rubriek.</figcaption></figure>
+</div>
+
+### De 3D-kaart <span class="pro">Pro</span>
+
+De knop **3D** zet de kaart om in reliëf zonder van scherm te wisselen: dalen, kommen en hellingen verschijnen, met je vondsten, je gebieden en je sporen op het terrein. Kantel en draai de kaart met twee vingers.
+
+- **Schaduw per tijdstip**: schuif het tijdstip, van zonsopgang tot zonsondergang voor die dag en plek, om de hellingen in de schaduw te zien, waar de bodem meestal koeler en vochtiger blijft. Een richtlijn, geen meting.
+- **Instelbare reliëfoverdrijving**, om vlak terrein beter te lezen.
+- **Zonder netwerk**: laat ‘3D-reliëf (hoogtegegevens)’ aangevinkt bij het downloaden van een gebied, en het reliëf verschijnt ook in het bos.
+- **Navigatie in 3D**: ook de navigatie naar een spot kan naar reliëf overschakelen.
+
+<div class="shots one">
+<figure><img src="../images/carte-3d.jpg" alt="Een spoor en je plukgebieden, op het reliëf." loading="lazy"><figcaption>Een spoor en je plukgebieden, op het reliëf.</figcaption></figure>
 </div>
 
 ### De groei-index
@@ -47,6 +101,7 @@ De **AI van je telefoon** (Apple Intelligence op iPhone, Gemini Nano of een gedo
 - **Geschreven op je telefoon**: er wordt niets verstuurd. Alleen openbare weergegevens worden gedownload.
 - **Opnieuw formuleren, beluisteren, automatisch voorlezen**: een andere formulering met één tik, of voorlezen.
 - **Een indicatie, nooit een belofte**: een hulp om te kiezen waar en wanneer je zoekt, zonder ooit te zeggen of een paddenstoel eetbaar is.
+- **Mijn ideale omstandigheden** <span class="pro">Pro</span>: na drie geslaagde tochten voor een soort leest de app het weer van de 14 dagen ervoor terug en past de index aan je eigen vondsten aan.
 
 <div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="De groei-index en de duiding geschreven door de AI van je telefoon." loading="lazy"><figcaption>De groei-index en de duiding geschreven door de AI van je telefoon.</figcaption></figure>
@@ -62,11 +117,17 @@ Maak een **groeimelding** voor een plaats en een soort, met het criterium van je
 - **Zonder server**: het bulletin wordt op je telefoon berekend en ingepland en komt ook aan als de app gesloten is. Alleen de positie van de plaats, afgerond op ongeveer 1 km, wordt naar Open-Meteo gestuurd om de voorspelling te krijgen. Omdat het systeem achtergrondverversingen kan uitstellen, wordt het bulletin bijgewerkt zodra je de app opent.
 - **1 tot 7 dagen voorspelling, tot 14 in de weergave Expert**: na een week is de voorspelling minder betrouwbaar, en het bulletin zegt dat.
 - **Offline leesbaar**: het detail per dag blijft zonder netwerk beschikbaar.
+- **Vanuit een vondst**: het menu van een gedateerde, gedetermineerde foto maakt een melding aan met de plek en de soort.
+- **Eén melding gratis, tot 30** <span class="pro">Pro</span>.
 
 <div class="shots">
 <figure><img src="../images/alertes-pousse-reglages.jpg" alt="Instellingen van de groeimeldingen: dagen en uur van het bulletin, bewaakte plaatsen en volgend bulletin." loading="lazy"><figcaption>Instellingen van de groeimeldingen: dagen en uur van het bulletin, bewaakte plaatsen en volgend bulletin.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Het voorspellingsbulletin: voor elke bewaakte plaats de index van de komende dagen en de beste dag." loading="lazy"><figcaption>Het voorspellingsbulletin: voor elke bewaakte plaats de index van de komende dagen en de beste dag.</figcaption></figure>
 </div>
+
+### Waarheen?
+
+Twijfel je tussen meerdere plekjes? **‘Waarheen?’** (in de zoekbalk van de kaart of in Vondsten) rangschikt je plekjes in de buurt op de groei-index van de komende dagen, voor één soort, binnen 10 tot 50 km, voor het weekend of de week. Een overzichtskaart nummert de plekjes, met hun beste dagen. De gratis versie wijst het meest veelbelovende plekje aan; de volledige ranglijst en de filters zitten in Pro.
 
 ## Determineren {#identifier}
 
@@ -77,7 +138,7 @@ Het determineren berust op een **gespecialiseerd model**, getraind op duizenden 
 - **Live** met de camera, op een foto, uit je albums, of een spot zonder foto.
 - **Alles op de telefoon**: geen enkel beeld gaat naar internet, en het werkt midden in het bos, zonder netwerk.
 - **De AI van je telefoon** beschrijft alleen wat de foto toont, vergeleken met de kenmerken van de fiche. Ze noemt nooit de soort: het SnapSpot-model doet de voorstellen.
-- **Veldkenmerken**: noteer de geur, het vlees, het leefgebied of de sporenprint, per dictee of met suggesties. Ze wegen mee in de voorstellen en in een vergelijkend advies van de AI, dat je opnieuw kunt laten maken.
+- **Veldkenmerken**: noteer de geur, het vlees, het leefgebied of de sporenprint, per dictee of met suggesties. Ze wegen mee in de voorstellen. De AI van de telefoon kan ook een vergelijkend advies <span class="pro">Pro</span> schrijven, dat je opnieuw kunt laten maken.
 - **Giftige of dodelijke soorten worden altijd gemeld.** Je kunt niet-eetbare soorten ook van de kaart verbergen.
 
 <div class="wide">
@@ -109,6 +170,8 @@ Elke foto met locatie wordt een spot. Blader in raster of lijst, filter op perio
 
 **En de opslagruimte?** SnapSpot kopieert je foto's niet: de app gebruikt die uit de fotobibliotheek van de telefoon (Foto's op iPhone, galerij op Android) en bewaart alleen kleine miniaturen. Alleen foto's die niet in de bibliotheek staan (in de app gemaakt zonder ze daar te bewaren, of uit een andere app), blijven in SnapSpot.
 
+**Mijn terugblik**: na drie tochten in een periode vat SnapSpot je tochten, soorten en kilometers samen in kaarten om door te bladeren (soort van het seizoen, podium, ritme, gewoontes, globale kaart van je gebieden, quizniveau). Elke kaart deel je als afbeelding, zonder positie of coördinaten.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="De lijst: foto, datum, plaats, soort en eetbaarheid van elke vondst." loading="lazy"><figcaption>De lijst: foto, datum, plaats, soort en eetbaarheid van elke vondst.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Meer acties: foto's toevoegen en opruimen (dubbele, foto's zonder paddenstoel)." loading="lazy"><figcaption>Meer acties: foto's toevoegen en opruimen (dubbele, foto's zonder paddenstoel).</figcaption></figure>
@@ -134,7 +197,9 @@ De begeleiding brengt je te voet naar een spot: afstand, richting, looptijd, en 
 
 - **Drie weergaven**: kaart, radarkompas of augmented reality, met een lade die je omhoogtrekt voor details of minimaliseert om de kaart in het oog te houden.
 - **Meerdere punten na elkaar**: rijg spots aaneen tot een route, of zet punten op de kaart en laat SnapSpot je van het ene naar het andere leiden.
-- **Telefoon in je zak**: geluiden, trillingen en gesproken copiloot stel je met één gebaar in.
+- **Telefoon in je zak**: geluiden, richtingstrillingen en gesproken copiloot stel je met één gebaar in.
+- **Augmented reality en navigatie in 3D** <span class="pro">Pro</span>: de sonar op de grond en het reliëf vullen de kaart en het kompas aan, die gratis zijn.
+- **Of in een andere app**: lang indrukken op ‘Ga erheen’ of ‘Navigeer’ biedt Apple Kaarten, Google Maps of Waze aan (met de auto vanaf 10 km). Alleen de bestemming wordt doorgegeven. In het bos, zonder netwerk, blijf je beter bij de navigatie van SnapSpot.
 
 <div class="shots">
 <figure><img src="../images/guidage-carte-chemin.jpg" alt="Begeleiding op de kaart: het stippelpad leidt naar de zone met 4 foto's, op 106 m." loading="lazy"><figcaption>Begeleiding op de kaart: het stippelpad leidt naar de zone met 4 foto's, op 106 m.</figcaption></figure>
@@ -156,12 +221,29 @@ De begeleiding brengt je te voet naar een spot: afstand, richting, looptijd, en 
 
 *Schermafbeeldingen gemaakt met demonstratiegegevens.*
 
+## Om je pols {#montre}
+
+SnapSpot is er ook voor **Apple Watch** en **Wear OS-horloges**. De app opent vanzelf op het horloge als je een navigatie of een tocht start, en blijft actief met je pols omlaag tot het einde van de tocht.
+
+- **Navigatie om je pols**: een radar met de afstand, trillingen die zeggen welke kant je op moet en dezelfde koerspiep als op de telefoon, die in je zak kan blijven.
+- **IGN-kaart offline** op het horloge (plattegrond of satelliet), met je spots en je huidige spoor, gekleurd naar snelheid.
+- **Pauze, stop, terug naar het begin**: een tik op het scherm toont de knoppen.
+- **Markering hier**: een ingesproken notitie en een type (paddenstoel gezien, plekje om terug te komen, te verkennen), gezet waar je staat.
+- **Determineer** vanaf het horloge, en een complicatie op de wijzerplaat.
+
+Zonder Pro volgt het horloge de navigatie van de telefoon en biedt het Determineer; de kaart, trillingen, geluiden, eigen gps en markeringen zitten in Pro.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="De radar: rechtdoor, op 230 m." loading="lazy"><figcaption>De radar: rechtdoor, op 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="De IGN-kaart, ook zonder netwerk." loading="lazy"><figcaption>De IGN-kaart, ook zonder netwerk.</figcaption></figure>
+</div>
+
 ## Wandelen {#marcher}
 
 ### Je tochten en je routes
 
 - **GPS-registratie** van je tochten: afstand, hoogteverschil, snelheid, pauzes en markeringen, ook met vergrendeld scherm.
-- **Je eigen routes**: rijg je vondsten aaneen of zet punten op de kaart, SnapSpot leidt je van punt naar punt.
+- **Je eigen routes** <span class="pro">Pro</span>: rijg je vondsten aaneen of zet punten op de kaart, SnapSpot leidt je van punt naar punt.
 - **Terug naar het begin** in een rechte lijn, via je eigen spoor of via de paden. Alleen „Via de paden” contacteert de routedienst van het IGN, met je positie en de bestemming, nooit je foto's of spots.
 - **Opnamelade**: duur, afstand, snelheid en markeringen in één oogopslag, pauze, stoppen en „Terug naar het begin” onder je duim.
 - **Autodetectie**: als je vergeet de opname in de auto te stoppen, stelt SnapSpot voor het einde van de tocht af te knippen.
@@ -201,7 +283,10 @@ De interface van SnapSpot is ontworpen voor hoe je een telefoon in het bos gebru
 - **Vijf tabbladen**: Kaart, Vondsten, Determineren (de grote knop in het midden), Tochten en Soorten.
 - **Eenvoudig of Expert**: in Eenvoudig zijn details ingeklapt achter een kleine knop; in Expert zijn ze uitgeklapt. Alle functies en alle gegevens blijven in beide beschikbaar, en veiligheidswaarschuwingen worden nooit ingeklapt. Je wisselt wanneer je wilt.
 - **Licht of donker, staand of liggend**: de interface volgt de telefoon, en de schermrichting kan in de instellingen worden vastgezet.
-- **Ingebouwde hulp**: een rondleiding, een hulpcentrum per thema met illustraties, en tips die maar één keer verschijnen.
+- **Ingebouwde hulp**: een rondleiding, een hulpcentrum per thema met illustraties en een zoekfunctie, links die de functie direct openen, en tips die maar één keer verschijnen.
+- **Wijzer ‘Noord’**: als de kaart draait, toont een kleine wijzer het noorden; één tik zet het weer bovenaan.
+- **Herinneringen en meldingen**: één pagina in de instellingen bundelt meldingen, vraag van de dag, terugblik en herinneringen, met een pauze voor alle meldingen.
+- **Geen ingewikkelde gebaren**: elke lange druk heeft een eigen knop (‘Hier?’ op de kaart, pijlen Vorige / Volgende in de kaarten), bruikbaar met VoiceOver of TalkBack.
 - **Negen talen**: Frans, Engels, Duits, Spaans, Italiaans, Portugees, Nederlands, Pools en Zweeds.
 
 <div class="shots">

@@ -8,7 +8,7 @@ title: "Guia do SnapSpot"
 # Guia do SnapSpot
 {:.no_toc}
 
-Todas as funções da app, em detalhe. O SnapSpot existe em iPhone e em Android, com as mesmas funções: as capturas, feitas em iPhone, são quase idênticas em Android. A app segue o modo claro ou escuro do telemóvel, e as capturas alternam os dois.
+Todas as funções da app, em detalhe. O SnapSpot existe em iPhone e em Android, com as mesmas funções: as capturas, feitas em iPhone, são quase idênticas em Android. A app segue o modo claro ou escuro do telemóvel, e as capturas alternam os dois. As funções assinaladas <span class="pro">Pro</span> fazem parte do SnapSpot Pro, uma compra única sem subscrição ([o que é gratuito](./#faq)).
 
 [← Voltar ao início](./)
 
@@ -21,6 +21,46 @@ Todas as funções da app, em detalhe. O SnapSpot existe em iPhone e em Android,
 
 </nav>
 
+## Aprender {#apprendre}
+
+### O guia do apanhador
+
+Um curso ilustrado, disponível offline, para começar bem e progredir. Abre-se a partir do catálogo de espécies ou do início da ajuda, em quatro páginas:
+
+- **Explorar**: onde e quando procurar, como ler uma floresta, e um capítulo «Ler o cogumelo» (chapéu, lâminas, pé, carne) com o seu glossário.
+- **A conhecer**: 96 espécies, cada uma com o seu nível de dificuldade, três verificações para a reconhecer, o seu habitat, a sua época, as suas condições ideais de crescimento e as suas sósias lado a lado. Um filtro mostra as espécies a procurar este mês, e «Conheço» marca as que domina.
+- **As perigosas**: as 5 armadilhas a evitar, as regras de ouro, as espécies tóxicas e mortais, e os duelos que causam mais acidentes (à esquerda o bom, à direita a armadilha).
+- **Quiz**: ver abaixo.
+
+Cada capítulo leva diretamente à função da app correspondente, e são indicadas sociedades micológicas para mandar verificar as suas apanhas. Cartões «Sabia que…?», com fontes, contam uma curiosidade sobre os cogumelos.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="«A conhecer»: as espécies a procurar este mês." loading="lazy"><figcaption>«A conhecer»: as espécies a procurar este mês.</figcaption></figure>
+<figure><img src="../images/guide-espece.jpg" alt="Uma espécie: o seu nível e três verificações para a reconhecer." loading="lazy"><figcaption>Uma espécie: o seu nível e três verificações para a reconhecer.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="Os duelos: o bom e a armadilha." loading="lazy"><figcaption>Os duelos: o bom e a armadilha.</figcaption></figure>
+</div>
+
+### O quiz e a pergunta do dia
+
+**Mais de 500 perguntas** tiradas das fotos do guia: bom ou a evitar, nome da espécie, indícios, duelos de sósias e verdadeiro ou falso. As espécies em que falha voltam mais vezes, e o seu nível evolui a cada jogo: Principiante, Aprendiz, Confirmado, Especialista.
+
+- **Pergunta do dia**: uma única pergunta, com a sua série de dias seguidos. Pode chegar como notificação, com a sua foto: responde a partir da notificação, sem abrir a app.
+- **Teste-se nesta espécie**: um quiz curto centrado numa espécie e nas suas sósias.
+- **Os seus resultados ficam no telemóvel** e apagam-se com um toque.
+
+<div class="shots one">
+<figure><img src="../images/quiz-resultat.jpg" alt="Fim de jogo: a pontuação e as espécies a rever." loading="lazy"><figcaption>Fim de jogo: a pontuação e as espécies a rever.</figcaption></figure>
+</div>
+
+### Segurança, antes e depois da apanha
+
+- **Nunca um veredicto**: a app nunca diz que um cogumelo é comestível. Propõe pistas e ensina-o a verificá-las; a validação continua a ser humana (alguns farmacêuticos, sociedades micológicas).
+- **Ficha da refeição**: antes de cozinhar, anote a hora, os convivas, as quantidades e fotos dos cogumelos. Em caso de mal-estar, ajuda o profissional que lhe responde. As últimas fichas continuam disponíveis.
+- **Ficha de emergência**: o que fazer em caso de mal-estar, com os números de emergência e os centros antivenenos, disponível offline.
+- **Antes de sair**: uma lista «Pronto para a floresta?» e um lembrete das regras de apanha (floresta pública ou privada, regulamentos locais).
+
+Estas fichas ficam no telemóvel; é o próprio utilizador que as partilha, se necessário.
+
 ## Explorar {#prospecter}
 
 ### Os mapas para encontrar os bons habitats
@@ -31,11 +71,25 @@ Os mapas do IGN descarregam-se antecipadamente: fotografias aéreas, planta, rel
 - **Cada camada tem a sua própria transparência**, e um cursor global permite ver a foto de satélite por baixo.
 - **Pesquisar no mapa**: um local, uma morada, coordenadas, ou uma das suas colheitas, um percurso, uma marca.
 - **Chuva e lua**: a chuva dos últimos 14 dias e a humidade do solo na ficha «Aqui», e a fase da lua do dia, a título indicativo.
+- **Camadas especializadas** <span class="pro">Pro</span>: solos, LiDAR (relevo fino sob as árvores) e florestas antigas.
 
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="A folha Camadas: opacidade global, mapa de base, depois as camadas do IGN por secção, cada uma com a sua transparência." loading="lazy"><figcaption>A folha Camadas: opacidade global, mapa de base, depois as camadas do IGN por secção, cada uma com a sua transparência.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Um toque prolongado: o que as camadas mostram aqui (floresta, estatuto, solo, declive), a chuva em 7 dias, «Crescimento: pouco favorável» e «Ir»." loading="lazy"><figcaption>Um toque prolongado: o que as camadas mostram aqui (floresta, estatuto, solo, declive), a chuva em 7 dias, «Crescimento: pouco favorável» e «Ir».</figcaption></figure>
 <figure><img src="../images/reglages-carte.jpg" alt="Definições › Mapa: mapa de base, opacidade das camadas, depois as camadas por secção." loading="lazy"><figcaption>Definições › Mapa: mapa de base, opacidade das camadas, depois as camadas por secção.</figcaption></figure>
+</div>
+
+### O mapa em 3D <span class="pro">Pro</span>
+
+O botão **3D** passa o mapa para relevo sem mudar de ecrã: aparecem vales, depressões e encostas, com as suas apanhas, as suas zonas e os seus percursos sobre o terreno. Incline e rode o mapa com dois dedos.
+
+- **Sombra conforme a hora**: deslize a hora, do nascer ao pôr do sol do dia e do local, para ver as encostas à sombra, onde o solo costuma ficar mais fresco e húmido. É uma referência, não uma medição.
+- **Exagero do relevo** ajustável, para ler melhor um terreno pouco marcado.
+- **Sem rede**: mantenha «Relevo 3D (altitudes)» ao descarregar uma zona, e o relevo aparece na floresta.
+- **Orientação em 3D**: a orientação até um spot também pode passar para relevo.
+
+<div class="shots one">
+<figure><img src="../images/carte-3d.jpg" alt="Um percurso e as suas zonas de apanha, sobre o relevo." loading="lazy"><figcaption>Um percurso e as suas zonas de apanha, sobre o relevo.</figcaption></figure>
 </div>
 
 ### O índice de condições de crescimento
@@ -47,6 +101,7 @@ A **IA do telemóvel** (Apple Intelligence no iPhone, Gemini Nano ou um modelo d
 - **Escrito no seu telemóvel**: nada é enviado para lado nenhum. Só são descarregados dados meteorológicos públicos.
 - **Gerar de novo, ouvir, leitura automática**: outra formulação com um toque, ou leitura em voz alta.
 - **Indicativo, nunca uma promessa**: uma ajuda para escolher onde e quando procurar, sem nunca dizer se um cogumelo se come.
+- **As minhas condições ideais** <span class="pro">Pro</span>: a partir de três saídas bem-sucedidas para uma espécie, a app relê a meteorologia dos 14 dias anteriores a cada uma e ajusta o índice às suas próprias apanhas.
 
 <div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="O índice de crescimento e a sua interpretação escrita pela IA do telemóvel." loading="lazy"><figcaption>O índice de crescimento e a sua interpretação escrita pela IA do telemóvel.</figcaption></figure>
@@ -62,11 +117,17 @@ Crie um **alerta de crescimento** para um local e uma espécie, com o critério 
 - **Sem servidor**: o boletim é calculado e programado no seu telemóvel e chega mesmo com a app fechada. Apenas a posição do local, arredondada a cerca de 1 km, é enviada ao Open-Meteo para obter a previsão. Como o sistema pode atrasar as atualizações em segundo plano, o boletim atualiza-se assim que abrir a app.
 - **De 1 a 7 dias de previsão, até 14 na vista Especialista**: passada uma semana, a previsão é menos fiável, e o boletim di-lo.
 - **Consultável sem rede**: o detalhe dia a dia continua legível sem rede.
+- **A partir de uma apanha**: o menu de uma foto datada e identificada cria um alerta com o seu local e a sua espécie.
+- **Um alerta gratuito, até 30** <span class="pro">Pro</span>.
 
 <div class="shots">
 <figure><img src="../images/alertes-pousse-reglages.jpg" alt="Definições dos alertas de crescimento: dias e hora do boletim, locais vigiados e próximo boletim." loading="lazy"><figcaption>Definições dos alertas de crescimento: dias e hora do boletim, locais vigiados e próximo boletim.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="O boletim de previsão: para cada local vigiado, o índice dos próximos dias e o melhor dia." loading="lazy"><figcaption>O boletim de previsão: para cada local vigiado, o índice dos próximos dias e o melhor dia.</figcaption></figure>
 </div>
+
+### Para onde ir?
+
+Hesita entre vários cantinhos? **«Para onde ir?»** (na barra de pesquisa do mapa ou em Apanhas) ordena os seus cantinhos próximos pelo índice de crescimento dos próximos dias, para uma espécie, num raio de 10 a 50 km, para o fim de semana ou a semana. Um mapa geral numera os cantinhos, com os seus melhores dias. A versão gratuita indica o cantinho mais promissor; a classificação completa e os seus filtros estão no Pro.
 
 ## Identificar {#identifier}
 
@@ -77,7 +138,7 @@ A identificação assenta num **modelo especializado**, treinado com milhares de
 - **Em direto** com a câmara, numa foto, a partir dos seus álbuns, ou um spot sem foto.
 - **Tudo no telemóvel**: nenhuma imagem vai para a Internet, e funciona em plena floresta, sem rede.
 - **A IA do telemóvel** só descreve o que a foto mostra, comparado com os critérios da ficha. Nunca nomeia a espécie: quem propõe é o modelo SnapSpot.
-- **Indícios de terreno**: anote o cheiro, a carne, o habitat ou a esporada, por ditado ou por sugestões. Ponderam as propostas e um parecer comparativo da IA, que pode gerar de novo.
+- **Indícios de terreno**: anote o cheiro, a carne, o habitat ou a esporada, por ditado ou por sugestões. Ponderam as propostas. A IA do telemóvel também pode redigir um parecer comparativo <span class="pro">Pro</span>, que pode gerar de novo.
 - **As espécies tóxicas ou mortais são sempre assinaladas.** Também pode ocultar do mapa as espécies não comestíveis.
 
 <div class="wide">
@@ -109,6 +170,8 @@ Cada foto geolocalizada torna-se um spot. Percorra-os em grelha ou em lista, fil
 
 **E o espaço ocupado?** O SnapSpot não copia as suas fotografias: usa as da fototeca do telemóvel (Fotografias no iPhone, galeria no Android) e só guarda pequenas miniaturas. Só ficam guardadas no SnapSpot as fotografias que não estão na fototeca (tiradas na app sem serem gravadas lá, ou recebidas de outra app).
 
+**O meu balanço**: a partir de três saídas num período, o SnapSpot resume as suas saídas, as suas espécies e os seus quilómetros em cartões para folhear (espécie da época, pódio, ritmo, hábitos, mapa aproximado das suas zonas, nível do quiz). Cada cartão partilha-se como imagem, sem posição nem coordenadas.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="A lista: foto, data, local, espécie e comestibilidade de cada colheita." loading="lazy"><figcaption>A lista: foto, data, local, espécie e comestibilidade de cada colheita.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Mais ações: adicionar fotos e limpar (duplicados, fotos sem cogumelo)." loading="lazy"><figcaption>Mais ações: adicionar fotos e limpar (duplicados, fotos sem cogumelo).</figcaption></figure>
@@ -134,7 +197,9 @@ A orientação leva-o a pé até um spot: distância, direção, tempo a pé, e 
 
 - **Três vistas**: mapa, bússola radar ou realidade aumentada, com uma gaveta que se puxa para cima para o detalhe ou se minimiza para manter o mapa à vista.
 - **Vários pontos seguidos**: encadeie spots num percurso, ou coloque pontos no mapa e deixe o SnapSpot guiá-lo de um para o outro.
-- **Telemóvel no bolso**: sons, vibrações e copiloto de voz ajustam-se com um gesto.
+- **Telemóvel no bolso**: sons, vibrações de direção e copiloto de voz ajustam-se com um gesto.
+- **Realidade aumentada e orientação em 3D** <span class="pro">Pro</span>: o sonar no chão e o relevo juntam-se ao mapa e à bússola, que são gratuitos.
+- **Ou noutra app**: um toque prolongado em «Ir para lá» ou «Guiar-me» propõe Mapas da Apple, Google Maps ou Waze (de carro a partir de 10 km). Só o destino é transmitido. Na floresta, sem rede, fique com a orientação do SnapSpot.
 
 <div class="shots">
 <figure><img src="../images/guidage-carte-chemin.jpg" alt="A orientação no mapa: o caminho tracejado leva à zona de 4 fotos, a 106 m." loading="lazy"><figcaption>A orientação no mapa: o caminho tracejado leva à zona de 4 fotos, a 106 m.</figcaption></figure>
@@ -156,12 +221,29 @@ A orientação leva-o a pé até um spot: distância, direção, tempo a pé, e 
 
 *Capturas feitas com dados de demonstração.*
 
+## No pulso {#montre}
+
+O SnapSpot também existe no **Apple Watch** e nos **relógios Wear OS**. A app abre-se sozinha no relógio quando inicia uma orientação ou um percurso, e fica ativa com o pulso em baixo até ao fim da saída.
+
+- **Orientação no pulso**: um radar com a distância, vibrações que dizem para que lado virar e o mesmo bipe de rumo do telemóvel, que pode ficar no bolso.
+- **Mapa do IGN offline** no relógio (plano ou satélite), com os seus spots e o seu percurso em curso, colorido conforme a velocidade.
+- **Pausa, paragem, regresso ao início**: um toque no ecrã mostra os botões.
+- **Marca aqui**: uma nota ditada e um tipo (cogumelo visto, cantinho a rever, a explorar), colocada onde está.
+- **Identificar** a partir do relógio, e uma complicação no mostrador.
+
+Sem o Pro, o relógio segue a orientação do telemóvel e propõe Identificar; o mapa, as vibrações, os sons, o GPS autónomo e as marcas estão no Pro.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="O radar: sempre em frente, a 230 m." loading="lazy"><figcaption>O radar: sempre em frente, a 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="O mapa do IGN, mesmo sem rede." loading="lazy"><figcaption>O mapa do IGN, mesmo sem rede.</figcaption></figure>
+</div>
+
 ## Caminhar {#marcher}
 
 ### Os seus passeios e os seus percursos
 
 - **Registo GPS** dos seus passeios: distância, desnível, velocidade, pausas e marcas, mesmo com o ecrã bloqueado.
-- **Os seus próprios percursos**: encadeie as suas colheitas ou coloque pontos no mapa, o SnapSpot guia-o de ponto em ponto.
+- **Os seus próprios percursos** <span class="pro">Pro</span>: encadeie as suas apanhas ou coloque pontos no mapa, o SnapSpot guia-o de ponto em ponto.
 - **Regresso ao ponto de partida** em linha reta, pelo seu trajeto ou pelos trilhos. Só «Pelos trilhos» contacta o serviço de percursos do IGN, com a sua posição e o destino, nunca as suas fotos nem os seus spots.
 - **Gaveta de gravação**: duração, distância, velocidade e marcas num relance, pausa, paragem e «Regressar ao início» à mão.
 - **Deteção do carro**: se se esquecer de parar a gravação no carro, o SnapSpot propõe cortar o fim do percurso.
@@ -201,7 +283,10 @@ A interface do SnapSpot foi pensada para a forma como se usa um telemóvel na fl
 - **Cinco separadores**: Mapa, Apanhas, Identificar (o grande botão do meio), Passeios e Espécies.
 - **Simples ou Especialista**: em Simples, os detalhes ficam recolhidos atrás de um pequeno botão; em Especialista, ficam abertos. Todas as funções e todos os dados continuam disponíveis em ambos, e os avisos de segurança nunca são recolhidos. Pode mudar a qualquer momento.
 - **Claro ou escuro, vertical ou horizontal**: a interface segue o telemóvel, e a orientação do ecrã pode ser imposta nas definições.
-- **Ajuda integrada**: uma visita guiada, um centro de ajuda por temas com ilustrações, e dicas que só aparecem uma vez.
+- **Ajuda integrada**: uma visita guiada, um centro de ajuda por temas com ilustrações e uma pesquisa, ligações que abrem diretamente a função, e dicas que só aparecem uma vez.
+- **Mostrador «Norte»**: quando o mapa roda, um pequeno mostrador indica o norte; um toque volta a pô-lo para cima.
+- **Lembretes e notificações**: uma página das definições reúne alertas, pergunta do dia, balanço e lembretes, com uma pausa de todas as notificações.
+- **Sem gestos complicados**: cada toque prolongado tem o seu botão («Aqui?» no mapa, setas Anterior / Seguinte nas fichas), utilizável com o VoiceOver ou o TalkBack.
 - **Nove línguas**: francês, inglês, alemão, espanhol, italiano, português, neerlandês, polaco e sueco.
 
 <div class="shots">

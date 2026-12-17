@@ -51,6 +51,12 @@ title: {{title}}
 {{a_layers}}
 </details>
 
+<details markdown="1">
+<summary>{{q_3d}}</summary>
+
+{{a_3d}}
+</details>
+
 ## {{h_id}}
 
 <details markdown="1">
@@ -97,12 +103,38 @@ title: {{title}}
 {{a_ar}}
 </details>
 
+<details markdown="1">
+<summary>{{q_watch}}</summary>
+
+{{a_watch}}
+</details>
+
+## {{h_pro}}
+
+<details markdown="1">
+<summary>{{q_trial}}</summary>
+
+{{a_trial}}
+</details>
+
+<details markdown="1">
+<summary>{{q_restore}}</summary>
+
+{{a_restore}}
+</details>
+
 ## {{h_data}}
 
 <details markdown="1">
 <summary>{{q_transfer}}</summary>
 
 {{a_transfer}}
+</details>
+
+<details markdown="1">
+<summary>{{q_notif}}</summary>
+
+{{a_notif}}
 </details>
 
 <details markdown="1">
@@ -115,6 +147,6 @@ title: {{title}}
 
 {{safety1}}
 
-{{safety2}}
+{{safety2}} {{safety3}}
 
 <p class="footer-links"><a href=".">{{home}}</a> · <a href="guide">{{guide}}</a> · <a href="privacy">{{privacy}}</a></p>

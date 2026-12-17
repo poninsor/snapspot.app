@@ -30,7 +30,7 @@
 "q_silent": "Nawigacja milknie przy zablokowanym ekranie.",
 "a_silent": "Nawigacja utrzymuje lokalizację przez 4 minuty po zablokowaniu (od 1 do 30 minut w Ustawienia › Nawigacja). Sprawdź też, czy przycisk dźwięku na ekranie nawigacji nie jest wyciszony.",
 "q_sounds": "Jak działają dźwięki nawigacji?",
-"a_sounds": "Sygnał kursu mówi, czy idziesz we właściwym kierunku (wyższy, gdy zbaczasz, w stereo w słuchawkach), a potem sonar przyspiesza, gdy się zbliżasz. Ustawienia › Nawigacja › „Zrozumieć dźwięki” wyjaśnia je w formie zabawy.",
+"a_sounds": "Sygnał kursu mówi, czy idziesz we właściwym kierunku (wyższy na właściwym kursie, niższy, gdy zbaczasz, w stereo w słuchawkach), a potem sonar przyspiesza, gdy się zbliżasz. Wibracje też mówią, w którą stronę skręcić. Ustawienia › Nawigacja › „Zrozumieć dźwięki” wyjaśnia je w formie zabawy.",
 "q_ar": "Rzeczywistość rozszerzona się nie uruchamia.",
 "a_ar": "Zezwól na aparat. W przeciwnym razie przełącz się na tryb kompasu w Ustawienia › Nawigacja.",
 "h_data": "Twoje dane",
@@ -43,5 +43,17 @@
 "safety2": "W razie złego samopoczucia po zjedzeniu grzybów: zadzwoń pod numer **112** lub do ośrodka toksykologicznego. Zachowaj resztki i zdjęcie znaleziska.",
 "home": "Strona główna",
 "guide": "Przewodnik",
-"privacy": "Prywatność"
+"privacy": "Prywatność",
+"q_3d": "Jak zobaczyć mapę w 3D?",
+"a_3d": "Rozwiń prawą kolumnę mapy (strzałka na dole), a następnie dotknij **3D** (SnapSpot Pro); „Widok 2D” przywraca płaską mapę. Kapsuła słońca ustawia godzinę cienia i przewyższenie rzeźby. Aby mieć ją w lesie, zostaw zaznaczone „Relief 3D (wysokości)” przy pobieraniu obszaru.",
+"q_watch": "Jak zainstalować SnapSpot na zegarku?",
+"a_watch": "Na iPhonie z aplikacji Watch; na Androidzie ze Sklepu Play na zegarku Wear OS. Potem aplikacja sama otwiera się na zegarku, gdy uruchamiasz nawigację lub wycieczkę. Telefon musi pozostać w zasięgu.",
+"h_pro": "SnapSpot Pro",
+"q_trial": "Jak wypróbować SnapSpot Pro?",
+"a_trial": "Dotknij funkcji oznaczonej Pro: ekran SnapSpot Pro proponuje zakup, jednorazowy i bez subskrypcji, lub bezpłatny okres próbny 14 dni, raz na telefon. Po okresie próbnym to, co utworzysz, pozostaje dostępne.",
+"q_restore": "Zmieniłem telefon: jak odzyskać Pro?",
+"a_restore": "Na ekranie SnapSpot Pro dotknij **Przywróć zakupy**, na tym samym koncie App Store lub Google Play co przy zakupie. Potem Pro działa nawet bez sieci.",
+"q_notif": "Dostaję za dużo powiadomień.",
+"a_notif": "Ustawienia › Przypomnienia i powiadomienia zbiera alerty o wzroście, pytanie dnia, podsumowanie sezonu i przypomnienia, z pauzą, która wstrzymuje je wszystkie.",
+"safety3": "W aplikacji **karta awaryjna** podaje te numery offline, a **karta posiłku**, przygotowana przed gotowaniem, pomaga specjaliście, który Ci odpowie."
 }

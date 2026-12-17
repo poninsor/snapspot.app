@@ -51,6 +51,12 @@ Descárgalos antes de salir, mejor por wifi: Ajustes › Mapa › Mapas sin cone
 Una pulsación larga en el mapa indica lo que muestra la capa en ese punto.
 </details>
 
+<details markdown="1">
+<summary>¿Cómo veo el mapa en 3D?</summary>
+
+Despliega la columna derecha del mapa (flecha de abajo) y toca **3D** (SnapSpot Pro); «Vista 2D» vuelve al mapa plano. La cápsula del sol ajusta la hora de la sombra y la exageración del relieve. Para tenerlo en el bosque, deja marcada «Relieve 3D (altitudes)» al descargar una zona.
+</details>
+
 ## Identificación
 
 <details markdown="1">
@@ -88,7 +94,7 @@ El guiado mantiene la ubicación 4 minutos después del bloqueo (de 1 a 30 minut
 <details markdown="1">
 <summary>¿Cómo funcionan los sonidos del guiado?</summary>
 
-Un pitido de rumbo indica si vas en la buena dirección (más agudo cuando te desvías, en estéreo con auriculares), y luego un sonar se acelera al acercarte. Ajustes › Guía › «Entender los sonidos» los explica jugando.
+Un pitido de rumbo indica si vas en la buena dirección (más agudo en el buen rumbo, más grave cuando te desvías, en estéreo con auriculares), y luego un sonar se acelera al acercarte. Unas vibraciones también te dicen hacia qué lado girar. Ajustes › Guía › «Entender los sonidos» los explica jugando.
 </details>
 
 <details markdown="1">
@@ -97,12 +103,38 @@ Un pitido de rumbo indica si vas en la buena dirección (más agudo cuando te de
 Permite la cámara. Si no, pasa al modo brújula en Ajustes › Guía.
 </details>
 
+<details markdown="1">
+<summary>¿Cómo instalo SnapSpot en mi reloj?</summary>
+
+En iPhone, desde la app Watch; en Android, desde Play Store en el reloj Wear OS. Después, la app se abre sola en el reloj cuando inicias una guía o un recorrido. El teléfono debe estar al alcance.
+</details>
+
+## SnapSpot Pro
+
+<details markdown="1">
+<summary>¿Cómo pruebo SnapSpot Pro?</summary>
+
+Toca una función marcada Pro: la pantalla SnapSpot Pro propone la compra, una compra única sin suscripción, o una prueba gratuita de 14 días, una vez por teléfono. Al terminar la prueba, lo que hayas creado sigue utilizable.
+</details>
+
+<details markdown="1">
+<summary>He cambiado de teléfono: ¿cómo recupero el Pro?</summary>
+
+En la pantalla SnapSpot Pro, toca **Restaurar compras**, con la misma cuenta de App Store o Google Play que usaste para la compra. Después, el Pro funciona incluso sin conexión.
+</details>
+
 ## Tus datos
 
 <details markdown="1">
 <summary>¿Cómo paso mis datos a otro teléfono?</summary>
 
 Ajustes › Copia de seguridad y traslado: prepara el archivo y envíalo (AirDrop en iPhone, compartir del sistema en Android). Se abre en SnapSpot en el otro teléfono. Una salida también se puede exportar sola, con sus fotos o en GPX.
+</details>
+
+<details markdown="1">
+<summary>Recibo demasiadas notificaciones.</summary>
+
+Ajustes › Recordatorios y notificaciones reúne las alertas de crecimiento, la pregunta del día, el balance de temporada y los recordatorios, con una pausa que las suspende todas.
 </details>
 
 <details markdown="1">
@@ -115,6 +147,6 @@ En la app (pestañas Recolecciones y Salidas, Ajustes › Almacenamiento), o eli
 
 La identificación es **orientativa** y puede equivocarse, incluso entre una especie comestible y una mortal. **No consumas nunca una seta basándote en la app**: hazla verificar por un farmacéutico o una asociación micológica.
 
-Si te encuentras mal después de comer setas: llama al **112** o a un centro de toxicología. Conserva los restos y una foto del hallazgo.
+Si te encuentras mal después de comer setas: llama al **112** o a un centro de toxicología. Conserva los restos y una foto del hallazgo. En la app, la **ficha de urgencia** da estos números sin conexión, y la **ficha de la comida**, preparada antes de cocinar, ayuda al profesional que te atiende.
 
 <p class="footer-links"><a href=".">Inicio</a> · <a href="guide">Guía</a> · <a href="privacy">Privacidad</a></p>

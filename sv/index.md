@@ -7,9 +7,9 @@ title: "SnapSpot: Svamp & Vandring"
 
 # <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Svamp & Vandring
 
-<p class="hero">Dina ställen. Dina fynd.<br>Bara dina.</p>
+<p class="hero">Lär dig plocka svamp.<br>Behåll dina ställen.</p>
 
-<p class="lead"><b>Utforska, bestäm, minnas och hitta tillbaka.</b> Svampplockarens följeslagare i fält, på iPhone och Android. Även utan nät.</p>
+<p class="lead"><b>Guiden för att komma igång, anteckningsboken för att inte glömma något.</b> SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. På iPhone och Android, även utan nät.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-sv.svg" alt="Hämta på App Store"></a>
@@ -28,22 +28,37 @@ title: "SnapSpot: Svamp & Vandring"
 
 <p class="caption">Hitta tillbaka till ett gammalt ställe i förstärkt verklighet: ekolodet sprider sig över marken, i zonens verkliga storlek.</p>
 
+## Lär dig plocka utan risk
+
+**Svampplockarguiden** börjar från början: var och när du ska leta, hur du läser en skog och de gyllene reglerna för att aldrig utsätta dig för fara. **96 arter att känna till**, från ”lätt” till ”med en expert”, var och en med tre kontroller för att känna igen den, dess livsmiljö, säsong och förväxlingsarter sida vid sida. De **farliga arterna** har ett eget kapitel, med de förväxlingar som orsakar flest olyckor.
+
+Testa dig sedan: **över 500 frågor** i quizet, en dagens fråga om du vill, och en nivå som stiger från Nybörjare till Expert ju mer du spelar.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="Arterna att leta efter den här månaden." loading="lazy"><figcaption>Arterna att leta efter den här månaden.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="Dueller: den goda och fällan." loading="lazy"><figcaption>Dueller: den goda och fällan.</figcaption></figure>
+<figure><img src="../images/quiz-resultat.jpg" alt="Quizet, för att bli bättre." loading="lazy"><figcaption>Quizet, för att bli bättre.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#apprendre">Allt om svampplockarguiden och quizet →</a></p>
+
 ## Vet när och vart du ska gå
 
-Svampen kommer tillbaka år efter år, på samma plats och vid samma tid. SnapSpot säger dig **om det är rätt tillfälle**: ett tillväxtindex baserat på regn, markfuktighet och marktemperatur, som telefonens AI förklarar med några meningar. Skapa en **avisering** för dina favoritplatser: på fredagsmorgonen säger en bulletin var förhållandena blir gynnsamma i helgen, och inget kommer om det inte finns något att hoppas på.
+Svampen kommer tillbaka år efter år, på samma plats och vid samma tid. SnapSpot säger dig **om det är rätt tillfälle**: ett tillväxtindex baserat på regn, markfuktighet och marktemperatur, som telefonens AI förklarar med några meningar. Skapa en **avisering** för dina favoritplatser: på fredagsmorgonen talar en bulletin om var förhållandena blir gynnsamma i helgen, och inget kommer om det inte finns något att hoppas på. Och när du tvekar pekar **”Vart ska jag gå?”** ut det mest lovande av dina ställen.
 
-För att upptäcka nya ställen laddar du ned **IGN-kartorna** (skogar, trädslag, jordar, sluttningar, terräng) innan du ger dig iväg och läser dem med en lång tryckning.
+För att hitta nya ställen laddar du ned **IGN-kartorna** (skogar, trädslag, jordar, lutningar, terräng) före avfärd och läser dem med en lång tryckning. I **3D** växer terrängen fram framför dina ögon, och skuggan efter tid på dagen visar de svala sluttningarna där marken håller sig fuktig.
 
-<div class="shots two">
+<div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="Tillväxtindexet, förklarat av telefonens AI." loading="lazy"><figcaption>Tillväxtindexet, förklarat av telefonens AI.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Fredagsbulletinen: den bästa dagen för varje plats." loading="lazy"><figcaption>Fredagsbulletinen: den bästa dagen för varje plats.</figcaption></figure>
+<figure><img src="../images/carte-3d.jpg" alt="3D-kartan (Pro): terrängen och skuggan efter tid på dagen." loading="lazy"><figcaption>3D-kartan (Pro): terrängen och skuggan efter tid på dagen.</figcaption></figure>
 </div>
 
 <p class="more"><a href="guide#prospecter">Allt om kartor, index och aviseringar →</a></p>
 
 ## Bestäm mitt i skogen, utan nät
 
-En **modell gjord för svamp**, tränad på tusentals foton av franska arter, körs direkt i telefonen, även i flygplansläge. Rikta kameran: appen föreslår de troligaste arterna, **varnar för farliga förväxlingsarter** och skapar stället. På våra testfoton hamnar rätt art först **9 gånger av 10**, och bland de tre första i nästan 98 % av fallen.
+En **modell gjord för svamp**, tränad på tusentals foton av arter från Frankrike, körs direkt i telefonen, även i flygplansläge. Rikta kameran: appen föreslår de mest sannolika arterna, **varnar för farliga förväxlingsarter** och skapar stället. Den säger aldrig att en svamp är ätlig: den ger dig ledtrådar och kännetecken att kontrollera, sedan låter du kontrollera din skörd.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -51,7 +66,7 @@ En **modell gjord för svamp**, tränad på tusentals foton av franska arter, k�
 
 ## Behåll dina ställen för dig själv
 
-Varje foto blir ett **ställe**: plats, datum, art, vädret dagarna före. Hitta dem per art, säsong eller år, och sätt ut egna markeringar (bil, skogsingång, passage). Gårdagens ställen förbereder morgondagens säsong.
+Varje foto blir ett **ställe**: plats, datum, art, vädret dagarna före. Hitta dem per art, säsong eller år, och sätt ut egna markeringar (bil, skogsingång, passage). Gårdagens ställen förbereder morgondagens säsong, och **säsongssammanfattningen** sammanfattar dina turer i några kort att dela.
 
 Och de förblir **bara dina**: inget konto, ingen SnapSpot-server, ingen reklam, ingen spårning. Dina foton och ställen lämnar aldrig telefonen, om du inte delar dem själv.
 
@@ -73,6 +88,17 @@ Ett år senare har undervegetationen förändrats. SnapSpot leder dig tillbaka t
 
 <p class="more"><a href="guide#retrouver">Allt om vägledningen →</a></p>
 
+## Och på handleden
+
+Med **Apple Watch** och **Wear OS-klockor** stannar telefonen i fickan. Klockan leder dig till stället med vibrationer och pip som säger åt vilket håll du ska svänga, visar IGN-kartan offline med ditt pågående spår och sätter ut en dikterad markering med ett enda tryck. Den kan också starta identifieringen.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="Radarn: rakt fram, 230 m." loading="lazy"><figcaption>Radarn: rakt fram, 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="IGN-kartan, även utan nät." loading="lazy"><figcaption>IGN-kartan, även utan nät.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#montre">Allt om klockan →</a></p>
+
 ## Och dessutom
 
 <ul class="tiles">
@@ -84,7 +110,45 @@ Ett år senare har undervegetationen förändrats. SnapSpot leder dig tillbaka t
 <li><a href="guide#interface"><b>Enkel eller Expert</b>Ett gränssnitt för en hand, på nio språk, ljust eller mörkt.</a></li>
 </ul>
 
-## Vanliga frågor
+<p class="pro-note">SnapSpot är gratis. Några avancerade funktioner ingår i <b>SnapSpot Pro</b>, ett engångsköp utan abonnemang, som du kan prova gratis i 14 dagar (se ”Vad är gratis?” nedan).</p>
+
+## Vanliga frågor {#faq}
+
+<details markdown="1">
+<summary>Jag är nybörjare: passar det mig?</summary>
+
+Ja. Svampplockarguiden börjar från noll: var och när du ska leta, de gyllene reglerna, arterna som är lätta att känna igen och de du aldrig får röra. Quizet låter dig bli bättre i din egen takt. Och när du väl har dina ställen sparar SnapSpot dem åt dig.
+</details>
+
+<details markdown="1">
+<summary>Vad är gratis?</summary>
+
+Det viktigaste, utan tidsgräns: guiden och quizet, identifieringen, artbladen, dina foton och ställen, vädret, vägledningen, vandringarna. **SnapSpot Pro**, ett engångsköp utan abonnemang, lägger till avancerade funktioner; du kan prova det gratis i 14 dagar. När provperioden är slut går det du skapat fortfarande att använda. Säkerheten (ätlighet, förväxlingsarter, varningar) och dina data (säkerhetskopia, överföring, export) är aldrig förbehållna Pro.
+
+<table class="pro-table">
+<thead><tr><th>Funktion</th><th>Gratis</th><th>SnapSpot Pro</th></tr></thead>
+<tbody>
+<tr><td>Svampplockarguide och quiz</td><td>Fullständigt</td><td>—</td></tr>
+<tr><td>Identifiering och artblad</td><td>Fullständigt, med ätlighet, förväxlingsarter och fältledtrådar</td><td>Jämförande utlåtande skrivet av telefonens AI</td></tr>
+<tr><td>Foton, ställen, säkerhetskopia och export</td><td>Obegränsat</td><td>—</td></tr>
+<tr><td>Väder och tillväxtindex</td><td>Fullständigt</td><td>Dina idealiska förhållanden, art för art</td></tr>
+<tr><td>Tillväxtaviseringar</td><td>1 avisering, med bulletin</td><td>Upp till 30 aviseringar</td></tr>
+<tr><td>”Vart ska jag gå?”</td><td>Det mest lovande stället</td><td>Fullständig rangordning, filter</td></tr>
+<tr><td>Kartor</td><td>Karta, position, spår, IGN-lager</td><td>3D-vy (terräng, skugga efter tid på dagen), jordar, LiDAR, gammelskogar</td></tr>
+<tr><td>Offlinekartor</td><td>2 områden</td><td>Obegränsat antal områden, dela områden</td></tr>
+<tr><td>Vägledning</td><td>Karta, kompass, röstcopilot, riktningspip och -vibrationer</td><td>Förstärkt verklighet, vägledning i 3D</td></tr>
+<tr><td>Vandringar och turer</td><td>Katalog, inspelning, vägledning</td><td>Egna rutter, flera spår visade</td></tr>
+<tr><td>Klocka</td><td>Följer vägledningen, knappen Identifiera</td><td>Offlinekarta, vibrationer och ljud, egen GPS, markeringar</td></tr>
+<tr><td>Säsongssammanfattning</td><td>Fullständig</td><td>—</td></tr>
+</tbody>
+</table>
+</details>
+
+<details markdown="1">
+<summary>Behöver jag en klocka?</summary>
+
+Nej, allt fungerar med telefonen. Klockan (Apple Watch eller Wear OS) är ett plus för att gå med telefonen i fickan.
+</details>
 
 <details markdown="1">
 <summary>Fungerar det utan nät?</summary>

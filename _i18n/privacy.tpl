@@ -28,6 +28,8 @@ title: {{title}}
 - {{p_health}}
 - {{p_notif}}
 - {{p_sound}}
+- {{p_watch}}
+- {{p_local}}
 
 ## {{h_ai}}
 
@@ -48,6 +50,8 @@ title: {{title}}
 - {{s_osm}}
 - {{s_gh}}
 - {{s_gplay}}
+- {{s_ext}}
+- {{s_store}}
 - {{s_wiki}}
 
 {{svc_offline}}

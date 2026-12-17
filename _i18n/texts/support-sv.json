@@ -30,7 +30,7 @@
 "q_silent": "Vägledningen tystnar när skärmen är låst.",
 "a_silent": "Vägledningen behåller platsen i 4 minuter efter låsning (1 till 30 minuter i Inställningar › Vägledning). Kontrollera också att ljudknappen på vägledningsskärmen inte är avstängd.",
 "q_sounds": "Hur fungerar vägledningsljuden?",
-"a_sounds": "Ett kurspip visar om du går åt rätt håll (ljusare när du viker av, i stereo med hörlurar), sedan går ett ekolod snabbare när du närmar dig. Inställningar › Vägledning › ”Förstå ljuden” förklarar dem på ett lekfullt sätt.",
+"a_sounds": "Ett kurspip visar om du går åt rätt håll (ljusare på rätt kurs, mörkare när du viker av, i stereo med hörlurar), sedan går ett ekolod snabbare när du närmar dig. Vibrationer säger också åt vilket håll du ska svänga. Inställningar › Vägledning › ”Förstå ljuden” förklarar dem på ett lekfullt sätt.",
 "q_ar": "Förstärkt verklighet startar inte.",
 "a_ar": "Tillåt kameran. Byt annars till kompassläge i Inställningar › Vägledning.",
 "h_data": "Dina data",
@@ -43,5 +43,17 @@
 "safety2": "Vid illamående efter att ha ätit svamp: ring **112** eller Giftinformationscentralen. Spara resterna och en bild av fyndet.",
 "home": "Start",
 "guide": "Guide",
-"privacy": "Integritet"
+"privacy": "Integritet",
+"q_3d": "Hur ser jag kartan i 3D?",
+"a_3d": "Fäll ut kartans högra kolumn (pilen längst ned) och tryck på **3D** (SnapSpot Pro); ”2D-vy” tar tillbaka den platta kartan. Solkapseln ställer in skuggans tid och terrängöverdriften. För att ha den i skogen, låt ”3D-relief (höjddata)” vara ikryssat när du laddar ned ett område.",
+"q_watch": "Hur installerar jag SnapSpot på min klocka?",
+"a_watch": "På iPhone från appen Watch; på Android från Play Butik på Wear OS-klockan. Sedan öppnas appen av sig själv på klockan när du startar en vägledning eller en tur. Telefonen måste vara inom räckhåll.",
+"h_pro": "SnapSpot Pro",
+"q_trial": "Hur provar jag SnapSpot Pro?",
+"a_trial": "Tryck på en funktion märkt Pro: skärmen SnapSpot Pro erbjuder köpet, ett engångsköp utan abonnemang, eller en gratis provperiod på 14 dagar, en gång per telefon. När provperioden är slut går det du skapat fortfarande att använda.",
+"q_restore": "Jag har bytt telefon: hur får jag tillbaka Pro?",
+"a_restore": "Tryck på **Återställ köp** på skärmen SnapSpot Pro, med samma App Store- eller Google Play-konto som vid köpet. Sedan fungerar Pro även utan nät.",
+"q_notif": "Jag får för många aviseringar.",
+"a_notif": "Inställningar › Påminnelser och aviseringar samlar tillväxtaviseringar, dagens fråga, säsongssammanfattningen och påminnelser, med en paus som stänger av alla.",
+"safety3": "I appen ger **nödbladet** dessa nummer offline, och **måltidsbladet**, ifyllt före matlagningen, hjälper den som svarar dig i vården."
 }

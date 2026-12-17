@@ -8,7 +8,7 @@ title: "SnapSpot guide"
 # SnapSpot guide
 {:.no_toc}
 
-Every feature of the app, in detail. SnapSpot is available on iPhone and Android with the same features: the screenshots, taken on iPhone, look almost identical on Android. The app follows the phone's light or dark mode, and the screenshots alternate between the two.
+Every feature of the app, in detail. SnapSpot is available on iPhone and Android with the same features: the screenshots, taken on iPhone, look almost identical on Android. The app follows the phone's light or dark mode, and the screenshots alternate between the two. Features marked <span class="pro">Pro</span> are part of SnapSpot Pro, a one-time purchase with no subscription ([what is free](./#faq)).
 
 [← Back to home](./)
 
@@ -21,6 +21,46 @@ Every feature of the app, in detail. SnapSpot is available on iPhone and Android
 
 </nav>
 
+## Learn {#apprendre}
+
+### The forager's guide
+
+An illustrated course, available offline, to get started and make progress. It opens from the species catalogue or the help home, in four pages:
+
+- **Scout**: where and when to look, how to read a forest, and a “Reading the mushroom” chapter (cap, gills, stem, flesh) with its glossary.
+- **To know**: 96 species, each with its difficulty level, three checks to recognise it, its habitat, its season, its ideal growing conditions and its look-alikes side by side. A filter keeps the species to look for this month, and “I know it” marks the ones you have mastered.
+- **The dangerous ones**: the 5 traps to avoid, the golden rules, toxic and deadly species, and the duels that cause the most accidents (the good one on the left, the trap on the right).
+- **Quiz**: see below.
+
+Each chapter links straight to the matching feature of the app, and mycological societies are listed so you can have your harvest checked. Sourced “Did you know?” cards tell an anecdote about mushrooms.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="“To know”: the species to look for this month." loading="lazy"><figcaption>“To know”: the species to look for this month.</figcaption></figure>
+<figure><img src="../images/guide-espece.jpg" alt="A species: its level, and three checks to recognise it." loading="lazy"><figcaption>A species: its level, and three checks to recognise it.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="The duels: the good one, and the trap." loading="lazy"><figcaption>The duels: the good one, and the trap.</figcaption></figure>
+</div>
+
+### The quiz and the question of the day
+
+**More than 500 questions** drawn from the guide's photos: good or to avoid, species name, clues, look-alike duels and true or false. The species you miss come back more often, and your level changes as you play: Beginner, Apprentice, Confirmed, Expert.
+
+- **Question of the day**: a single question, with your streak of consecutive days. It can arrive as a notification, with its photo: you answer from the notification, without opening the app.
+- **Test yourself on this species**: a short quiz focused on one species and its look-alikes.
+- **Your results stay on the phone** and can be cleared with one tap.
+
+<div class="shots one">
+<figure><img src="../images/quiz-resultat.jpg" alt="End of a game: the score and the species to review." loading="lazy"><figcaption>End of a game: the score and the species to review.</figcaption></figure>
+</div>
+
+### Safety, before and after foraging
+
+- **Never a verdict**: the app never says a mushroom is edible. It suggests leads and teaches you to check them; the final check stays human (some pharmacists, mycological societies).
+- **Meal sheet**: before cooking, note the time, the diners, the quantities and photos of the mushrooms. If someone feels unwell, it helps the professional who answers you. Your latest sheets remain available.
+- **Emergency sheet**: what to do if you feel unwell, with emergency numbers and poison control centres, available offline.
+- **Before you leave**: a “Ready for the forest?” checklist, and a reminder of the foraging rules (public or private forest, local bylaws).
+
+These sheets stay on the phone; you share them yourself if needed.
+
 ## Scout {#prospecter}
 
 ### Maps to spot the right habitats
@@ -31,11 +71,25 @@ IGN maps can be downloaded in advance: aerial photos, plan, relief, forest map, 
 - **Each layer has its own transparency**, and a global slider lets you see the satellite photo through them.
 - **Search the map**: a place, an address, coordinates, or one of your finds, a track or a marker.
 - **Rain and moon**: rain over the last 14 days and soil moisture on the “Here” sheet, and the moon phase of the day, as a guide only.
+- **Expert layers** <span class="pro">Pro</span>: soils, LiDAR (fine relief under the trees) and ancient forests.
 
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="The Layers sheet: global opacity, base map, then IGN layers by section, each with its own transparency." loading="lazy"><figcaption>The Layers sheet: global opacity, base map, then IGN layers by section, each with its own transparency.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="A long press: what the layers show here (forest, status, soil, slope), rain over 7 days, “Growth: unfavourable” and “Go there”." loading="lazy"><figcaption>A long press: what the layers show here (forest, status, soil, slope), rain over 7 days, “Growth: unfavourable” and “Go there”.</figcaption></figure>
 <figure><img src="../images/reglages-carte.jpg" alt="Settings › Map: base map, layer opacity, then layers by section." loading="lazy"><figcaption>Settings › Map: base map, layer opacity, then layers by section.</figcaption></figure>
+</div>
+
+### The 3D map <span class="pro">Pro</span>
+
+The **3D** button turns the map into relief without changing screen: valleys, hollows and slopes appear, with your finds, your areas and your tracks laid on the terrain. Tilt and rotate the map with two fingers.
+
+- **Shade by time of day**: drag the time, from sunrise to sunset for the day and the place, to see the shaded slopes, where the soil generally stays cooler and moister. It is a guide, not a measurement.
+- **Adjustable relief exaggeration**, to read gentle terrain better.
+- **Without a network**: keep “3D relief (elevation data)” when downloading an area, and the relief shows in the forest.
+- **3D guidance**: guidance to a spot can switch to relief too.
+
+<div class="shots one">
+<figure><img src="../images/carte-3d.jpg" alt="A track and your foraging areas, laid on the relief." loading="lazy"><figcaption>A track and your foraging areas, laid on the relief.</figcaption></figure>
 </div>
 
 ### The growth-conditions index
@@ -47,6 +101,7 @@ The **phone's AI** (Apple Intelligence on iPhone, Gemini Nano or a downloaded mo
 - **Written on your phone**: nothing is sent anywhere. Only public weather data is downloaded.
 - **Regenerate, listen, auto-read**: another wording with one tap, or reading aloud.
 - **A guide, never a promise**: help to choose where and when to search, without ever saying whether a mushroom is edible.
+- **My ideal conditions** <span class="pro">Pro</span>: after three successful outings for a species, the app rereads the weather of the 14 days before each of them and adjusts the index to your own finds.
 
 <div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="The growth index and its interpretation written by the phone's AI." loading="lazy"><figcaption>The growth index and its interpretation written by the phone's AI.</figcaption></figure>
@@ -62,11 +117,17 @@ Create a **growth alert** for a place and a species, with the criterion of your 
 - **No server**: the bulletin is computed and scheduled on your phone, and it arrives even if the app is closed. Only the position of the place, rounded to about 1 km, is sent to Open-Meteo to get the forecast. Since the system may delay background refreshes, the bulletin updates as soon as you open the app.
 - **From 1 to 7 forecast days, up to 14 in Expert display**: beyond a week the forecast is less reliable, and the bulletin says so.
 - **Readable offline**: the day-by-day detail stays available without a network.
+- **From a find**: the menu of a dated, identified photo creates an alert with its place and species.
+- **One free alert, up to 30** <span class="pro">Pro</span>.
 
 <div class="shots">
 <figure><img src="../images/alertes-pousse-reglages.jpg" alt="Growth alert settings: bulletin days and time, watched places and next bulletin." loading="lazy"><figcaption>Growth alert settings: bulletin days and time, watched places and next bulletin.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="The forecast bulletin: for each watched place, the index for the coming days and the best day." loading="lazy"><figcaption>The forecast bulletin: for each watched place, the index for the coming days and the best day.</figcaption></figure>
 </div>
+
+### Where to go?
+
+Torn between several spots? **“Where to go?”** (in the map's search bar or in Finds) ranks your nearby spots by the growth index of the coming days, for one species, within 10 to 50 km, for the weekend or the week. An overview map numbers the spots, with their best days. The free version points to the most promising spot; the full ranking and its filters are in Pro.
 
 ## Identify {#identifier}
 
@@ -77,7 +138,7 @@ Identification relies on a **specialised model**, trained on thousands of photos
 - **Live** with the camera, on a photo, from your albums, or a spot without a photo.
 - **Everything on the phone**: no image goes to the Internet, and it works deep in the forest, without a network.
 - **The phone's AI** only describes what the photo shows, compared with the features on the sheet. It never names the species: the SnapSpot model makes the suggestions.
-- **Field clues**: note the smell, the flesh, the habitat or the spore print, by dictation or suggestions. They weight the suggestions and a comparative opinion from the AI, which you can regenerate.
+- **Field clues**: note the smell, the flesh, the habitat or the spore print, by dictation or suggestions. They weight the suggestions. The phone's AI can also write a comparative opinion <span class="pro">Pro</span>, which you can regenerate.
 - **Toxic or deadly species are always flagged.** You can also hide inedible species from the map.
 
 <div class="wide">
@@ -109,6 +170,8 @@ Every geotagged photo becomes a spot. Browse them in a grid or a list, filter by
 
 **What about storage space?** SnapSpot does not copy your photos: it uses the ones in the phone's photo library (Photos on iPhone, gallery on Android) and keeps only small thumbnails. Only photos that are not in the library (taken in the app without being saved there, or received from another app) are kept in SnapSpot.
 
+**My recap**: after three outings in a period, SnapSpot sums up your outings, species and kilometres in cards to flip through (species of the season, podium, rhythm, habits, approximate map of your areas, quiz level). Each card is shared as an image, without position or coordinates.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="The list: photo, date, place, species and edibility of each find." loading="lazy"><figcaption>The list: photo, date, place, species and edibility of each find.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="More actions: add photos and clean up (duplicates, photos without a mushroom)." loading="lazy"><figcaption>More actions: add photos and clean up (duplicates, photos without a mushroom).</figcaption></figure>
@@ -134,7 +197,9 @@ Guidance takes you on foot to a spot: distance, direction, walking time, and in 
 
 - **Three views**: map, radar compass or augmented reality, with a drawer you pull up for details or minimise to keep an eye on the map.
 - **Several points in a row**: chain spots into a route, or place points on the map and let SnapSpot guide you from one to the next.
-- **Phone in your pocket**: sounds, vibrations and voice co-pilot can be set with one gesture.
+- **Phone in your pocket**: sounds, direction vibrations and voice co-pilot can be set with one gesture.
+- **Augmented reality and 3D guidance** <span class="pro">Pro</span>: the ground sonar and the relief add to the map and compass, which are free.
+- **Or in another app**: a long press on “Go there” or “Guide Me” offers Apple Maps, Google Maps or Waze (by car beyond 10 km). Only the destination is passed on. In the forest, without a network, keep SnapSpot's guidance.
 
 <div class="shots">
 <figure><img src="../images/guidage-carte-chemin.jpg" alt="Guidance on the map: the dotted path leads to the area of 4 photos, 106 m away." loading="lazy"><figcaption>Guidance on the map: the dotted path leads to the area of 4 photos, 106 m away.</figcaption></figure>
@@ -156,12 +221,29 @@ Guidance takes you on foot to a spot: distance, direction, walking time, and in 
 
 *Screenshots taken with demonstration data.*
 
+## On your wrist {#montre}
+
+SnapSpot is also available on **Apple Watch** and **Wear OS watches**. The app opens by itself on the watch when you start guidance or a walk, and stays active with your wrist down until the end of the outing.
+
+- **Guidance on your wrist**: a radar with the distance, vibrations that tell you which way to turn and the same heading beep as on the phone, which can stay in your pocket.
+- **Offline IGN map** on the watch (plan or satellite), with your spots and your current track, coloured by speed.
+- **Pause, stop, back to start**: a tap on the screen brings up the buttons.
+- **Marker here**: a dictated note and a type (mushroom seen, spot to revisit, to scout), placed where you stand.
+- **Identify** from the watch, and a complication on the watch face.
+
+Without Pro, the watch follows the phone's guidance and offers Identify; the map, vibrations, sounds, standalone GPS and markers are in Pro.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="The radar: straight ahead, 230 m." loading="lazy"><figcaption>The radar: straight ahead, 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="The IGN map, even without a network." loading="lazy"><figcaption>The IGN map, even without a network.</figcaption></figure>
+</div>
+
 ## Walk {#marcher}
 
 ### Your walks and your routes
 
 - **GPS tracking** of your walks: distance, elevation, speed, breaks and markers, even with the screen locked.
-- **Your own routes**: chain your finds or place points on the map, SnapSpot guides you from point to point.
+- **Your own routes** <span class="pro">Pro</span>: chain your finds or place points on the map, SnapSpot guides you from point to point.
 - **Back to the start** in a straight line, along your track or along the trails. Only “Along the trails” contacts the IGN routing service, with your position and the destination, never your photos or spots.
 - **Recording drawer**: duration, distance, speed and markers at a glance, pause, stop and “Back to the start” under your thumb.
 - **Car detection**: if you forget to stop recording in the car, SnapSpot offers to cut the end of the track.
@@ -201,7 +283,10 @@ SnapSpot's interface was designed for the way you use a phone in the forest: one
 - **Five tabs**: Map, Finds, Identify (the big button in the middle), Walks and Species.
 - **Simple or Expert**: in Simple, details are folded behind a small button; in Expert, they are unfolded. All features and all data remain available in both, and safety warnings are never folded. You can switch at any time.
 - **Light or dark, portrait or landscape**: the interface follows the phone, and the screen orientation can be locked in the settings.
-- **Built-in help**: a guided tour, a help centre by topic with illustrations, and tips that appear only once.
+- **Built-in help**: a guided tour, a help centre by topic with illustrations and a search, links that open the feature directly, and tips that appear only once.
+- **“North” dial**: when the map rotates, a small dial shows north; a tap puts it back on top.
+- **Reminders and notifications**: one settings page gathers alerts, question of the day, recap and reminders, with a pause for all notifications.
+- **No tricky gestures**: every long press has its button (“Here?” on the map, Previous / Next arrows in sheets), usable with VoiceOver or TalkBack.
 - **Nine languages**: French, English, German, Spanish, Italian, Portuguese, Dutch, Polish and Swedish.
 
 <div class="shots">

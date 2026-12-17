@@ -8,7 +8,7 @@ title: "Przewodnik po SnapSpot"
 # Przewodnik po SnapSpot
 {:.no_toc}
 
-Wszystkie funkcje aplikacji, szczegółowo. SnapSpot działa na iPhone'ach i Androidzie, z tymi samymi funkcjami: zrzuty ekranu, wykonane na iPhonie, na Androidzie wyglądają niemal identycznie. Aplikacja podąża za jasnym lub ciemnym trybem telefonu, a zrzuty pokazują na przemian oba.
+Wszystkie funkcje aplikacji, szczegółowo. SnapSpot działa na iPhone'ach i Androidzie, z tymi samymi funkcjami: zrzuty ekranu, wykonane na iPhonie, na Androidzie wyglądają niemal identycznie. Aplikacja podąża za jasnym lub ciemnym trybem telefonu, a zrzuty pokazują na przemian oba. Funkcje oznaczone <span class="pro">Pro</span> należą do SnapSpot Pro, jednorazowego zakupu bez subskrypcji ([co jest bezpłatne](./#faq)).
 
 [← Powrót do strony głównej](./)
 
@@ -21,6 +21,46 @@ Wszystkie funkcje aplikacji, szczegółowo. SnapSpot działa na iPhone'ach i And
 
 </nav>
 
+## Nauka {#apprendre}
+
+### Poradnik grzybiarza
+
+Ilustrowany kurs, dostępny offline, by dobrze zacząć i robić postępy. Otwiera się z katalogu gatunków lub ze strony głównej pomocy, na czterech stronach:
+
+- **Wypatruj**: gdzie i kiedy szukać, jak czytać las, oraz rozdział „Czytać grzyba” (kapelusz, blaszki, trzon, miąższ) ze słowniczkiem.
+- **Warto znać**: 96 gatunków, każdy z poziomem trudności, trzema cechami do rozpoznania, siedliskiem, sezonem, idealnymi warunkami wzrostu i sobowtórami obok siebie. Filtr pokazuje gatunki do szukania w tym miesiącu, a „Znam” oznacza te, które opanowałeś.
+- **Niebezpieczne**: 5 pułapek, których trzeba unikać, złote zasady, gatunki trujące i śmiertelne oraz pojedynki, które powodują najwięcej wypadków (po lewej ten dobry, po prawej pułapka).
+- **Quiz**: zob. poniżej.
+
+Każdy rozdział prowadzi wprost do odpowiedniej funkcji aplikacji, a towarzystwa mykologiczne są podane, by można było zweryfikować zbiory. Karty „Czy wiesz, że…?” ze źródłami opowiadają ciekawostkę o grzybach.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="„Warto znać”: gatunki do szukania w tym miesiącu." loading="lazy"><figcaption>„Warto znać”: gatunki do szukania w tym miesiącu.</figcaption></figure>
+<figure><img src="../images/guide-espece.jpg" alt="Gatunek: jego poziom i trzy cechy do rozpoznania." loading="lazy"><figcaption>Gatunek: jego poziom i trzy cechy do rozpoznania.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="Pojedynki: ten dobry i pułapka." loading="lazy"><figcaption>Pojedynki: ten dobry i pułapka.</figcaption></figure>
+</div>
+
+### Quiz i pytanie dnia
+
+**Ponad 500 pytań** na podstawie zdjęć z poradnika: dobry czy do unikania, nazwa gatunku, wskazówki, pojedynki sobowtórów oraz prawda czy fałsz. Gatunki, przy których się mylisz, wracają częściej, a Twój poziom zmienia się z każdą grą: Początkujący, Uczeń, Zaawansowany, Ekspert.
+
+- **Pytanie dnia**: jedno pytanie, z serią kolejnych dni. Może przyjść jako powiadomienie ze zdjęciem: odpowiadasz z powiadomienia, bez otwierania aplikacji.
+- **Sprawdź się z tego gatunku**: krótki quiz o jednym gatunku i jego sobowtórach.
+- **Twoje wyniki zostają w telefonie** i usuniesz je jednym dotknięciem.
+
+<div class="shots one">
+<figure><img src="../images/quiz-resultat.jpg" alt="Koniec gry: wynik i gatunki do powtórki." loading="lazy"><figcaption>Koniec gry: wynik i gatunki do powtórki.</figcaption></figure>
+</div>
+
+### Bezpieczeństwo, przed i po zbiorach
+
+- **Nigdy werdykt**: aplikacja nigdy nie mówi, że grzyb jest jadalny. Proponuje wskazówki i uczy, jak je sprawdzić; weryfikacja pozostaje ludzka (niektórzy farmaceuci, towarzystwa mykologiczne).
+- **Karta posiłku**: przed gotowaniem zanotuj godzinę, osoby przy stole, ilości i zdjęcia grzybów. W razie złego samopoczucia pomoże to specjaliście, który Ci odpowie. Ostatnie karty pozostają dostępne.
+- **Karta awaryjna**: co robić w razie złego samopoczucia, z numerami alarmowymi i ośrodkami toksykologicznymi, dostępna offline.
+- **Przed wyjściem**: lista „Gotowy do lasu?” i przypomnienie zasad zbierania (las publiczny czy prywatny, przepisy lokalne).
+
+Te karty zostają w telefonie; w razie potrzeby udostępniasz je sam.
+
 ## Rozpoznać teren {#prospecter}
 
 ### Mapy do wyszukiwania dobrych siedlisk
@@ -31,11 +71,25 @@ Mapy IGN można pobrać z wyprzedzeniem: zdjęcia lotnicze, plan, rzeźba terenu
 - **Każda warstwa ma własną przezroczystość**, a globalny suwak pozwala zobaczyć przez nie zdjęcie satelitarne.
 - **Wyszukiwanie na mapie**: miejsce, adres, współrzędne albo jedno z Twoich znalezisk, trasa, znacznik.
 - **Deszcz i księżyc**: opady z ostatnich 14 dni i wilgotność gleby na karcie „Tutaj”, oraz faza księżyca danego dnia, orientacyjnie.
+- **Warstwy eksperckie** <span class="pro">Pro</span>: gleby, LiDAR (dokładna rzeźba terenu pod drzewami) i stare lasy.
 
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="Arkusz Warstwy: krycie ogólne, mapa bazowa, potem warstwy IGN według działów, każda z własną przezroczystością." loading="lazy"><figcaption>Arkusz Warstwy: krycie ogólne, mapa bazowa, potem warstwy IGN według działów, każda z własną przezroczystością.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Długie naciśnięcie: co pokazują tu warstwy (las, status, gleba, nachylenie), opady z 7 dni, „Wzrost: mało sprzyjający” i „Idź tam”." loading="lazy"><figcaption>Długie naciśnięcie: co pokazują tu warstwy (las, status, gleba, nachylenie), opady z 7 dni, „Wzrost: mało sprzyjający” i „Idź tam”.</figcaption></figure>
 <figure><img src="../images/reglages-carte.jpg" alt="Ustawienia › Mapa: mapa bazowa, krycie warstw, potem warstwy według działów." loading="lazy"><figcaption>Ustawienia › Mapa: mapa bazowa, krycie warstw, potem warstwy według działów.</figcaption></figure>
+</div>
+
+### Mapa 3D <span class="pro">Pro</span>
+
+Przycisk **3D** zmienia mapę w rzeźbę terenu bez zmiany ekranu: pojawiają się doliny, zagłębienia i stoki, z Twoimi znaleziskami, obszarami i śladami na terenie. Przechylaj i obracaj mapę dwoma palcami.
+
+- **Cień według godziny**: przesuń godzinę, od wschodu do zachodu słońca dla danego dnia i miejsca, aby zobaczyć zacienione stoki, gdzie gleba zwykle pozostaje chłodniejsza i wilgotniejsza. To wskazówka, nie pomiar.
+- **Regulowane przewyższenie rzeźby**, by lepiej czytać łagodny teren.
+- **Bez sieci**: zostaw „Relief 3D (wysokości)” przy pobieraniu obszaru, a rzeźba terenu będzie widoczna w lesie.
+- **Nawigacja w 3D**: nawigacja do miejsca też może przejść na rzeźbę terenu.
+
+<div class="shots one">
+<figure><img src="../images/carte-3d.jpg" alt="Ślad i Twoje obszary zbiorów na rzeźbie terenu." loading="lazy"><figcaption>Ślad i Twoje obszary zbiorów na rzeźbie terenu.</figcaption></figure>
 </div>
 
 ### Wskaźnik warunków wzrostu
@@ -47,6 +101,7 @@ SnapSpot analizuje pogodę z ostatnich i nadchodzących dni w wybranym miejscu: 
 - **Napisane w Twoim telefonie**: nic nie jest nigdzie wysyłane. Pobierane są tylko publiczne dane pogodowe.
 - **Wygeneruj ponownie, posłuchaj, czytanie automatyczne**: inne sformułowanie jednym dotknięciem lub czytanie na głos.
 - **Orientacyjnie, nigdy obietnica**: pomoc w wyborze, gdzie i kiedy szukać, bez mówienia, czy grzyb jest jadalny.
+- **Moje idealne warunki** <span class="pro">Pro</span>: po trzech udanych wyjściach na dany gatunek aplikacja odczytuje pogodę z 14 dni przed każdym z nich i dopasowuje wskaźnik do Twoich znalezisk.
 
 <div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="Wskaźnik wzrostu i jego interpretacja napisana przez AI telefonu." loading="lazy"><figcaption>Wskaźnik wzrostu i jego interpretacja napisana przez AI telefonu.</figcaption></figure>
@@ -62,11 +117,17 @@ Utwórz **alert o wzroście** dla miejsca i gatunku, z wybranym kryterium: minim
 - **Bez serwera**: biuletyn jest obliczany i planowany w Twoim telefonie i dociera nawet przy zamkniętej aplikacji. Do Open-Meteo wysyłana jest tylko pozycja miejsca, zaokrąglona do około 1 km, aby uzyskać prognozę. Ponieważ system może opóźniać odświeżanie w tle, biuletyn aktualizuje się, gdy tylko otworzysz aplikację.
 - **Od 1 do 7 dni prognozy, do 14 w widoku Ekspert**: po upływie tygodnia prognoza jest mniej wiarygodna i biuletyn o tym informuje.
 - **Dostępny offline**: szczegóły dzień po dniu pozostają czytelne bez sieci.
+- **Ze znaleziska**: menu zdjęcia z datą i rozpoznanym gatunkiem tworzy alert z jego miejscem i gatunkiem.
+- **Jeden alert bezpłatnie, do 30** <span class="pro">Pro</span>.
 
 <div class="shots">
 <figure><img src="../images/alertes-pousse-reglages.jpg" alt="Ustawienia alertów o wzroście: dni i godzina biuletynu, obserwowane miejsca i następny biuletyn." loading="lazy"><figcaption>Ustawienia alertów o wzroście: dni i godzina biuletynu, obserwowane miejsca i następny biuletyn.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Biuletyn prognozy: dla każdego obserwowanego miejsca wskaźnik na nadchodzące dni i najlepszy dzień." loading="lazy"><figcaption>Biuletyn prognozy: dla każdego obserwowanego miejsca wskaźnik na nadchodzące dni i najlepszy dzień.</figcaption></figure>
 </div>
+
+### Dokąd iść?
+
+Wahasz się między kilkoma miejscami? **„Dokąd iść?”** (w pasku wyszukiwania mapy lub w Znaleziskach) układa Twoje pobliskie miejsca według wskaźnika wzrostu na najbliższe dni, dla jednego gatunku, w promieniu od 10 do 50 km, na weekend lub tydzień. Mapa poglądowa numeruje miejsca, z ich najlepszymi dniami. Wersja bezpłatna wskazuje najbardziej obiecujące miejsce; pełny ranking i filtry są w Pro.
 
 ## Rozpoznawać {#identifier}
 
@@ -77,7 +138,7 @@ Rozpoznawanie opiera się na **wyspecjalizowanym modelu**, wytrenowanym na tysi�
 - **Na żywo** aparatem, na zdjęciu, z albumów albo miejsce bez zdjęcia.
 - **Wszystko w telefonie**: żaden obraz nie trafia do Internetu, a działa to w środku lasu, bez sieci.
 - **AI telefonu** tylko opisuje to, co widać na zdjęciu, w porównaniu z cechami z karty. Nigdy nie nazywa gatunku: propozycje daje model SnapSpot.
-- **Wskazówki terenowe**: zanotuj zapach, miąższ, siedlisko lub wysyp zarodników, dyktując lub z podpowiedzi. Ważą one propozycje i porównawczą opinię AI, którą możesz wygenerować ponownie.
+- **Wskazówki terenowe**: zanotuj zapach, miąższ, siedlisko lub wysyp zarodników, dyktując lub z podpowiedzi. Ważą one propozycje. AI telefonu może też napisać porównawczą opinię <span class="pro">Pro</span>, którą możesz wygenerować ponownie.
 - **Gatunki trujące lub śmiertelne są zawsze sygnalizowane.** Możesz też ukryć z mapy gatunki niejadalne.
 
 <div class="wide">
@@ -109,6 +170,8 @@ Każde zdjęcie z lokalizacją staje się miejscem. Przeglądaj je w siatce lub 
 
 **A miejsce w pamięci?** SnapSpot nie kopiuje Twoich zdjęć: korzysta z tych w bibliotece telefonu (Zdjęcia na iPhonie, galeria na Androidzie) i przechowuje tylko małe miniatury. W SnapSpot zostają tylko zdjęcia, których nie ma w bibliotece (zrobione w aplikacji bez zapisania ich tam lub otrzymane z innej aplikacji).
 
+**Moje podsumowanie**: po trzech wyjściach w danym okresie SnapSpot streszcza Twoje wyjścia, gatunki i kilometry w kartach do przeglądania (gatunek sezonu, podium, rytm, nawyki, przybliżona mapa Twoich obszarów, poziom quizu). Każdą kartę udostępniasz jako obraz, bez pozycji i współrzędnych.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="Lista: zdjęcie, data, miejsce, gatunek i jadalność każdego znaleziska." loading="lazy"><figcaption>Lista: zdjęcie, data, miejsce, gatunek i jadalność każdego znaleziska.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Więcej działań: dodaj zdjęcia i posprzątaj (duplikaty, zdjęcia bez grzyba)." loading="lazy"><figcaption>Więcej działań: dodaj zdjęcia i posprzątaj (duplikaty, zdjęcia bez grzyba).</figcaption></figure>
@@ -134,7 +197,9 @@ Prowadzenie zabiera Cię pieszo do miejsca: odległość, kierunek, czas marszu,
 
 - **Trzy widoki**: mapa, kompas radarowy lub rzeczywistość rozszerzona, z szufladą, którą podciągasz po szczegóły albo minimalizujesz, by mieć oko na mapę.
 - **Kilka punktów po kolei**: połącz miejsca w trasę albo postaw punkty na mapie i pozwól SnapSpot prowadzić Cię od jednego do drugiego.
-- **Telefon w kieszeni**: dźwięki, wibracje i głosowy pilot ustawisz jednym gestem.
+- **Telefon w kieszeni**: dźwięki, wibracje kierunku i głosowy pilot ustawisz jednym gestem.
+- **Rzeczywistość rozszerzona i nawigacja w 3D** <span class="pro">Pro</span>: sonar na ziemi i rzeźba terenu uzupełniają mapę i kompas, które są bezpłatne.
+- **Albo w innej aplikacji**: długie naciśnięcie „Idź tam” lub „Prowadź mnie” proponuje Mapy Apple, Google Maps lub Waze (samochodem powyżej 10 km). Przekazywany jest tylko cel. W lesie, bez sieci, zostań przy nawigacji SnapSpot.
 
 <div class="shots">
 <figure><img src="../images/guidage-carte-chemin.jpg" alt="Prowadzenie na mapie: przerywana ścieżka prowadzi do strefy 4 zdjęć, 106 m dalej." loading="lazy"><figcaption>Prowadzenie na mapie: przerywana ścieżka prowadzi do strefy 4 zdjęć, 106 m dalej.</figcaption></figure>
@@ -156,12 +221,29 @@ Prowadzenie zabiera Cię pieszo do miejsca: odległość, kierunek, czas marszu,
 
 *Zrzuty ekranu wykonane na danych demonstracyjnych.*
 
+## Na nadgarstku {#montre}
+
+SnapSpot jest dostępny także na **Apple Watch** i **zegarkach Wear OS**. Aplikacja sama otwiera się na zegarku, gdy uruchamiasz nawigację lub wycieczkę, i pozostaje aktywna przy opuszczonym nadgarstku do końca wyjścia.
+
+- **Nawigacja na nadgarstku**: radar z odległością, wibracje, które mówią, w którą stronę skręcić, i ten sam sygnał kursu co w telefonie, który może zostać w kieszeni.
+- **Mapa IGN offline** na zegarku (plan lub satelita), z Twoimi miejscami i bieżącym śladem, kolorowanym według prędkości.
+- **Pauza, stop, powrót do startu**: dotknięcie ekranu pokazuje przyciski.
+- **Znacznik tutaj**: podyktowana notatka i typ (grzyb widziany, miejsce do odwiedzenia, do sprawdzenia), postawiony tam, gdzie jesteś.
+- **Identyfikuj** z zegarka i komplikacja na tarczy.
+
+Bez Pro zegarek podąża za nawigacją telefonu i oferuje Identyfikuj; mapa, wibracje, dźwięki, własny GPS i znaczniki są w Pro.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="Radar: prosto, 230 m." loading="lazy"><figcaption>Radar: prosto, 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="Mapa IGN, nawet bez sieci." loading="lazy"><figcaption>Mapa IGN, nawet bez sieci.</figcaption></figure>
+</div>
+
 ## Wędrować {#marcher}
 
 ### Twoje wycieczki i trasy
 
 - **Śledzenie GPS** wędrówek: dystans, przewyższenie, prędkość, przerwy i znaczniki, nawet przy zablokowanym ekranie.
-- **Własne trasy**: połącz swoje znaleziska albo postaw punkty na mapie, SnapSpot prowadzi Cię od punktu do punktu.
+- **Własne trasy** <span class="pro">Pro</span>: połącz swoje znaleziska albo postaw punkty na mapie, SnapSpot prowadzi Cię od punktu do punktu.
 - **Powrót do startu** w linii prostej, Twoją trasą albo szlakami. Tylko „Szlakami” kontaktuje się z usługą tras IGN, z Twoją pozycją i celem, nigdy z Twoimi zdjęciami ani miejscami.
 - **Szuflada nagrywania**: czas, dystans, prędkość i znaczniki w jednym spojrzeniu, pauza, stop i „Powrót do startu” pod kciukiem.
 - **Wykrywanie samochodu**: jeśli zapomnisz zatrzymać nagrywanie w samochodzie, SnapSpot proponuje obciąć koniec trasy.
@@ -201,7 +283,10 @@ Interfejs SnapSpot zaprojektowano z myślą o tym, jak używa się telefonu w le
 - **Pięć kart**: Mapa, Znaleziska, Identyfikuj (duży przycisk pośrodku), Wycieczki i Gatunki.
 - **Prosty lub Ekspert**: w trybie Prosty szczegóły są zwinięte za małym przyciskiem; w trybie Ekspert są rozwinięte. Wszystkie funkcje i dane pozostają dostępne w obu, a ostrzeżenia bezpieczeństwa nigdy nie są zwijane. Możesz zmienić w każdej chwili.
 - **Jasny lub ciemny, pionowo lub poziomo**: interfejs podąża za telefonem, a orientację ekranu można wymusić w ustawieniach.
-- **Wbudowana pomoc**: przewodnik po aplikacji, centrum pomocy według tematów z ilustracjami i wskazówki, które pojawiają się tylko raz.
+- **Wbudowana pomoc**: przewodnik po aplikacji, centrum pomocy według tematów z ilustracjami i wyszukiwarką, linki otwierające bezpośrednio funkcję i wskazówki, które pojawiają się tylko raz.
+- **Tarcza „Północ”**: gdy mapa się obraca, mała tarcza pokazuje północ; jedno dotknięcie ustawia ją z powrotem u góry.
+- **Przypomnienia i powiadomienia**: jedna strona ustawień zbiera alerty, pytanie dnia, podsumowanie i przypomnienia, z pauzą dla wszystkich powiadomień.
+- **Bez skomplikowanych gestów**: każde długie naciśnięcie ma swój przycisk („Tutaj?” na mapie, strzałki Poprzedni / Następny w kartach), dostępny z VoiceOver lub TalkBack.
 - **Dziewięć języków**: francuski, angielski, niemiecki, hiszpański, włoski, portugalski, niderlandzki, polski i szwedzki.
 
 <div class="shots">

@@ -7,9 +7,9 @@ title: "SnapSpot: Pilze & Wandern"
 
 # <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Pilze & Wandern
 
-<p class="hero">Ihre Plätze. Ihre Funde.<br>Nur für Sie.</p>
+<p class="hero">Pilze sammeln lernen.<br>Ihre Plätze behalten.</p>
 
-<p class="lead"><b>Erkunden, bestimmen, merken und wiederfinden.</b> Der Begleiter für Pilzsammler, auf iPhone und Android. Auch ohne Netz.</p>
+<p class="lead"><b>Der Leitfaden für den Einstieg, das Notizbuch, damit nichts verloren geht.</b> SnapSpot bringt Ihnen bei, Pilze zu suchen und zu erkennen, bewahrt dann Ihre besten Plätze und führt Sie dorthin zurück, sogar am Handgelenk. Auf iPhone und Android, auch ohne Netz.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-de.svg" alt="Laden im App Store"></a>
@@ -28,22 +28,37 @@ title: "SnapSpot: Pilze & Wandern"
 
 <p class="caption">Einen alten Spot in Augmented Reality wiederfinden: Das Sonar breitet sich in der echten Größe der Zone am Boden aus.</p>
 
+## Sicher sammeln lernen
+
+Der **Pilzsammler-Leitfaden** fängt ganz von vorn an: wo und wann suchen, wie man einen Wald liest, und die goldenen Regeln, um sich nie in Gefahr zu bringen. **96 Arten, die man kennen sollte**, von „leicht“ bis „mit einem Experten“, jede mit drei Merkmalen zum Erkennen, ihrem Lebensraum, ihrer Saison und ihren Doppelgängern im direkten Vergleich. Die **gefährlichen Arten** haben ein eigenes Kapitel, mit den Verwechslungen, die die meisten Unfälle verursachen.
+
+Dann testen Sie sich: **mehr als 500 Quizfragen**, auf Wunsch eine Frage des Tages, und ein Niveau, das mit jeder Runde von Anfänger bis Experte steigt.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="Die Arten, die man diesen Monat suchen sollte." loading="lazy"><figcaption>Die Arten, die man diesen Monat suchen sollte.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="Die Duelle: der gute Pilz und die Falle." loading="lazy"><figcaption>Die Duelle: der gute Pilz und die Falle.</figcaption></figure>
+<figure><img src="../images/quiz-resultat.jpg" alt="Das Quiz, um besser zu werden." loading="lazy"><figcaption>Das Quiz, um besser zu werden.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#apprendre">Alles über den Pilzsammler-Leitfaden und das Quiz →</a></p>
+
 ## Wissen, wann und wohin
 
-Pilze kommen Jahr für Jahr wieder, am selben Ort und zur selben Zeit. SnapSpot sagt Ihnen, **ob der richtige Moment gekommen ist**: ein Wachstumsindex aus Regen, Bodenfeuchte und Bodentemperatur, den die KI des Telefons in wenigen Sätzen erklärt. Legen Sie einen **Alarm** für Ihre Lieblingsorte an: Am Freitagmorgen sagt Ihnen ein Bulletin, wo die Bedingungen am Wochenende günstig sind, und es kommt nichts, wenn es nichts zu hoffen gibt.
+Pilze kommen Jahr für Jahr wieder, am selben Ort und zur selben Zeit. SnapSpot sagt Ihnen, **ob der richtige Moment gekommen ist**: ein Wachstumsindex aus Regen, Bodenfeuchte und Bodentemperatur, den die KI des Telefons in wenigen Sätzen erklärt. Legen Sie einen **Alarm** für Ihre Lieblingsorte an: Am Freitagmorgen sagt Ihnen ein Bulletin, wo die Bedingungen am Wochenende günstig sind, und es kommt nichts, wenn es nichts zu hoffen gibt. Und wenn Sie zögern, zeigt **„Wohin?“** den vielversprechendsten Ihrer Plätze.
 
-Für neue Plätze lassen sich die **IGN-Karten** (Wälder, Baumarten, Böden, Hänge, Relief) vor der Abfahrt herunterladen und per langem Druck lesen.
+Um neue Plätze zu entdecken, lassen sich die **IGN-Karten** (Wälder, Baumarten, Böden, Hänge, Relief) vor dem Aufbruch herunterladen und per langem Druck lesen. In **3D** entsteht das Relief vor Ihren Augen, und der Schatten nach Tageszeit zeigt die kühlen Hänge, an denen der Boden feucht bleibt.
 
-<div class="shots two">
+<div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="Der Wachstumsindex, erklärt von der KI des Telefons." loading="lazy"><figcaption>Der Wachstumsindex, erklärt von der KI des Telefons.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Das Freitagsbulletin: der beste Tag für jeden Ort." loading="lazy"><figcaption>Das Freitagsbulletin: der beste Tag für jeden Ort.</figcaption></figure>
+<figure><img src="../images/carte-3d.jpg" alt="Die 3D-Karte (Pro): Relief und Schatten nach Tageszeit." loading="lazy"><figcaption>Die 3D-Karte (Pro): Relief und Schatten nach Tageszeit.</figcaption></figure>
 </div>
 
 <p class="more"><a href="guide#prospecter">Alles über Karten, Index und Alarme →</a></p>
 
 ## Mitten im Wald bestimmen, ohne Netz
 
-Ein **Modell für Pilze**, trainiert mit Tausenden Fotos französischer Arten, läuft direkt auf dem Telefon, auch im Flugmodus. Richten Sie die Kamera aus: Die App schlägt die wahrscheinlichsten Arten vor, **warnt vor gefährlichen Doppelgängern** und legt den Spot an. Auf unseren Testfotos steht die richtige Art **in 9 von 10 Fällen** an erster Stelle und in fast 98 % der Fälle unter den ersten drei.
+Ein **für Pilze gemachtes Modell**, trainiert mit Tausenden Fotos von Arten aus Frankreich, läuft direkt auf dem Telefon, auch im Flugmodus. Zielen Sie mit der Kamera: Die App schlägt die wahrscheinlichsten Arten vor, **weist auf gefährliche Doppelgänger hin** und legt den Spot an. Sie sagt Ihnen nie, dass ein Pilz essbar ist: Sie gibt Ihnen Hinweise und die zu prüfenden Merkmale, dann lassen Sie Ihre Ernte kontrollieren.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -51,7 +66,7 @@ Ein **Modell für Pilze**, trainiert mit Tausenden Fotos französischer Arten, l
 
 ## Ihre Plätze bleiben Ihre
 
-Jedes Foto wird zum **Spot**: Ort, Datum, Art, Wetter der Vortage. Finden Sie sie nach Art, Saison oder Jahr wieder und setzen Sie eigene Markierungen (Auto, Waldeingang, Durchgang). Die Plätze von gestern bereiten die Saison von morgen vor.
+Jedes Foto wird zum **Spot**: Ort, Datum, Art, Wetter der Vortage. Finden Sie sie nach Art, Saison oder Jahr wieder und setzen Sie eigene Markierungen (Auto, Waldeingang, Durchgang). Die Plätze von gestern bereiten die Saison von morgen vor, und die **Saisonbilanz** fasst Ihre Ausflüge in ein paar Karten zum Teilen zusammen.
 
 Und sie bleiben **nur Ihre**: kein Konto, kein SnapSpot-Server, keine Werbung, kein Tracking. Ihre Fotos und Spots verlassen Ihr Telefon nie, es sei denn, Sie teilen sie selbst.
 
@@ -73,6 +88,17 @@ Ein Jahr später hat sich das Unterholz verändert. SnapSpot führt Sie zurück 
 
 <p class="more"><a href="guide#retrouver">Alles über die Führung →</a></p>
 
+## Und am Handgelenk
+
+Mit **Apple Watch** und **Wear-OS-Uhren** bleibt das Telefon in der Tasche. Die Uhr führt Sie mit Vibrationen und Tönen, die sagen, in welche Richtung Sie abbiegen sollen, zum Platz, zeigt die IGN-Karte offline mit Ihrer aktuellen Strecke und setzt mit einem Tippen eine diktierte Markierung. Sie kann auch die Bestimmung starten.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="Das Radar: geradeaus, 230 m." loading="lazy"><figcaption>Das Radar: geradeaus, 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="Die IGN-Karte, auch ohne Netz." loading="lazy"><figcaption>Die IGN-Karte, auch ohne Netz.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#montre">Alles über die Uhr →</a></p>
+
 ## Außerdem
 
 <ul class="tiles">
@@ -84,7 +110,45 @@ Ein Jahr später hat sich das Unterholz verändert. SnapSpot führt Sie zurück 
 <li><a href="guide#interface"><b>Einfach oder Experte</b>Eine Oberfläche für eine Hand, in neun Sprachen, hell oder dunkel.</a></li>
 </ul>
 
-## Häufige Fragen
+<p class="pro-note">SnapSpot ist kostenlos. Einige erweiterte Funktionen gehören zu <b>SnapSpot Pro</b>, einem einmaligen Kauf ohne Abo, den Sie 14 Tage kostenlos testen können (siehe „Was ist kostenlos?“ unten).</p>
+
+## Häufige Fragen {#faq}
+
+<details markdown="1">
+<summary>Ich bin Anfänger: Ist das etwas für mich?</summary>
+
+Ja. Der Pilzsammler-Leitfaden fängt bei null an: wo und wann suchen, die goldenen Regeln, die leicht erkennbaren Arten und die, die man nie anfassen darf. Das Quiz lässt Sie in Ihrem Tempo vorankommen. Und sobald Sie Ihre Plätze haben, bewahrt SnapSpot sie für Sie auf.
+</details>
+
+<details markdown="1">
+<summary>Was ist kostenlos?</summary>
+
+Das Wesentliche, ohne zeitliche Begrenzung: der Leitfaden und das Quiz, die Bestimmung, die Artensteckbriefe, Ihre Fotos und Spots, das Wetter, die Navigation, die Wanderungen. **SnapSpot Pro**, ein einmaliger Kauf ohne Abo, fügt erweiterte Funktionen hinzu; Sie können es 14 Tage kostenlos testen. Nach dem Test bleibt alles, was Sie angelegt haben, nutzbar. Sicherheit (Essbarkeit, Doppelgänger, Warnungen) und Ihre Daten (Sicherung, Übertragung, Exporte) sind nie Pro vorbehalten.
+
+<table class="pro-table">
+<thead><tr><th>Funktion</th><th>Kostenlos</th><th>SnapSpot Pro</th></tr></thead>
+<tbody>
+<tr><td>Pilzsammler-Leitfaden und Quiz</td><td>Vollständig</td><td>—</td></tr>
+<tr><td>Bestimmung und Artensteckbriefe</td><td>Vollständig, mit Essbarkeit, Doppelgängern und Geländehinweisen</td><td>Vergleichende Einschätzung durch die KI des Telefons</td></tr>
+<tr><td>Fotos, Spots, Sicherung und Exporte</td><td>Unbegrenzt</td><td>—</td></tr>
+<tr><td>Wetter und Wachstumsindex</td><td>Vollständig</td><td>Ihre idealen Bedingungen, Art für Art</td></tr>
+<tr><td>Wachstumsalarme</td><td>1 Alarm, mit seinem Bulletin</td><td>Bis zu 30 Alarme</td></tr>
+<tr><td>„Wohin?“</td><td>Der vielversprechendste Platz</td><td>Vollständige Rangliste, Filter</td></tr>
+<tr><td>Karten</td><td>Karte, Position, Touren, IGN-Ebenen</td><td>3D-Ansicht (Relief, Schatten nach Tageszeit), Böden, LiDAR, alte Wälder</td></tr>
+<tr><td>Offline-Karten</td><td>2 Gebiete</td><td>Unbegrenzte Gebiete, Gebiete teilen</td></tr>
+<tr><td>Navigation</td><td>Karte, Kompass, Sprach-Copilot, Richtungstöne und -vibrationen</td><td>Augmented Reality, 3D-Navigation</td></tr>
+<tr><td>Wanderungen und Touren</td><td>Katalog, Aufzeichnung, Navigation</td><td>Eigene Routen, mehrere Touren angezeigt</td></tr>
+<tr><td>Uhr</td><td>Folgt der Navigation, Schaltfläche Bestimmen</td><td>Offline-Karte, Vibrationen und Töne, eigenständiges GPS, Markierungen</td></tr>
+<tr><td>Saisonbilanz</td><td>Vollständig</td><td>—</td></tr>
+</tbody>
+</table>
+</details>
+
+<details markdown="1">
+<summary>Brauche ich eine Uhr?</summary>
+
+Nein, alles geht mit dem Telefon. Die Uhr (Apple Watch oder Wear OS) ist ein Plus, um mit dem Telefon in der Tasche zu gehen.
+</details>
 
 <details markdown="1">
 <summary>Funktioniert es ohne Netz?</summary>

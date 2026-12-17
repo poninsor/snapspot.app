@@ -7,7 +7,7 @@ title: Integritetspolicy
 
 # SnapSpots integritetspolicy
 
-*Senast uppdaterad: 4 december 2026*
+*Senast uppdaterad: 17 december 2026*
 
 SnapSpot, för iPhone och Android, utvecklas av Ponin Sor (”vi”). Den här sidan förklarar vilka data appen använder, var de stannar och vilka tjänster den kontaktar.
 
@@ -26,8 +26,10 @@ Dessa data behandlas bara på enheten. Varje åtkomst kräver ditt tillstånd, s
 - **Kamera**: plockfoto, artbestämning i realtid, förstärkt verklighet. Bilderna analyseras på telefonen och sparas inte, utom fotot du tar.
 - **Rörelse**: barometern och stegräknaren mäter höjdskillnad och steg. På Android upptäcker aktivitetsigenkänning och Bluetooth, båda valfria, en bilresa för att föreslå att turen stoppas.
 - **Hälsa** (HealthKit på iPhone, Health Connect på Android): om du slår på alternativet sparas dina promenader där som vandringar (spår, sträcka, höjdskillnad). SnapSpot **läser inga hälsodata**; det appen skriver används aldrig för reklam och delas inte med någon.
-- **Notiser**: skapas på telefonen (pågående tur, bilresa, tillväxtaviseringar); ingen går via en server.
+- **Aviseringar**: skapas i telefonen (pågående tur, bilresa, tillväxtaviseringar, dagens fråga i quizet, säsongssammanfattning); ingen går via en server. En paus stänger av alla.
 - **Ljud**: vägledningspipen och andrepilotens röst skapas på telefonen. Mikrofonen används inte.
+- **Klocka** (Apple Watch, Wear OS): telefonen och klockan utbyter direkt vägledningens läge, dina ställen, dina markeringar och nedladdade kartor, utan att gå via internet. Anteckningen till en markering som dikteras på handleden skrivs ut av klockans diktering.
+- **Quiz, guide, måltidsblad och nödblad, säsongssammanfattning**: dina resultat, blad och sammanfattningar stannar i telefonen. Ett delat sammanfattningskort är en bild utan position eller koordinater.
 
 ## Artificiell intelligens
 
@@ -42,13 +44,15 @@ Modeller laddas som standard ner via wifi.
 
 Som för alla webbsidor ser dessa tjänster din IP-adress och förfrågan; de får inget annat.
 
-- **IGN – Géoplateforme** (data.geopf.fr): kartor, flygfoton, skogar, fastighetskarta, geologi, lutningar. Tjänsten får också positionen för punkten du trycker på (bladet ”Här”), positionerna för en rutt om du väljer att gå via stigar, och punkter längs spåret för en vandring vars höjd saknas. På Android svarar den även på adressökningar och ger ortnamn. Själva sökningen efter vandringar sker i appen, utan nät.
-- **Open-Meteo** (open-meteo.com): väder för de senaste 14 dagarna och prognos, för bladet ”Här”, detaljerna för ett fynd och tillväxtaviseringarna. Tjänsten får positionen avrundad till cirka 1 km (och fyndets datum); för aviseringarna kan förfrågan ske i bakgrunden.
+- **IGN – Géoplateforme** (data.geopf.fr): kartor, flygfoton, skogar, fastighetskarta, geologi, lutningar, höjddata för 3D-kartan. Tjänsten får också positionen för punkten du trycker på (bladet ”Här”), positionerna för en rutt om du väljer att gå via stigar, och punkter längs spåret för en vandring vars höjd saknas. På Android svarar den även på adressökningar och ger ortnamn. Själva sökningen efter vandringar sker i appen, utan nät.
+- **Open-Meteo** (open-meteo.com): väder för de senaste 14 dagarna och prognos, för bladet ”Här”, detaljerna för ett fynd, tillväxtaviseringarna, ”Vart ska jag gå?” och ”Mina idealiska förhållanden” (vädret de 14 dagarna före varje tur, hämtat en enda gång). Tjänsten får positionen avrundad till cirka 1 km (och fyndets datum); för aviseringarna kan förfrågan ske i bakgrunden.
 - **Apple Kartor** (iPhone): baskartor, adressökning och ortnamn för dina foton och turer, enligt Apples integritetspolicy.
 - **OpenStreetMap, OpenTopoMap**: bara om du väljer dessa baskartor.
 - **GitHub, Hugging Face**: nedladdning, om du vill, av en AI-modell eller av fotona i artgalleriet. Inga appdata skickas.
 - **Google Play-tjänster** (Android): plats, upptäckt av fordonsresor, förstärkt verklighet (ARCore) och Gemini Nano, som för alla Android-appar. SnapSpot skickar varken foton eller plats till Google och använder ingen karttjänst från Google.
-- **Wikipedia**: bara om du trycker på länken till en artikel.
+- **Apple Kartor, Google Maps, Waze**: bara om du väljer att vägledas av en av dessa appar (lång tryckning på ”Gå dit”); den får målet, aldrig din position eller dina ställen.
+- **App Store, Google Play**: köpet av SnapSpot Pro hanteras av butiken, enligt dess integritetspolicy. Vi får varken ditt namn eller ditt betalningsmedel; appen kontrollerar köpet i telefonen, även utan nät.
+- **Wikipedia och citerade källor**: bara om du trycker på länken till en artikel eller en källa (”Visste du att…?”).
 
 Kartor du har tittat på och nedladdade områden stannar på telefonen för användning offline.
 
@@ -56,7 +60,7 @@ Kartor du har tittat på och nedladdade områden stannar på telefonen för anv�
 
 - Ett ställe, en tur eller en säkerhetskopia lämnar bara telefonen om du själv delar den.
 - Appens data ingår i telefonens säkerhetskopia, om du använder den (iCloud på iPhone; Google-säkerhetskopiering och överföring till en ny telefon på Android). Den ställs in i telefonens inställningar.
-- **Om du tar bort appen raderas alla dess data från telefonen.** Vandringar som sparats i Hälsa eller Health Connect raderas i de apparna.
+- **Att radera appen tar bort dess data från telefonen.** Vandringar sparade i Hälsa eller Health Connect raderas från de apparna.
 
 ## Dina rättigheter
 

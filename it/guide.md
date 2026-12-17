@@ -8,7 +8,7 @@ title: "Guida di SnapSpot"
 # Guida di SnapSpot
 {:.no_toc}
 
-Tutte le funzioni dell'app, nel dettaglio. SnapSpot esiste su iPhone e su Android, con le stesse funzioni: le schermate, fatte su iPhone, sono quasi identiche su Android. L'app segue la modalità chiara o scura del telefono, e le schermate alternano le due.
+Tutte le funzioni dell'app, nel dettaglio. SnapSpot esiste su iPhone e su Android, con le stesse funzioni: le schermate, fatte su iPhone, sono quasi identiche su Android. L'app segue la modalità chiara o scura del telefono, e le schermate alternano le due. Le funzioni contrassegnate <span class="pro">Pro</span> fanno parte di SnapSpot Pro, un acquisto unico senza abbonamento ([che cosa è gratuito](./#faq)).
 
 [← Torna alla home](./)
 
@@ -21,6 +21,46 @@ Tutte le funzioni dell'app, nel dettaglio. SnapSpot esiste su iPhone e su Androi
 
 </nav>
 
+## Imparare {#apprendre}
+
+### La guida del raccoglitore
+
+Un corso illustrato, consultabile offline, per iniziare bene e migliorare. Si apre dal catalogo delle specie o dalla pagina iniziale dell'aiuto, in quattro pagine:
+
+- **Esplorare**: dove e quando cercare, come leggere un bosco, e un capitolo «Leggere il fungo» (cappello, lamelle, gambo, carne) con il suo glossario.
+- **Da conoscere**: 96 specie, ognuna con il suo livello di difficoltà, tre gesti per riconoscerla, il suo ambiente, la sua stagione, le sue condizioni ideali di crescita e i suoi sosia a confronto. Un filtro mostra le specie da cercare questo mese, e «La conosco» segna quelle che padroneggi.
+- **Le pericolose**: le 5 trappole da evitare, le regole d'oro, le specie tossiche e mortali, e i duelli che causano più incidenti (a sinistra quello buono, a destra la trappola).
+- **Quiz**: vedi sotto.
+
+Ogni capitolo porta direttamente alla funzione dell'app corrispondente, e sono citate le società micologiche per far controllare i tuoi raccolti. Delle schede «Lo sapevi?», con le fonti, raccontano un aneddoto sui funghi.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="«Da conoscere»: le specie da cercare questo mese." loading="lazy"><figcaption>«Da conoscere»: le specie da cercare questo mese.</figcaption></figure>
+<figure><img src="../images/guide-espece.jpg" alt="Una specie: il livello e tre gesti per riconoscerla." loading="lazy"><figcaption>Una specie: il livello e tre gesti per riconoscerla.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="I duelli: quello buono e la trappola." loading="lazy"><figcaption>I duelli: quello buono e la trappola.</figcaption></figure>
+</div>
+
+### Il quiz e la domanda del giorno
+
+**Più di 500 domande** tratte dalle foto della guida: buono o da evitare, nome della specie, indizi, duelli tra sosia e vero o falso. Le specie che sbagli tornano più spesso, e il tuo livello cambia partita dopo partita: Principiante, Apprendista, Esperto in erba, Esperto.
+
+- **Domanda del giorno**: una sola domanda, con la tua serie di giorni consecutivi. Può arrivare come notifica, con la sua foto: rispondi dalla notifica, senza aprire l'app.
+- **Mettiti alla prova su questa specie**: un quiz breve dedicato a una specie e ai suoi sosia.
+- **I tuoi risultati restano sul telefono** e si cancellano con un tocco.
+
+<div class="shots one">
+<figure><img src="../images/quiz-resultat.jpg" alt="Fine partita: il punteggio e le specie da ripassare." loading="lazy"><figcaption>Fine partita: il punteggio e le specie da ripassare.</figcaption></figure>
+</div>
+
+### Sicurezza, prima e dopo la raccolta
+
+- **Mai un verdetto**: l'app non dice mai che un fungo si può mangiare. Propone delle piste e ti insegna a verificarle; il controllo resta umano (alcuni farmacisti, società micologiche).
+- **Scheda del pasto**: prima di cucinare, annota l'ora, i commensali, le quantità e le foto dei funghi. In caso di malessere, aiuta il professionista che ti risponde. Le ultime schede restano consultabili.
+- **Scheda di emergenza**: che cosa fare in caso di malessere, con i numeri di emergenza e i centri antiveleni, consultabile offline.
+- **Prima di partire**: una lista «Pronto per il bosco?» e un promemoria delle regole di raccolta (bosco pubblico o privato, ordinanze locali).
+
+Queste schede restano sul telefono; le condividi tu se serve.
+
 ## Esplorare {#prospecter}
 
 ### Le mappe per individuare gli ambienti giusti
@@ -31,11 +71,25 @@ Le mappe IGN si scaricano in anticipo: foto aeree, piano, rilievo, carta foresta
 - **Ogni livello ha la propria trasparenza**, e un cursore globale permette di vedere la foto satellitare in trasparenza.
 - **Cercare sulla mappa**: un luogo, un indirizzo, delle coordinate, o uno dei tuoi ritrovamenti, un percorso, un punto di riferimento.
 - **Pioggia e luna**: la pioggia degli ultimi 14 giorni e l'umidità del suolo nella scheda «Qui», e la fase lunare del giorno, a titolo indicativo.
+- **Livelli esperti** <span class="pro">Pro</span>: suoli, LiDAR (rilievo fine sotto gli alberi) e foreste antiche.
 
 <div class="shots">
 <figure><img src="../images/carte-couches.jpg" alt="Il foglio Livelli: opacità globale, mappa di base, poi i livelli IGN per sezione, ciascuno con la propria trasparenza." loading="lazy"><figcaption>Il foglio Livelli: opacità globale, mappa di base, poi i livelli IGN per sezione, ciascuno con la propria trasparenza.</figcaption></figure>
 <figure><img src="../images/carte-ici.jpg" alt="Una pressione prolungata: cosa mostrano qui i livelli (bosco, stato, suolo, pendenza), la pioggia su 7 giorni, «Crescita: poco favorevole» e «Vai»." loading="lazy"><figcaption>Una pressione prolungata: cosa mostrano qui i livelli (bosco, stato, suolo, pendenza), la pioggia su 7 giorni, «Crescita: poco favorevole» e «Vai».</figcaption></figure>
 <figure><img src="../images/reglages-carte.jpg" alt="Impostazioni › Mappa: mappa di base, opacità dei livelli, poi i livelli per sezione." loading="lazy"><figcaption>Impostazioni › Mappa: mappa di base, opacità dei livelli, poi i livelli per sezione.</figcaption></figure>
+</div>
+
+### La mappa in 3D <span class="pro">Pro</span>
+
+Il pulsante **3D** trasforma la mappa in rilievo senza cambiare schermata: compaiono valli, conche e versanti, con le tue raccolte, le tue zone e i tuoi percorsi posati sul terreno. Inclina e ruota la mappa con due dita.
+
+- **Ombra secondo l'ora**: fai scorrere l'ora, dall'alba al tramonto del giorno e del luogo, per vedere i versanti in ombra, dove il suolo resta in genere più fresco e umido. È un riferimento, non una misura.
+- **Esagerazione del rilievo** regolabile, per leggere meglio un terreno poco marcato.
+- **Senza rete**: tieni «Rilievo 3D (altitudini)» quando scarichi una zona, e il rilievo si vedrà nel bosco.
+- **Guida in 3D**: anche la guida verso uno spot può passare al rilievo.
+
+<div class="shots one">
+<figure><img src="../images/carte-3d.jpg" alt="Un percorso e le tue zone di raccolta, posati sul rilievo." loading="lazy"><figcaption>Un percorso e le tue zone di raccolta, posati sul rilievo.</figcaption></figure>
 </div>
 
 ### L'indice delle condizioni di crescita
@@ -47,6 +101,7 @@ L'**IA del telefono** (Apple Intelligence su iPhone, Gemini Nano o un modello sc
 - **Scritto sul tuo telefono**: nulla viene inviato da nessuna parte. Si scaricano solo dati meteo pubblici.
 - **Rigenerare, ascoltare, lettura automatica**: un'altra formulazione con un tocco, o la lettura ad alta voce.
 - **Indicativo, mai una promessa**: un aiuto per scegliere dove e quando cercare, senza mai dire se un fungo è commestibile.
+- **Le mie condizioni ideali** <span class="pro">Pro</span>: dopo tre uscite riuscite per una specie, l'app rilegge il meteo dei 14 giorni precedenti ciascuna e adatta l'indice ai tuoi ritrovamenti.
 
 <div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="L'indice di crescita e la sua interpretazione scritta dall'IA del telefono." loading="lazy"><figcaption>L'indice di crescita e la sua interpretazione scritta dall'IA del telefono.</figcaption></figure>
@@ -62,11 +117,17 @@ Crea un **avviso di crescita** per un luogo e una specie, con il criterio che pr
 - **Senza server**: il bollettino è calcolato e programmato sul tuo telefono e arriva anche se l'app è chiusa. Solo la posizione del luogo, arrotondata a circa 1 km, viene inviata a Open-Meteo per ottenere la previsione. Poiché il sistema può ritardare gli aggiornamenti in background, il bollettino si aggiorna non appena apri l'app.
 - **Da 1 a 7 giorni di previsione, fino a 14 in visualizzazione Esperto**: oltre una settimana la previsione è meno affidabile, e il bollettino lo dice.
 - **Consultabile offline**: il dettaglio giorno per giorno resta leggibile senza rete.
+- **Da una raccolta**: il menu di una foto datata e identificata crea un avviso con il suo luogo e la sua specie.
+- **Un avviso gratuito, fino a 30** <span class="pro">Pro</span>.
 
 <div class="shots">
 <figure><img src="../images/alertes-pousse-reglages.jpg" alt="Impostazioni degli avvisi di crescita: giorni e ora del bollettino, luoghi sorvegliati e prossimo bollettino." loading="lazy"><figcaption>Impostazioni degli avvisi di crescita: giorni e ora del bollettino, luoghi sorvegliati e prossimo bollettino.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Il bollettino di previsione: per ogni luogo sorvegliato, l'indice dei giorni a venire e il giorno migliore." loading="lazy"><figcaption>Il bollettino di previsione: per ogni luogo sorvegliato, l'indice dei giorni a venire e il giorno migliore.</figcaption></figure>
 </div>
+
+### Dove andare?
+
+Sei indeciso tra più posti? **«Dove andare?»** (nella barra di ricerca della mappa o in Raccolte) ordina i tuoi posti vicini secondo l'indice di crescita dei prossimi giorni, per una specie, in un raggio da 10 a 50 km, per il fine settimana o la settimana. Una mappa d'insieme numera i posti, con i loro giorni migliori. La versione gratuita indica il posto più promettente; la classifica completa e i suoi filtri sono nel Pro.
 
 ## Identificare {#identifier}
 
@@ -77,7 +138,7 @@ L'identificazione si basa su un **modello specializzato**, addestrato su migliai
 - **In diretta** con la fotocamera, su una foto, dai tuoi album, o uno spot senza foto.
 - **Tutto sul telefono**: nessuna immagine va su Internet, e funziona in pieno bosco, senza rete.
 - **L'IA del telefono** descrive solo ciò che mostra la foto, confrontato con i criteri della scheda. Non nomina mai la specie: è il modello SnapSpot a proporre.
-- **Indizi sul campo**: annota l'odore, la carne, l'ambiente o la sporata, a voce o con suggerimenti. Ponderano le proposte e un parere comparativo dell'IA, che puoi rigenerare.
+- **Indizi sul campo**: annota l'odore, la carne, l'ambiente o la sporata, a voce o con suggerimenti. Ponderano le proposte. L'IA del telefono può anche scrivere un parere comparativo <span class="pro">Pro</span>, che puoi rigenerare.
 - **Le specie tossiche o mortali sono sempre segnalate.** Puoi anche nascondere dalla mappa le specie non commestibili.
 
 <div class="wide">
@@ -109,6 +170,8 @@ Ogni foto geolocalizzata diventa uno spot. Sfogliali a griglia o in elenco, filt
 
 **E lo spazio occupato?** SnapSpot non copia le tue foto: usa quelle della libreria del telefono (Foto su iPhone, galleria su Android) e ne conserva solo piccole miniature. Restano in SnapSpot solo le foto assenti dalla libreria (scattate nell'app senza salvarle lì, o ricevute da un'altra app).
 
+**Il mio riepilogo**: dopo tre uscite in un periodo, SnapSpot riassume le tue uscite, le tue specie e i tuoi chilometri in schede da sfogliare (specie della stagione, podio, ritmo, abitudini, mappa approssimativa delle tue zone, livello del quiz). Ogni scheda si condivide come un'immagine, senza posizione né coordinate.
+
 <div class="shots">
 <figure><img src="../images/cueillettes-liste.jpg" alt="L'elenco: foto, data, luogo, specie e commestibilità di ogni ritrovamento." loading="lazy"><figcaption>L'elenco: foto, data, luogo, specie e commestibilità di ogni ritrovamento.</figcaption></figure>
 <figure><img src="../images/cueillettes-plus.jpg" alt="Altre azioni: aggiungere foto e fare pulizia (doppioni, foto senza funghi)." loading="lazy"><figcaption>Altre azioni: aggiungere foto e fare pulizia (doppioni, foto senza funghi).</figcaption></figure>
@@ -134,7 +197,9 @@ La guida ti porta a piedi fino a uno spot: distanza, direzione, tempo a piedi, e
 
 - **Tre viste**: mappa, bussola radar o realtà aumentata, con un cassetto da tirare su per i dettagli o da ridurre per tenere d'occhio la mappa.
 - **Più punti di seguito**: concatena spot in un itinerario, o posa punti sulla mappa e lascia che SnapSpot ti guidi dall'uno all'altro.
-- **Telefono in tasca**: suoni, vibrazioni e copilota vocale si regolano con un gesto.
+- **Telefono in tasca**: suoni, vibrazioni di direzione e copilota vocale si regolano con un gesto.
+- **Realtà aumentata e guida in 3D** <span class="pro">Pro</span>: il sonar a terra e il rilievo si aggiungono alla mappa e alla bussola, gratuite.
+- **Oppure in un'altra app**: una pressione prolungata su «Vai» o «Guidami» propone Mappe di Apple, Google Maps o Waze (in auto oltre i 10 km). Viene trasmessa solo la destinazione. Nel bosco, senza rete, tieni la guida di SnapSpot.
 
 <div class="shots">
 <figure><img src="../images/guidage-carte-chemin.jpg" alt="La guida sulla mappa: il percorso tratteggiato porta alla zona di 4 foto, a 106 m." loading="lazy"><figcaption>La guida sulla mappa: il percorso tratteggiato porta alla zona di 4 foto, a 106 m.</figcaption></figure>
@@ -156,12 +221,29 @@ La guida ti porta a piedi fino a uno spot: distanza, direzione, tempo a piedi, e
 
 *Schermate realizzate con dati dimostrativi.*
 
+## Al polso {#montre}
+
+SnapSpot esiste anche su **Apple Watch** e sugli **orologi Wear OS**. L'app si apre da sola sull'orologio quando avvii una guida o un percorso, e resta attiva con il polso abbassato fino alla fine dell'uscita.
+
+- **Guida al polso**: un radar con la distanza, vibrazioni che dicono da che parte girare e lo stesso bip di rotta del telefono, che può restare in tasca.
+- **Mappa IGN offline** sull'orologio (mappa o satellite), con i tuoi spot e il tuo percorso in corso, colorato secondo la velocità.
+- **Pausa, stop, ritorno alla partenza**: un tocco sullo schermo fa comparire i pulsanti.
+- **Segnaposto qui**: una nota dettata e un tipo (fungo visto, posto da rivedere, da esplorare), posato dove ti trovi.
+- **Identifica** dall'orologio, e una complicazione sul quadrante.
+
+Senza il Pro, l'orologio segue la guida del telefono e propone Identifica; la mappa, le vibrazioni, i suoni, il GPS autonomo e i segnaposti sono nel Pro.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="Il radar: dritto davanti, a 230 m." loading="lazy"><figcaption>Il radar: dritto davanti, a 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="La mappa IGN, anche senza rete." loading="lazy"><figcaption>La mappa IGN, anche senza rete.</figcaption></figure>
+</div>
+
 ## Camminare {#marcher}
 
 ### Le tue uscite e i tuoi itinerari
 
 - **Tracciamento GPS** delle uscite: distanza, dislivello, velocità, pause e punti di riferimento, anche a schermo bloccato.
-- **I tuoi itinerari**: concatena i tuoi ritrovamenti o posa punti sulla mappa, SnapSpot ti guida da un punto all'altro.
+- **I tuoi itinerari** <span class="pro">Pro</span>: concatena i tuoi ritrovamenti o posa punti sulla mappa, SnapSpot ti guida da un punto all'altro.
 - **Ritorno al punto di partenza** in linea retta, lungo il tuo tragitto o lungo i sentieri. Solo «Lungo i sentieri» contatta il servizio di itinerari dell'IGN, con la tua posizione e la destinazione, mai le tue foto né i tuoi spot.
 - **Cassetto di registrazione**: durata, distanza, velocità e punti di riferimento a colpo d'occhio, pausa, arresto e «Torna alla partenza» sotto il pollice.
 - **Rilevamento dell'auto**: se dimentichi di fermare la registrazione in auto, SnapSpot propone di tagliare la fine del percorso.
@@ -201,7 +283,10 @@ L'interfaccia di SnapSpot è pensata per il modo in cui si usa un telefono nel b
 - **Cinque schede**: Mappa, Raccolte, Identifica (il grande pulsante centrale), Uscite e Specie.
 - **Semplice o Esperto**: in Semplice, i dettagli sono ripiegati dietro un piccolo pulsante; in Esperto, sono aperti. Tutte le funzioni e tutti i dati restano disponibili in entrambi, e le avvertenze di sicurezza non sono mai ripiegate. Puoi cambiare in qualsiasi momento.
 - **Chiaro o scuro, verticale o orizzontale**: l'interfaccia segue il telefono, e l'orientamento dello schermo può essere imposto nelle impostazioni.
-- **Aiuto integrato**: una visita guidata, un centro assistenza per temi con illustrazioni, e suggerimenti che compaiono una sola volta.
+- **Aiuto integrato**: una visita guidata, un centro assistenza per temi con illustrazioni e una ricerca, link che aprono direttamente la funzione, e suggerimenti che compaiono una sola volta.
+- **Quadrante «Nord»**: quando la mappa ruota, un piccolo quadrante indica il nord; un tocco lo riporta in alto.
+- **Promemoria e notifiche**: una pagina delle impostazioni riunisce avvisi, domanda del giorno, riepilogo e promemoria, con una pausa di tutte le notifiche.
+- **Nessun gesto complicato**: ogni pressione prolungata ha il suo pulsante («Qui?» sulla mappa, frecce Precedente / Successivo nelle schede), utilizzabile con VoiceOver o TalkBack.
 - **Nove lingue**: francese, inglese, tedesco, spagnolo, italiano, portoghese, olandese, polacco e svedese.
 
 <div class="shots">

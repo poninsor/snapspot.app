@@ -30,7 +30,7 @@
 "q_silent": "Guidance goes quiet when the screen is locked.",
 "a_silent": "Guidance keeps the location for 4 minutes after locking (1 to 30 minutes in Settings › Guidance). Also check that the sound button on the guidance screen is not muted.",
 "q_sounds": "How do the guidance sounds work?",
-"a_sounds": "A heading beep tells you whether you are going the right way (higher-pitched as you drift off, in stereo with headphones), then a sonar speeds up as you get closer. Settings › Guidance › “Understanding the sounds” explains them through play.",
+"a_sounds": "A heading beep tells you whether you are going the right way (higher-pitched on the right heading, lower as you drift off, in stereo with headphones), then a sonar speeds up as you get closer. Vibrations also tell you which way to turn. Settings › Guidance › “Understand the sounds” explains them through play.",
 "q_ar": "Augmented reality won't start.",
 "a_ar": "Allow the camera. Otherwise, switch to compass mode in Settings › Guidance.",
 "h_data": "Your data",
@@ -43,5 +43,17 @@
 "safety2": "If you feel unwell after eating mushrooms: call your local emergency number (**112** in Europe, **15** in France) or a poison control centre. Keep the leftovers and a photo of the find.",
 "home": "Home",
 "guide": "Guide",
-"privacy": "Privacy"
+"privacy": "Privacy",
+"q_3d": "How do I see the map in 3D?",
+"a_3d": "Unfold the map's right-hand column (bottom arrow), then tap **3D** (SnapSpot Pro); “2D view” brings back the flat map. The sun capsule sets the time of the shade and the relief exaggeration. To have it in the forest, keep “3D relief (elevation data)” checked when downloading an area.",
+"q_watch": "How do I install SnapSpot on my watch?",
+"a_watch": "On iPhone, from the Watch app; on Android, from the Play Store on the Wear OS watch. The app then opens by itself on the watch when you start guidance or a walk. The phone must stay within range.",
+"h_pro": "SnapSpot Pro",
+"q_trial": "How do I try SnapSpot Pro?",
+"a_trial": "Tap a feature marked Pro: the SnapSpot Pro screen offers the purchase, a one-time purchase with no subscription, or a 14-day free trial, once per phone. When the trial ends, what you created remains usable.",
+"q_restore": "I changed phones: how do I get Pro back?",
+"a_restore": "On the SnapSpot Pro screen, tap **Restore purchases**, with the same App Store or Google Play account as for the purchase. Pro then works even without a network.",
+"q_notif": "I get too many notifications.",
+"a_notif": "Settings › Reminders and notifications gathers growth alerts, the question of the day, the season recap and reminders, with a pause that suspends them all.",
+"safety3": "In the app, the **emergency sheet** gives these numbers offline, and the **meal sheet**, prepared before cooking, helps the professional who answers you."
 }

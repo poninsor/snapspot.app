@@ -7,9 +7,9 @@ title: "SnapSpot: Funghi e Sentieri"
 
 # <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Funghi e Sentieri
 
-<p class="hero">I tuoi posti. I tuoi ritrovamenti.<br>Solo tuoi.</p>
+<p class="hero">Impara a raccogliere.<br>Tieni i tuoi posti.</p>
 
-<p class="lead"><b>Esplorare, identificare, memorizzare e ritrovare.</b> Il compagno da campo del cercatore di funghi, su iPhone e Android. Anche senza rete.</p>
+<p class="lead"><b>La guida per iniziare bene, il taccuino per non dimenticare nulla.</b> SnapSpot ti insegna a cercare e riconoscere i funghi, poi conserva i tuoi posti migliori e ti ci riporta, anche dal polso. Su iPhone e Android, anche senza rete.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-it.svg" alt="Scarica su App Store"></a>
@@ -28,22 +28,37 @@ title: "SnapSpot: Funghi e Sentieri"
 
 <p class="caption">Ritrovare un vecchio spot in realtà aumentata: il sonar si allarga sul terreno, alla dimensione reale della zona.</p>
 
+## Impara a raccogliere senza pericoli
+
+La **guida del raccoglitore** riparte dall'inizio: dove e quando cercare, come leggere un bosco e le regole d'oro per non metterti mai in pericolo. **96 specie da conoscere**, da «facile» a «con un esperto», ognuna con tre gesti per riconoscerla, il suo ambiente, la sua stagione e i suoi sosia a confronto. Le **specie pericolose** hanno un capitolo tutto loro, con le confusioni che causano più incidenti.
+
+Poi mettiti alla prova: **più di 500 domande** di quiz, una domanda del giorno se vuoi, e un livello che sale da Principiante a Esperto partita dopo partita.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="Le specie da cercare questo mese." loading="lazy"><figcaption>Le specie da cercare questo mese.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="I duelli: quello buono e la trappola." loading="lazy"><figcaption>I duelli: quello buono e la trappola.</figcaption></figure>
+<figure><img src="../images/quiz-resultat.jpg" alt="Il quiz, per migliorare." loading="lazy"><figcaption>Il quiz, per migliorare.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#apprendre">Tutto sulla guida del raccoglitore e sul quiz →</a></p>
+
 ## Sapere quando e dove andare
 
-I funghi tornano anno dopo anno, nello stesso posto e nello stesso periodo. SnapSpot ti dice **se è il momento giusto**: un indice delle condizioni di crescita basato su pioggia, umidità e temperatura del suolo, che l'IA del telefono spiega in poche frasi. Crea un **avviso** sui tuoi posti preferiti: il venerdì mattina, un bollettino ti dice dove le condizioni saranno favorevoli nel fine settimana, e non arriva nulla se non c'è nulla da sperare.
+I funghi tornano anno dopo anno, nello stesso posto e nello stesso periodo. SnapSpot ti dice **se è il momento giusto**: un indice delle condizioni di crescita basato su pioggia, umidità e temperatura del suolo, che l'IA del telefono spiega in poche frasi. Crea un **avviso** per i tuoi luoghi preferiti: il venerdì mattina un bollettino ti dice dove le condizioni saranno favorevoli nel fine settimana, e non arriva nulla se non c'è nulla da sperare. E quando sei indeciso, **«Dove andare?»** indica il più promettente dei tuoi posti.
 
-Per scoprire nuovi posti, le **mappe IGN** (boschi, specie arboree, suoli, pendenze, rilievo) si scaricano prima di partire e si leggono con una pressione prolungata.
+Per scoprire nuovi posti, le **mappe IGN** (foreste, essenze, suoli, pendenze, rilievo) si scaricano prima di partire e si leggono con una pressione prolungata. In **3D**, il rilievo prende forma sotto i tuoi occhi, e l'ombra secondo l'ora mostra i versanti freschi dove il suolo resta umido.
 
-<div class="shots two">
+<div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="L'indice di crescita, spiegato dall'IA del telefono." loading="lazy"><figcaption>L'indice di crescita, spiegato dall'IA del telefono.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Il bollettino del venerdì: il giorno migliore per ogni luogo." loading="lazy"><figcaption>Il bollettino del venerdì: il giorno migliore per ogni luogo.</figcaption></figure>
+<figure><img src="../images/carte-3d.jpg" alt="La mappa in 3D (Pro): il rilievo e l'ombra secondo l'ora." loading="lazy"><figcaption>La mappa in 3D (Pro): il rilievo e l'ombra secondo l'ora.</figcaption></figure>
 </div>
 
 <p class="more"><a href="guide#prospecter">Tutto su mappe, indice e avvisi →</a></p>
 
 ## Identifica in pieno bosco, senza rete
 
-Un **modello fatto per i funghi**, addestrato su migliaia di foto di specie francesi, funziona direttamente sul telefono, anche in modalità aereo. Inquadra con la fotocamera: l'app propone le specie più probabili, **segnala le somiglianze pericolose** e crea lo spot. Sulle nostre foto di prova, la specie giusta arriva prima **9 volte su 10**, e tra le prime tre in quasi il 98 % dei casi.
+Un **modello fatto per i funghi**, addestrato su migliaia di foto di specie della Francia, funziona direttamente sul telefono, anche in modalità aereo. Inquadra con la fotocamera: l'app propone le specie più probabili, **segnala le somiglianze pericolose** e crea lo spot. Non ti dice mai che un fungo si può mangiare: ti dà delle piste e i criteri da verificare, poi fai controllare il tuo raccolto.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -51,7 +66,7 @@ Un **modello fatto per i funghi**, addestrato su migliaia di foto di specie fran
 
 ## Tieni i tuoi posti per te
 
-Ogni foto diventa uno **spot**: luogo, data, specie, meteo dei giorni precedenti. Ritrovali per specie, per stagione o per anno, e aggiungi i tuoi punti di riferimento (auto, ingresso del bosco, passaggio). I posti di ieri preparano la stagione di domani.
+Ogni foto diventa uno **spot**: luogo, data, specie, meteo dei giorni precedenti. Ritrovali per specie, per stagione o per anno, e aggiungi i tuoi punti di riferimento (auto, ingresso del bosco, passaggio). I posti di ieri preparano la stagione di domani, e il **riepilogo della stagione** riassume le tue uscite in qualche scheda da condividere.
 
 E restano **solo tuoi**: nessun account, nessun server SnapSpot, nessuna pubblicità, nessun tracciamento. Le tue foto e i tuoi spot non lasciano mai il telefono, a meno che non sia tu a condividerli.
 
@@ -73,6 +88,17 @@ Un anno dopo, il sottobosco è cambiato. SnapSpot ti riporta allo spot: **mappa,
 
 <p class="more"><a href="guide#retrouver">Tutto sulla guida →</a></p>
 
+## E al polso
+
+Con **Apple Watch** e gli **orologi Wear OS**, il telefono resta in tasca. L'orologio ti porta al posto con vibrazioni e bip che ti dicono da che parte girare, mostra la mappa IGN offline con il tuo percorso in corso e posa un segnaposto dettato con un solo tocco. Può anche avviare l'identificazione.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="Il radar: dritto davanti, a 230 m." loading="lazy"><figcaption>Il radar: dritto davanti, a 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="La mappa IGN, anche senza rete." loading="lazy"><figcaption>La mappa IGN, anche senza rete.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#montre">Tutto sull'orologio →</a></p>
+
 ## E inoltre
 
 <ul class="tiles">
@@ -84,7 +110,45 @@ Un anno dopo, il sottobosco è cambiato. SnapSpot ti riporta allo spot: **mappa,
 <li><a href="guide#interface"><b>Semplice o Esperto</b>Un'interfaccia da usare con una mano, in nove lingue, chiara o scura.</a></li>
 </ul>
 
-## Domande frequenti
+<p class="pro-note">SnapSpot è gratuito. Alcune funzioni avanzate fanno parte di <b>SnapSpot Pro</b>, un acquisto unico senza abbonamento, che puoi provare gratis per 14 giorni (vedi «Che cosa è gratuito?» qui sotto).</p>
+
+## Domande frequenti {#faq}
+
+<details markdown="1">
+<summary>Sono un principiante: fa per me?</summary>
+
+Sì. La guida del raccoglitore parte da zero: dove e quando cercare, le regole d'oro, le specie facili da riconoscere e quelle da non toccare mai. Il quiz ti fa progredire al tuo ritmo. E quando avrai i tuoi posti, SnapSpot li conserverà per te.
+</details>
+
+<details markdown="1">
+<summary>Che cosa è gratuito?</summary>
+
+L'essenziale, senza limiti di tempo: la guida e il quiz, l'identificazione, le schede delle specie, le tue foto e i tuoi spot, il meteo, la guida verso lo spot, le escursioni. **SnapSpot Pro**, un acquisto unico senza abbonamento, aggiunge funzioni avanzate; puoi provarlo gratis per 14 giorni. Alla fine della prova, ciò che hai creato resta utilizzabile. La sicurezza (commestibilità, sosia, avvertenze) e i tuoi dati (backup, trasferimento, esportazioni) non sono mai riservati al Pro.
+
+<table class="pro-table">
+<thead><tr><th>Funzione</th><th>Gratuito</th><th>SnapSpot Pro</th></tr></thead>
+<tbody>
+<tr><td>Guida del raccoglitore e quiz</td><td>Completi</td><td>—</td></tr>
+<tr><td>Identificazione e schede delle specie</td><td>Complete, con commestibilità, sosia e indizi sul campo</td><td>Parere comparativo scritto dall'IA del telefono</td></tr>
+<tr><td>Foto, spot, backup ed esportazioni</td><td>Illimitati</td><td>—</td></tr>
+<tr><td>Meteo e indice di crescita</td><td>Completi</td><td>Le tue condizioni ideali, specie per specie</td></tr>
+<tr><td>Avvisi di crescita</td><td>1 avviso, con il suo bollettino</td><td>Fino a 30 avvisi</td></tr>
+<tr><td>«Dove andare?»</td><td>Il posto più promettente</td><td>Classifica completa, filtri</td></tr>
+<tr><td>Mappe</td><td>Mappa, posizione, percorsi, livelli IGN</td><td>Vista 3D (rilievo, ombra secondo l'ora), suoli, LiDAR, foreste antiche</td></tr>
+<tr><td>Mappe offline</td><td>2 zone</td><td>Zone illimitate, condivisione delle zone</td></tr>
+<tr><td>Guida</td><td>Mappa, bussola, copilota vocale, bip e vibrazioni di direzione</td><td>Realtà aumentata, guida in 3D</td></tr>
+<tr><td>Escursioni e uscite</td><td>Catalogo, registrazione, guida</td><td>Itinerari personali, più percorsi visualizzati</td></tr>
+<tr><td>Orologio</td><td>Segue la guida, pulsante Identifica</td><td>Mappa offline, vibrazioni e suoni, GPS autonomo, segnaposti</td></tr>
+<tr><td>Riepilogo della stagione</td><td>Completo</td><td>—</td></tr>
+</tbody>
+</table>
+</details>
+
+<details markdown="1">
+<summary>Serve un orologio?</summary>
+
+No, tutto si fa con il telefono. L'orologio (Apple Watch o Wear OS) è un vantaggio per camminare con il telefono in tasca.
+</details>
 
 <details markdown="1">
 <summary>Funziona senza rete?</summary>

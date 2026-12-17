@@ -51,6 +51,12 @@ Scaricale prima di partire, meglio in Wi-Fi: Impostazioni › Mappa › Mappe of
 Una pressione prolungata sulla mappa indica cosa mostra il livello in quel punto.
 </details>
 
+<details markdown="1">
+<summary>Come vedo la mappa in 3D?</summary>
+
+Apri la colonna di destra della mappa (freccia in basso), poi tocca **3D** (SnapSpot Pro); «Vista 2D» riporta alla mappa piatta. La capsula del sole regola l'ora dell'ombra e l'esagerazione del rilievo. Per averlo nel bosco, lascia selezionato «Rilievo 3D (altitudini)» quando scarichi una zona.
+</details>
+
 ## Identificazione
 
 <details markdown="1">
@@ -88,7 +94,7 @@ La guida mantiene la posizione per 4 minuti dopo il blocco (da 1 a 30 minuti in 
 <details markdown="1">
 <summary>Come funzionano i suoni della guida?</summary>
 
-Un bip di rotta indica se vai nella direzione giusta (più acuto quando ti allontani, in stereo con le cuffie), poi un sonar accelera avvicinandoti. Impostazioni › Guida › «Capire i suoni» li spiega giocando.
+Un bip di rotta indica se vai nella direzione giusta (più acuto sulla rotta giusta, più grave quando ti allontani, in stereo con le cuffie), poi un sonar accelera avvicinandoti. Anche delle vibrazioni ti dicono da che parte girare. Impostazioni › Guida › «Capire i suoni» li spiega giocando.
 </details>
 
 <details markdown="1">
@@ -97,12 +103,38 @@ Un bip di rotta indica se vai nella direzione giusta (più acuto quando ti allon
 Autorizza la fotocamera. Altrimenti passa alla modalità bussola in Impostazioni › Guida.
 </details>
 
+<details markdown="1">
+<summary>Come installo SnapSpot sul mio orologio?</summary>
+
+Su iPhone, dall'app Watch; su Android, dal Play Store dell'orologio Wear OS. Poi l'app si apre da sola sull'orologio quando avvii una guida o un percorso. Il telefono deve restare a portata.
+</details>
+
+## SnapSpot Pro
+
+<details markdown="1">
+<summary>Come provo SnapSpot Pro?</summary>
+
+Tocca una funzione contrassegnata Pro: la schermata SnapSpot Pro propone l'acquisto, un acquisto unico senza abbonamento, o una prova gratuita di 14 giorni, una volta per telefono. Alla fine della prova, ciò che hai creato resta utilizzabile.
+</details>
+
+<details markdown="1">
+<summary>Ho cambiato telefono: come recupero il Pro?</summary>
+
+Nella schermata SnapSpot Pro, tocca **Ripristina acquisti**, con lo stesso account App Store o Google Play usato per l'acquisto. Poi il Pro funziona anche senza rete.
+</details>
+
 ## I tuoi dati
 
 <details markdown="1">
 <summary>Come trasferisco i miei dati su un altro telefono?</summary>
 
 Impostazioni › Backup e trasferimento: prepara il file, poi invialo (AirDrop su iPhone, condivisione di sistema su Android). Si apre in SnapSpot sull'altro telefono. Un'uscita si può anche esportare da sola, con le sue foto o in GPX.
+</details>
+
+<details markdown="1">
+<summary>Ricevo troppe notifiche.</summary>
+
+Impostazioni › Promemoria e notifiche riunisce gli avvisi di crescita, la domanda del giorno, il riepilogo della stagione e i promemoria, con una pausa che li sospende tutti.
 </details>
 
 <details markdown="1">
@@ -115,6 +147,6 @@ Nell'app (schede Raccolte e Uscite, Impostazioni › Archiviazione), oppure elim
 
 L'identificazione è **indicativa** e può sbagliare, anche tra una specie commestibile e una mortale. **Non mangiare mai un fungo sulla base dell'app**: fallo controllare da un farmacista o da un'associazione micologica.
 
-In caso di malessere dopo aver mangiato funghi: chiama il **112** o un centro antiveleni. Conserva gli avanzi e una foto del ritrovamento.
+In caso di malessere dopo aver mangiato funghi: chiama il **112** o un centro antiveleni. Conserva gli avanzi e una foto del ritrovamento. Nell'app, la **scheda di emergenza** dà questi numeri anche offline, e la **scheda del pasto**, preparata prima di cucinare, aiuta il professionista che ti risponde.
 
 <p class="footer-links"><a href=".">Home</a> · <a href="guide">Guida</a> · <a href="privacy">Privacy</a></p>

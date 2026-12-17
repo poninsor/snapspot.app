@@ -30,7 +30,7 @@
 "q_silent": "Die Navigation verstummt bei gesperrtem Bildschirm.",
 "a_silent": "Die Navigation behält den Standort 4 Minuten nach dem Sperren (1 bis 30 Minuten in Einstellungen › Navigation). Prüfen Sie auch, dass die Ton-Taste des Navigationsbildschirms nicht stummgeschaltet ist.",
 "q_sounds": "Wie funktionieren die Navigationstöne?",
-"a_sounds": "Ein Kurs-Piepton zeigt, ob Sie in die richtige Richtung gehen (höher, wenn Sie abweichen, in Stereo mit Kopfhörern), dann wird ein Sonar beim Näherkommen schneller. Einstellungen › Navigation › „Die Töne verstehen“ erklärt sie spielerisch.",
+"a_sounds": "Ein Kurs-Piepton zeigt, ob Sie in die richtige Richtung gehen (höher auf dem richtigen Kurs, tiefer, wenn Sie abweichen, in Stereo mit Kopfhörern), dann wird ein Sonar beim Näherkommen schneller. Vibrationen sagen außerdem, in welche Richtung Sie abbiegen sollen. Einstellungen › Navigation › „Die Töne verstehen“ erklärt sie spielerisch.",
 "q_ar": "Die Augmented Reality startet nicht.",
 "a_ar": "Erlauben Sie die Kamera. Andernfalls wechseln Sie in Einstellungen › Navigation in den Kompassmodus.",
 "h_data": "Ihre Daten",
@@ -43,5 +43,17 @@
 "safety2": "Bei Unwohlsein nach dem Verzehr von Pilzen: Rufen Sie den Notruf (**112**) oder eine Giftnotrufzentrale an. Bewahren Sie die Reste und ein Foto des Fundes auf.",
 "home": "Startseite",
 "guide": "Anleitung",
-"privacy": "Datenschutz"
+"privacy": "Datenschutz",
+"q_3d": "Wie sehe ich die Karte in 3D?",
+"a_3d": "Klappen Sie die rechte Spalte der Karte aus (Pfeil unten) und tippen Sie auf **3D** (SnapSpot Pro); „2D-Ansicht“ bringt die flache Karte zurück. Die Sonnenkapsel stellt die Uhrzeit des Schattens und die Relief-Überhöhung ein. Für den Wald behalten Sie „3D-Relief (Höhendaten)“ beim Herunterladen eines Gebiets angehakt.",
+"q_watch": "Wie installiere ich SnapSpot auf meiner Uhr?",
+"a_watch": "Auf dem iPhone über die Watch-App; unter Android über den Play Store der Wear-OS-Uhr. Die App öffnet sich dann von selbst auf der Uhr, wenn Sie eine Navigation oder eine Tour starten. Das Telefon muss in Reichweite bleiben.",
+"h_pro": "SnapSpot Pro",
+"q_trial": "Wie teste ich SnapSpot Pro?",
+"a_trial": "Tippen Sie auf eine mit Pro gekennzeichnete Funktion: Der Bildschirm SnapSpot Pro bietet den Kauf an, einen einmaligen Kauf ohne Abo, oder einen kostenlosen Test über 14 Tage, einmal pro Telefon. Nach dem Test bleibt alles, was Sie angelegt haben, nutzbar.",
+"q_restore": "Ich habe das Telefon gewechselt: Wie bekomme ich Pro zurück?",
+"a_restore": "Tippen Sie auf dem Bildschirm SnapSpot Pro auf **Käufe wiederherstellen**, mit demselben App-Store- oder Google-Play-Konto wie beim Kauf. Pro funktioniert danach auch ohne Netz.",
+"q_notif": "Ich bekomme zu viele Mitteilungen.",
+"a_notif": "Einstellungen › Erinnerungen und Mitteilungen bündelt Wachstumsalarme, Frage des Tages, Saisonbilanz und Erinnerungen, mit einer Pause, die alle aussetzt.",
+"safety3": "In der App nennt das **Notfallblatt** diese Nummern auch offline, und das vor dem Kochen ausgefüllte **Merkblatt zur Mahlzeit** hilft der Fachkraft, die Ihnen antwortet."
 }

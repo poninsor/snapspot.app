@@ -7,9 +7,9 @@ title: "SnapSpot: Grzyby i Szlaki"
 
 # <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Grzyby i Szlaki
 
-<p class="hero">Twoje miejsca. Twoje zbiory.<br>Tylko dla Ciebie.</p>
+<p class="hero">Naucz się grzybobrania.<br>Zachowaj swoje miejsca.</p>
 
-<p class="lead"><b>Rozpoznać teren, zidentyfikować, zapamiętać i wrócić.</b> Terenowy towarzysz grzybiarza, na iPhone'a i Androida. Nawet bez sieci.</p>
+<p class="lead"><b>Poradnik, by dobrze zacząć, notes, by niczego nie zapomnieć.</b> SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. Na iPhonie i Androidzie, także bez sieci.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-pl.svg" alt="Pobierz z App Store"></a>
@@ -28,22 +28,37 @@ title: "SnapSpot: Grzyby i Szlaki"
 
 <p class="caption">Powrót do dawnego miejsca w rzeczywistości rozszerzonej: sonar rozchodzi się po ziemi w rzeczywistej wielkości strefy.</p>
 
+## Naucz się zbierać bez ryzyka
+
+**Poradnik grzybiarza** zaczyna od podstaw: gdzie i kiedy szukać, jak czytać las i złote zasady, by nigdy nie narażać się na niebezpieczeństwo. **96 gatunków, które warto znać**, od „łatwy” do „z ekspertem”, każdy z trzema cechami do rozpoznania, siedliskiem, sezonem i sobowtórami obok siebie. **Gatunki niebezpieczne** mają własny rozdział, z pomyłkami, które powodują najwięcej wypadków.
+
+Potem sprawdź się: **ponad 500 pytań** quizu, pytanie dnia, jeśli chcesz, i poziom, który rośnie od Początkującego do Eksperta z każdą grą.
+
+<div class="shots">
+<figure><img src="../images/guide-a-connaitre.jpg" alt="Gatunki do szukania w tym miesiącu." loading="lazy"><figcaption>Gatunki do szukania w tym miesiącu.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" alt="Pojedynki: ten dobry i pułapka." loading="lazy"><figcaption>Pojedynki: ten dobry i pułapka.</figcaption></figure>
+<figure><img src="../images/quiz-resultat.jpg" alt="Quiz, by robić postępy." loading="lazy"><figcaption>Quiz, by robić postępy.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#apprendre">Wszystko o poradniku grzybiarza i quizie →</a></p>
+
 ## Wiedz, kiedy i dokąd iść
 
-Grzyby wracają rok po roku, w to samo miejsce i w tym samym okresie. SnapSpot mówi Ci, **czy to dobry moment**: wskaźnik warunków wzrostu oparty na opadach, wilgotności i temperaturze gleby, który AI telefonu wyjaśnia w kilku zdaniach. Utwórz **alert** dla ulubionych miejsc: w piątek rano biuletyn powie Ci, gdzie warunki będą sprzyjające w weekend, a gdy nie ma na co liczyć, nic nie przychodzi.
+Grzyby wracają rok po roku, w to samo miejsce i w tym samym okresie. SnapSpot mówi Ci, **czy to dobry moment**: wskaźnik warunków wzrostu oparty na opadach, wilgotności i temperaturze gleby, który AI telefonu wyjaśnia w kilku zdaniach. Utwórz **alert** dla ulubionych miejsc: w piątek rano biuletyn powie Ci, gdzie w weekend warunki będą sprzyjające, a gdy nie ma na co liczyć, nic nie przychodzi. A gdy się wahasz, **„Dokąd iść?”** wskazuje najbardziej obiecujące z Twoich miejsc.
 
-Aby odkryć nowe miejsca, **mapy IGN** (lasy, gatunki drzew, gleby, nachylenia, rzeźba terenu) pobierasz przed wyjazdem i odczytujesz długim naciśnięciem.
+Aby odkrywać nowe miejsca, **mapy IGN** (lasy, gatunki drzew, gleby, nachylenia, rzeźba terenu) pobierzesz przed wyjściem i odczytasz długim naciśnięciem. W **3D** rzeźba terenu rysuje się na Twoich oczach, a cień według godziny pokazuje chłodne stoki, gdzie gleba pozostaje wilgotna.
 
-<div class="shots two">
+<div class="shots">
 <figure><img src="../images/indice-pousse-ia.jpg" alt="Wskaźnik wzrostu wyjaśniony przez AI telefonu." loading="lazy"><figcaption>Wskaźnik wzrostu wyjaśniony przez AI telefonu.</figcaption></figure>
 <figure><img src="../images/bulletin-pousse.jpg" alt="Piątkowy biuletyn: najlepszy dzień dla każdego miejsca." loading="lazy"><figcaption>Piątkowy biuletyn: najlepszy dzień dla każdego miejsca.</figcaption></figure>
+<figure><img src="../images/carte-3d.jpg" alt="Mapa 3D (Pro): rzeźba terenu i cień według godziny." loading="lazy"><figcaption>Mapa 3D (Pro): rzeźba terenu i cień według godziny.</figcaption></figure>
 </div>
 
 <p class="more"><a href="guide#prospecter">Wszystko o mapach, wskaźniku i alertach →</a></p>
 
 ## Rozpoznawaj w środku lasu, bez sieci
 
-**Model stworzony dla grzybów**, wytrenowany na tysiącach zdjęć gatunków z Francji, działa bezpośrednio w telefonie, nawet w trybie samolotowym. Wyceluj aparat: aplikacja proponuje najbardziej prawdopodobne gatunki, **ostrzega przed niebezpiecznymi sobowtórami** i tworzy miejsce. Na naszych zdjęciach testowych właściwy gatunek jest pierwszy **9 razy na 10**, a wśród pierwszych trzech w prawie 98 % przypadków.
+**Model stworzony dla grzybów**, wytrenowany na tysiącach zdjęć gatunków z Francji, działa bezpośrednio w telefonie, nawet w trybie samolotowym. Wyceluj aparat: aplikacja proponuje najbardziej prawdopodobne gatunki, **sygnalizuje niebezpieczne sobowtóry** i tworzy miejsce. Nigdy nie mówi, że grzyb jest jadalny: daje wskazówki i cechy do sprawdzenia, a potem oddajesz zbiór do weryfikacji.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -51,7 +66,7 @@ Aby odkryć nowe miejsca, **mapy IGN** (lasy, gatunki drzew, gleby, nachylenia, 
 
 ## Zachowaj swoje miejsca dla siebie
 
-Każde zdjęcie staje się **miejscem**: lokalizacja, data, gatunek, pogoda z poprzednich dni. Znajduj je według gatunku, sezonu lub roku i dodawaj własne znaczniki (samochód, wejście do lasu, przejście). Wczorajsze miejsca przygotowują jutrzejszy sezon.
+Każde zdjęcie staje się **miejscem**: lokalizacja, data, gatunek, pogoda z poprzednich dni. Znajduj je według gatunku, sezonu lub roku i dodawaj własne znaczniki (samochód, wejście do lasu, przejście). Wczorajsze miejsca przygotowują jutrzejszy sezon, a **podsumowanie sezonu** streszcza Twoje wyjścia w kilku kartach do udostępnienia.
 
 I zostają **tylko Twoje**: bez konta, bez serwera SnapSpot, bez reklam, bez śledzenia. Twoje zdjęcia i miejsca nigdy nie opuszczają telefonu, chyba że sam je udostępnisz.
 
@@ -73,6 +88,17 @@ Rok później podszyt się zmienił. SnapSpot prowadzi Cię z powrotem do miejsc
 
 <p class="more"><a href="guide#retrouver">Wszystko o prowadzeniu →</a></p>
 
+## I na nadgarstku
+
+Z **Apple Watch** i **zegarkami Wear OS** telefon zostaje w kieszeni. Zegarek prowadzi Cię do miejsca wibracjami i sygnałami, które mówią, w którą stronę skręcić, pokazuje mapę IGN offline z bieżącym śladem i jednym dotknięciem stawia podyktowany znacznik. Może też uruchomić identyfikację.
+
+<div class="shots two watch">
+<figure><img src="../images/montre-radar.jpg" alt="Radar: prosto, 230 m." loading="lazy"><figcaption>Radar: prosto, 230 m.</figcaption></figure>
+<figure><img src="../images/montre-carte.jpg" alt="Mapa IGN, nawet bez sieci." loading="lazy"><figcaption>Mapa IGN, nawet bez sieci.</figcaption></figure>
+</div>
+
+<p class="more"><a href="guide#montre">Wszystko o zegarku →</a></p>
+
 ## A także
 
 <ul class="tiles">
@@ -84,7 +110,45 @@ Rok później podszyt się zmienił. SnapSpot prowadzi Cię z powrotem do miejsc
 <li><a href="guide#interface"><b>Prosty lub Ekspert</b>Interfejs do obsługi jedną ręką, w dziewięciu językach, jasny lub ciemny.</a></li>
 </ul>
 
-## Najczęstsze pytania
+<p class="pro-note">SnapSpot jest bezpłatny. Kilka zaawansowanych funkcji należy do <b>SnapSpot Pro</b>, jednorazowego zakupu bez subskrypcji, który możesz bezpłatnie wypróbować przez 14 dni (zob. „Co jest bezpłatne?” poniżej).</p>
+
+## Najczęstsze pytania {#faq}
+
+<details markdown="1">
+<summary>Jestem początkujący: czy to dla mnie?</summary>
+
+Tak. Poradnik grzybiarza zaczyna od zera: gdzie i kiedy szukać, złote zasady, gatunki łatwe do rozpoznania i te, których nigdy nie wolno dotykać. Quiz pozwala robić postępy we własnym tempie. A gdy już będziesz mieć swoje miejsca, SnapSpot je dla Ciebie zachowa.
+</details>
+
+<details markdown="1">
+<summary>Co jest bezpłatne?</summary>
+
+To, co najważniejsze, bez limitu czasu: poradnik i quiz, identyfikacja, karty gatunków, Twoje zdjęcia i miejsca, pogoda, nawigacja, wędrówki. **SnapSpot Pro**, jednorazowy zakup bez subskrypcji, dodaje zaawansowane funkcje; możesz go bezpłatnie wypróbować przez 14 dni. Po okresie próbnym to, co utworzysz, pozostaje dostępne. Bezpieczeństwo (jadalność, sobowtóry, ostrzeżenia) i Twoje dane (kopia zapasowa, przeniesienie, eksport) nigdy nie są zarezerwowane dla Pro.
+
+<table class="pro-table">
+<thead><tr><th>Funkcja</th><th>Bezpłatnie</th><th>SnapSpot Pro</th></tr></thead>
+<tbody>
+<tr><td>Poradnik grzybiarza i quiz</td><td>W całości</td><td>—</td></tr>
+<tr><td>Identyfikacja i karty gatunków</td><td>W całości, z jadalnością, sobowtórami i wskazówkami terenowymi</td><td>Porównawcza opinia napisana przez AI telefonu</td></tr>
+<tr><td>Zdjęcia, miejsca, kopia zapasowa i eksport</td><td>Bez limitu</td><td>—</td></tr>
+<tr><td>Pogoda i wskaźnik wzrostu</td><td>W całości</td><td>Twoje idealne warunki, gatunek po gatunku</td></tr>
+<tr><td>Alerty o wzroście</td><td>1 alert, z biuletynem</td><td>Do 30 alertów</td></tr>
+<tr><td>„Dokąd iść?”</td><td>Najbardziej obiecujące miejsce</td><td>Pełny ranking, filtry</td></tr>
+<tr><td>Mapy</td><td>Mapa, pozycja, ślady, warstwy IGN</td><td>Widok 3D (rzeźba terenu, cień według godziny), gleby, LiDAR, stare lasy</td></tr>
+<tr><td>Mapy offline</td><td>2 obszary</td><td>Bez limitu obszarów, udostępnianie obszarów</td></tr>
+<tr><td>Nawigacja</td><td>Mapa, kompas, głosowy pilot, sygnały i wibracje kierunku</td><td>Rzeczywistość rozszerzona, nawigacja w 3D</td></tr>
+<tr><td>Wędrówki i wycieczki</td><td>Katalog, zapis, nawigacja</td><td>Własne trasy, kilka śladów naraz</td></tr>
+<tr><td>Zegarek</td><td>Podąża za nawigacją, przycisk Identyfikuj</td><td>Mapa offline, wibracje i dźwięki, własny GPS, znaczniki</td></tr>
+<tr><td>Podsumowanie sezonu</td><td>W całości</td><td>—</td></tr>
+</tbody>
+</table>
+</details>
+
+<details markdown="1">
+<summary>Czy potrzebuję zegarka?</summary>
+
+Nie, wszystko działa z telefonem. Zegarek (Apple Watch lub Wear OS) to dodatek, by chodzić z telefonem w kieszeni.
+</details>
 
 <details markdown="1">
 <summary>Czy działa bez sieci?</summary>
