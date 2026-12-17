@@ -9,7 +9,7 @@ title: "SnapSpot: Funghi e Sentieri"
 
 <p class="hero">Impara a raccogliere.<br>Tieni i tuoi posti.</p>
 
-<p class="lead"><b>La guida per iniziare bene, il taccuino per non dimenticare nulla.</b> SnapSpot ti insegna a cercare e riconoscere i funghi, poi conserva i tuoi posti migliori e ti ci riporta, anche dal polso. Su iPhone e Android, anche senza rete.</p>
+<p class="lead"><b>La guida per iniziare bene, il taccuino per non dimenticare nulla.</b> SnapSpot ti insegna a cercare e riconoscere i funghi, poi conserva i tuoi posti migliori e ti ci riporta, anche dal polso. **Pensato per la Francia**, su iPhone e Android, anche senza rete.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-it.svg" alt="Scarica su App Store"></a>
@@ -66,7 +66,9 @@ Un **modello fatto per i funghi**, addestrato su migliaia di foto di specie dell
 
 ## Tieni i tuoi posti per te
 
-Ogni foto diventa uno **spot**: luogo, data, specie, meteo dei giorni precedenti. Ritrovali per specie, per stagione o per anno, e aggiungi i tuoi punti di riferimento (auto, ingresso del bosco, passaggio). I posti di ieri preparano la stagione di domani, e il **riepilogo della stagione** riassume le tue uscite in qualche scheda da condividere.
+Ogni foto diventa uno **spot**, il tuo posto salvato: luogo, data, specie, meteo dei giorni precedenti. Ritrovali per specie, per stagione o per anno, e aggiungi i tuoi punti di riferimento (auto, ingresso del bosco, passaggio). I posti di ieri preparano la stagione di domani, e il **riepilogo della stagione** riassume le tue uscite in qualche scheda da condividere.
+
+Raccogli da anni? **Importa le tue foto** dalla libreria: ogni foto geolocalizzata diventa uno spot. Anche i tuoi vecchi punti in **GPX** si importano.
 
 E restano **solo tuoi**: nessun account, nessun server SnapSpot, nessuna pubblicità, nessun tracciamento. Le tue foto e i tuoi spot non lasciano mai il telefono, a meno che non sia tu a condividerli.
 
@@ -117,7 +119,7 @@ Con **Apple Watch** e gli **orologi Wear OS**, il telefono resta in tasca. L'oro
 <details markdown="1">
 <summary>Sono un principiante: fa per me?</summary>
 
-Sì. La guida del raccoglitore parte da zero: dove e quando cercare, le regole d'oro, le specie facili da riconoscere e quelle da non toccare mai. Il quiz ti fa progredire al tuo ritmo. E quando avrai i tuoi posti, SnapSpot li conserverà per te.
+Sì. **Comincia dalla guida del raccoglitore**: dove e quando cercare, le regole d'oro, le specie facili e quelle da non toccare mai. **Esercitati con il quiz**. **Poi esci**: fotografa i tuoi ritrovamenti, l'app propone le specie e conserva il posto. Prima di mangiare qualsiasi cosa, fai sempre controllare il tuo raccolto.
 </details>
 
 <details markdown="1">
@@ -151,6 +153,12 @@ No, tutto si fa con il telefono. L'orologio (Apple Watch o Wear OS) è un vantag
 </details>
 
 <details markdown="1">
+<summary>Funziona fuori dalla Francia?</summary>
+
+Sì, tutto continua a funzionare: identificazione, spot, guida, meteo e indice di crescita, uscite. Mancano solo i dati IGN, che coprono soltanto la Francia: niente livelli forestali, suoli né mappa in 3D, e il catalogo delle escursioni è quello francese. Il modello di identificazione ha imparato su specie della Francia.
+</details>
+
+<details markdown="1">
 <summary>Funziona senza rete?</summary>
 
 Sì. Identificazione, schede delle specie, i tuoi ritrovamenti, guida, escursioni e mappe scaricate in anticipo funzionano offline. Meteo, indice di crescita, ricerca di un luogo e download delle mappe richiedono la rete; l'ultimo meteo consultato resta disponibile.
@@ -166,6 +174,12 @@ No, mai. L'identificazione è indicativa e può sbagliare: l'app propone più ip
 <summary>I miei posti sono condivisi o visibili ad altri?</summary>
 
 No. Non ci sono né account né server SnapSpot: le tue foto e i tuoi spot restano sul telefono. Vengono contattati solo servizi pubblici di mappe e meteo, senza le tue foto né i tuoi spot. Dettagli nell'[informativa sulla privacy](privacy).
+</details>
+
+<details markdown="1">
+<summary>E se perdo il telefono?</summary>
+
+I tuoi dati sono inclusi nel backup del telefono, se lo usi: iCloud su iPhone, backup di Google su Android (i tuoi spot e percorsi, senza le foto). Per maggiore sicurezza, prepara ogni tanto un file di backup (Impostazioni › Backup e trasferimento) e conservalo dove vuoi. Non passa da nessun server SnapSpot.
 </details>
 
 <details markdown="1">

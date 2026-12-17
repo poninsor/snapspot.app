@@ -2,7 +2,7 @@
 "title": "SnapSpot: Paddenstoelen",
 "hero": "Leer paddenstoelen plukken.<br>Bewaar je plekjes.",
 "lead_b": "De gids om goed te beginnen, het notitieboek om niets te vergeten.",
-"lead": "SnapSpot leert je paddenstoelen zoeken en herkennen, bewaart daarna je beste plekjes en brengt je er weer naartoe, zelfs vanaf je pols. Op iPhone en Android, ook zonder netwerk.",
+"lead": "SnapSpot leert je paddenstoelen zoeken en herkennen, bewaart daarna je beste plekjes en brengt je er weer naartoe, zelfs vanaf je pols. **Gemaakt voor Frankrijk**, op iPhone en Android, ook zonder netwerk.",
 "appstore_alt": "Download in de App Store",
 "play_alt": "Ontdek het op Google Play",
 "soon": "Binnenkort",
@@ -21,7 +21,7 @@
 "i_t": "Een **model gemaakt voor paddenstoelen**, getraind op duizenden foto's van soorten uit Frankrijk, draait rechtstreeks op de telefoon, ook in vliegtuigmodus. Richt de camera: de app stelt de waarschijnlijkste soorten voor, **wijst op gevaarlijke dubbelgangers** en maakt de spot aan. Hij zegt je nooit dat een paddenstoel eetbaar is: hij geeft je aanwijzingen en de kenmerken om te controleren, daarna laat je je vangst controleren.",
 "i_more": "Alles over determineren en de soortenfiches",
 "m_h": "Houd je plekjes voor jezelf",
-"m_t1": "Elke foto wordt een **spot**: plaats, datum, soort, weer van de dagen ervoor. Vind ze terug per soort, seizoen of jaar, en zet je eigen markeringen (auto, bosingang, doorgang). De plekjes van gisteren bereiden het seizoen van morgen voor, en de **seizoensterugblik** vat je tochten samen in een paar kaarten om te delen.",
+"m_t1": "Elke foto wordt een **spot**, je opgeslagen plekje: plaats, datum, soort, weer van de dagen ervoor. Vind ze terug per soort, seizoen of jaar, en zet je eigen markeringen (auto, bosingang, doorgang). De plekjes van gisteren bereiden het seizoen van morgen voor, en de **seizoensterugblik** vat je tochten samen in een paar kaarten om te delen.",
 "m_t2": "En ze blijven **alleen van jou**: geen account, geen SnapSpot-server, geen reclame, geen tracking. Je foto's en spots verlaten je telefoon nooit, tenzij je ze zelf deelt.",
 "m_c1": "Je vondsten, gesorteerd per soort.",
 "m_c2": "Op de kaart: je vaste plekjes.",
@@ -187,7 +187,7 @@
 "w_more": "Alles over het horloge",
 "pro_note": "SnapSpot is gratis. Enkele geavanceerde functies horen bij <b>SnapSpot Pro</b>, een eenmalige aankoop zonder abonnement, die je 14 dagen gratis kunt uitproberen (zie ‘Wat is gratis?’ hieronder).",
 "qn1": "Ik ben beginner: is het iets voor mij?",
-"an1": "Ja. De plukkersgids begint bij nul: waar en wanneer zoeken, de gouden regels, de soorten die makkelijk te herkennen zijn en die je nooit mag aanraken. Met de quiz word je in je eigen tempo beter. En zodra je je plekjes hebt, bewaart SnapSpot ze voor je.",
+"an1": "Ja. **Begin met de plukkersgids**: waar en wanneer zoeken, de gouden regels, de makkelijke soorten en die je nooit mag aanraken. **Oefen met de quiz**. **Ga dan op pad**: fotografeer je vondsten, de app stelt de soorten voor en bewaart het plekje. Laat je vangst altijd controleren voordat je iets eet.",
 "qg": "Wat is gratis?",
 "ag": "Het belangrijkste, zonder tijdslimiet: de gids en de quiz, de determinatie, de soortenkaarten, je foto's en spots, het weer, de navigatie, de wandelingen. **SnapSpot Pro**, een eenmalige aankoop zonder abonnement, voegt geavanceerde functies toe; je kunt het 14 dagen gratis uitproberen. Na de proefperiode blijft wat je hebt gemaakt bruikbaar. Veiligheid (eetbaarheid, dubbelgangers, waarschuwingen) en je gegevens (back-up, overdracht, exports) zijn nooit voorbehouden aan Pro.",
 "th_f": "Functie",
@@ -277,5 +277,10 @@
 "wt_t2": "Zonder Pro volgt het horloge de navigatie van de telefoon en biedt het Determineer; de kaart, trillingen, geluiden, eigen gps en markeringen zitten in Pro.",
 "ui_b6": "**Wijzer ‘Noord’**: als de kaart draait, toont een kleine wijzer het noorden; één tik zet het weer bovenaan.",
 "ui_b7": "**Herinneringen en meldingen**: één pagina in de instellingen bundelt meldingen, vraag van de dag, terugblik en herinneringen, met een pauze voor alle meldingen.",
-"ui_b8": "**Geen ingewikkelde gebaren**: elke lange druk heeft een eigen knop (‘Hier?’ op de kaart, pijlen Vorige / Volgende in de kaarten), bruikbaar met VoiceOver of TalkBack."
+"ui_b8": "**Geen ingewikkelde gebaren**: elke lange druk heeft een eigen knop (‘Hier?’ op de kaart, pijlen Vorige / Volgende in de kaarten), bruikbaar met VoiceOver of TalkBack.",
+"m_imp": "Pluk je al jaren? **Importeer je foto's** uit je fotobibliotheek: elke foto met locatie wordt een spot. Ook je oude punten in **GPX** kun je importeren.",
+"qx": "Werkt het buiten Frankrijk?",
+"ax": "Ja, alles blijft werken: determinatie, spots, navigatie, weer en groei-index, tochten. Alleen de IGN-gegevens ontbreken, want die dekken alleen Frankrijk: geen boslagen, bodems of 3D-kaart, en de wandelcatalogus is de Franse. Het determinatiemodel is getraind op soorten uit Frankrijk.",
+"qb": "En als ik mijn telefoon kwijtraak?",
+"ab": "Je gegevens zitten in de back-up van de telefoon, als je die gebruikt: iCloud op iPhone, Google-back-up op Android (je spots en sporen, zonder de foto's). Voor meer zekerheid maak je af en toe een back-upbestand (Instellingen › Back-up en overdracht) en bewaar je het waar je wilt. Het gaat via geen enkele SnapSpot-server."
 }

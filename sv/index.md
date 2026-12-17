@@ -9,7 +9,7 @@ title: "SnapSpot: Svamp & Vandring"
 
 <p class="hero">Lär dig plocka svamp.<br>Behåll dina ställen.</p>
 
-<p class="lead"><b>Guiden för att komma igång, anteckningsboken för att inte glömma något.</b> SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. På iPhone och Android, även utan nät.</p>
+<p class="lead"><b>Guiden för att komma igång, anteckningsboken för att inte glömma något.</b> SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. **Gjord för Frankrike**, på iPhone och Android, även utan nät.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-sv.svg" alt="Hämta på App Store"></a>
@@ -68,6 +68,8 @@ En **modell gjord för svamp**, tränad på tusentals foton av arter från Frank
 
 Varje foto blir ett **ställe**: plats, datum, art, vädret dagarna före. Hitta dem per art, säsong eller år, och sätt ut egna markeringar (bil, skogsingång, passage). Gårdagens ställen förbereder morgondagens säsong, och **säsongssammanfattningen** sammanfattar dina turer i några kort att dela.
 
+Har du plockat i många år? **Importera dina foton** från bildbiblioteket: varje foto med plats blir ett ställe. Dina gamla punkter i **GPX** kan också importeras.
+
 Och de förblir **bara dina**: inget konto, ingen SnapSpot-server, ingen reklam, ingen spårning. Dina foton och ställen lämnar aldrig telefonen, om du inte delar dem själv.
 
 <div class="shots two">
@@ -117,7 +119,7 @@ Med **Apple Watch** och **Wear OS-klockor** stannar telefonen i fickan. Klockan 
 <details markdown="1">
 <summary>Jag är nybörjare: passar det mig?</summary>
 
-Ja. Svampplockarguiden börjar från noll: var och när du ska leta, de gyllene reglerna, arterna som är lätta att känna igen och de du aldrig får röra. Quizet låter dig bli bättre i din egen takt. Och när du väl har dina ställen sparar SnapSpot dem åt dig.
+Ja. **Börja med svampplockarguiden**: var och när du ska leta, de gyllene reglerna, de lätta arterna och de du aldrig får röra. **Öva med quizet**. **Gå sedan ut**: fotografera dina fynd, appen föreslår arterna och sparar stället. Låt alltid kontrollera din skörd innan du äter något.
 </details>
 
 <details markdown="1">
@@ -151,6 +153,12 @@ Nej, allt fungerar med telefonen. Klockan (Apple Watch eller Wear OS) är ett pl
 </details>
 
 <details markdown="1">
+<summary>Fungerar det utanför Frankrike?</summary>
+
+Ja, allt fortsätter att fungera: identifiering, ställen, vägledning, väder och tillväxtindex, turer. Bara IGN-data saknas, eftersom den bara täcker Frankrike: inga skogslager, jordar eller 3D-karta, och vandringskatalogen är den franska. Identifieringsmodellen har lärt sig på arter från Frankrike.
+</details>
+
+<details markdown="1">
 <summary>Fungerar det utan nät?</summary>
 
 Ja. Artbestämning, artblad, dina fynd, vägledning, vandringar och kartor som laddats ned i förväg fungerar offline. Väder, tillväxtindex, platssökning och nedladdning av kartor kräver nät; det senast visade vädret finns kvar.
@@ -166,6 +174,12 @@ Nej, aldrig. Artbestämningen är vägledande och kan ha fel: appen föreslår f
 <summary>Delas mina ställen eller syns de för andra?</summary>
 
 Nej. Det finns varken konto eller SnapSpot-server: dina foton och ställen stannar i telefonen. Bara offentliga kart- och vädertjänster kontaktas, utan dina foton eller ställen. Mer i [integritetspolicyn](privacy).
+</details>
+
+<details markdown="1">
+<summary>Vad händer om jag tappar telefonen?</summary>
+
+Dina data ingår i telefonens säkerhetskopia, om du använder den: iCloud på iPhone, Google-säkerhetskopia på Android (dina ställen och spår, utan fotona). För säkerhets skull kan du då och då förbereda en säkerhetskopiefil (Inställningar › Säkerhetskopiering och överföring) och spara den var du vill. Den går inte via någon SnapSpot-server.
 </details>
 
 <details markdown="1">

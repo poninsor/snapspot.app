@@ -9,7 +9,7 @@ title: "SnapSpot: Setas y Rutas"
 
 <p class="hero">Aprende a recolectar.<br>Guarda tus rincones.</p>
 
-<p class="lead"><b>La guía para empezar bien, el cuaderno para no olvidar nada.</b> SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. En iPhone y Android, incluso sin cobertura.</p>
+<p class="lead"><b>La guía para empezar bien, el cuaderno para no olvidar nada.</b> SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. **Pensado para Francia**, en iPhone y Android, incluso sin cobertura.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-es.svg" alt="Descargar en el App Store"></a>
@@ -66,7 +66,9 @@ Un **modelo hecho para las setas**, entrenado con miles de fotos de especies de 
 
 ## Guarda tus rincones para ti
 
-Cada foto se convierte en un **spot**: lugar, fecha, especie, tiempo de los días anteriores. Encuéntralos por especie, por temporada o por año, y añade tus marcas (coche, entrada del bosque, paso). Los rincones de ayer preparan la temporada de mañana, y el **balance de temporada** resume tus salidas en unas cuantas tarjetas para compartir.
+Cada foto se convierte en un **spot**, tu rincón guardado: lugar, fecha, especie, tiempo de los días anteriores. Encuéntralos por especie, por temporada o por año, y añade tus marcas (coche, entrada del bosque, paso). Los rincones de ayer preparan la temporada de mañana, y el **balance de temporada** resume tus salidas en unas cuantas tarjetas para compartir.
+
+¿Llevas años recolectando? **Importa tus fotos** desde la fototeca: cada foto geolocalizada se convierte en un spot. Tus antiguos puntos en **GPX** también se importan.
 
 Y siguen siendo **solo tuyos**: sin cuenta, sin servidor de SnapSpot, sin publicidad, sin seguimiento. Tus fotos y tus spots nunca salen de tu teléfono, salvo que los compartas tú.
 
@@ -117,7 +119,7 @@ Con **Apple Watch** y los **relojes Wear OS**, el teléfono se queda en el bolsi
 <details markdown="1">
 <summary>Soy principiante: ¿es para mí?</summary>
 
-Sí. La guía del recolector parte de cero: dónde y cuándo buscar, las reglas de oro, las especies fáciles de reconocer y las que nunca hay que tocar. El quiz te hace progresar a tu ritmo. Y cuando tengas tus rincones, SnapSpot los guardará por ti.
+Sí. **Empieza por la guía del recolector**: dónde y cuándo buscar, las reglas de oro, las especies fáciles y las que nunca hay que tocar. **Practica con el quiz**. **Luego sal**: fotografía tus hallazgos, la app propone las especies y guarda el rincón. Antes de comer nada, haz siempre validar tu recolección.
 </details>
 
 <details markdown="1">
@@ -151,6 +153,12 @@ No, todo se hace con el teléfono. El reloj (Apple Watch o Wear OS) es un extra 
 </details>
 
 <details markdown="1">
+<summary>¿Funciona fuera de Francia?</summary>
+
+Sí, todo sigue funcionando: identificación, spots, guía, tiempo e índice de crecimiento, salidas. Solo faltan los datos del IGN, que cubren únicamente Francia: sin capas forestales, suelos ni mapa en 3D, y el catálogo de rutas es el de Francia. El modelo de identificación aprendió con especies de Francia.
+</details>
+
+<details markdown="1">
 <summary>¿Funciona sin red?</summary>
 
 Sí. La identificación, las fichas de especies, tus hallazgos, el guiado, las rutas y los mapas descargados de antemano funcionan sin conexión. El tiempo, el índice de crecimiento, la búsqueda de un lugar y la descarga de mapas necesitan red; el último tiempo consultado sigue disponible.
@@ -166,6 +174,12 @@ No, nunca. La identificación es orientativa y puede equivocarse: la app propone
 <summary>¿Se comparten mis rincones o los ven otros?</summary>
 
 No. No hay cuenta ni servidor de SnapSpot: tus fotos y tus spots se quedan en tu teléfono. Solo se contactan servicios públicos de mapas y de tiempo, sin tus fotos ni tus spots. Detalles en la [política de privacidad](privacy).
+</details>
+
+<details markdown="1">
+<summary>¿Y si pierdo el teléfono?</summary>
+
+Tus datos se incluyen en la copia de seguridad del teléfono, si la usas: iCloud en iPhone, copia de seguridad de Google en Android (tus spots y recorridos, sin las fotos). Para más seguridad, prepara de vez en cuando un archivo de copia (Ajustes › Copia de seguridad y traslado) y guárdalo donde quieras. No pasa por ningún servidor de SnapSpot.
 </details>
 
 <details markdown="1">

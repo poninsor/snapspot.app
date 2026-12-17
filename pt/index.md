@@ -9,7 +9,7 @@ title: "SnapSpot: Cogumelos e Trilhos"
 
 <p class="hero">Aprenda a apanhar cogumelos.<br>Guarde os seus cantinhos.</p>
 
-<p class="lead"><b>O guia para começar bem, o caderno para não esquecer nada.</b> O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. No iPhone e no Android, mesmo sem rede.</p>
+<p class="lead"><b>O guia para começar bem, o caderno para não esquecer nada.</b> O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. **Pensado para França**, no iPhone e no Android, mesmo sem rede.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-pt.svg" alt="Transferir na App Store"></a>
@@ -66,7 +66,9 @@ Um **modelo feito para cogumelos**, treinado com milhares de fotografias de esp�
 
 ## Guarde os seus cantinhos para si
 
-Cada foto torna-se um **spot**: local, data, espécie, meteorologia dos dias anteriores. Encontre-os por espécie, por estação ou por ano, e coloque as suas marcas (carro, entrada da floresta, passagem). Os cantinhos de ontem preparam a época de amanhã, e o **balanço da época** resume as suas saídas em alguns cartões para partilhar.
+Cada foto torna-se um **spot**, o seu cantinho guardado: local, data, espécie, meteorologia dos dias anteriores. Encontre-os por espécie, por estação ou por ano, e coloque as suas marcas (carro, entrada da floresta, passagem). Os cantinhos de ontem preparam a época de amanhã, e o **balanço da época** resume as suas saídas em alguns cartões para partilhar.
+
+Apanha cogumelos há anos? **Importe as suas fotos** da fototeca: cada foto geolocalizada torna-se um spot. Os seus antigos pontos em **GPX** também se importam.
 
 E continuam **só seus**: sem conta, sem servidor SnapSpot, sem publicidade, sem rastreio. As suas fotos e os seus spots nunca saem do telemóvel, a não ser que os partilhe.
 
@@ -117,7 +119,7 @@ Com o **Apple Watch** e os **relógios Wear OS**, o telemóvel fica no bolso. O 
 <details markdown="1">
 <summary>Sou principiante: é para mim?</summary>
 
-Sim. O guia do apanhador parte do zero: onde e quando procurar, as regras de ouro, as espécies fáceis de reconhecer e as que nunca se devem tocar. O quiz fá-lo progredir ao seu ritmo. E quando tiver os seus cantinhos, o SnapSpot guarda-os por si.
+Sim. **Comece pelo guia do apanhador**: onde e quando procurar, as regras de ouro, as espécies fáceis e as que nunca se devem tocar. **Pratique com o quiz**. **Depois saia**: fotografe as suas descobertas, a app propõe as espécies e guarda o cantinho. Antes de comer seja o que for, mande sempre verificar a sua apanha.
 </details>
 
 <details markdown="1">
@@ -151,6 +153,12 @@ Não, tudo funciona com o telemóvel. O relógio (Apple Watch ou Wear OS) é um 
 </details>
 
 <details markdown="1">
+<summary>Funciona fora de França?</summary>
+
+Sim, tudo continua a funcionar: identificação, spots, orientação, meteorologia e índice de crescimento, passeios. Só faltam os dados do IGN, que cobrem apenas França: sem camadas florestais, solos nem mapa em 3D, e o catálogo de caminhadas é o francês. O modelo de identificação aprendeu com espécies de França.
+</details>
+
+<details markdown="1">
 <summary>Funciona sem rede?</summary>
 
 Sim. A identificação, as fichas de espécies, as suas colheitas, a orientação, as caminhadas e os mapas descarregados antecipadamente funcionam sem rede. A meteorologia, o índice de crescimento, a pesquisa de um local e a transferência de mapas precisam de rede; a última meteorologia consultada continua disponível.
@@ -166,6 +174,12 @@ Não, nunca. A identificação é indicativa e pode enganar-se: a app propõe v�
 <summary>Os meus cantinhos são partilhados ou visíveis por outros?</summary>
 
 Não. Não há conta nem servidor SnapSpot: as suas fotos e os seus spots ficam no seu telemóvel. Só são contactados serviços públicos de mapas e de meteorologia, sem as suas fotos nem os seus spots. Detalhes na [política de privacidade](privacy).
+</details>
+
+<details markdown="1">
+<summary>E se perder o telemóvel?</summary>
+
+Os seus dados estão incluídos na cópia de segurança do telemóvel, se a usar: iCloud no iPhone, cópia de segurança Google no Android (os seus spots e percursos, sem as fotos). Para mais segurança, prepare de vez em quando um ficheiro de cópia (Definições › Cópia de segurança e transferência) e guarde-o onde quiser. Não passa por nenhum servidor SnapSpot.
 </details>
 
 <details markdown="1">

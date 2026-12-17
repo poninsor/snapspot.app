@@ -2,7 +2,7 @@
 "title": "SnapSpot: Grzyby i Szlaki",
 "hero": "Naucz się grzybobrania.<br>Zachowaj swoje miejsca.",
 "lead_b": "Poradnik, by dobrze zacząć, notes, by niczego nie zapomnieć.",
-"lead": "SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. Na iPhonie i Androidzie, także bez sieci.",
+"lead": "SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. **Stworzony z myślą o Francji**, na iPhonie i Androidzie, także bez sieci.",
 "appstore_alt": "Pobierz z App Store",
 "play_alt": "Pobierz z Google Play",
 "soon": "Wkrótce",
@@ -187,7 +187,7 @@
 "w_more": "Wszystko o zegarku",
 "pro_note": "SnapSpot jest bezpłatny. Kilka zaawansowanych funkcji należy do <b>SnapSpot Pro</b>, jednorazowego zakupu bez subskrypcji, który możesz bezpłatnie wypróbować przez 14 dni (zob. „Co jest bezpłatne?” poniżej).",
 "qn1": "Jestem początkujący: czy to dla mnie?",
-"an1": "Tak. Poradnik grzybiarza zaczyna od zera: gdzie i kiedy szukać, złote zasady, gatunki łatwe do rozpoznania i te, których nigdy nie wolno dotykać. Quiz pozwala robić postępy we własnym tempie. A gdy już będziesz mieć swoje miejsca, SnapSpot je dla Ciebie zachowa.",
+"an1": "Tak. **Zacznij od poradnika grzybiarza**: gdzie i kiedy szukać, złote zasady, łatwe gatunki i te, których nigdy nie wolno dotykać. **Ćwicz z quizem**. **Potem ruszaj w teren**: fotografuj znaleziska, aplikacja proponuje gatunki i zapamiętuje miejsce. Zanim cokolwiek zjesz, zawsze oddaj zbiór do weryfikacji.",
 "qg": "Co jest bezpłatne?",
 "ag": "To, co najważniejsze, bez limitu czasu: poradnik i quiz, identyfikacja, karty gatunków, Twoje zdjęcia i miejsca, pogoda, nawigacja, wędrówki. **SnapSpot Pro**, jednorazowy zakup bez subskrypcji, dodaje zaawansowane funkcje; możesz go bezpłatnie wypróbować przez 14 dni. Po okresie próbnym to, co utworzysz, pozostaje dostępne. Bezpieczeństwo (jadalność, sobowtóry, ostrzeżenia) i Twoje dane (kopia zapasowa, przeniesienie, eksport) nigdy nie są zarezerwowane dla Pro.",
 "th_f": "Funkcja",
@@ -277,5 +277,10 @@
 "wt_t2": "Bez Pro zegarek podąża za nawigacją telefonu i oferuje Identyfikuj; mapa, wibracje, dźwięki, własny GPS i znaczniki są w Pro.",
 "ui_b6": "**Tarcza „Północ”**: gdy mapa się obraca, mała tarcza pokazuje północ; jedno dotknięcie ustawia ją z powrotem u góry.",
 "ui_b7": "**Przypomnienia i powiadomienia**: jedna strona ustawień zbiera alerty, pytanie dnia, podsumowanie i przypomnienia, z pauzą dla wszystkich powiadomień.",
-"ui_b8": "**Bez skomplikowanych gestów**: każde długie naciśnięcie ma swój przycisk („Tutaj?” na mapie, strzałki Poprzedni / Następny w kartach), dostępny z VoiceOver lub TalkBack."
+"ui_b8": "**Bez skomplikowanych gestów**: każde długie naciśnięcie ma swój przycisk („Tutaj?” na mapie, strzałki Poprzedni / Następny w kartach), dostępny z VoiceOver lub TalkBack.",
+"m_imp": "Zbierasz od lat? **Zaimportuj swoje zdjęcia** z galerii: każde zdjęcie z lokalizacją staje się miejscem. Twoje dawne punkty w **GPX** też da się zaimportować.",
+"qx": "Czy działa poza Francją?",
+"ax": "Tak, wszystko nadal działa: identyfikacja, miejsca, nawigacja, pogoda i wskaźnik wzrostu, wycieczki. Brakuje tylko danych IGN, które obejmują wyłącznie Francję: bez warstw leśnych, gleb i mapy 3D, a katalog wędrówek jest francuski. Model identyfikacji uczył się na gatunkach z Francji.",
+"qb": "A jeśli zgubię telefon?",
+"ab": "Twoje dane są w kopii zapasowej telefonu, jeśli z niej korzystasz: iCloud na iPhonie, kopia zapasowa Google na Androidzie (Twoje miejsca i ślady, bez zdjęć). Dla pewności co jakiś czas przygotuj plik kopii (Ustawienia › Kopia zapasowa i przenoszenie) i przechowuj go, gdzie chcesz. Nie przechodzi przez żaden serwer SnapSpot."
 }

@@ -9,7 +9,7 @@ title: "SnapSpot: Pilze & Wandern"
 
 <p class="hero">Pilze sammeln lernen.<br>Ihre Plätze behalten.</p>
 
-<p class="lead"><b>Der Leitfaden für den Einstieg, das Notizbuch, damit nichts verloren geht.</b> SnapSpot bringt Ihnen bei, Pilze zu suchen und zu erkennen, bewahrt dann Ihre besten Plätze und führt Sie dorthin zurück, sogar am Handgelenk. Auf iPhone und Android, auch ohne Netz.</p>
+<p class="lead"><b>Der Leitfaden für den Einstieg, das Notizbuch, damit nichts verloren geht.</b> SnapSpot bringt Ihnen bei, Pilze zu suchen und zu erkennen, bewahrt dann Ihre besten Plätze und führt Sie dorthin zurück, sogar am Handgelenk. **Für Frankreich gemacht**, auf iPhone und Android, auch ohne Netz.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-de.svg" alt="Laden im App Store"></a>
@@ -66,7 +66,9 @@ Ein **für Pilze gemachtes Modell**, trainiert mit Tausenden Fotos von Arten aus
 
 ## Ihre Plätze bleiben Ihre
 
-Jedes Foto wird zum **Spot**: Ort, Datum, Art, Wetter der Vortage. Finden Sie sie nach Art, Saison oder Jahr wieder und setzen Sie eigene Markierungen (Auto, Waldeingang, Durchgang). Die Plätze von gestern bereiten die Saison von morgen vor, und die **Saisonbilanz** fasst Ihre Ausflüge in ein paar Karten zum Teilen zusammen.
+Jedes Foto wird zum **Spot**, Ihr gespeicherter Platz: Ort, Datum, Art, Wetter der Vortage. Finden Sie sie nach Art, Saison oder Jahr wieder und setzen Sie eigene Markierungen (Auto, Waldeingang, Durchgang). Die Plätze von gestern bereiten die Saison von morgen vor, und die **Saisonbilanz** fasst Ihre Ausflüge in ein paar Karten zum Teilen zusammen.
+
+Sie sammeln schon seit Jahren? **Importieren Sie Ihre Fotos** aus der Fotomediathek: Jedes Foto mit Standort wird zum Spot. Auch Ihre alten Punkte im **GPX**-Format lassen sich importieren.
 
 Und sie bleiben **nur Ihre**: kein Konto, kein SnapSpot-Server, keine Werbung, kein Tracking. Ihre Fotos und Spots verlassen Ihr Telefon nie, es sei denn, Sie teilen sie selbst.
 
@@ -117,7 +119,7 @@ Mit **Apple Watch** und **Wear-OS-Uhren** bleibt das Telefon in der Tasche. Die 
 <details markdown="1">
 <summary>Ich bin Anfänger: Ist das etwas für mich?</summary>
 
-Ja. Der Pilzsammler-Leitfaden fängt bei null an: wo und wann suchen, die goldenen Regeln, die leicht erkennbaren Arten und die, die man nie anfassen darf. Das Quiz lässt Sie in Ihrem Tempo vorankommen. Und sobald Sie Ihre Plätze haben, bewahrt SnapSpot sie für Sie auf.
+Ja. **Beginnen Sie mit dem Pilzsammler-Leitfaden**: wo und wann suchen, die goldenen Regeln, die leichten Arten und die, die man nie anfassen darf. **Üben Sie mit dem Quiz**. **Dann gehen Sie los**: Fotografieren Sie Ihre Funde, die App schlägt die Arten vor und bewahrt den Platz. Bevor Sie etwas essen, lassen Sie Ihre Ernte immer kontrollieren.
 </details>
 
 <details markdown="1">
@@ -151,6 +153,12 @@ Nein, alles geht mit dem Telefon. Die Uhr (Apple Watch oder Wear OS) ist ein Plu
 </details>
 
 <details markdown="1">
+<summary>Funktioniert es außerhalb Frankreichs?</summary>
+
+Ja, alles funktioniert weiter: Bestimmung, Spots, Navigation, Wetter und Wachstumsindex, Touren. Es fehlen nur die IGN-Daten, die allein Frankreich abdecken: keine Waldebenen, keine Böden, keine 3D-Karte, und der Wanderkatalog ist der französische. Das Bestimmungsmodell wurde mit Arten aus Frankreich trainiert.
+</details>
+
+<details markdown="1">
 <summary>Funktioniert es ohne Netz?</summary>
 
 Ja. Bestimmung, Artenblätter, Ihre Funde, Führung, Wanderungen und vorab heruntergeladene Karten funktionieren offline. Wetter, Wachstumsindex, Ortssuche und Kartendownload brauchen ein Netz; das zuletzt abgerufene Wetter bleibt verfügbar.
@@ -166,6 +174,12 @@ Nein, niemals. Die Bestimmung ist ein Hinweis und kann sich irren: Die App schl�
 <summary>Werden meine Plätze geteilt oder sind sie für andere sichtbar?</summary>
 
 Nein. Es gibt weder Konto noch SnapSpot-Server: Ihre Fotos und Spots bleiben auf Ihrem Telefon. Nur öffentliche Karten- und Wetterdienste werden kontaktiert, ohne Ihre Fotos oder Spots. Details in der [Datenschutzerklärung](privacy).
+</details>
+
+<details markdown="1">
+<summary>Und wenn ich mein Telefon verliere?</summary>
+
+Ihre Daten sind in der Sicherung des Telefons enthalten, wenn Sie sie nutzen: iCloud auf dem iPhone, Google-Sicherung unter Android (Ihre Spots und Touren, ohne die Fotos). Sicherer ist es, ab und zu eine Sicherungsdatei anzulegen (Einstellungen › Sicherung und Übertragung) und sie aufzubewahren, wo Sie möchten. Sie läuft über keinen SnapSpot-Server.
 </details>
 
 <details markdown="1">

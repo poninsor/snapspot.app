@@ -2,7 +2,7 @@
 "title": "SnapSpot: Cogumelos e Trilhos",
 "hero": "Aprenda a apanhar cogumelos.<br>Guarde os seus cantinhos.",
 "lead_b": "O guia para começar bem, o caderno para não esquecer nada.",
-"lead": "O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. No iPhone e no Android, mesmo sem rede.",
+"lead": "O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. **Pensado para França**, no iPhone e no Android, mesmo sem rede.",
 "appstore_alt": "Transferir na App Store",
 "play_alt": "Disponível no Google Play",
 "soon": "Em breve",
@@ -21,7 +21,7 @@
 "i_t": "Um **modelo feito para cogumelos**, treinado com milhares de fotografias de espécies de França, funciona diretamente no telemóvel, mesmo em modo de voo. Aponte a câmara: a app propõe as espécies mais prováveis, **assinala as sósias perigosas** e cria o spot. Nunca lhe diz que um cogumelo é comestível: dá-lhe pistas e os critérios a verificar, e depois mande verificar a sua apanha.",
 "i_more": "Tudo sobre a identificação e as fichas de espécies",
 "m_h": "Guarde os seus cantinhos para si",
-"m_t1": "Cada foto torna-se um **spot**: local, data, espécie, meteorologia dos dias anteriores. Encontre-os por espécie, por estação ou por ano, e coloque as suas marcas (carro, entrada da floresta, passagem). Os cantinhos de ontem preparam a época de amanhã, e o **balanço da época** resume as suas saídas em alguns cartões para partilhar.",
+"m_t1": "Cada foto torna-se um **spot**, o seu cantinho guardado: local, data, espécie, meteorologia dos dias anteriores. Encontre-os por espécie, por estação ou por ano, e coloque as suas marcas (carro, entrada da floresta, passagem). Os cantinhos de ontem preparam a época de amanhã, e o **balanço da época** resume as suas saídas em alguns cartões para partilhar.",
 "m_t2": "E continuam **só seus**: sem conta, sem servidor SnapSpot, sem publicidade, sem rastreio. As suas fotos e os seus spots nunca saem do telemóvel, a não ser que os partilhe.",
 "m_c1": "As suas colheitas, ordenadas por espécie.",
 "m_c2": "No mapa, os seus cantinhos de sempre.",
@@ -187,7 +187,7 @@
 "w_more": "Tudo sobre o relógio",
 "pro_note": "O SnapSpot é gratuito. Algumas funções avançadas fazem parte do <b>SnapSpot Pro</b>, uma compra única sem subscrição, que pode experimentar gratuitamente durante 14 dias (ver «O que é gratuito?» abaixo).",
 "qn1": "Sou principiante: é para mim?",
-"an1": "Sim. O guia do apanhador parte do zero: onde e quando procurar, as regras de ouro, as espécies fáceis de reconhecer e as que nunca se devem tocar. O quiz fá-lo progredir ao seu ritmo. E quando tiver os seus cantinhos, o SnapSpot guarda-os por si.",
+"an1": "Sim. **Comece pelo guia do apanhador**: onde e quando procurar, as regras de ouro, as espécies fáceis e as que nunca se devem tocar. **Pratique com o quiz**. **Depois saia**: fotografe as suas descobertas, a app propõe as espécies e guarda o cantinho. Antes de comer seja o que for, mande sempre verificar a sua apanha.",
 "qg": "O que é gratuito?",
 "ag": "O essencial, sem limite de tempo: o guia e o quiz, a identificação, as fichas das espécies, as suas fotos e os seus spots, a meteorologia, a orientação, as caminhadas. O **SnapSpot Pro**, uma compra única sem subscrição, acrescenta funções avançadas; pode experimentá-lo gratuitamente durante 14 dias. No fim do período experimental, o que criou continua utilizável. A segurança (comestibilidade, sósias, avisos) e os seus dados (cópia de segurança, transferência, exportações) nunca estão reservados ao Pro.",
 "th_f": "Função",
@@ -277,5 +277,10 @@
 "wt_t2": "Sem o Pro, o relógio segue a orientação do telemóvel e propõe Identificar; o mapa, as vibrações, os sons, o GPS autónomo e as marcas estão no Pro.",
 "ui_b6": "**Mostrador «Norte»**: quando o mapa roda, um pequeno mostrador indica o norte; um toque volta a pô-lo para cima.",
 "ui_b7": "**Lembretes e notificações**: uma página das definições reúne alertas, pergunta do dia, balanço e lembretes, com uma pausa de todas as notificações.",
-"ui_b8": "**Sem gestos complicados**: cada toque prolongado tem o seu botão («Aqui?» no mapa, setas Anterior / Seguinte nas fichas), utilizável com o VoiceOver ou o TalkBack."
+"ui_b8": "**Sem gestos complicados**: cada toque prolongado tem o seu botão («Aqui?» no mapa, setas Anterior / Seguinte nas fichas), utilizável com o VoiceOver ou o TalkBack.",
+"m_imp": "Apanha cogumelos há anos? **Importe as suas fotos** da fototeca: cada foto geolocalizada torna-se um spot. Os seus antigos pontos em **GPX** também se importam.",
+"qx": "Funciona fora de França?",
+"ax": "Sim, tudo continua a funcionar: identificação, spots, orientação, meteorologia e índice de crescimento, passeios. Só faltam os dados do IGN, que cobrem apenas França: sem camadas florestais, solos nem mapa em 3D, e o catálogo de caminhadas é o francês. O modelo de identificação aprendeu com espécies de França.",
+"qb": "E se perder o telemóvel?",
+"ab": "Os seus dados estão incluídos na cópia de segurança do telemóvel, se a usar: iCloud no iPhone, cópia de segurança Google no Android (os seus spots e percursos, sem as fotos). Para mais segurança, prepare de vez em quando um ficheiro de cópia (Definições › Cópia de segurança e transferência) e guarde-o onde quiser. Não passa por nenhum servidor SnapSpot."
 }

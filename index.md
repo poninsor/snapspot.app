@@ -10,8 +10,8 @@ title: "SnapSpot : Champis & Randos"
 <p class="hero">Apprenez la cueillette.<br>Gardez vos coins.</p>
 
 <p class="lead"><b>Le guide pour bien débuter, le carnet pour ne rien oublier.</b> SnapSpot vous apprend à chercher et
-à reconnaître les champignons, puis garde vos meilleurs coins et vous y ramène, même au poignet. Sur iPhone et Android,
-même sans réseau.</p>
+à reconnaître les champignons, puis garde vos meilleurs coins et vous y ramène, même au poignet. **Pensé pour la France**, sur iPhone et
+Android, même sans réseau.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="images/stores/appstore-fr.svg" alt="Télécharger sur l'App Store"></a>
@@ -81,9 +81,12 @@ pistes et les critères à vérifier, puis vous faites valider votre récolte.
 
 ## Gardez vos coins pour vous
 
-Chaque photo devient un **spot** : lieu, date, espèce, météo des jours précédents. Retrouvez-les par espèce, par saison
+Chaque photo devient un **spot**, votre coin enregistré : lieu, date, espèce, météo des jours précédents. Retrouvez-les par espèce, par saison
 ou par année, et posez vos repères (voiture, entrée de forêt, passage). Les coins d'hier préparent la saison de demain,
 et le **bilan de saison** résume vos sorties en quelques cartes à partager.
+
+Vous cueillez depuis des années ? **Importez vos photos** depuis la photothèque : chaque photo géolocalisée
+devient un spot. Vos anciens points en **GPX** s'importent aussi.
 
 Et ils restent **à vous seuls** : aucun compte, aucun serveur SnapSpot, aucune publicité, aucun suivi. Vos photos et
 vos spots ne quittent jamais votre téléphone, sauf si vous les partagez vous-même.
@@ -140,9 +143,9 @@ unique, sans abonnement, à essayer gratuitement pendant 14 jours (voir « Qu'es
 <details markdown="1">
 <summary>Je débute : c'est pour moi ?</summary>
 
-Oui. Le guide du cueilleur part de zéro : où et quand chercher, les règles d'or, les espèces faciles à reconnaître et
-celles à ne jamais toucher. Le quiz vous fait progresser à votre rythme. Et quand vous aurez vos coins, SnapSpot les
-gardera pour vous.
+Oui. **Commencez par le guide du cueilleur** : où et quand chercher, les règles d'or, les espèces faciles et celles
+à ne jamais toucher. **Entraînez-vous avec le quiz**. **Puis sortez** : photographiez vos trouvailles, l'app propose les
+espèces et garde le coin. Avant de manger quoi que ce soit, faites toujours vérifier votre récolte.
 </details>
 
 <details markdown="1">
@@ -180,6 +183,14 @@ Non, tout se fait avec le téléphone. La montre (Apple Watch ou Wear OS) est un
 </details>
 
 <details markdown="1">
+<summary>Ça marche hors de France ?</summary>
+
+Oui, tout reste fonctionnel : identification, spots, guidage, météo et indice de pousse, balades. Seules manquent les
+données de l'IGN, qui ne couvrent que la France : pas de couches forestières, de sols ni de carte en 3D, et le
+catalogue de randonnées est celui de la France. Le modèle d'identification a appris sur des espèces de France.
+</details>
+
+<details markdown="1">
 <summary>Ça marche sans réseau ?</summary>
 
 Oui. L'identification, les fiches d'espèces, vos cueillettes, le guidage, les randonnées et les cartes téléchargées à
@@ -201,6 +212,14 @@ l'app** : faites-le vérifier par un pharmacien ou une association mycologique.
 Non. Il n'y a ni compte ni serveur SnapSpot : vos photos et vos spots restent sur votre téléphone. Seuls des services
 publics de cartes et de météo sont contactés, sans vos photos ni vos spots. Détails dans la
 [politique de confidentialité](confidentialite).
+</details>
+
+<details markdown="1">
+<summary>Et si je perds mon téléphone ?</summary>
+
+Vos données sont incluses dans la sauvegarde du téléphone, si vous l'utilisez : iCloud sur iPhone, sauvegarde Google
+sur Android (vos spots et parcours, sans les photos). Pour plus de sûreté, préparez de temps en temps un fichier de
+sauvegarde (Réglages › Sauvegarde et transfert) et gardez-le où vous voulez. Il ne passe par aucun serveur SnapSpot.
 </details>
 
 <details markdown="1">

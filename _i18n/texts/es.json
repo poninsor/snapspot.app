@@ -2,7 +2,7 @@
 "title": "SnapSpot: Setas y Rutas",
 "hero": "Aprende a recolectar.<br>Guarda tus rincones.",
 "lead_b": "La guía para empezar bien, el cuaderno para no olvidar nada.",
-"lead": "SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. En iPhone y Android, incluso sin cobertura.",
+"lead": "SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. **Pensado para Francia**, en iPhone y Android, incluso sin cobertura.",
 "appstore_alt": "Descargar en el App Store",
 "play_alt": "Disponible en Google Play",
 "soon": "Próximamente",
@@ -21,7 +21,7 @@
 "i_t": "Un **modelo hecho para las setas**, entrenado con miles de fotos de especies de Francia, funciona directamente en el teléfono, incluso en modo avión. Apunta con la cámara: la app propone las especies más probables, **señala los parecidos peligrosos** y crea el spot. Nunca te dice que una seta se puede comer: te da pistas y los criterios que comprobar, y luego haces validar tu recolección.",
 "i_more": "Todo sobre la identificación y las fichas de especies",
 "m_h": "Guarda tus rincones para ti",
-"m_t1": "Cada foto se convierte en un **spot**: lugar, fecha, especie, tiempo de los días anteriores. Encuéntralos por especie, por temporada o por año, y añade tus marcas (coche, entrada del bosque, paso). Los rincones de ayer preparan la temporada de mañana, y el **balance de temporada** resume tus salidas en unas cuantas tarjetas para compartir.",
+"m_t1": "Cada foto se convierte en un **spot**, tu rincón guardado: lugar, fecha, especie, tiempo de los días anteriores. Encuéntralos por especie, por temporada o por año, y añade tus marcas (coche, entrada del bosque, paso). Los rincones de ayer preparan la temporada de mañana, y el **balance de temporada** resume tus salidas en unas cuantas tarjetas para compartir.",
 "m_t2": "Y siguen siendo **solo tuyos**: sin cuenta, sin servidor de SnapSpot, sin publicidad, sin seguimiento. Tus fotos y tus spots nunca salen de tu teléfono, salvo que los compartas tú.",
 "m_c1": "Tus hallazgos, ordenados por especie.",
 "m_c2": "En el mapa, tus rincones de siempre.",
@@ -187,7 +187,7 @@
 "w_more": "Todo sobre el reloj",
 "pro_note": "SnapSpot es gratis. Algunas funciones avanzadas forman parte de <b>SnapSpot Pro</b>, una compra única sin suscripción, que puedes probar gratis durante 14 días (consulta «¿Qué es gratis?» más abajo).",
 "qn1": "Soy principiante: ¿es para mí?",
-"an1": "Sí. La guía del recolector parte de cero: dónde y cuándo buscar, las reglas de oro, las especies fáciles de reconocer y las que nunca hay que tocar. El quiz te hace progresar a tu ritmo. Y cuando tengas tus rincones, SnapSpot los guardará por ti.",
+"an1": "Sí. **Empieza por la guía del recolector**: dónde y cuándo buscar, las reglas de oro, las especies fáciles y las que nunca hay que tocar. **Practica con el quiz**. **Luego sal**: fotografía tus hallazgos, la app propone las especies y guarda el rincón. Antes de comer nada, haz siempre validar tu recolección.",
 "qg": "¿Qué es gratis?",
 "ag": "Lo esencial, sin límite de tiempo: la guía y el quiz, la identificación, las fichas de especies, tus fotos y tus spots, el tiempo, la guía hasta el spot, las rutas de senderismo. **SnapSpot Pro**, una compra única sin suscripción, añade funciones avanzadas; puedes probarlo gratis durante 14 días. Al terminar la prueba, lo que hayas creado sigue utilizable. La seguridad (comestibilidad, parecidas, advertencias) y tus datos (copia de seguridad, transferencia, exportaciones) nunca están reservados al Pro.",
 "th_f": "Función",
@@ -277,5 +277,10 @@
 "wt_t2": "Sin el Pro, el reloj sigue la guía del teléfono y ofrece Identificar; el mapa, las vibraciones, los sonidos, el GPS autónomo y las marcas están en el Pro.",
 "ui_b6": "**Indicador «Norte»**: cuando el mapa gira, un pequeño indicador muestra el norte; un toque lo vuelve a poner arriba.",
 "ui_b7": "**Recordatorios y notificaciones**: una página de los ajustes reúne alertas, pregunta del día, balance y recordatorios, con una pausa de todas las notificaciones.",
-"ui_b8": "**Sin gestos complicados**: cada pulsación larga tiene su botón («¿Aquí?» en el mapa, flechas Anterior / Siguiente en las fichas), utilizable con VoiceOver o TalkBack."
+"ui_b8": "**Sin gestos complicados**: cada pulsación larga tiene su botón («¿Aquí?» en el mapa, flechas Anterior / Siguiente en las fichas), utilizable con VoiceOver o TalkBack.",
+"m_imp": "¿Llevas años recolectando? **Importa tus fotos** desde la fototeca: cada foto geolocalizada se convierte en un spot. Tus antiguos puntos en **GPX** también se importan.",
+"qx": "¿Funciona fuera de Francia?",
+"ax": "Sí, todo sigue funcionando: identificación, spots, guía, tiempo e índice de crecimiento, salidas. Solo faltan los datos del IGN, que cubren únicamente Francia: sin capas forestales, suelos ni mapa en 3D, y el catálogo de rutas es el de Francia. El modelo de identificación aprendió con especies de Francia.",
+"qb": "¿Y si pierdo el teléfono?",
+"ab": "Tus datos se incluyen en la copia de seguridad del teléfono, si la usas: iCloud en iPhone, copia de seguridad de Google en Android (tus spots y recorridos, sin las fotos). Para más seguridad, prepara de vez en cuando un archivo de copia (Ajustes › Copia de seguridad y traslado) y guárdalo donde quieras. No pasa por ningún servidor de SnapSpot."
 }

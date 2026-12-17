@@ -9,7 +9,7 @@ title: "SnapSpot: Grzyby i Szlaki"
 
 <p class="hero">Naucz się grzybobrania.<br>Zachowaj swoje miejsca.</p>
 
-<p class="lead"><b>Poradnik, by dobrze zacząć, notes, by niczego nie zapomnieć.</b> SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. Na iPhonie i Androidzie, także bez sieci.</p>
+<p class="lead"><b>Poradnik, by dobrze zacząć, notes, by niczego nie zapomnieć.</b> SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. **Stworzony z myślą o Francji**, na iPhonie i Androidzie, także bez sieci.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-pl.svg" alt="Pobierz z App Store"></a>
@@ -68,6 +68,8 @@ Aby odkrywać nowe miejsca, **mapy IGN** (lasy, gatunki drzew, gleby, nachylenia
 
 Każde zdjęcie staje się **miejscem**: lokalizacja, data, gatunek, pogoda z poprzednich dni. Znajduj je według gatunku, sezonu lub roku i dodawaj własne znaczniki (samochód, wejście do lasu, przejście). Wczorajsze miejsca przygotowują jutrzejszy sezon, a **podsumowanie sezonu** streszcza Twoje wyjścia w kilku kartach do udostępnienia.
 
+Zbierasz od lat? **Zaimportuj swoje zdjęcia** z galerii: każde zdjęcie z lokalizacją staje się miejscem. Twoje dawne punkty w **GPX** też da się zaimportować.
+
 I zostają **tylko Twoje**: bez konta, bez serwera SnapSpot, bez reklam, bez śledzenia. Twoje zdjęcia i miejsca nigdy nie opuszczają telefonu, chyba że sam je udostępnisz.
 
 <div class="shots two">
@@ -117,7 +119,7 @@ Z **Apple Watch** i **zegarkami Wear OS** telefon zostaje w kieszeni. Zegarek pr
 <details markdown="1">
 <summary>Jestem początkujący: czy to dla mnie?</summary>
 
-Tak. Poradnik grzybiarza zaczyna od zera: gdzie i kiedy szukać, złote zasady, gatunki łatwe do rozpoznania i te, których nigdy nie wolno dotykać. Quiz pozwala robić postępy we własnym tempie. A gdy już będziesz mieć swoje miejsca, SnapSpot je dla Ciebie zachowa.
+Tak. **Zacznij od poradnika grzybiarza**: gdzie i kiedy szukać, złote zasady, łatwe gatunki i te, których nigdy nie wolno dotykać. **Ćwicz z quizem**. **Potem ruszaj w teren**: fotografuj znaleziska, aplikacja proponuje gatunki i zapamiętuje miejsce. Zanim cokolwiek zjesz, zawsze oddaj zbiór do weryfikacji.
 </details>
 
 <details markdown="1">
@@ -151,6 +153,12 @@ Nie, wszystko działa z telefonem. Zegarek (Apple Watch lub Wear OS) to dodatek,
 </details>
 
 <details markdown="1">
+<summary>Czy działa poza Francją?</summary>
+
+Tak, wszystko nadal działa: identyfikacja, miejsca, nawigacja, pogoda i wskaźnik wzrostu, wycieczki. Brakuje tylko danych IGN, które obejmują wyłącznie Francję: bez warstw leśnych, gleb i mapy 3D, a katalog wędrówek jest francuski. Model identyfikacji uczył się na gatunkach z Francji.
+</details>
+
+<details markdown="1">
 <summary>Czy działa bez sieci?</summary>
 
 Tak. Rozpoznawanie, karty gatunków, Twoje zbiory, prowadzenie, trasy i wcześniej pobrane mapy działają offline. Pogoda, wskaźnik wzrostu, wyszukiwanie miejsca i pobieranie map wymagają sieci; ostatnio sprawdzona pogoda pozostaje dostępna.
@@ -166,6 +174,12 @@ Nie, nigdy. Rozpoznawanie jest orientacyjne i może się mylić: aplikacja propo
 <summary>Czy moje miejsca są udostępniane lub widoczne dla innych?</summary>
 
 Nie. Nie ma konta ani serwera SnapSpot: Twoje zdjęcia i miejsca zostają w telefonie. Kontaktowane są tylko publiczne usługi map i pogody, bez Twoich zdjęć i miejsc. Szczegóły w [polityce prywatności](privacy).
+</details>
+
+<details markdown="1">
+<summary>A jeśli zgubię telefon?</summary>
+
+Twoje dane są w kopii zapasowej telefonu, jeśli z niej korzystasz: iCloud na iPhonie, kopia zapasowa Google na Androidzie (Twoje miejsca i ślady, bez zdjęć). Dla pewności co jakiś czas przygotuj plik kopii (Ustawienia › Kopia zapasowa i przenoszenie) i przechowuj go, gdzie chcesz. Nie przechodzi przez żaden serwer SnapSpot.
 </details>
 
 <details markdown="1">

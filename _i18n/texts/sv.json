@@ -2,7 +2,7 @@
 "title": "SnapSpot: Svamp & Vandring",
 "hero": "Lär dig plocka svamp.<br>Behåll dina ställen.",
 "lead_b": "Guiden för att komma igång, anteckningsboken för att inte glömma något.",
-"lead": "SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. På iPhone och Android, även utan nät.",
+"lead": "SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. **Gjord för Frankrike**, på iPhone och Android, även utan nät.",
 "appstore_alt": "Hämta på App Store",
 "play_alt": "Hämta på Google Play",
 "soon": "Kommer snart",
@@ -187,7 +187,7 @@
 "w_more": "Allt om klockan",
 "pro_note": "SnapSpot är gratis. Några avancerade funktioner ingår i <b>SnapSpot Pro</b>, ett engångsköp utan abonnemang, som du kan prova gratis i 14 dagar (se ”Vad är gratis?” nedan).",
 "qn1": "Jag är nybörjare: passar det mig?",
-"an1": "Ja. Svampplockarguiden börjar från noll: var och när du ska leta, de gyllene reglerna, arterna som är lätta att känna igen och de du aldrig får röra. Quizet låter dig bli bättre i din egen takt. Och när du väl har dina ställen sparar SnapSpot dem åt dig.",
+"an1": "Ja. **Börja med svampplockarguiden**: var och när du ska leta, de gyllene reglerna, de lätta arterna och de du aldrig får röra. **Öva med quizet**. **Gå sedan ut**: fotografera dina fynd, appen föreslår arterna och sparar stället. Låt alltid kontrollera din skörd innan du äter något.",
 "qg": "Vad är gratis?",
 "ag": "Det viktigaste, utan tidsgräns: guiden och quizet, identifieringen, artbladen, dina foton och ställen, vädret, vägledningen, vandringarna. **SnapSpot Pro**, ett engångsköp utan abonnemang, lägger till avancerade funktioner; du kan prova det gratis i 14 dagar. När provperioden är slut går det du skapat fortfarande att använda. Säkerheten (ätlighet, förväxlingsarter, varningar) och dina data (säkerhetskopia, överföring, export) är aldrig förbehållna Pro.",
 "th_f": "Funktion",
@@ -277,5 +277,10 @@
 "wt_t2": "Utan Pro följer klockan telefonens vägledning och erbjuder Identifiera; kartan, vibrationerna, ljuden, egen GPS och markeringarna ingår i Pro.",
 "ui_b6": "**”Norr”-visare**: när kartan vrids visar en liten visare norr; ett tryck vrider tillbaka den uppåt.",
 "ui_b7": "**Påminnelser och aviseringar**: en sida i inställningarna samlar aviseringar, dagens fråga, sammanfattning och påminnelser, med en paus för alla aviseringar.",
-"ui_b8": "**Inga krångliga gester**: varje lång tryckning har sin knapp (”Här?” på kartan, pilarna Föregående / Nästa i bladen), som fungerar med VoiceOver eller TalkBack."
+"ui_b8": "**Inga krångliga gester**: varje lång tryckning har sin knapp (”Här?” på kartan, pilarna Föregående / Nästa i bladen), som fungerar med VoiceOver eller TalkBack.",
+"m_imp": "Har du plockat i många år? **Importera dina foton** från bildbiblioteket: varje foto med plats blir ett ställe. Dina gamla punkter i **GPX** kan också importeras.",
+"qx": "Fungerar det utanför Frankrike?",
+"ax": "Ja, allt fortsätter att fungera: identifiering, ställen, vägledning, väder och tillväxtindex, turer. Bara IGN-data saknas, eftersom den bara täcker Frankrike: inga skogslager, jordar eller 3D-karta, och vandringskatalogen är den franska. Identifieringsmodellen har lärt sig på arter från Frankrike.",
+"qb": "Vad händer om jag tappar telefonen?",
+"ab": "Dina data ingår i telefonens säkerhetskopia, om du använder den: iCloud på iPhone, Google-säkerhetskopia på Android (dina ställen och spår, utan fotona). För säkerhets skull kan du då och då förbereda en säkerhetskopiefil (Inställningar › Säkerhetskopiering och överföring) och spara den var du vill. Den går inte via någon SnapSpot-server."
 }

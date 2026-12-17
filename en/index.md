@@ -9,7 +9,7 @@ title: "SnapSpot: Mushrooms & Hikes"
 
 <p class="hero">Learn to forage.<br>Keep your spots.</p>
 
-<p class="lead"><b>The guide to get started, the notebook to forget nothing.</b> SnapSpot teaches you to search for and recognise mushrooms, then keeps your best spots and takes you back to them, even from your wrist. On iPhone and Android, even without a network.</p>
+<p class="lead"><b>The guide to get started, the notebook to forget nothing.</b> SnapSpot teaches you to search for and recognise mushrooms, then keeps your best spots and takes you back to them, even from your wrist. **Designed for France**, on iPhone and Android, even without a network.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-en.svg" alt="Download on the App Store"></a>
@@ -66,7 +66,9 @@ A **model made for mushrooms**, trained on thousands of photos of French species
 
 ## Keep your spots to yourself
 
-Every photo becomes a **spot**: place, date, species, weather of the previous days. Find them by species, season or year, and add your own markers (car, forest entrance, crossing). Yesterday's spots prepare tomorrow's season, and the **season recap** sums up your outings in a few cards to share.
+Every photo becomes a **spot**, your saved place: place, date, species, weather of the previous days. Find them by species, season or year, and add your own markers (car, forest entrance, crossing). Yesterday's spots prepare tomorrow's season, and the **season recap** sums up your outings in a few cards to share.
+
+Been foraging for years? **Import your photos** from your photo library: every geotagged photo becomes a spot. Your old points in **GPX** can be imported too.
 
 And they stay **yours alone**: no account, no SnapSpot server, no ads, no tracking. Your photos and spots never leave your phone, unless you share them yourself.
 
@@ -117,7 +119,7 @@ On **Apple Watch** and **Wear OS watches**, the phone stays in your pocket. The 
 <details markdown="1">
 <summary>I'm a beginner: is it for me?</summary>
 
-Yes. The forager's guide starts from zero: where and when to look, the golden rules, the species that are easy to recognise and those you must never touch. The quiz helps you progress at your own pace. And once you have your spots, SnapSpot will keep them for you.
+Yes. **Start with the forager's guide**: where and when to look, the golden rules, the easy species and those you must never touch. **Practise with the quiz**. **Then head out**: photograph your finds, the app suggests the species and keeps the spot. Before eating anything, always have your harvest checked.
 </details>
 
 <details markdown="1">
@@ -151,6 +153,12 @@ No, everything works with the phone. The watch (Apple Watch or Wear OS) is a plu
 </details>
 
 <details markdown="1">
+<summary>Does it work outside France?</summary>
+
+Yes, everything keeps working: identification, spots, guidance, weather and growth index, walks. Only the IGN data is missing, as it covers France alone: no forest layers, soils or 3D map, and the hiking catalogue is the French one. The identification model learned on species from France.
+</details>
+
+<details markdown="1">
 <summary>Does it work without a network?</summary>
 
 Yes. Identification, species sheets, your finds, guidance, hikes and maps downloaded in advance all work offline. Weather, the growth index, place search and map downloads need a network; the last weather viewed stays available.
@@ -166,6 +174,12 @@ No, never. Identification is indicative and can be wrong: the app suggests sever
 <summary>Are my spots shared or visible to others?</summary>
 
 No. There is no SnapSpot account or server: your photos and spots stay on your phone. Only public map and weather services are contacted, without your photos or spots. Details in the [privacy policy](privacy).
+</details>
+
+<details markdown="1">
+<summary>What if I lose my phone?</summary>
+
+Your data is included in the phone's backup, if you use it: iCloud on iPhone, Google backup on Android (your spots and tracks, without the photos). To be safer, prepare a backup file from time to time (Settings › Backup and transfer) and keep it wherever you like. It goes through no SnapSpot server.
 </details>
 
 <details markdown="1">

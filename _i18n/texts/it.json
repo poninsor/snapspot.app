@@ -2,7 +2,7 @@
 "title": "SnapSpot: Funghi e Sentieri",
 "hero": "Impara a raccogliere.<br>Tieni i tuoi posti.",
 "lead_b": "La guida per iniziare bene, il taccuino per non dimenticare nulla.",
-"lead": "SnapSpot ti insegna a cercare e riconoscere i funghi, poi conserva i tuoi posti migliori e ti ci riporta, anche dal polso. Su iPhone e Android, anche senza rete.",
+"lead": "SnapSpot ti insegna a cercare e riconoscere i funghi, poi conserva i tuoi posti migliori e ti ci riporta, anche dal polso. **Pensato per la Francia**, su iPhone e Android, anche senza rete.",
 "appstore_alt": "Scarica su App Store",
 "play_alt": "Disponibile su Google Play",
 "soon": "In arrivo",
@@ -21,7 +21,7 @@
 "i_t": "Un **modello fatto per i funghi**, addestrato su migliaia di foto di specie della Francia, funziona direttamente sul telefono, anche in modalità aereo. Inquadra con la fotocamera: l'app propone le specie più probabili, **segnala le somiglianze pericolose** e crea lo spot. Non ti dice mai che un fungo si può mangiare: ti dà delle piste e i criteri da verificare, poi fai controllare il tuo raccolto.",
 "i_more": "Tutto sull'identificazione e le schede delle specie",
 "m_h": "Tieni i tuoi posti per te",
-"m_t1": "Ogni foto diventa uno **spot**: luogo, data, specie, meteo dei giorni precedenti. Ritrovali per specie, per stagione o per anno, e aggiungi i tuoi punti di riferimento (auto, ingresso del bosco, passaggio). I posti di ieri preparano la stagione di domani, e il **riepilogo della stagione** riassume le tue uscite in qualche scheda da condividere.",
+"m_t1": "Ogni foto diventa uno **spot**, il tuo posto salvato: luogo, data, specie, meteo dei giorni precedenti. Ritrovali per specie, per stagione o per anno, e aggiungi i tuoi punti di riferimento (auto, ingresso del bosco, passaggio). I posti di ieri preparano la stagione di domani, e il **riepilogo della stagione** riassume le tue uscite in qualche scheda da condividere.",
 "m_t2": "E restano **solo tuoi**: nessun account, nessun server SnapSpot, nessuna pubblicità, nessun tracciamento. Le tue foto e i tuoi spot non lasciano mai il telefono, a meno che non sia tu a condividerli.",
 "m_c1": "I tuoi ritrovamenti, ordinati per specie.",
 "m_c2": "Sulla mappa, i tuoi posti di sempre.",
@@ -187,7 +187,7 @@
 "w_more": "Tutto sull'orologio",
 "pro_note": "SnapSpot è gratuito. Alcune funzioni avanzate fanno parte di <b>SnapSpot Pro</b>, un acquisto unico senza abbonamento, che puoi provare gratis per 14 giorni (vedi «Che cosa è gratuito?» qui sotto).",
 "qn1": "Sono un principiante: fa per me?",
-"an1": "Sì. La guida del raccoglitore parte da zero: dove e quando cercare, le regole d'oro, le specie facili da riconoscere e quelle da non toccare mai. Il quiz ti fa progredire al tuo ritmo. E quando avrai i tuoi posti, SnapSpot li conserverà per te.",
+"an1": "Sì. **Comincia dalla guida del raccoglitore**: dove e quando cercare, le regole d'oro, le specie facili e quelle da non toccare mai. **Esercitati con il quiz**. **Poi esci**: fotografa i tuoi ritrovamenti, l'app propone le specie e conserva il posto. Prima di mangiare qualsiasi cosa, fai sempre controllare il tuo raccolto.",
 "qg": "Che cosa è gratuito?",
 "ag": "L'essenziale, senza limiti di tempo: la guida e il quiz, l'identificazione, le schede delle specie, le tue foto e i tuoi spot, il meteo, la guida verso lo spot, le escursioni. **SnapSpot Pro**, un acquisto unico senza abbonamento, aggiunge funzioni avanzate; puoi provarlo gratis per 14 giorni. Alla fine della prova, ciò che hai creato resta utilizzabile. La sicurezza (commestibilità, sosia, avvertenze) e i tuoi dati (backup, trasferimento, esportazioni) non sono mai riservati al Pro.",
 "th_f": "Funzione",
@@ -277,5 +277,10 @@
 "wt_t2": "Senza il Pro, l'orologio segue la guida del telefono e propone Identifica; la mappa, le vibrazioni, i suoni, il GPS autonomo e i segnaposti sono nel Pro.",
 "ui_b6": "**Quadrante «Nord»**: quando la mappa ruota, un piccolo quadrante indica il nord; un tocco lo riporta in alto.",
 "ui_b7": "**Promemoria e notifiche**: una pagina delle impostazioni riunisce avvisi, domanda del giorno, riepilogo e promemoria, con una pausa di tutte le notifiche.",
-"ui_b8": "**Nessun gesto complicato**: ogni pressione prolungata ha il suo pulsante («Qui?» sulla mappa, frecce Precedente / Successivo nelle schede), utilizzabile con VoiceOver o TalkBack."
+"ui_b8": "**Nessun gesto complicato**: ogni pressione prolungata ha il suo pulsante («Qui?» sulla mappa, frecce Precedente / Successivo nelle schede), utilizzabile con VoiceOver o TalkBack.",
+"m_imp": "Raccogli da anni? **Importa le tue foto** dalla libreria: ogni foto geolocalizzata diventa uno spot. Anche i tuoi vecchi punti in **GPX** si importano.",
+"qx": "Funziona fuori dalla Francia?",
+"ax": "Sì, tutto continua a funzionare: identificazione, spot, guida, meteo e indice di crescita, uscite. Mancano solo i dati IGN, che coprono soltanto la Francia: niente livelli forestali, suoli né mappa in 3D, e il catalogo delle escursioni è quello francese. Il modello di identificazione ha imparato su specie della Francia.",
+"qb": "E se perdo il telefono?",
+"ab": "I tuoi dati sono inclusi nel backup del telefono, se lo usi: iCloud su iPhone, backup di Google su Android (i tuoi spot e percorsi, senza le foto). Per maggiore sicurezza, prepara ogni tanto un file di backup (Impostazioni › Backup e trasferimento) e conservalo dove vuoi. Non passa da nessun server SnapSpot."
 }

@@ -9,7 +9,7 @@ title: "SnapSpot: Paddenstoelen"
 
 <p class="hero">Leer paddenstoelen plukken.<br>Bewaar je plekjes.</p>
 
-<p class="lead"><b>De gids om goed te beginnen, het notitieboek om niets te vergeten.</b> SnapSpot leert je paddenstoelen zoeken en herkennen, bewaart daarna je beste plekjes en brengt je er weer naartoe, zelfs vanaf je pols. Op iPhone en Android, ook zonder netwerk.</p>
+<p class="lead"><b>De gids om goed te beginnen, het notitieboek om niets te vergeten.</b> SnapSpot leert je paddenstoelen zoeken en herkennen, bewaart daarna je beste plekjes en brengt je er weer naartoe, zelfs vanaf je pols. **Gemaakt voor Frankrijk**, op iPhone en Android, ook zonder netwerk.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-nl.svg" alt="Download in de App Store"></a>
@@ -66,7 +66,9 @@ Een **model gemaakt voor paddenstoelen**, getraind op duizenden foto's van soort
 
 ## Houd je plekjes voor jezelf
 
-Elke foto wordt een **spot**: plaats, datum, soort, weer van de dagen ervoor. Vind ze terug per soort, seizoen of jaar, en zet je eigen markeringen (auto, bosingang, doorgang). De plekjes van gisteren bereiden het seizoen van morgen voor, en de **seizoensterugblik** vat je tochten samen in een paar kaarten om te delen.
+Elke foto wordt een **spot**, je opgeslagen plekje: plaats, datum, soort, weer van de dagen ervoor. Vind ze terug per soort, seizoen of jaar, en zet je eigen markeringen (auto, bosingang, doorgang). De plekjes van gisteren bereiden het seizoen van morgen voor, en de **seizoensterugblik** vat je tochten samen in een paar kaarten om te delen.
+
+Pluk je al jaren? **Importeer je foto's** uit je fotobibliotheek: elke foto met locatie wordt een spot. Ook je oude punten in **GPX** kun je importeren.
 
 En ze blijven **alleen van jou**: geen account, geen SnapSpot-server, geen reclame, geen tracking. Je foto's en spots verlaten je telefoon nooit, tenzij je ze zelf deelt.
 
@@ -117,7 +119,7 @@ Met **Apple Watch** en **Wear OS-horloges** blijft de telefoon in je zak. Het ho
 <details markdown="1">
 <summary>Ik ben beginner: is het iets voor mij?</summary>
 
-Ja. De plukkersgids begint bij nul: waar en wanneer zoeken, de gouden regels, de soorten die makkelijk te herkennen zijn en die je nooit mag aanraken. Met de quiz word je in je eigen tempo beter. En zodra je je plekjes hebt, bewaart SnapSpot ze voor je.
+Ja. **Begin met de plukkersgids**: waar en wanneer zoeken, de gouden regels, de makkelijke soorten en die je nooit mag aanraken. **Oefen met de quiz**. **Ga dan op pad**: fotografeer je vondsten, de app stelt de soorten voor en bewaart het plekje. Laat je vangst altijd controleren voordat je iets eet.
 </details>
 
 <details markdown="1">
@@ -151,6 +153,12 @@ Nee, alles werkt met de telefoon. Het horloge (Apple Watch of Wear OS) is een ex
 </details>
 
 <details markdown="1">
+<summary>Werkt het buiten Frankrijk?</summary>
+
+Ja, alles blijft werken: determinatie, spots, navigatie, weer en groei-index, tochten. Alleen de IGN-gegevens ontbreken, want die dekken alleen Frankrijk: geen boslagen, bodems of 3D-kaart, en de wandelcatalogus is de Franse. Het determinatiemodel is getraind op soorten uit Frankrijk.
+</details>
+
+<details markdown="1">
 <summary>Werkt het zonder netwerk?</summary>
 
 Ja. Determineren, soortenfiches, je vondsten, begeleiding, wandelingen en vooraf gedownloade kaarten werken offline. Het weer, de groei-index, het zoeken naar een plaats en het downloaden van kaarten hebben netwerk nodig; het laatst geraadpleegde weer blijft beschikbaar.
@@ -166,6 +174,12 @@ Nee, nooit. Determineren is indicatief en kan fout zijn: de app geeft meerdere o
 <summary>Worden mijn plekjes gedeeld of zijn ze zichtbaar voor anderen?</summary>
 
 Nee. Er is geen account en geen SnapSpot-server: je foto's en spots blijven op je telefoon. Alleen openbare kaart- en weerdiensten worden gecontacteerd, zonder je foto's of spots. Details in het [privacybeleid](privacy).
+</details>
+
+<details markdown="1">
+<summary>En als ik mijn telefoon kwijtraak?</summary>
+
+Je gegevens zitten in de back-up van de telefoon, als je die gebruikt: iCloud op iPhone, Google-back-up op Android (je spots en sporen, zonder de foto's). Voor meer zekerheid maak je af en toe een back-upbestand (Instellingen › Back-up en overdracht) en bewaar je het waar je wilt. Het gaat via geen enkele SnapSpot-server.
 </details>
 
 <details markdown="1">

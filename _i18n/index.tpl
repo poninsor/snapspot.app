@@ -68,6 +68,8 @@ title: "{{title}}"
 
 {{m_t1}}
 
+{{m_imp}}
+
 {{m_t2}}
 
 <div class="shots two">
@@ -151,6 +153,12 @@ title: "{{title}}"
 </details>
 
 <details markdown="1">
+<summary>{{qx}}</summary>
+
+{{ax}}
+</details>
+
+<details markdown="1">
 <summary>{{q1}}</summary>
 
 {{a1}}
@@ -166,6 +174,12 @@ title: "{{title}}"
 <summary>{{q3}}</summary>
 
 {{a3}}
+</details>
+
+<details markdown="1">
+<summary>{{qb}}</summary>
+
+{{ab}}
 </details>
 
 <details markdown="1">
