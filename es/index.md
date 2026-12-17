@@ -9,7 +9,7 @@ title: "SnapSpot: Setas y Rutas"
 
 <p class="hero">Aprende a recolectar.<br>Guarda tus rincones.</p>
 
-<p class="lead"><b>La guía para empezar bien, el cuaderno para no olvidar nada.</b> SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. **Pensado para Francia**, en iPhone y Android, incluso sin cobertura.</p>
+<p class="lead"><b>La guía para empezar bien, el cuaderno para no olvidar nada.</b> SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. <b>Pensado para Francia</b>, en iPhone y Android, incluso sin cobertura.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-es.svg" alt="Descargar en el App Store"></a>

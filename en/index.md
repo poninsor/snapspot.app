@@ -9,7 +9,7 @@ title: "SnapSpot: Mushrooms & Hikes"
 
 <p class="hero">Learn to forage.<br>Keep your spots.</p>
 
-<p class="lead"><b>The guide to get started, the notebook to forget nothing.</b> SnapSpot teaches you to search for and recognise mushrooms, then keeps your best spots and takes you back to them, even from your wrist. **Designed for France**, on iPhone and Android, even without a network.</p>
+<p class="lead"><b>The guide to get started, the notebook to forget nothing.</b> SnapSpot teaches you to search for and recognise mushrooms, then keeps your best spots and takes you back to them, even from your wrist. <b>Designed for France</b>, on iPhone and Android, even without a network.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-en.svg" alt="Download on the App Store"></a>

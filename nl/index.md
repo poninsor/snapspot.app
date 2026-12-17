@@ -9,7 +9,7 @@ title: "SnapSpot: Paddenstoelen"
 
 <p class="hero">Leer paddenstoelen plukken.<br>Bewaar je plekjes.</p>
 
-<p class="lead"><b>De gids om goed te beginnen, het notitieboek om niets te vergeten.</b> SnapSpot leert je paddenstoelen zoeken en herkennen, bewaart daarna je beste plekjes en brengt je er weer naartoe, zelfs vanaf je pols. **Gemaakt voor Frankrijk**, op iPhone en Android, ook zonder netwerk.</p>
+<p class="lead"><b>De gids om goed te beginnen, het notitieboek om niets te vergeten.</b> SnapSpot leert je paddenstoelen zoeken en herkennen, bewaart daarna je beste plekjes en brengt je er weer naartoe, zelfs vanaf je pols. <b>Gemaakt voor Frankrijk</b>, op iPhone en Android, ook zonder netwerk.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-nl.svg" alt="Download in de App Store"></a>

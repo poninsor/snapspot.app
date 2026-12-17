@@ -9,7 +9,7 @@ title: "SnapSpot: Grzyby i Szlaki"
 
 <p class="hero">Naucz się grzybobrania.<br>Zachowaj swoje miejsca.</p>
 
-<p class="lead"><b>Poradnik, by dobrze zacząć, notes, by niczego nie zapomnieć.</b> SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. **Stworzony z myślą o Francji**, na iPhonie i Androidzie, także bez sieci.</p>
+<p class="lead"><b>Poradnik, by dobrze zacząć, notes, by niczego nie zapomnieć.</b> SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. <b>Stworzony z myślą o Francji</b>, na iPhonie i Androidzie, także bez sieci.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-pl.svg" alt="Pobierz z App Store"></a>

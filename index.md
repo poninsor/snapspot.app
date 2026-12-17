@@ -10,7 +10,7 @@ title: "SnapSpot : Champis & Randos"
 <p class="hero">Apprenez la cueillette.<br>Gardez vos coins.</p>
 
 <p class="lead"><b>Le guide pour bien débuter, le carnet pour ne rien oublier.</b> SnapSpot vous apprend à chercher et
-à reconnaître les champignons, puis garde vos meilleurs coins et vous y ramène, même au poignet. **Pensé pour la France**, sur iPhone et
+à reconnaître les champignons, puis garde vos meilleurs coins et vous y ramène, même au poignet. <b>Pensé pour la France</b>, sur iPhone et
 Android, même sans réseau.</p>
 
 <p class="stores">

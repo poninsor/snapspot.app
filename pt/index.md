@@ -9,7 +9,7 @@ title: "SnapSpot: Cogumelos e Trilhos"
 
 <p class="hero">Aprenda a apanhar cogumelos.<br>Guarde os seus cantinhos.</p>
 
-<p class="lead"><b>O guia para começar bem, o caderno para não esquecer nada.</b> O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. **Pensado para França**, no iPhone e no Android, mesmo sem rede.</p>
+<p class="lead"><b>O guia para começar bem, o caderno para não esquecer nada.</b> O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. <b>Pensado para França</b>, no iPhone e no Android, mesmo sem rede.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-pt.svg" alt="Transferir na App Store"></a>

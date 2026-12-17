@@ -9,7 +9,7 @@ title: "SnapSpot: Svamp & Vandring"
 
 <p class="hero">Lär dig plocka svamp.<br>Behåll dina ställen.</p>
 
-<p class="lead"><b>Guiden för att komma igång, anteckningsboken för att inte glömma något.</b> SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. **Gjord för Frankrike**, på iPhone och Android, även utan nät.</p>
+<p class="lead"><b>Guiden för att komma igång, anteckningsboken för att inte glömma något.</b> SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. <b>Gjord för Frankrike</b>, på iPhone och Android, även utan nät.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-sv.svg" alt="Hämta på App Store"></a>
