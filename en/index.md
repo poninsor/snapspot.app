@@ -5,15 +5,15 @@ title: "SnapSpot: Mushrooms & Hikes"
 ---
 {% include langs.html %}
 
-# <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Mushrooms & Hikes
+# <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Mushrooms & Hikes
 
 <p class="hero">Learn to forage.<br>Keep your spots.</p>
 
 <p class="lead"><b>The guide to get started, the notebook to forget nothing.</b> SnapSpot teaches you to search for and recognise mushrooms, then keeps your best spots and takes you back to them, even from your wrist. On iPhone and Android, even without a network.</p>
 
 <p class="stores">
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-en.svg" alt="Download on the App Store"></a>
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" src="../images/stores/googleplay-en.png" alt="Get it on Google Play"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-en.svg" alt="Download on the App Store"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" height="58" src="../images/stores/googleplay-en.png" alt="Get it on Google Play"></a>
 <small class="soon">Coming soon</small>
 </p>
 

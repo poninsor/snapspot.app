@@ -5,15 +5,15 @@ title: "SnapSpot: Setas y Rutas"
 ---
 {% include langs.html %}
 
-# <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Setas y Rutas
+# <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Setas y Rutas
 
 <p class="hero">Aprende a recolectar.<br>Guarda tus rincones.</p>
 
 <p class="lead"><b>La guía para empezar bien, el cuaderno para no olvidar nada.</b> SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. En iPhone y Android, incluso sin cobertura.</p>
 
 <p class="stores">
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-es.svg" alt="Descargar en el App Store"></a>
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" src="../images/stores/googleplay-es.png" alt="Disponible en Google Play"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-es.svg" alt="Descargar en el App Store"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" height="58" src="../images/stores/googleplay-es.png" alt="Disponible en Google Play"></a>
 <small class="soon">Próximamente</small>
 </p>
 

@@ -5,7 +5,7 @@ title: "SnapSpot : Champis & Randos"
 ---
 {% include langs.html %}
 
-# <img class="app-icon" src="images/app-icon.png" alt=""> SnapSpot : Champis & Randos
+# <img class="app-icon" width="40" height="40" src="images/app-icon.png" alt=""> SnapSpot : Champis & Randos
 
 <p class="hero">Apprenez la cueillette.<br>Gardez vos coins.</p>
 
@@ -14,8 +14,8 @@ title: "SnapSpot : Champis & Randos"
 même sans réseau.</p>
 
 <p class="stores">
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="images/stores/appstore-fr.svg" alt="Télécharger sur l'App Store"></a>
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" src="images/stores/googleplay-fr.png" alt="Disponible sur Google Play"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="images/stores/appstore-fr.svg" alt="Télécharger sur l'App Store"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" height="58" src="images/stores/googleplay-fr.png" alt="Disponible sur Google Play"></a>
 <small class="soon">Bientôt</small>
 </p>
 

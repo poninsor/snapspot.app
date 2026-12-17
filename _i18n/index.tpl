@@ -5,15 +5,15 @@ title: "{{title}}"
 ---
 {% include langs.html %}
 
-# <img class="app-icon" src="../images/app-icon.png" alt=""> {{title}}
+# <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> {{title}}
 
 <p class="hero">{{hero}}</p>
 
 <p class="lead"><b>{{lead_b}}</b> {{lead}}</p>
 
 <p class="stores">
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-{{STORE}}.svg" alt="{{appstore_alt}}"></a>
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" src="../images/stores/googleplay-{{STORE}}.png" alt="{{play_alt}}"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-{{STORE}}.svg" alt="{{appstore_alt}}"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" height="58" src="../images/stores/googleplay-{{STORE}}.png" alt="{{play_alt}}"></a>
 <small class="soon">{{soon}}</small>
 </p>
 

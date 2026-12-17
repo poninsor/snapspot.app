@@ -5,15 +5,15 @@ title: "SnapSpot: Funghi e Sentieri"
 ---
 {% include langs.html %}
 
-# <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Funghi e Sentieri
+# <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Funghi e Sentieri
 
 <p class="hero">Impara a raccogliere.<br>Tieni i tuoi posti.</p>
 
 <p class="lead"><b>La guida per iniziare bene, il taccuino per non dimenticare nulla.</b> SnapSpot ti insegna a cercare e riconoscere i funghi, poi conserva i tuoi posti migliori e ti ci riporta, anche dal polso. Su iPhone e Android, anche senza rete.</p>
 
 <p class="stores">
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-it.svg" alt="Scarica su App Store"></a>
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" src="../images/stores/googleplay-it.png" alt="Disponibile su Google Play"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-it.svg" alt="Scarica su App Store"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" height="58" src="../images/stores/googleplay-it.png" alt="Disponibile su Google Play"></a>
 <small class="soon">In arrivo</small>
 </p>
 

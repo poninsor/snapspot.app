@@ -5,15 +5,15 @@ title: "SnapSpot: Pilze & Wandern"
 ---
 {% include langs.html %}
 
-# <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Pilze & Wandern
+# <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Pilze & Wandern
 
 <p class="hero">Pilze sammeln lernen.<br>Ihre Plätze behalten.</p>
 
 <p class="lead"><b>Der Leitfaden für den Einstieg, das Notizbuch, damit nichts verloren geht.</b> SnapSpot bringt Ihnen bei, Pilze zu suchen und zu erkennen, bewahrt dann Ihre besten Plätze und führt Sie dorthin zurück, sogar am Handgelenk. Auf iPhone und Android, auch ohne Netz.</p>
 
 <p class="stores">
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-de.svg" alt="Laden im App Store"></a>
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" src="../images/stores/googleplay-de.png" alt="Jetzt bei Google Play"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-de.svg" alt="Laden im App Store"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" height="58" src="../images/stores/googleplay-de.png" alt="Jetzt bei Google Play"></a>
 <small class="soon">Bald verfügbar</small>
 </p>
 

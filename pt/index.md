@@ -5,15 +5,15 @@ title: "SnapSpot: Cogumelos e Trilhos"
 ---
 {% include langs.html %}
 
-# <img class="app-icon" src="../images/app-icon.png" alt=""> SnapSpot: Cogumelos e Trilhos
+# <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Cogumelos e Trilhos
 
 <p class="hero">Aprenda a apanhar cogumelos.<br>Guarde os seus cantinhos.</p>
 
 <p class="lead"><b>O guia para começar bem, o caderno para não esquecer nada.</b> O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. No iPhone e no Android, mesmo sem rede.</p>
 
 <p class="stores">
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" src="../images/stores/appstore-pt.svg" alt="Transferir na App Store"></a>
-<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" src="../images/stores/googleplay-pt.png" alt="Disponível no Google Play"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-pt.svg" alt="Transferir na App Store"></a>
+<a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="google" height="58" src="../images/stores/googleplay-pt.png" alt="Disponível no Google Play"></a>
 <small class="soon">Em breve</small>
 </p>
 
