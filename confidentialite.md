@@ -7,7 +7,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité de SnapSpot
 
-*Dernière mise à jour : 4 décembre 2026*
+*Dernière mise à jour : 17 décembre 2026*
 
 SnapSpot, pour iPhone et Android, est développée par Ponin Sor (« nous »). Cette page indique quelles données l'app
 utilise, où elles restent et quels services elle contacte.
@@ -35,9 +35,14 @@ Ces données sont traitées uniquement sur l'appareil. Chaque accès demande vot
 - **Santé** (HealthKit sur iPhone, Health Connect sur Android) : si vous activez l'option, vos balades y sont
   enregistrées comme randonnées (tracé, distance, dénivelé). SnapSpot **ne lit aucune donnée de santé** ; celles
   qu'elle écrit ne servent jamais à la publicité et ne sont communiquées à personne.
-- **Notifications** : créées sur le téléphone (parcours en cours, trajet en voiture, alertes de pousse) ; aucune ne
-  passe par un serveur.
+- **Notifications** : créées sur le téléphone (parcours en cours, trajet en voiture, alertes de pousse, question du
+  jour du quiz, bilan de saison) ; aucune ne passe par un serveur. Une pause les suspend toutes.
 - **Son** : les bips de guidage et la voix du copilote sont produits sur le téléphone. Le microphone n'est pas utilisé.
+- **Montre** (Apple Watch, Wear OS) : le téléphone et la montre échangent directement l'état du guidage, vos spots, vos
+  repères et les cartes téléchargées, sans passer par Internet. La note d'un repère dicté au poignet est transcrite par
+  la dictée de la montre.
+- **Quiz, guide, fiches du repas et d'urgence, bilan de saison** : vos résultats, vos fiches et vos bilans restent sur
+  le téléphone. Une carte du bilan partagée est une image sans position ni coordonnées.
 
 ## Intelligence artificielle
 
@@ -54,13 +59,15 @@ Les téléchargements de modèles se font en Wi-Fi par défaut.
 
 Comme pour toute page web, ces services voient votre adresse IP et la demande ; ils ne reçoivent rien d'autre.
 
-- **IGN – Géoplateforme** (data.geopf.fr) : cartes, photos aériennes, forêts, cadastre, géologie, pentes. Il reçoit
+- **IGN – Géoplateforme** (data.geopf.fr) : cartes, photos aériennes, forêts, cadastre, géologie, pentes, altitudes
+  de la carte en 3D. Il reçoit
   aussi la position du point touché (fiche « Ici »), celles d'un itinéraire si vous choisissez de passer par les
   sentiers, et des points du tracé d'une randonnée dont l'altitude manque. Sur Android, il répond aussi à la recherche
   d'adresses et donne le nom des lieux. La recherche de randonnées, elle, se fait dans l'app, sans réseau.
 - **Open-Meteo** (open-meteo.com) : météo des 14 derniers jours et prévision, pour la fiche « Ici », le détail d'une
-  cueillette et les alertes de pousse. Il reçoit la position arrondie à environ 1 km (et la date de la cueillette) ;
-  pour les alertes, la demande peut avoir lieu en arrière-plan.
+  cueillette, les alertes de pousse, « Où aller ? » et « Mes conditions idéales » (la météo des 14 jours avant chaque
+  sortie, demandée une seule fois). Il reçoit la position arrondie à environ 1 km (et la date de la cueillette) ; pour
+  les alertes, la demande peut avoir lieu en arrière-plan.
 - **Apple Plans** (iPhone) : fonds de carte, recherche d'adresses et noms des lieux de vos photos et parcours, selon
   la politique de confidentialité d'Apple.
 - **OpenStreetMap, OpenTopoMap** : seulement si vous choisissez ces fonds de carte.
@@ -69,7 +76,12 @@ Comme pour toute page web, ces services voient votre adresse IP et la demande ; 
 - **Services Google Play** (Android) : position, détection d'un trajet en véhicule, réalité augmentée (ARCore) et
   Gemini Nano, comme pour toute app Android. SnapSpot n'envoie à Google ni photo ni position, et n'utilise aucun
   service de cartes de Google.
-- **Wikipédia** : seulement si vous touchez le lien d'un article.
+- **Plans, Google Maps, Waze** : seulement si vous choisissez de vous faire guider par l'une de ces apps (appui long
+  sur « Y aller ») ; elle reçoit la destination, jamais votre position ni vos spots.
+- **App Store, Google Play** : l'achat de SnapSpot Pro est traité par la boutique, selon sa politique de
+  confidentialité. Nous ne recevons ni votre nom ni votre moyen de paiement ; l'app vérifie l'achat sur le téléphone,
+  même sans réseau.
+- **Wikipédia et sources citées** : seulement si vous touchez le lien d'un article ou d'une source (« Le saviez-vous ? »).
 
 Les cartes consultées et les zones téléchargées restent sur le téléphone pour un usage hors réseau.
 
@@ -78,8 +90,8 @@ Les cartes consultées et les zones téléchargées restent sur le téléphone p
 - Un spot, un parcours ou une sauvegarde ne quitte le téléphone que si vous le partagez vous-même.
 - Les données de l'app sont incluses dans la sauvegarde du téléphone, si vous l'utilisez (iCloud sur iPhone ;
   sauvegarde Google et transfert vers un nouveau téléphone sur Android). Elle se règle dans les réglages du téléphone.
-- **Supprimer l'app efface toutes ses données du téléphone.** Les randonnées enregistrées dans Santé ou Health Connect
-  se suppriment depuis ces apps.
+- **Supprimer l'app efface ses données du téléphone.** Les randonnées enregistrées dans Santé ou Health Connect se
+  suppriment depuis ces apps.
 
 ## Vos droits
 

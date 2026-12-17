@@ -59,6 +59,14 @@ téléchargent pas : seules les zones déjà regardées restent disponibles.
 Un appui long sur la carte indique ce que montre la couche à cet endroit.
 </details>
 
+<details markdown="1">
+<summary>Comment voir la carte en 3D ?</summary>
+
+Dépliez la colonne de droite de la carte (flèche du bas), puis touchez **3D** (SnapSpot Pro) ; « Vue 2D » ramène à la
+carte à plat. La capsule du soleil règle l'heure de l'ombrage et l'exagération du relief. Pour l'avoir en forêt, gardez
+« Relief 3D (altitudes) » cochée en téléchargeant une zone.
+</details>
+
 ## Identification
 
 <details markdown="1">
@@ -102,14 +110,38 @@ Vérifiez aussi que le bouton des sons de l'écran de guidage n'est pas coupé.
 <details markdown="1">
 <summary>Comment fonctionnent les sons du guidage ?</summary>
 
-Un bip de cap indique si vous allez dans la bonne direction (plus aigu quand vous vous écartez, en stéréo au casque),
-puis un sonar accélère à l'approche. Réglages › Guidage › « Comprendre les sons » les explique par le jeu.
+Un bip de cap indique si vous allez dans la bonne direction (plus aigu dans le bon cap, plus grave quand vous vous
+en écartez, en stéréo au casque), puis un sonar accélère à l'approche. Des vibrations disent aussi de quel côté
+tourner. Réglages › Guidage › « Comprendre les sons » les explique par le jeu.
 </details>
 
 <details markdown="1">
 <summary>La réalité augmentée ne démarre pas.</summary>
 
 Autorisez la caméra. À défaut, passez au mode boussole dans Réglages › Guidage.
+</details>
+
+<details markdown="1">
+<summary>Comment installer SnapSpot sur ma montre ?</summary>
+
+Sur iPhone, depuis l'app Watch ; sur Android, depuis le Play Store de la montre Wear OS. L'app s'ouvre ensuite seule
+sur la montre quand vous démarrez un guidage ou un parcours. Le téléphone doit rester à portée.
+</details>
+
+## SnapSpot Pro
+
+<details markdown="1">
+<summary>Comment essayer SnapSpot Pro ?</summary>
+
+Touchez une fonction marquée Pro : l'écran SnapSpot Pro propose l'achat, un achat unique sans abonnement, ou un
+essai gratuit de 14 jours, une fois par téléphone. À la fin de l'essai, ce que vous avez créé reste utilisable.
+</details>
+
+<details markdown="1">
+<summary>J'ai changé de téléphone : comment retrouver le Pro ?</summary>
+
+Sur l'écran SnapSpot Pro, touchez **Restaurer les achats**, avec le même compte App Store ou Google Play que lors de
+l'achat. Le Pro fonctionne ensuite même sans réseau.
 </details>
 
 ## Vos données
@@ -120,6 +152,13 @@ Autorisez la caméra. À défaut, passez au mode boussole dans Réglages › Gui
 Réglages › Sauvegarde et transfert : préparez le fichier, puis envoyez-le
 (AirDrop sur iPhone, partage du système sur Android). Il s'ouvre dans SnapSpot sur l'autre téléphone. Une balade
 s'exporte aussi seule, avec ses photos ou en GPX.
+</details>
+
+<details markdown="1">
+<summary>Je reçois trop de notifications.</summary>
+
+Réglages › Rappels et notifications regroupe les alertes de pousse, la question du jour, le bilan de saison et les
+rappels, avec une pause qui les suspend toutes.
 </details>
 
 <details markdown="1">
@@ -136,6 +175,7 @@ L'identification est **indicative** et peut se tromper, y compris entre une esp�
 mycologique.
 
 En cas de malaise après avoir mangé des champignons : appelez le **15** ou le **112**, ou un centre antipoison. Gardez
-les restes et une photo de la cueillette.
+les restes et une photo de la cueillette. Dans l'app, la **fiche d'urgence** donne ces numéros hors réseau, et la
+**fiche du repas**, préparée avant de cuisiner, aide le professionnel qui vous répond.
 
 <p class="footer-links"><a href=".">Accueil</a> · <a href="guide">Guide</a> · <a href="confidentialite">Confidentialité</a></p>
