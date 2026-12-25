@@ -7,7 +7,7 @@ title: Integritetspolicy
 
 # SnapSpots integritetspolicy
 
-*Senast uppdaterad: 17 december 2026*
+*Senast uppdaterad: 25 december 2026*
 
 SnapSpot, för iPhone och Android, utvecklas av Ponin Sor (”vi”). Den här sidan förklarar vilka data appen använder, var de stannar och vilka tjänster den kontaktar.
 
@@ -15,7 +15,7 @@ SnapSpot, för iPhone och Android, utvecklas av Ponin Sor (”vi”). Den här s
 
 - **Vi samlar inte in några data**: inget konto, ingen reklam, ingen spårning, ingen användningsstatistik.
 - Dina foton, ställen, turer, markeringar och artblad stannar **på din telefon**. Vi har ingen server.
-- För vissa funktioner (kartor, väder) frågar appen offentliga tjänster, men skickar aldrig dina foton till dem.
+- För vissa funktioner (kartor, väder) frågar appen externa tjänster, som får den efterfrågade positionen, aldrig dina foton.
 
 ## På din telefon
 
@@ -45,7 +45,7 @@ Modeller laddas som standard ner via wifi.
 Som för alla webbsidor ser dessa tjänster din IP-adress och förfrågan; de får inget annat.
 
 - **IGN – Géoplateforme** (data.geopf.fr): kartor, flygfoton, skogar, fastighetskarta, geologi, lutningar, höjddata för 3D-kartan. Tjänsten får också positionen för punkten du trycker på (bladet ”Här”), positionerna för en rutt om du väljer att gå via stigar, och punkter längs spåret för en vandring vars höjd saknas. På Android svarar den även på adressökningar och ger ortnamn. Själva sökningen efter vandringar sker i appen, utan nät.
-- **Open-Meteo** (open-meteo.com): väder för de senaste 14 dagarna och prognos, för bladet ”Här”, detaljerna för ett fynd, tillväxtaviseringarna, ”Vart ska jag gå?” och ”Mina idealiska förhållanden” (vädret de 14 dagarna före varje tur, hämtat en enda gång). Tjänsten får positionen avrundad till cirka 1 km (och fyndets datum); för aviseringarna kan förfrågan ske i bakgrunden.
+- **Open-Meteo** (open-meteo.com): väder för tidigare dagar (14 dagar, upp till 60 för diagrammen) och prognos, för bladet ”Här”, detaljerna för ett fynd, tillväxtaviseringarna, ”Vart ska jag gå?” och ”Mina idealiska förhållanden” (vädret de 14 dagarna före varje tur, hämtat en enda gång). Tjänsten får positionen avrundad till cirka 1 km (och fyndets datum); för aviseringarna kan förfrågan ske i bakgrunden.
 - **Apple Kartor** (iPhone): baskartor, adressökning och ortnamn för dina foton och turer, enligt Apples integritetspolicy.
 - **OpenStreetMap, OpenTopoMap**: bara om du väljer dessa baskartor.
 - **GitHub, Hugging Face**: nedladdning, om du vill, av en AI-modell eller av fotona i artgalleriet. Inga appdata skickas.

@@ -7,9 +7,9 @@ title: "SnapSpot: Svamp & Vandring"
 
 # <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Svamp & Vandring
 
-<p class="hero">Lär dig plocka svamp.<br>Behåll dina ställen.</p>
+<p class="hero">Färre turer förgäves.<br>Hitta tillbaka till dina ställen.</p>
 
-<p class="lead"><b>Guiden för att komma igång, anteckningsboken för att inte glömma något.</b> SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. <b>Gjord för Frankrike</b>, på iPhone och Android, även utan nät.</p>
+<p class="lead"><b>Svampplockarens fältbok.</b> SnapSpot lär dig att leta efter och känna igen svamp, sparar sedan dina bästa ställen och leder dig tillbaka dit, till och med från handleden. <b>Gjord för Frankrike</b>, på iPhone och Android, även utan nät, utan konto och prenumeration.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-sv.svg" alt="Hämta på App Store"></a>
@@ -28,7 +28,7 @@ title: "SnapSpot: Svamp & Vandring"
 
 <p class="caption">Hitta tillbaka till ett gammalt ställe i förstärkt verklighet: ekolodet sprider sig över marken, i zonens verkliga storlek.</p>
 
-## Lär dig plocka utan risk
+## Lär dig plocka försiktigt
 
 **Svampplockarguiden** börjar från början: var och när du ska leta, hur du läser en skog och de gyllene reglerna för att aldrig utsätta dig för fara. **96 arter att känna till**, från ”lätt” till ”med en expert”, var och en med tre kontroller för att känna igen den, dess livsmiljö, säsong och förväxlingsarter sida vid sida. De **farliga arterna** har ett eget kapitel, med de förväxlingar som orsakar flest olyckor.
 
@@ -44,7 +44,7 @@ Testa dig sedan: **över 500 frågor** i quizet, en dagens fråga om du vill, oc
 
 ## Vet när och vart du ska gå
 
-Svampen kommer tillbaka år efter år, på samma plats och vid samma tid. SnapSpot säger dig **om det är rätt tillfälle**: ett tillväxtindex baserat på regn, markfuktighet och marktemperatur, som telefonens AI förklarar med några meningar. Skapa en **avisering** för dina favoritplatser: på fredagsmorgonen talar en bulletin om var förhållandena blir gynnsamma i helgen, och inget kommer om det inte finns något att hoppas på. Och när du tvekar pekar **”Vart ska jag gå?”** ut det mest lovande av dina ställen.
+Svampen kommer tillbaka år efter år, på samma plats och vid samma tid. SnapSpot säger dig **om perioden är gynnsam**: ett tillväxtindex baserat på regn, markfuktighet och marktemperatur, som telefonens AI förklarar med några meningar. Skapa en **avisering** för dina favoritplatser: på fredagsmorgonen talar en bulletin om var förhållandena blir gynnsamma i helgen, och du får inget när ingen plats ser gynnsam ut. Och när du tvekar pekar **”Vart ska jag gå?”** ut det mest lovande av dina ställen.
 
 För att hitta nya ställen laddar du ned **IGN-kartorna** (skogar, trädslag, jordar, lutningar, terräng) före avfärd och läser dem med en lång tryckning. I **3D** växer terrängen fram framför dina ögon, och skuggan efter tid på dagen visar de svala sluttningarna där marken håller sig fuktig.
 
@@ -58,7 +58,7 @@ För att hitta nya ställen laddar du ned **IGN-kartorna** (skogar, trädslag, j
 
 ## Bestäm mitt i skogen, utan nät
 
-En **modell gjord för svamp**, tränad på tusentals foton av arter från Frankrike, körs direkt i telefonen, även i flygplansläge. Rikta kameran: appen föreslår de mest sannolika arterna, **varnar för farliga förväxlingsarter** och skapar stället. Den säger aldrig att en svamp är ätlig: den ger dig ledtrådar och kännetecken att kontrollera, sedan låter du kontrollera din skörd.
+En **modell gjord för svamp**, tränad på tusentals foton av arter från Frankrike, körs direkt i telefonen, även i flygplansläge. Rikta kameran: appen föreslår de mest sannolika arterna, **varnar för farliga förväxlingsarter** och skapar stället. Den säger aldrig om din svamp är ätlig: den visar matvärdesklassen för den föreslagna arten, som kan vara fel. Den ger dig ledtrådar och kännetecken att kontrollera, sedan låter du kontrollera din skörd.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -173,7 +173,7 @@ Nej, aldrig. Artbestämningen är vägledande och kan ha fel: appen föreslår f
 <details markdown="1">
 <summary>Delas mina ställen eller syns de för andra?</summary>
 
-Nej. Det finns varken konto eller SnapSpot-server: dina foton och ställen stannar i telefonen. Bara offentliga kart- och vädertjänster kontaktas, utan dina foton eller ställen. Mer i [integritetspolicyn](privacy).
+Nej. Det finns varken konto eller SnapSpot-server: dina foton och ställen stannar i telefonen. Kart- och vädertjänster får en position, avrundad till cirka 1 km för vädret, aldrig dina foton eller listan över dina ställen. Mer i [integritetspolicyn](privacy).
 </details>
 
 <details markdown="1">

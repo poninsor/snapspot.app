@@ -7,9 +7,9 @@ title: "SnapSpot: Grzyby i Szlaki"
 
 # <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Grzyby i Szlaki
 
-<p class="hero">Naucz się grzybobrania.<br>Zachowaj swoje miejsca.</p>
+<p class="hero">Mniej wypraw na próżno.<br>Wracaj na swoje miejsca.</p>
 
-<p class="lead"><b>Poradnik, by dobrze zacząć, notes, by niczego nie zapomnieć.</b> SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. <b>Stworzony z myślą o Francji</b>, na iPhonie i Androidzie, także bez sieci.</p>
+<p class="lead"><b>Terenowy notes grzybiarza.</b> SnapSpot uczy Cię szukać i rozpoznawać grzyby, a potem zapamiętuje Twoje najlepsze miejsca i prowadzi Cię do nich z powrotem, nawet z nadgarstka. <b>Stworzony z myślą o Francji</b>, na iPhonie i Androidzie, także bez sieci, bez konta i bez abonamentu.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-pl.svg" alt="Pobierz z App Store"></a>
@@ -28,7 +28,7 @@ title: "SnapSpot: Grzyby i Szlaki"
 
 <p class="caption">Powrót do dawnego miejsca w rzeczywistości rozszerzonej: sonar rozchodzi się po ziemi w rzeczywistej wielkości strefy.</p>
 
-## Naucz się zbierać bez ryzyka
+## Naucz się zbierać ostrożnie
 
 **Poradnik grzybiarza** zaczyna od podstaw: gdzie i kiedy szukać, jak czytać las i złote zasady, by nigdy nie narażać się na niebezpieczeństwo. **96 gatunków, które warto znać**, od „łatwy” do „z ekspertem”, każdy z trzema cechami do rozpoznania, siedliskiem, sezonem i sobowtórami obok siebie. **Gatunki niebezpieczne** mają własny rozdział, z pomyłkami, które powodują najwięcej wypadków.
 
@@ -44,7 +44,7 @@ Potem sprawdź się: **ponad 500 pytań** quizu, pytanie dnia, jeśli chcesz, i 
 
 ## Wiedz, kiedy i dokąd iść
 
-Grzyby wracają rok po roku, w to samo miejsce i w tym samym okresie. SnapSpot mówi Ci, **czy to dobry moment**: wskaźnik warunków wzrostu oparty na opadach, wilgotności i temperaturze gleby, który AI telefonu wyjaśnia w kilku zdaniach. Utwórz **alert** dla ulubionych miejsc: w piątek rano biuletyn powie Ci, gdzie w weekend warunki będą sprzyjające, a gdy nie ma na co liczyć, nic nie przychodzi. A gdy się wahasz, **„Dokąd iść?”** wskazuje najbardziej obiecujące z Twoich miejsc.
+Grzyby wracają rok po roku, w to samo miejsce i w tym samym okresie. SnapSpot mówi Ci, **czy to sprzyjający okres**: wskaźnik warunków wzrostu oparty na opadach, wilgotności i temperaturze gleby, który AI telefonu wyjaśnia w kilku zdaniach. Utwórz **alert** dla ulubionych miejsc: w piątek rano biuletyn powie Ci, gdzie w weekend warunki będą sprzyjające, a gdy żadne miejsce nie zapowiada się dobrze, nic nie dostajesz. A gdy się wahasz, **„Dokąd iść?”** wskazuje najbardziej obiecujące z Twoich miejsc.
 
 Aby odkrywać nowe miejsca, **mapy IGN** (lasy, gatunki drzew, gleby, nachylenia, rzeźba terenu) pobierzesz przed wyjściem i odczytasz długim naciśnięciem. W **3D** rzeźba terenu rysuje się na Twoich oczach, a cień według godziny pokazuje chłodne stoki, gdzie gleba pozostaje wilgotna.
 
@@ -58,7 +58,7 @@ Aby odkrywać nowe miejsca, **mapy IGN** (lasy, gatunki drzew, gleby, nachylenia
 
 ## Rozpoznawaj w środku lasu, bez sieci
 
-**Model stworzony dla grzybów**, wytrenowany na tysiącach zdjęć gatunków z Francji, działa bezpośrednio w telefonie, nawet w trybie samolotowym. Wyceluj aparat: aplikacja proponuje najbardziej prawdopodobne gatunki, **sygnalizuje niebezpieczne sobowtóry** i tworzy miejsce. Nigdy nie mówi, że grzyb jest jadalny: daje wskazówki i cechy do sprawdzenia, a potem oddajesz zbiór do weryfikacji.
+**Model stworzony dla grzybów**, wytrenowany na tysiącach zdjęć gatunków z Francji, działa bezpośrednio w telefonie, nawet w trybie samolotowym. Wyceluj aparat: aplikacja proponuje najbardziej prawdopodobne gatunki, **sygnalizuje niebezpieczne sobowtóry** i tworzy miejsce. Nigdy nie mówi, czy Twój grzyb jest jadalny: pokazuje klasyfikację jadalności przypuszczanego gatunku, który może być błędny. Daje wskazówki i cechy do sprawdzenia, a potem oddajesz zbiór do weryfikacji.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -173,7 +173,7 @@ Nie, nigdy. Rozpoznawanie jest orientacyjne i może się mylić: aplikacja propo
 <details markdown="1">
 <summary>Czy moje miejsca są udostępniane lub widoczne dla innych?</summary>
 
-Nie. Nie ma konta ani serwera SnapSpot: Twoje zdjęcia i miejsca zostają w telefonie. Kontaktowane są tylko publiczne usługi map i pogody, bez Twoich zdjęć i miejsc. Szczegóły w [polityce prywatności](privacy).
+Nie. Nie ma konta ani serwera SnapSpot: Twoje zdjęcia i miejsca zostają w telefonie. Usługi map i pogody otrzymują pozycję, dla pogody zaokrągloną do około 1 km, nigdy Twoje zdjęcia ani listę miejsc. Szczegóły w [polityce prywatności](privacy).
 </details>
 
 <details markdown="1">

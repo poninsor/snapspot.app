@@ -54,7 +54,7 @@ Każdy rozdział prowadzi wprost do odpowiedniej funkcji aplikacji, a towarzystw
 
 ### Bezpieczeństwo, przed i po zbiorach
 
-- **Nigdy werdykt**: aplikacja nigdy nie mówi, że grzyb jest jadalny. Proponuje wskazówki i uczy, jak je sprawdzić; weryfikacja pozostaje ludzka (niektórzy farmaceuci, towarzystwa mykologiczne).
+- **Nigdy werdykt**: aplikacja nigdy nie mówi, czy Twój grzyb jest jadalny. Pokazuje klasyfikację przypuszczanego gatunku, proponuje wskazówki i uczy, jak je sprawdzić; weryfikacja pozostaje ludzka (niektórzy farmaceuci, towarzystwa mykologiczne).
 - **Karta posiłku**: przed gotowaniem zanotuj godzinę, osoby przy stole, ilości i zdjęcia grzybów. W razie złego samopoczucia pomoże to specjaliście, który Ci odpowie. Ostatnie karty pozostają dostępne.
 - **Karta awaryjna**: co robić w razie złego samopoczucia, z numerami alarmowymi i ośrodkami toksykologicznymi, dostępna offline.
 - **Przed wyjściem**: lista „Gotowy do lasu?” i przypomnienie zasad zbierania (las publiczny czy prywatny, przepisy lokalne).
@@ -93,6 +93,8 @@ Przycisk **3D** zmienia mapę w rzeźbę terenu bez zmiany ekranu: pojawiają si
 </div>
 
 ### Wskaźnik warunków wzrostu
+
+[Co indeks potrafi, a czego nie](growth-index)
 
 SnapSpot analizuje pogodę z ostatnich i nadchodzących dni w wybranym miejscu: opady, wilgotność i temperaturę gleby, sezon, siedlisko. Wylicza z tego **wskaźnik warunków wzrostu** w skali do 100, rozłożony na cztery kryteria (otrzymana woda, moment opadów, wilgotność gleby, temperatura gleby), z premiami i karami za miejsce.
 

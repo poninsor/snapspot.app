@@ -54,7 +54,7 @@ Elk hoofdstuk leidt rechtstreeks naar de bijbehorende functie van de app, en myc
 
 ### Veiligheid, voor en na het plukken
 
-- **Nooit een oordeel**: de app zegt nooit dat een paddenstoel eetbaar is. Hij stelt aanwijzingen voor en leert je ze te controleren; de controle blijft menselijk (sommige apothekers, mycologische verenigingen).
+- **Nooit een oordeel**: de app zegt nooit of jouw paddenstoel eetbaar is. Hij toont de klasse van de vermoede soort, stelt aanwijzingen voor en leert je ze te controleren; de controle blijft menselijk (sommige apothekers, mycologische verenigingen).
 - **Maaltijdkaart**: noteer vóór het koken het tijdstip, de tafelgenoten, de hoeveelheden en foto's van de paddenstoelen. Word je onwel, dan helpt het de hulpverlener die je te woord staat. Je laatste kaarten blijven beschikbaar.
 - **Noodfiche**: wat te doen als je onwel wordt, met noodnummers en vergiftigingencentra, offline beschikbaar.
 - **Vóór vertrek**: een lijst ‘Klaar voor het bos?’ en een herinnering aan de plukregels (openbaar of privébos, lokale verordeningen).
@@ -93,6 +93,8 @@ De knop **3D** zet de kaart om in reliëf zonder van scherm te wisselen: dalen, 
 </div>
 
 ### De groei-index
+
+[Wat de index kan en wat niet](growth-index)
 
 SnapSpot analyseert het weer van de afgelopen en komende dagen op de gekozen plek: regen, bodemvochtigheid en -temperatuur, seizoen, leefgebied. Daaruit volgt een **groei-index** op 100, opgesplitst in vier criteria (ontvangen water, moment van de regen, bodemvochtigheid, bodemtemperatuur), met de bonussen en minpunten van de plek.
 

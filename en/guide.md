@@ -54,7 +54,7 @@ Each chapter links straight to the matching feature of the app, and mycological 
 
 ### Safety, before and after foraging
 
-- **Never a verdict**: the app never says a mushroom is edible. It suggests leads and teaches you to check them; the final check stays human (some pharmacists, mycological societies).
+- **Never a verdict**: the app never says whether your mushroom is edible. It shows the rating of the suggested species, suggests leads and teaches you to check them; the final check stays human (some pharmacists, mycological societies).
 - **Meal sheet**: before cooking, note the time, the diners, the quantities and photos of the mushrooms. If someone feels unwell, it helps the professional who answers you. Your latest sheets remain available.
 - **Emergency sheet**: what to do if you feel unwell, with emergency numbers and poison control centres, available offline.
 - **Before you leave**: a “Ready for the forest?” checklist, and a reminder of the foraging rules (public or private forest, local bylaws).
@@ -93,6 +93,8 @@ The **3D** button turns the map into relief without changing screen: valleys, ho
 </div>
 
 ### The growth-conditions index
+
+[What the index can do, and what it cannot](growth-index)
 
 SnapSpot analyses the weather of the past and coming days at the chosen place: rain, soil moisture and temperature, season, habitat. It derives a **growth-conditions index** out of 100, broken down into four criteria (water received, timing of the rain, soil moisture, soil temperature), with the bonuses and penalties of the place.
 

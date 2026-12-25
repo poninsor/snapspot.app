@@ -7,9 +7,9 @@ title: "SnapSpot: Cogumelos e Trilhos"
 
 # <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Cogumelos e Trilhos
 
-<p class="hero">Aprenda a apanhar cogumelos.<br>Guarde os seus cantinhos.</p>
+<p class="hero">Menos saídas em vão.<br>Reencontre os seus cantinhos.</p>
 
-<p class="lead"><b>O guia para começar bem, o caderno para não esquecer nada.</b> O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. <b>Pensado para França</b>, no iPhone e no Android, mesmo sem rede.</p>
+<p class="lead"><b>O caderno de campo do apanhador de cogumelos.</b> O SnapSpot ensina-o a procurar e a reconhecer cogumelos, depois guarda os seus melhores cantinhos e leva-o de volta até eles, até a partir do pulso. <b>Pensado para França</b>, no iPhone e no Android, mesmo sem rede, sem conta nem subscrição.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-pt.svg" alt="Transferir na App Store"></a>
@@ -28,7 +28,7 @@ title: "SnapSpot: Cogumelos e Trilhos"
 
 <p class="caption">Reencontrar um antigo spot em realidade aumentada: o sonar alarga-se no chão, ao tamanho real da zona.</p>
 
-## Aprenda a apanhar sem perigo
+## Aprenda a apanhar com prudência
 
 O **guia do apanhador** começa do início: onde e quando procurar, como ler uma floresta, e as regras de ouro para nunca se pôr em perigo. **96 espécies a conhecer**, de «fácil» a «com um especialista», cada uma com três verificações para a reconhecer, o seu habitat, a sua época e as suas sósias lado a lado. As **espécies perigosas** têm um capítulo próprio, com as confusões que causam mais acidentes.
 
@@ -44,7 +44,7 @@ Depois teste-se: **mais de 500 perguntas** de quiz, uma pergunta do dia se quise
 
 ## Saiba quando e onde ir
 
-Os cogumelos voltam ano após ano, no mesmo sítio e na mesma época. O SnapSpot diz-lhe **se é o momento certo**: um índice de condições de crescimento baseado na chuva, na humidade e na temperatura do solo, que a IA do telemóvel explica em poucas frases. Crie um **alerta** para os seus locais preferidos: na sexta-feira de manhã, um boletim diz-lhe onde as condições vão ser favoráveis no fim de semana, e não chega nada se não houver nada a esperar. E quando hesitar, **«Para onde ir?»** indica o mais promissor dos seus cantinhos.
+Os cogumelos voltam ano após ano, no mesmo sítio e na mesma época. O SnapSpot diz-lhe **se a época é favorável**: um índice de condições de crescimento baseado na chuva, na humidade e na temperatura do solo, que a IA do telemóvel explica em poucas frases. Crie um **alerta** para os seus locais preferidos: na sexta-feira de manhã, um boletim diz-lhe onde as condições vão ser favoráveis no fim de semana, e não recebe nada quando nenhum local se anuncia favorável. E quando hesitar, **«Para onde ir?»** indica o mais promissor dos seus cantinhos.
 
 Para descobrir novos cantinhos, os **mapas do IGN** (florestas, espécies de árvores, solos, declives, relevo) descarregam-se antes de sair e leem-se com um toque prolongado. Em **3D**, o relevo desenha-se diante dos seus olhos, e a sombra conforme a hora mostra as encostas frescas onde o solo se mantém húmido.
 
@@ -58,7 +58,7 @@ Para descobrir novos cantinhos, os **mapas do IGN** (florestas, espécies de ár
 
 ## Identifique em plena floresta, sem rede
 
-Um **modelo feito para cogumelos**, treinado com milhares de fotografias de espécies de França, funciona diretamente no telemóvel, mesmo em modo de voo. Aponte a câmara: a app propõe as espécies mais prováveis, **assinala as sósias perigosas** e cria o spot. Nunca lhe diz que um cogumelo é comestível: dá-lhe pistas e os critérios a verificar, e depois mande verificar a sua apanha.
+Um **modelo feito para cogumelos**, treinado com milhares de fotografias de espécies de França, funciona diretamente no telemóvel, mesmo em modo de voo. Aponte a câmara: a app propõe as espécies mais prováveis, **assinala as sósias perigosas** e cria o spot. Nunca diz se o seu cogumelo é comestível: mostra a classificação de comestibilidade da espécie proposta, que pode estar errada. Dá-lhe pistas e os critérios a verificar, e depois mande verificar a sua apanha.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -173,7 +173,7 @@ Não, nunca. A identificação é indicativa e pode enganar-se: a app propõe v�
 <details markdown="1">
 <summary>Os meus cantinhos são partilhados ou visíveis por outros?</summary>
 
-Não. Não há conta nem servidor SnapSpot: as suas fotos e os seus spots ficam no seu telemóvel. Só são contactados serviços públicos de mapas e de meteorologia, sem as suas fotos nem os seus spots. Detalhes na [política de privacidade](privacy).
+Não. Não há conta nem servidor SnapSpot: as suas fotos e os seus spots ficam no seu telemóvel. Os serviços de mapas e de meteorologia recebem uma posição, arredondada a cerca de 1 km para a meteorologia, nunca as suas fotos nem a lista dos seus spots. Detalhes na [política de privacidade](privacy).
 </details>
 
 <details markdown="1">

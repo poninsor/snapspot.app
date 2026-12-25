@@ -1,0 +1,23 @@
+{
+ "title": "Der Wachstumsindex",
+ "h1": "Was der Index kann und was nicht",
+ "intro": "SnapSpot gibt einem Ort einen **Wachstumsindex** von 0 bis 100. Er ist nur ein Anhaltspunkt. Hier steht, was wir gemessen haben, ohne Beschönigung.",
+ "h_how": "So wird er berechnet",
+ "how": "Auf dem Telefon, aus den Wetterdaten von Open-Meteo (gefallener Regen, Tage seit dem Regen, Bodenfeuchte und Bodentemperatur), dann angepasst an die Saison der Art, den Wald und den Boden des Ortes.",
+ "h_can": "Was er kann",
+ "can_period": "**Eine günstige Zeit erkennen.** Von Juli bis November erhält ein Tag, an dem wirklich ein Pilz gefunden wurde, in 68 von 100 Fällen einen höheren Wert als ein zufälliger Tag. Nur mit der Saison: 60. Münzwurf: 50.",
+ "can_off": "**Außerhalb der Saison zurückhaltend bleiben.** Im Januar erscheint „Sehr günstig“ fast nie.",
+ "h_cannot": "Was er nicht kann",
+ "no_day": "**Den richtigen Tag bestimmen.** Zwischen den Tagen desselben Monats ist er kaum besser als der Zufall: 55 von 100.",
+ "no_promise": "**Einen Pilz versprechen.** Er sieht weder das Myzel noch die Hanglage noch die Sammler, die vor Ihnen da waren.",
+ "no_far": "**Weit vorausschauen.** Nach einer Woche ist die Wettervorhersage wenig verlässlich.",
+ "h_often": "Wie oft er „Sehr günstig“ meldet",
+ "often": "Anteil der Tage mit „Sehr günstig“ für die Arten des Augenblicks, Monat für Monat (fünf Wälder, 2023 bis 2026):",
+ "alerts": "Die Standardmeldung wird an 38 % der Freitage ausgelöst (etwa 20-mal im Jahr). Nur für den Steinpilz: 9 % (etwa 5-mal im Jahr).",
+ "h_method": "Methode und Grenzen",
+ "method": "586 Pilzbeobachtungen in Frankreich seit 2021 ([GBIF](https://www.gbif.org/), fünf der 26 Artenprofile), verglichen mit anderen Tagen am selben Ort anhand der archivierten Wetterdaten von [Open-Meteo](https://open-meteo.com/).",
+ "limits": "Archivdaten ersetzen die aktuelle Vorhersage, die Beobachtungen stammen vor allem vom Wochenende, und ein an einem Tag gefundener Pilz ist in den Tagen davor gewachsen.",
+ "desc": "Was der Wachstumsindex von SnapSpot kann und was nicht: Zahlen und Methode.",
+ "link": "Was der Index kann und was nicht",
+ "table": "| Jan. | Feb. | März | Apr. | Mai | Juni |\n|---|---|---|---|---|---|\n| 0 % | 5 % | 43 % | 27 % | 22 % | 17 % |\n\n| Juli | Aug. | Sept. | Okt. | Nov. | Dez. |\n|---|---|---|---|---|---|\n| 17 % | 18 % | 40 % | 56 % | 62 % | 51 % |"
+}

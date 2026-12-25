@@ -66,7 +66,8 @@ Apprenti, Confirmé, Expert.
 
 ### Sécurité, avant et après la cueillette
 
-- **Jamais de verdict** : l'app ne dit jamais qu'un champignon se mange. Elle propose des pistes et vous apprend à
+- **Jamais de verdict** : l'app ne dit jamais si votre champignon se mange. Elle affiche le classement de l'espèce
+  pressentie, propose des pistes et vous apprend à
   les vérifier ; la validation reste humaine (certains pharmaciens, sociétés de mycologie).
 - **Fiche du repas** : avant de cuisiner, notez l'heure, les convives, les quantités et les photos des champignons.
   En cas de malaise, elle aide le professionnel qui vous répond. Les dernières fiches restent consultables.
@@ -114,6 +115,8 @@ cueillettes, vos zones et vos parcours posés sur le terrain. Inclinez et tourne
 </div>
 
 ### L'indice de conditions de pousse
+
+[Ce que l'indice sait faire, et ce qu'il ne sait pas faire](indice)
 
 SnapSpot analyse la météo des jours passés et à venir à l'endroit choisi : pluie, humidité et température du sol,
 saison, milieu. Il en tire un **indice de conditions de pousse** sur 100, détaillé en quatre critères (eau reçue,

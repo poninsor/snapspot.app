@@ -7,7 +7,7 @@ title: Privacy policy
 
 # SnapSpot privacy policy
 
-*Last updated: 17 December 2026*
+*Last updated: 25 December 2026*
 
 SnapSpot, for iPhone and Android, is developed by Ponin Sor (“we”). This page explains which data the app uses, where it stays and which services it contacts.
 
@@ -15,7 +15,7 @@ SnapSpot, for iPhone and Android, is developed by Ponin Sor (“we”). This pag
 
 - **We collect no data**: no account, no advertising, no tracking, no usage statistics.
 - Your photos, spots, walks, markers and species sheets stay **on your phone**. We have no server.
-- For some features (maps, weather), the app queries public services, but never sends them your photos.
+- For some features (maps, weather), the app queries outside services, which receive the position asked about, never your photos.
 
 ## On your phone
 
@@ -45,7 +45,7 @@ Models are downloaded over Wi-Fi by default.
 As with any web page, these services see your IP address and the request; they receive nothing else.
 
 - **IGN – Géoplateforme** (data.geopf.fr): maps, aerial photos, forests, land registry, geology, slopes, elevation data for the 3D map. It also receives the position of the point you touch (“Here” sheet), those of a route if you choose to follow trails, and points of a hike's track when its altitude is missing. On Android, it also handles address search and gives place names. Hike search itself happens in the app, without a network.
-- **Open-Meteo** (open-meteo.com): weather for the last 14 days and forecast, for the “Here” sheet, a harvest's details, growth alerts, “Where to go?” and “My ideal conditions” (the weather of the 14 days before each outing, requested only once). It receives the position rounded to about 1 km (and the harvest date); for alerts, the request may happen in the background.
+- **Open-Meteo** (open-meteo.com): weather of the previous days (14 days, up to 60 for the charts) and forecast, for the “Here” sheet, a harvest's details, growth alerts, “Where to go?” and “My ideal conditions” (the weather of the 14 days before each outing, requested only once). It receives the position rounded to about 1 km (and the harvest date); for alerts, the request may happen in the background.
 - **Apple Maps** (iPhone): base maps, address search and place names for your photos and walks, under Apple's privacy policy.
 - **OpenStreetMap, OpenTopoMap**: only if you choose these base maps.
 - **GitHub, Hugging Face**: download, at your request, of an AI model or of the species gallery photos. No app data is sent.

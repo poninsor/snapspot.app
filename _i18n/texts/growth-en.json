@@ -1,0 +1,23 @@
+{
+ "title": "The growth index",
+ "h1": "What the index can do, and what it cannot",
+ "intro": "SnapSpot gives a place a **growth index** out of 100. It is only a guide. Here is what we measured, without embellishment.",
+ "h_how": "How it is calculated",
+ "how": "On the phone, from Open-Meteo weather (rain received, days since the rain, soil moisture and temperature), then adjusted for the species' season, the forest and the soil of the place.",
+ "h_can": "What it can do",
+ "can_period": "**Recognise a good period.** From July to November, a day when a mushroom was actually found scores higher than a random day in 68 cases out of 100. Season alone: 60. Coin toss: 50.",
+ "can_off": "**Stay cautious out of season.** In January, “Very favourable” almost never appears.",
+ "h_cannot": "What it cannot do",
+ "no_day": "**Pick the right day.** Between days of the same month, it does barely better than chance: 55 out of 100.",
+ "no_promise": "**Promise you a mushroom.** It sees neither the mycelium, nor the slope's exposure, nor the foragers who came before you.",
+ "no_far": "**See far ahead.** Beyond a week, the weather forecast is not very reliable.",
+ "h_often": "How often it says “Very favourable”",
+ "often": "Share of “Very favourable” days for the species of the moment, month by month (five forests, 2023 to 2026):",
+ "alerts": "The default alert fires on 38 % of Fridays (about 20 times a year). For the penny bun alone: 9 % (about 5 times a year).",
+ "h_method": "Method and limits",
+ "method": "586 mushroom observations in France since 2021 ([GBIF](https://www.gbif.org/), five of the 26 species profiles), compared with other days at the same place using archived [Open-Meteo](https://open-meteo.com/) weather.",
+ "limits": "Archives stand in for the live forecast, observations mostly come from weekends, and a mushroom found on one day grew in the days before.",
+ "desc": "What SnapSpot's growth index can and cannot do: figures and method.",
+ "link": "What the index can do, and what it cannot",
+ "table": "| Jan | Feb | Mar | Apr | May | Jun |\n|---|---|---|---|---|---|\n| 0 % | 5 % | 43 % | 27 % | 22 % | 17 % |\n\n| Jul | Aug | Sep | Oct | Nov | Dec |\n|---|---|---|---|---|---|\n| 17 % | 18 % | 40 % | 56 % | 62 % | 51 % |"
+}

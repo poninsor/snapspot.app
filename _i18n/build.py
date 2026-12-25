@@ -10,7 +10,8 @@ CODES = {"en": "en", "de": "de", "es": "es", "it": "it", "pt": "pt-PT", "nl": "n
 PAGES = (("index.tpl", "index.md", "{lang}.json"),
          ("guide.tpl", "guide.md", "{lang}.json"),
          ("privacy.tpl", "privacy.md", "privacy-{lang}.json"),
-         ("support.tpl", "support.md", "support-{lang}.json"))
+         ("support.tpl", "support.md", "support-{lang}.json"),
+         ("growth.tpl", "growth-index.md", "growth-{lang}.json"))
 
 for lang in sys.argv[1:] or CODES:
     for tpl, out, texts in PAGES:

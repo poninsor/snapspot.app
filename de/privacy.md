@@ -7,7 +7,7 @@ title: Datenschutzerklärung
 
 # Datenschutzerklärung von SnapSpot
 
-*Letzte Aktualisierung: 17. Dezember 2026*
+*Letzte Aktualisierung: 25. Dezember 2026*
 
 SnapSpot für iPhone und Android wird von Ponin Sor („wir“) entwickelt. Diese Seite erklärt, welche Daten die App nutzt, wo sie bleiben und welche Dienste sie kontaktiert.
 
@@ -15,7 +15,7 @@ SnapSpot für iPhone und Android wird von Ponin Sor („wir“) entwickelt. Dies
 
 - **Wir erheben keine Daten**: kein Konto, keine Werbung, kein Tracking, keine Nutzungsstatistiken.
 - Ihre Fotos, Spots, Touren, Markierungen und Artensteckbriefe bleiben **auf Ihrem Telefon**. Wir haben keinen Server.
-- Für einige Funktionen (Karten, Wetter) fragt die App öffentliche Dienste ab, schickt ihnen aber nie Ihre Fotos.
+- Für einige Funktionen (Karten, Wetter) fragt die App externe Dienste ab; sie erhalten die angefragte Position, nie Ihre Fotos.
 
 ## Auf Ihrem Telefon
 
@@ -45,7 +45,7 @@ Modelle werden standardmäßig über WLAN heruntergeladen.
 Wie bei jeder Webseite sehen diese Dienste Ihre IP-Adresse und die Anfrage; sonst erhalten sie nichts.
 
 - **IGN – Géoplateforme** (data.geopf.fr): Karten, Luftbilder, Wälder, Kataster, Geologie, Hangneigung, Höhendaten der 3D-Karte. Der Dienst erhält auch die Position des berührten Punkts (Blatt „Hier“), die Positionen einer Route, wenn Sie über Wege gehen möchten, und Punkte der Strecke einer Wanderung, deren Höhe fehlt. Unter Android beantwortet er auch die Adresssuche und liefert Ortsnamen. Die Wandersuche selbst erfolgt in der App, ohne Netz.
-- **Open-Meteo** (open-meteo.com): Wetter der letzten 14 Tage und Vorhersage, für das Blatt „Hier“, die Details eines Funds, die Wachstumsalarme, „Wohin?“ und „Meine idealen Bedingungen“ (das Wetter der 14 Tage vor jedem Ausflug, nur einmal abgefragt). Der Dienst erhält die auf etwa 1 km gerundete Position (und das Funddatum); für die Alarme kann die Anfrage im Hintergrund erfolgen.
+- **Open-Meteo** (open-meteo.com): Wetter der vergangenen Tage (14 Tage, bis zu 60 für die Diagramme) und Vorhersage, für das Blatt „Hier“, die Details eines Funds, die Wachstumsalarme, „Wohin?“ und „Meine idealen Bedingungen“ (das Wetter der 14 Tage vor jedem Ausflug, nur einmal abgefragt). Der Dienst erhält die auf etwa 1 km gerundete Position (und das Funddatum); für die Alarme kann die Anfrage im Hintergrund erfolgen.
 - **Apple Karten** (iPhone): Kartengrundlagen, Adresssuche und Ortsnamen Ihrer Fotos und Touren, gemäß der Datenschutzrichtlinie von Apple.
 - **OpenStreetMap, OpenTopoMap**: nur, wenn Sie diese Kartengrundlagen wählen.
 - **GitHub, Hugging Face**: Download eines KI-Modells oder der Fotos der Artengalerie, auf Ihren Wunsch. Es werden keine App-Daten gesendet.

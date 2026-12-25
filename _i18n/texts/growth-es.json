@@ -1,0 +1,23 @@
+{
+ "title": "El índice de crecimiento",
+ "h1": "Lo que el índice sabe hacer y lo que no",
+ "intro": "SnapSpot da a un lugar un **índice de crecimiento** sobre 100. Es orientativo. Esto es lo que hemos medido, sin adornos.",
+ "h_how": "Cómo se calcula",
+ "how": "En el teléfono, a partir del tiempo de Open-Meteo (lluvia caída, días desde la lluvia, humedad y temperatura del suelo), corregido por la temporada de la especie, el bosque y el suelo del lugar.",
+ "h_can": "Lo que sabe hacer",
+ "can_period": "**Reconocer una buena época.** De julio a noviembre, un día en que de verdad se encontró una seta obtiene un índice más alto que un día al azar en 68 de cada 100 casos. Solo con la temporada: 60. A cara o cruz: 50.",
+ "can_off": "**Ser prudente fuera de temporada.** En enero, «Muy favorable» casi nunca aparece.",
+ "h_cannot": "Lo que no sabe hacer",
+ "no_day": "**Señalar el día exacto.** Entre los días de un mismo mes apenas supera al azar: 55 sobre 100.",
+ "no_promise": "**Prometerte una seta.** No ve el micelio, ni la orientación del terreno, ni a quienes recogieron antes que tú.",
+ "no_far": "**Ver lejos.** Más allá de una semana, la previsión del tiempo es poco fiable.",
+ "h_often": "Cuántas veces dice «Muy favorable»",
+ "often": "Proporción de días «Muy favorable» para las especies del momento, mes a mes (cinco bosques, 2023 a 2026):",
+ "alerts": "La alerta por defecto salta el 38 % de los viernes (unas 20 veces al año). Solo para el boleto comestible: 9 % (unas 5 veces al año).",
+ "h_method": "Método y límites",
+ "method": "586 observaciones de setas en Francia desde 2021 ([GBIF](https://www.gbif.org/), cinco de los 26 perfiles de especies), comparadas con otros días en el mismo lugar con el tiempo archivado de [Open-Meteo](https://open-meteo.com/).",
+ "limits": "Los archivos sustituyen a la previsión del momento, las observaciones son sobre todo de fin de semana y una seta hallada un día creció los días anteriores.",
+ "desc": "Lo que sabe y lo que no sabe hacer el índice de crecimiento de SnapSpot: cifras y método.",
+ "link": "Lo que el índice sabe hacer y lo que no",
+ "table": "| Ene | Feb | Mar | Abr | May | Jun |\n|---|---|---|---|---|---|\n| 0 % | 5 % | 43 % | 27 % | 22 % | 17 % |\n\n| Jul | Ago | Sep | Oct | Nov | Dic |\n|---|---|---|---|---|---|\n| 17 % | 18 % | 40 % | 56 % | 62 % | 51 % |"
+}

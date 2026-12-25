@@ -54,7 +54,7 @@ Cada capítulo lleva directamente a la función de la app correspondiente, y se 
 
 ### Seguridad, antes y después de recolectar
 
-- **Nunca un veredicto**: la app nunca dice que una seta se puede comer. Propone pistas y te enseña a comprobarlas; la validación sigue siendo humana (algunos farmacéuticos, sociedades micológicas).
+- **Nunca un veredicto**: la app nunca dice si tu seta se puede comer. Muestra la clasificación de la especie propuesta, propone pistas y te enseña a comprobarlas; la validación sigue siendo humana (algunos farmacéuticos, sociedades micológicas).
 - **Ficha de la comida**: antes de cocinar, anota la hora, los comensales, las cantidades y fotos de las setas. Si alguien se encuentra mal, ayuda al profesional que te atiende. Las últimas fichas siguen disponibles.
 - **Ficha de urgencia**: qué hacer en caso de malestar, con los números de emergencia y los centros de toxicología, disponible sin conexión.
 - **Antes de salir**: una lista «¿Listo para el bosque?» y un recordatorio de las normas de recolección (bosque público o privado, normativas locales).
@@ -93,6 +93,8 @@ El botón **3D** pasa el mapa a relieve sin cambiar de pantalla: aparecen valles
 </div>
 
 ### El índice de condiciones de crecimiento
+
+[Lo que el índice sabe hacer y lo que no](growth-index)
 
 SnapSpot analiza el tiempo de los días pasados y venideros en el lugar elegido: lluvia, humedad y temperatura del suelo, temporada, hábitat. De ahí obtiene un **índice de condiciones de crecimiento** sobre 100, desglosado en cuatro criterios (agua recibida, momento de la lluvia, humedad del suelo, temperatura del suelo), con las bonificaciones y penalizaciones del lugar.
 

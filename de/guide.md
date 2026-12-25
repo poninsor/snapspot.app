@@ -54,7 +54,7 @@ Jedes Kapitel führt direkt zur passenden Funktion der App, und mykologische Ver
 
 ### Sicherheit, vor und nach dem Sammeln
 
-- **Nie ein Urteil**: Die App sagt nie, dass ein Pilz essbar ist. Sie schlägt Hinweise vor und bringt Ihnen bei, sie zu prüfen; die Kontrolle bleibt menschlich (manche Apotheker, Pilzvereine).
+- **Nie ein Urteil**: Die App sagt nie, ob Ihr Pilz essbar ist. Sie zeigt die Einstufung der vermuteten Art, schlägt Hinweise vor und bringt Ihnen bei, sie zu prüfen; die Kontrolle bleibt menschlich (manche Apotheker, Pilzvereine).
 - **Merkblatt zur Mahlzeit**: Notieren Sie vor dem Kochen die Uhrzeit, die Personen am Tisch, die Mengen und Fotos der Pilze. Bei Unwohlsein hilft es der Fachkraft, die Ihnen antwortet. Die letzten Merkblätter bleiben abrufbar.
 - **Notfallblatt**: was bei Unwohlsein zu tun ist, mit Notrufnummern und Giftnotrufzentralen, offline verfügbar.
 - **Vor dem Aufbruch**: eine Liste „Bereit für den Wald?“ und eine Erinnerung an die Sammelregeln (öffentlicher oder privater Wald, örtliche Verordnungen).
@@ -93,6 +93,8 @@ Die Schaltfläche **3D** zeigt die Karte als Relief, ohne den Bildschirm zu wech
 </div>
 
 ### Der Wachstumsindex
+
+[Was der Index kann und was nicht](growth-index)
 
 SnapSpot analysiert das Wetter der vergangenen und kommenden Tage am gewählten Ort: Regen, Bodenfeuchte und Bodentemperatur, Saison, Lebensraum. Daraus ergibt sich ein **Wachstumsindex** von 0 bis 100, aufgeschlüsselt in vier Kriterien (erhaltenes Wasser, Zeitpunkt des Regens, Bodenfeuchte, Bodentemperatur), mit den Boni und Mali des Ortes.
 

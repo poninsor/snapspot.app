@@ -8,6 +8,7 @@ Non publié (Jekyll ignore les dossiers commençant par `_`).
 | `guide.tpl` | `{lang}/guide.md` | `texts/{lang}.json` | `guide.md` |
 | `privacy.tpl` | `{lang}/privacy.md` | `texts/privacy-{lang}.json` | `confidentialite.md` |
 | `support.tpl` | `{lang}/support.md` | `texts/support-{lang}.json` | `assistance.md` |
+| `growth.tpl` | `{lang}/growth-index.md` | `texts/growth-{lang}.json` | `indice.md` |
 
 Les gabarits contiennent des repères `{{clé}}` (plus `LANG` et `STORE`, remplis par le script). `build.py` s'arrête si
 une clé manque ; le texte alternatif des images reprend la légende sans balisage.

@@ -7,9 +7,9 @@ title: "SnapSpot: Mushrooms & Hikes"
 
 # <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Mushrooms & Hikes
 
-<p class="hero">Learn to forage.<br>Keep your spots.</p>
+<p class="hero">Fewer wasted outings.<br>Find your spots again.</p>
 
-<p class="lead"><b>The guide to get started, the notebook to forget nothing.</b> SnapSpot teaches you to search for and recognise mushrooms, then keeps your best spots and takes you back to them, even from your wrist. <b>Designed for France</b>, on iPhone and Android, even without a network.</p>
+<p class="lead"><b>The mushroom forager's field notebook.</b> SnapSpot teaches you to search for and recognise mushrooms, then keeps your best spots and takes you back to them, even from your wrist. <b>Designed for France</b>, on iPhone and Android, even without a network, with no account and no subscription.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-en.svg" alt="Download on the App Store"></a>
@@ -28,7 +28,7 @@ title: "SnapSpot: Mushrooms & Hikes"
 
 <p class="caption">Finding an old spot in augmented reality: the sonar spreads across the ground, at the real size of the area.</p>
 
-## Learn to forage safely
+## Learn to forage with care
 
 The **forager's guide** starts from scratch: where and when to look, how to read a forest, and the golden rules that keep you out of danger. **96 species to know**, from “easy” to “with an expert”, each with three checks to recognise it, its habitat, its season and its look-alikes side by side. **Dangerous species** have their own chapter, with the mix-ups that cause the most accidents.
 
@@ -44,7 +44,7 @@ Then test yourself: **more than 500 quiz questions**, a question of the day if y
 
 ## Know when and where to go
 
-Mushrooms come back year after year, in the same place and at the same time. SnapSpot tells you **whether it is the right moment**: a growth-condition index based on rain, soil moisture and soil temperature, explained in a few sentences by the phone's AI. Create an **alert** for your favourite places: on Friday morning, a bulletin tells you where conditions will be favourable this weekend, and nothing arrives if there is nothing to hope for. And when you hesitate, **“Where to go?”** picks the most promising of your spots.
+Mushrooms come back year after year, in the same place and at the same time. SnapSpot tells you **whether the period is favourable**: a growth-condition index based on rain, soil moisture and soil temperature, explained in a few sentences by the phone's AI. Create an **alert** for your favourite places: on Friday morning, a bulletin tells you where conditions will be favourable this weekend, and you receive nothing when no place looks favourable. And when you hesitate, **“Where to go?”** picks the most promising of your spots.
 
 To discover new spots, **IGN maps** (forests, tree species, soils, slopes, relief) can be downloaded before you leave and read with a long press. In **3D**, the relief takes shape before your eyes, and the shade by time of day shows the cool slopes where the soil stays moist.
 
@@ -58,7 +58,7 @@ To discover new spots, **IGN maps** (forests, tree species, soils, slopes, relie
 
 ## Identify deep in the forest, without a network
 
-A **model made for mushrooms**, trained on thousands of photos of French species, runs right on the phone, even in airplane mode. Aim the camera: the app suggests the most likely species, **flags dangerous look-alikes** and creates the spot. It never tells you a mushroom is edible: it gives you leads and the features to check, then you have your harvest checked.
+A **model made for mushrooms**, trained on thousands of photos of French species, runs right on the phone, even in airplane mode. Aim the camera: the app suggests the most likely species, **flags dangerous look-alikes** and creates the spot. It never says whether your mushroom is edible: it shows the edibility rating of the suggested species, which may be wrong. It gives you leads and the features to check, then you have your harvest checked.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -173,7 +173,7 @@ No, never. Identification is indicative and can be wrong: the app suggests sever
 <details markdown="1">
 <summary>Are my spots shared or visible to others?</summary>
 
-No. There is no SnapSpot account or server: your photos and spots stay on your phone. Only public map and weather services are contacted, without your photos or spots. Details in the [privacy policy](privacy).
+No. There is no SnapSpot account or server: your photos and spots stay on your phone. Map and weather services receive a position, rounded to about 1 km for the weather, never your photos or your list of spots. Details in the [privacy policy](privacy).
 </details>
 
 <details markdown="1">

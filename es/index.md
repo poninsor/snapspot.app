@@ -7,9 +7,9 @@ title: "SnapSpot: Setas y Rutas"
 
 # <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Setas y Rutas
 
-<p class="hero">Aprende a recolectar.<br>Guarda tus rincones.</p>
+<p class="hero">Menos salidas en balde.<br>Vuelve a tus rincones.</p>
 
-<p class="lead"><b>La guía para empezar bien, el cuaderno para no olvidar nada.</b> SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. <b>Pensado para Francia</b>, en iPhone y Android, incluso sin cobertura.</p>
+<p class="lead"><b>El cuaderno de campo del buscador de setas.</b> SnapSpot te enseña a buscar y reconocer setas, luego guarda tus mejores rincones y te lleva de vuelta a ellos, incluso desde la muñeca. <b>Pensado para Francia</b>, en iPhone y Android, incluso sin cobertura, sin cuenta ni suscripción.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-es.svg" alt="Descargar en el App Store"></a>
@@ -28,7 +28,7 @@ title: "SnapSpot: Setas y Rutas"
 
 <p class="caption">Volver a un antiguo spot en realidad aumentada: el sónar se extiende por el suelo, al tamaño real de la zona.</p>
 
-## Aprende a recolectar sin peligro
+## Aprende a recolectar con prudencia
 
 La **guía del recolector** empieza desde cero: dónde y cuándo buscar, cómo leer un bosque y las reglas de oro para no ponerte nunca en peligro. **96 especies que conviene conocer**, de «fácil» a «con un experto», cada una con tres gestos para reconocerla, su hábitat, su temporada y sus parecidas cara a cara. Las **especies peligrosas** tienen su propio capítulo, con las confusiones que causan más accidentes.
 
@@ -44,7 +44,7 @@ Luego ponte a prueba: **más de 500 preguntas** de quiz, una pregunta del día s
 
 ## Sabe cuándo y adónde ir
 
-Las setas vuelven año tras año, en el mismo lugar y en la misma época. SnapSpot te dice **si es el buen momento**: un índice de condiciones de crecimiento basado en la lluvia, la humedad y la temperatura del suelo, que la IA del teléfono explica en pocas frases. Crea una **alerta** para tus lugares favoritos: el viernes por la mañana, un boletín te dice dónde serán favorables las condiciones este fin de semana, y no llega nada si no hay nada que esperar. Y cuando dudes, **«¿Adónde ir?»** señala el más prometedor de tus rincones.
+Las setas vuelven año tras año, en el mismo lugar y en la misma época. SnapSpot te dice **si la época es favorable**: un índice de condiciones de crecimiento basado en la lluvia, la humedad y la temperatura del suelo, que la IA del teléfono explica en pocas frases. Crea una **alerta** para tus lugares favoritos: el viernes por la mañana, un boletín te dice dónde serán favorables las condiciones este fin de semana, y no recibes nada cuando ningún lugar se anuncia favorable. Y cuando dudes, **«¿Adónde ir?»** señala el más prometedor de tus rincones.
 
 Para descubrir rincones nuevos, los **mapas del IGN** (bosques, especies de árboles, suelos, pendientes, relieve) se descargan antes de salir y se leen con una pulsación larga. En **3D**, el relieve se dibuja ante tus ojos, y la sombra según la hora muestra las laderas frescas donde el suelo conserva la humedad.
 
@@ -58,7 +58,7 @@ Para descubrir rincones nuevos, los **mapas del IGN** (bosques, especies de árb
 
 ## Identifica en pleno bosque, sin red
 
-Un **modelo hecho para las setas**, entrenado con miles de fotos de especies de Francia, funciona directamente en el teléfono, incluso en modo avión. Apunta con la cámara: la app propone las especies más probables, **señala los parecidos peligrosos** y crea el spot. Nunca te dice que una seta se puede comer: te da pistas y los criterios que comprobar, y luego haces validar tu recolección.
+Un **modelo hecho para las setas**, entrenado con miles de fotos de especies de Francia, funciona directamente en el teléfono, incluso en modo avión. Apunta con la cámara: la app propone las especies más probables, **señala los parecidos peligrosos** y crea el spot. Nunca dice si tu seta se puede comer: muestra la clasificación de comestibilidad de la especie propuesta, que puede ser errónea. Te da pistas y los criterios que comprobar, y luego haces validar tu recolección.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -173,7 +173,7 @@ No, nunca. La identificación es orientativa y puede equivocarse: la app propone
 <details markdown="1">
 <summary>¿Se comparten mis rincones o los ven otros?</summary>
 
-No. No hay cuenta ni servidor de SnapSpot: tus fotos y tus spots se quedan en tu teléfono. Solo se contactan servicios públicos de mapas y de tiempo, sin tus fotos ni tus spots. Detalles en la [política de privacidad](privacy).
+No. No hay cuenta ni servidor de SnapSpot: tus fotos y tus spots se quedan en tu teléfono. Los servicios de mapas y de tiempo reciben una posición, redondeada a 1 km aproximadamente para el tiempo, nunca tus fotos ni la lista de tus spots. Detalles en la [política de privacidad](privacy).
 </details>
 
 <details markdown="1">

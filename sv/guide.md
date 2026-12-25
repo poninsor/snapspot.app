@@ -54,7 +54,7 @@ Varje kapitel leder direkt till motsvarande funktion i appen, och mykologiska f�
 
 ### Säkerhet, före och efter plockningen
 
-- **Aldrig en dom**: appen säger aldrig att en svamp är ätlig. Den föreslår ledtrådar och lär dig kontrollera dem; kontrollen förblir mänsklig (vissa apotekare, svampkonsulenter, mykologiska föreningar).
+- **Aldrig en dom**: appen säger aldrig om din svamp är ätlig. Den visar klassen för den föreslagna arten, föreslår ledtrådar och lär dig kontrollera dem; kontrollen förblir mänsklig (vissa apotekare, svampkonsulenter, mykologiska föreningar).
 - **Måltidsblad**: anteckna före matlagningen tid, vilka som äter, mängder och foton av svamparna. Vid illamående hjälper det den som svarar dig i vården. Dina senaste blad finns kvar.
 - **Nödbladet**: vad du gör vid illamående, med nödnummer och giftinformationscentraler, tillgängligt offline.
 - **Före avfärd**: en lista ”Redo för skogen?” och en påminnelse om reglerna för plockning (allmän eller privat skog, lokala föreskrifter).
@@ -93,6 +93,8 @@ Knappen **3D** visar kartan i terräng utan att byta skärm: dalar, sänkor och 
 </div>
 
 ### Tillväxtindexet
+
+[Vad indexet kan och inte kan](growth-index)
 
 SnapSpot analyserar vädret de senaste och kommande dagarna på den valda platsen: regn, markfuktighet och marktemperatur, säsong, livsmiljö. Ur det får den ett **tillväxtindex** av 100, uppdelat i fyra kriterier (mottaget vatten, regnets tidpunkt, markfuktighet, marktemperatur), med platsens plus och minus.
 

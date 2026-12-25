@@ -1,0 +1,23 @@
+{
+ "title": "Tillväxtindex",
+ "h1": "Vad indexet kan och inte kan",
+ "intro": "SnapSpot ger en plats ett **tillväxtindex** mellan 0 och 100. Det är bara vägledande. Här är det vi har mätt, utan försköning.",
+ "h_how": "Så räknas det ut",
+ "how": "På telefonen, utifrån vädret från Open-Meteo (nederbörd, dagar sedan regnet, markfukt och marktemperatur), sedan justerat efter artens säsong, skogen och jorden på platsen.",
+ "h_can": "Vad det kan",
+ "can_period": "**Känna igen en bra period.** Från juli till november får en dag då en svamp verkligen hittades ett högre index än en slumpvis vald dag i 68 fall av 100. Enbart säsongen: 60. Slantsingling: 50.",
+ "can_off": "**Vara försiktigt utanför säsongen.** I januari visas ”Mycket gynnsamt” nästan aldrig.",
+ "h_cannot": "Vad det inte kan",
+ "no_day": "**Peka ut rätt dag.** Mellan dagar i samma månad är det knappt bättre än slumpen: 55 av 100.",
+ "no_promise": "**Lova dig en svamp.** Det ser varken mycelet, lutningens läge eller plockarna som var där före dig.",
+ "no_far": "**Se långt fram.** Bortom en vecka är väderprognosen inte särskilt pålitlig.",
+ "h_often": "Hur ofta det säger ”Mycket gynnsamt”",
+ "often": "Andel dagar med ”Mycket gynnsamt” för säsongens arter, månad för månad (fem skogar, 2023–2026):",
+ "alerts": "Standardaviseringen går på 38 % av fredagarna (ungefär 20 gånger om året). Bara för stensopp: 9 % (ungefär 5 gånger om året).",
+ "h_method": "Metod och begränsningar",
+ "method": "586 svampobservationer i Frankrike sedan 2021 ([GBIF](https://www.gbif.org/), fem av de 26 artprofilerna), jämförda med andra dagar på samma plats med arkiverat väder från [Open-Meteo](https://open-meteo.com/).",
+ "limits": "Arkiven ersätter den aktuella prognosen, observationerna kommer mest från helger och en svamp som hittas en dag har vuxit dagarna före.",
+ "desc": "Vad SnapSpots tillväxtindex kan och inte kan: siffror och metod.",
+ "link": "Vad indexet kan och inte kan",
+ "table": "| Jan | Feb | Mar | Apr | Maj | Jun |\n|---|---|---|---|---|---|\n| 0 % | 5 % | 43 % | 27 % | 22 % | 17 % |\n\n| Jul | Aug | Sep | Okt | Nov | Dec |\n|---|---|---|---|---|---|\n| 17 % | 18 % | 40 % | 56 % | 62 % | 51 % |"
+}

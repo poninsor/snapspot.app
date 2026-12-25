@@ -54,7 +54,7 @@ Ogni capitolo porta direttamente alla funzione dell'app corrispondente, e sono c
 
 ### Sicurezza, prima e dopo la raccolta
 
-- **Mai un verdetto**: l'app non dice mai che un fungo si può mangiare. Propone delle piste e ti insegna a verificarle; il controllo resta umano (alcuni farmacisti, società micologiche).
+- **Mai un verdetto**: l'app non dice mai se il tuo fungo si può mangiare. Mostra la classificazione della specie ipotizzata, propone delle piste e ti insegna a verificarle; il controllo resta umano (alcuni farmacisti, società micologiche).
 - **Scheda del pasto**: prima di cucinare, annota l'ora, i commensali, le quantità e le foto dei funghi. In caso di malessere, aiuta il professionista che ti risponde. Le ultime schede restano consultabili.
 - **Scheda di emergenza**: che cosa fare in caso di malessere, con i numeri di emergenza e i centri antiveleni, consultabile offline.
 - **Prima di partire**: una lista «Pronto per il bosco?» e un promemoria delle regole di raccolta (bosco pubblico o privato, ordinanze locali).
@@ -93,6 +93,8 @@ Il pulsante **3D** trasforma la mappa in rilievo senza cambiare schermata: compa
 </div>
 
 ### L'indice delle condizioni di crescita
+
+[Che cosa sa fare l'indice e che cosa no](growth-index)
 
 SnapSpot analizza il meteo dei giorni passati e futuri nel luogo scelto: pioggia, umidità e temperatura del suolo, stagione, ambiente. Ne ricava un **indice delle condizioni di crescita** su 100, suddiviso in quattro criteri (acqua ricevuta, momento della pioggia, umidità del suolo, temperatura del suolo), con i bonus e i malus del luogo.
 

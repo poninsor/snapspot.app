@@ -7,7 +7,7 @@ title: Informativa sulla privacy
 
 # Informativa sulla privacy di SnapSpot
 
-*Ultimo aggiornamento: 17 dicembre 2026*
+*Ultimo aggiornamento: 25 dicembre 2026*
 
 SnapSpot, per iPhone e Android, è sviluppata da Ponin Sor («noi»). Questa pagina spiega quali dati usa l'app, dove restano e quali servizi contatta.
 
@@ -15,7 +15,7 @@ SnapSpot, per iPhone e Android, è sviluppata da Ponin Sor («noi»). Questa pag
 
 - **Non raccogliamo alcun dato**: niente account, pubblicità, tracciamento o statistiche d'uso.
 - Le tue foto, i tuoi spot, percorsi, segnaposti e schede restano **sul tuo telefono**. Non abbiamo server.
-- Per alcune funzioni (mappe, meteo), l'app interroga servizi pubblici, senza mai inviare loro le tue foto.
+- Per alcune funzioni (mappe, meteo), l'app interroga servizi esterni, che ricevono la posizione richiesta, mai le tue foto.
 
 ## Sul tuo telefono
 
@@ -45,7 +45,7 @@ I modelli si scaricano via Wi-Fi per impostazione predefinita.
 Come per qualsiasi pagina web, questi servizi vedono il tuo indirizzo IP e la richiesta; non ricevono nient'altro.
 
 - **IGN – Géoplateforme** (data.geopf.fr): mappe, foto aeree, foreste, catasto, geologia, pendenze, altitudini della mappa in 3D. Riceve anche la posizione del punto toccato (scheda «Qui»), quelle di un itinerario se scegli di passare dai sentieri e punti del tracciato di un'escursione di cui manca l'altitudine. Su Android risponde anche alla ricerca di indirizzi e fornisce il nome dei luoghi. La ricerca delle escursioni, invece, avviene nell'app, senza rete.
-- **Open-Meteo** (open-meteo.com): meteo degli ultimi 14 giorni e previsioni, per la scheda «Qui», il dettaglio di una raccolta, gli avvisi di crescita, «Dove andare?» e «Le mie condizioni ideali» (il meteo dei 14 giorni precedenti ogni uscita, richiesto una sola volta). Riceve la posizione arrotondata a circa 1 km (e la data della raccolta); per gli avvisi, la richiesta può avvenire in background.
+- **Open-Meteo** (open-meteo.com): meteo dei giorni precedenti (14 giorni, fino a 60 per i grafici) e previsioni, per la scheda «Qui», il dettaglio di una raccolta, gli avvisi di crescita, «Dove andare?» e «Le mie condizioni ideali» (il meteo dei 14 giorni precedenti ogni uscita, richiesto una sola volta). Riceve la posizione arrotondata a circa 1 km (e la data della raccolta); per gli avvisi, la richiesta può avvenire in background.
 - **Mappe di Apple** (iPhone): mappe di base, ricerca di indirizzi e nomi dei luoghi delle tue foto e dei tuoi percorsi, secondo l'informativa sulla privacy di Apple.
 - **OpenStreetMap, OpenTopoMap**: solo se scegli queste mappe di base.
 - **GitHub, Hugging Face**: download, su tua richiesta, di un modello di IA o delle foto della galleria delle specie. Nessun dato dell'app viene inviato.

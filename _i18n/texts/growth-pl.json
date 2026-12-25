@@ -1,0 +1,23 @@
+{
+ "title": "Indeks wzrostu",
+ "h1": "Co indeks potrafi, a czego nie",
+ "intro": "SnapSpot przypisuje miejscu **indeks wzrostu** od 0 do 100. Ma on charakter orientacyjny. Oto co zmierzyliśmy, bez upiększania.",
+ "h_how": "Jak jest obliczany",
+ "how": "Na telefonie, na podstawie pogody z Open-Meteo (opad, liczba dni od deszczu, wilgotność i temperatura gleby), a potem korygowany o sezon gatunku, las i glebę w danym miejscu.",
+ "h_can": "Co potrafi",
+ "can_period": "**Rozpoznać dobry okres.** Od lipca do listopada dzień, w którym naprawdę znaleziono grzyba, ma wyższy indeks niż dzień wybrany losowo w 68 przypadkach na 100. Sam sezon: 60. Rzut monetą: 50.",
+ "can_off": "**Zachować ostrożność poza sezonem.** W styczniu ocena „Bardzo sprzyjające” prawie się nie pojawia.",
+ "h_cannot": "Czego nie potrafi",
+ "no_day": "**Wskazać właściwego dnia.** Między dniami tego samego miesiąca radzi sobie niewiele lepiej niż przypadek: 55 na 100.",
+ "no_promise": "**Obiecać ci grzyba.** Nie widzi grzybni, wystawy terenu ani zbieraczy, którzy byli tam przed tobą.",
+ "no_far": "**Patrzeć daleko.** Po tygodniu prognoza pogody jest mało wiarygodna.",
+ "h_often": "Jak często mówi „Bardzo sprzyjające”",
+ "often": "Udział dni „Bardzo sprzyjające” dla gatunków sezonu, miesiąc po miesiącu (pięć lasów, 2023–2026):",
+ "alerts": "Domyślny alert włącza się w 38 % piątków (około 20 razy w roku). Dla samego borowika szlachetnego: 9 % (około 5 razy w roku).",
+ "h_method": "Metoda i ograniczenia",
+ "method": "586 obserwacji grzybów we Francji od 2021 roku ([GBIF](https://www.gbif.org/), pięć z 26 profili gatunków), porównanych z innymi dniami w tym samym miejscu przy użyciu archiwalnej pogody [Open-Meteo](https://open-meteo.com/).",
+ "limits": "Archiwa zastępują bieżącą prognozę, obserwacje pochodzą głównie z weekendów, a grzyb znaleziony danego dnia urósł w dniach poprzednich.",
+ "desc": "Co potrafi, a czego nie potrafi indeks wzrostu SnapSpot: liczby i metoda.",
+ "link": "Co indeks potrafi, a czego nie",
+ "table": "| Sty | Lut | Mar | Kwi | Maj | Cze |\n|---|---|---|---|---|---|\n| 0 % | 5 % | 43 % | 27 % | 22 % | 17 % |\n\n| Lip | Sie | Wrz | Paź | Lis | Gru |\n|---|---|---|---|---|---|\n| 17 % | 18 % | 40 % | 56 % | 62 % | 51 % |"
+}

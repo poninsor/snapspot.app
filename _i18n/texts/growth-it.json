@@ -1,0 +1,23 @@
+{
+ "title": "L'indice di crescita",
+ "h1": "Che cosa sa fare l'indice e che cosa no",
+ "intro": "SnapSpot assegna a un luogo un **indice di crescita** su 100. È solo indicativo. Ecco che cosa abbiamo misurato, senza abbellimenti.",
+ "h_how": "Come si calcola",
+ "how": "Sul telefono, a partire dal meteo di Open-Meteo (pioggia caduta, giorni dalla pioggia, umidità e temperatura del suolo), poi corretto in base alla stagione della specie, al bosco e al suolo del luogo.",
+ "h_can": "Che cosa sa fare",
+ "can_period": "**Riconoscere un periodo buono.** Da luglio a novembre, un giorno in cui un fungo è stato davvero trovato ha un indice più alto di un giorno a caso in 68 casi su 100. Con la sola stagione: 60. A testa o croce: 50.",
+ "can_off": "**Restare prudente fuori stagione.** A gennaio «Molto favorevole» non compare quasi mai.",
+ "h_cannot": "Che cosa non sa fare",
+ "no_day": "**Indicare il giorno giusto.** Tra i giorni dello stesso mese fa poco meglio del caso: 55 su 100.",
+ "no_promise": "**Prometterti un fungo.** Non vede il micelio, né l'esposizione, né chi è passato a raccogliere prima di te.",
+ "no_far": "**Vedere lontano.** Oltre una settimana la previsione meteo è poco affidabile.",
+ "h_often": "Quante volte dice «Molto favorevole»",
+ "often": "Quota di giorni «Molto favorevole» per le specie del momento, mese per mese (cinque foreste, dal 2023 al 2026):",
+ "alerts": "L'avviso predefinito scatta il 38 % dei venerdì (circa 20 volte l'anno). Per il solo porcino: 9 % (circa 5 volte l'anno).",
+ "h_method": "Metodo e limiti",
+ "method": "586 osservazioni di funghi in Francia dal 2021 ([GBIF](https://www.gbif.org/), cinque dei 26 profili di specie), confrontate con altri giorni nello stesso luogo con il meteo d'archivio di [Open-Meteo](https://open-meteo.com/).",
+ "limits": "Gli archivi sostituiscono la previsione del momento, le osservazioni arrivano soprattutto nel fine settimana e un fungo trovato un giorno è cresciuto nei giorni precedenti.",
+ "desc": "Che cosa sa e non sa fare l'indice di crescita di SnapSpot: dati e metodo.",
+ "link": "Che cosa sa fare l'indice e che cosa no",
+ "table": "| Gen | Feb | Mar | Apr | Mag | Giu |\n|---|---|---|---|---|---|\n| 0 % | 5 % | 43 % | 27 % | 22 % | 17 % |\n\n| Lug | Ago | Set | Ott | Nov | Dic |\n|---|---|---|---|---|---|\n| 17 % | 18 % | 40 % | 56 % | 62 % | 51 % |"
+}

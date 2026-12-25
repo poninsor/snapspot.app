@@ -94,6 +94,8 @@ title: "{{g_title}}"
 
 ### {{idx_h}}
 
+[{{idx_more}}](growth-index)
+
 {{idx_t1}}
 
 {{idx_t2}}

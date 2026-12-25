@@ -7,7 +7,7 @@ title: Polityka prywatności
 
 # Polityka prywatności SnapSpot
 
-*Ostatnia aktualizacja: 17 grudnia 2026*
+*Ostatnia aktualizacja: 25 grudnia 2026*
 
 SnapSpot na iPhone'a i Androida rozwija Ponin Sor („my”). Ta strona wyjaśnia, jakich danych używa aplikacja, gdzie one pozostają i z jakimi usługami się łączy.
 
@@ -15,7 +15,7 @@ SnapSpot na iPhone'a i Androida rozwija Ponin Sor („my”). Ta strona wyjaśni
 
 - **Nie zbieramy żadnych danych**: bez konta, bez reklam, bez śledzenia, bez statystyk użycia.
 - Twoje zdjęcia, miejsca, trasy, znaczniki i karty gatunków pozostają **na Twoim telefonie**. Nie mamy serwera.
-- Do niektórych funkcji (mapy, pogoda) aplikacja odpytuje usługi publiczne, ale nigdy nie wysyła im Twoich zdjęć.
+- Do niektórych funkcji (mapy, pogoda) aplikacja odpytuje usługi zewnętrzne, które otrzymują zapytaną pozycję, nigdy Twoje zdjęcia.
 
 ## Na Twoim telefonie
 
@@ -45,7 +45,7 @@ Modele są domyślnie pobierane przez Wi-Fi.
 Jak w przypadku każdej strony internetowej, usługi te widzą Twój adres IP i zapytanie; nie otrzymują nic więcej.
 
 - **IGN – Géoplateforme** (data.geopf.fr): mapy, zdjęcia lotnicze, lasy, kataster, geologia, nachylenia, wysokości mapy 3D. Otrzymuje też pozycję dotkniętego punktu (karta „Tutaj”), pozycje trasy, jeśli wybierzesz przejście szlakami, oraz punkty śladu wędrówki, której brakuje wysokości. Na Androidzie obsługuje też wyszukiwanie adresów i podaje nazwy miejsc. Samo wyszukiwanie wędrówek odbywa się w aplikacji, bez sieci.
-- **Open-Meteo** (open-meteo.com): pogoda z ostatnich 14 dni i prognoza, dla karty „Tutaj”, szczegółów zbioru, alertów o wzroście, „Dokąd iść?” i „Moje idealne warunki” (pogoda z 14 dni przed każdym wyjściem, pobierana tylko raz). Otrzymuje pozycję zaokrągloną do około 1 km (i datę zbioru); w przypadku alertów zapytanie może odbywać się w tle.
+- **Open-Meteo** (open-meteo.com): pogoda z poprzednich dni (14 dni, do 60 na wykresach) i prognoza, dla karty „Tutaj”, szczegółów zbioru, alertów o wzroście, „Dokąd iść?” i „Moje idealne warunki” (pogoda z 14 dni przed każdym wyjściem, pobierana tylko raz). Otrzymuje pozycję zaokrągloną do około 1 km (i datę zbioru); w przypadku alertów zapytanie może odbywać się w tle.
 - **Mapy Apple** (iPhone): mapy bazowe, wyszukiwanie adresów i nazwy miejsc Twoich zdjęć i tras, zgodnie z polityką prywatności Apple.
 - **OpenStreetMap, OpenTopoMap**: tylko jeśli wybierzesz te mapy bazowe.
 - **GitHub, Hugging Face**: pobranie, na Twoje życzenie, modelu AI lub zdjęć galerii gatunków. Żadne dane aplikacji nie są wysyłane.

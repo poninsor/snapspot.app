@@ -7,9 +7,9 @@ title: "SnapSpot: Paddenstoelen"
 
 # <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Paddenstoelen
 
-<p class="hero">Leer paddenstoelen plukken.<br>Bewaar je plekjes.</p>
+<p class="hero">Minder tochten voor niets.<br>Vind je plekjes terug.</p>
 
-<p class="lead"><b>De gids om goed te beginnen, het notitieboek om niets te vergeten.</b> SnapSpot leert je paddenstoelen zoeken en herkennen, bewaart daarna je beste plekjes en brengt je er weer naartoe, zelfs vanaf je pols. <b>Gemaakt voor Frankrijk</b>, op iPhone en Android, ook zonder netwerk.</p>
+<p class="lead"><b>Het veldboek van de paddenstoelenzoeker.</b> SnapSpot leert je paddenstoelen zoeken en herkennen, bewaart daarna je beste plekjes en brengt je er weer naartoe, zelfs vanaf je pols. <b>Gemaakt voor Frankrijk</b>, op iPhone en Android, ook zonder netwerk, zonder account of abonnement.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-nl.svg" alt="Download in de App Store"></a>
@@ -28,7 +28,7 @@ title: "SnapSpot: Paddenstoelen"
 
 <p class="caption">Een oude spot terugvinden in augmented reality: de sonar breidt zich uit over de grond, op de echte grootte van de zone.</p>
 
-## Leer veilig plukken
+## Leer voorzichtig plukken
 
 De **plukkersgids** begint bij het begin: waar en wanneer zoeken, hoe je een bos leest, en de gouden regels om jezelf nooit in gevaar te brengen. **96 soorten om te kennen**, van ‘makkelijk’ tot ‘met een expert’, elk met drie controles om ze te herkennen, hun leefgebied, hun seizoen en hun dubbelgangers naast elkaar. De **gevaarlijke soorten** hebben een eigen hoofdstuk, met de verwarringen die de meeste ongelukken veroorzaken.
 
@@ -44,7 +44,7 @@ Test jezelf daarna: **meer dan 500 quizvragen**, een vraag van de dag als je wil
 
 ## Weet wanneer en waar je moet gaan
 
-Paddenstoelen komen jaar na jaar terug, op dezelfde plek en in dezelfde periode. SnapSpot vertelt je **of het het goede moment is**: een groei-index op basis van regen, bodemvochtigheid en bodemtemperatuur, die de AI van je telefoon in een paar zinnen uitlegt. Maak een **melding** voor je favoriete plekken: op vrijdagochtend vertelt een bulletin je waar de omstandigheden dit weekend gunstig zijn, en er komt niets als er niets te hopen valt. En als je twijfelt, wijst **‘Waarheen?’** het meest veelbelovende van je plekjes aan.
+Paddenstoelen komen jaar na jaar terug, op dezelfde plek en in dezelfde periode. SnapSpot vertelt je **of de periode gunstig is**: een groei-index op basis van regen, bodemvochtigheid en bodemtemperatuur, die de AI van je telefoon in een paar zinnen uitlegt. Maak een **melding** voor je favoriete plekken: op vrijdagochtend vertelt een bulletin je waar de omstandigheden dit weekend gunstig zijn, en je ontvangt niets als geen enkele plek gunstig lijkt. En als je twijfelt, wijst **‘Waarheen?’** het meest veelbelovende van je plekjes aan.
 
 Om nieuwe plekjes te ontdekken, download je de **IGN-kaarten** (bossen, boomsoorten, bodems, hellingen, reliëf) vóór vertrek en lees je ze met lang indrukken. In **3D** verschijnt het reliëf voor je ogen, en de schaduw per tijdstip toont de koele hellingen waar de bodem vochtig blijft.
 
@@ -58,7 +58,7 @@ Om nieuwe plekjes te ontdekken, download je de **IGN-kaarten** (bossen, boomsoor
 
 ## Determineer midden in het bos, zonder netwerk
 
-Een **model gemaakt voor paddenstoelen**, getraind op duizenden foto's van soorten uit Frankrijk, draait rechtstreeks op de telefoon, ook in vliegtuigmodus. Richt de camera: de app stelt de waarschijnlijkste soorten voor, **wijst op gevaarlijke dubbelgangers** en maakt de spot aan. Hij zegt je nooit dat een paddenstoel eetbaar is: hij geeft je aanwijzingen en de kenmerken om te controleren, daarna laat je je vangst controleren.
+Een **model gemaakt voor paddenstoelen**, getraind op duizenden foto's van soorten uit Frankrijk, draait rechtstreeks op de telefoon, ook in vliegtuigmodus. Richt de camera: de app stelt de waarschijnlijkste soorten voor, **wijst op gevaarlijke dubbelgangers** en maakt de spot aan. Hij zegt nooit of jouw paddenstoel eetbaar is: hij toont de eetbaarheidsklasse van de vermoede soort, die fout kan zijn. Hij geeft je aanwijzingen en de kenmerken om te controleren, daarna laat je je vangst controleren.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -173,7 +173,7 @@ Nee, nooit. Determineren is indicatief en kan fout zijn: de app geeft meerdere o
 <details markdown="1">
 <summary>Worden mijn plekjes gedeeld of zijn ze zichtbaar voor anderen?</summary>
 
-Nee. Er is geen account en geen SnapSpot-server: je foto's en spots blijven op je telefoon. Alleen openbare kaart- en weerdiensten worden gecontacteerd, zonder je foto's of spots. Details in het [privacybeleid](privacy).
+Nee. Er is geen account en geen SnapSpot-server: je foto's en spots blijven op je telefoon. Kaart- en weerdiensten ontvangen een positie, voor het weer afgerond op ongeveer 1 km, nooit je foto's of de lijst van je spots. Details in het [privacybeleid](privacy).
 </details>
 
 <details markdown="1">

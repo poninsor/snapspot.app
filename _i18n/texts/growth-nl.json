@@ -1,0 +1,23 @@
+{
+ "title": "De groei-index",
+ "h1": "Wat de index kan en wat niet",
+ "intro": "SnapSpot geeft een plek een **groei-index** van 0 tot 100. Die is alleen richtinggevend. Dit hebben we gemeten, zonder het mooier te maken.",
+ "h_how": "Hoe hij wordt berekend",
+ "how": "Op de telefoon, met het weer van Open-Meteo (gevallen regen, dagen sinds de regen, bodemvocht en bodemtemperatuur), daarna bijgesteld voor het seizoen van de soort, het bos en de bodem van de plek.",
+ "h_can": "Wat hij kan",
+ "can_period": "**Een goede periode herkennen.** Van juli tot november scoort een dag waarop echt een paddenstoel is gevonden in 68 van de 100 gevallen hoger dan een willekeurige dag. Alleen met het seizoen: 60. Kop of munt: 50.",
+ "can_off": "**Terughoudend blijven buiten het seizoen.** In januari verschijnt ‘Zeer gunstig’ bijna nooit.",
+ "h_cannot": "Wat hij niet kan",
+ "no_day": "**De juiste dag aanwijzen.** Tussen dagen van dezelfde maand doet hij het nauwelijks beter dan toeval: 55 van de 100.",
+ "no_promise": "**Je een paddenstoel beloven.** Hij ziet de zwamvlok niet, noch de ligging, noch de plukkers die je voor waren.",
+ "no_far": "**Ver vooruitkijken.** Na een week is de weersverwachting weinig betrouwbaar.",
+ "h_often": "Hoe vaak hij ‘Zeer gunstig’ zegt",
+ "often": "Aandeel dagen ‘Zeer gunstig’ voor de soorten van het moment, maand per maand (vijf bossen, 2023 tot 2026):",
+ "alerts": "De standaardmelding gaat op 38 % van de vrijdagen af (ongeveer 20 keer per jaar). Alleen voor eekhoorntjesbrood: 9 % (ongeveer 5 keer per jaar).",
+ "h_method": "Methode en grenzen",
+ "method": "586 paddenstoelwaarnemingen in Frankrijk sinds 2021 ([GBIF](https://www.gbif.org/), vijf van de 26 soortprofielen), vergeleken met andere dagen op dezelfde plek met gearchiveerd weer van [Open-Meteo](https://open-meteo.com/).",
+ "limits": "Archieven vervangen de actuele verwachting, waarnemingen komen vooral uit het weekend en een paddenstoel die op een dag wordt gevonden, groeide in de dagen ervoor.",
+ "desc": "Wat de groei-index van SnapSpot wel en niet kan: cijfers en methode.",
+ "link": "Wat de index kan en wat niet",
+ "table": "| Jan | Feb | Mrt | Apr | Mei | Jun |\n|---|---|---|---|---|---|\n| 0 % | 5 % | 43 % | 27 % | 22 % | 17 % |\n\n| Jul | Aug | Sep | Okt | Nov | Dec |\n|---|---|---|---|---|---|\n| 17 % | 18 % | 40 % | 56 % | 62 % | 51 % |"
+}

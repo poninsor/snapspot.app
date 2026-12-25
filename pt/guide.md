@@ -54,7 +54,7 @@ Cada capítulo leva diretamente à função da app correspondente, e são indica
 
 ### Segurança, antes e depois da apanha
 
-- **Nunca um veredicto**: a app nunca diz que um cogumelo é comestível. Propõe pistas e ensina-o a verificá-las; a validação continua a ser humana (alguns farmacêuticos, sociedades micológicas).
+- **Nunca um veredicto**: a app nunca diz se o seu cogumelo é comestível. Mostra a classificação da espécie proposta, propõe pistas e ensina-o a verificá-las; a validação continua a ser humana (alguns farmacêuticos, sociedades micológicas).
 - **Ficha da refeição**: antes de cozinhar, anote a hora, os convivas, as quantidades e fotos dos cogumelos. Em caso de mal-estar, ajuda o profissional que lhe responde. As últimas fichas continuam disponíveis.
 - **Ficha de emergência**: o que fazer em caso de mal-estar, com os números de emergência e os centros antivenenos, disponível offline.
 - **Antes de sair**: uma lista «Pronto para a floresta?» e um lembrete das regras de apanha (floresta pública ou privada, regulamentos locais).
@@ -93,6 +93,8 @@ O botão **3D** passa o mapa para relevo sem mudar de ecrã: aparecem vales, dep
 </div>
 
 ### O índice de condições de crescimento
+
+[O que o índice sabe fazer e o que não sabe](growth-index)
 
 O SnapSpot analisa a meteorologia dos dias passados e seguintes no local escolhido: chuva, humidade e temperatura do solo, estação, habitat. Daí tira um **índice de condições de crescimento** em 100, dividido em quatro critérios (água recebida, momento da chuva, humidade do solo, temperatura do solo), com os bónus e penalizações do local.
 

@@ -1,17 +1,17 @@
 ---
 lang: fr
 page_id: home
-title: "SnapSpot : Champis & Randos"
+title: "SnapSpot : coins à champignons"
 ---
 {% include langs.html %}
 
-# <img class="app-icon" width="40" height="40" src="images/app-icon.png" alt=""> SnapSpot : Champis & Randos
+# <img class="app-icon" width="40" height="40" src="images/app-icon.png" alt=""> SnapSpot : coins à champignons
 
-<p class="hero">Apprenez la cueillette.<br>Gardez vos coins.</p>
+<p class="hero">Moins de sorties pour rien.<br>Retrouvez vos coins.</p>
 
-<p class="lead"><b>Le guide pour bien débuter, le carnet pour ne rien oublier.</b> SnapSpot vous apprend à chercher et
+<p class="lead"><b>Le carnet de terrain du cueilleur de champignons.</b> SnapSpot vous apprend à chercher et
 à reconnaître les champignons, puis garde vos meilleurs coins et vous y ramène, même au poignet. <b>Pensé pour la France</b>, sur iPhone et
-Android, même sans réseau.</p>
+Android, même sans réseau, sans compte ni abonnement.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="images/stores/appstore-fr.svg" alt="Télécharger sur l'App Store"></a>
@@ -30,7 +30,7 @@ Android, même sans réseau.</p>
 
 <p class="caption">Retrouver un ancien spot en réalité augmentée : le sonar s'élargit au sol, à la taille réelle de la zone.</p>
 
-## Apprenez à cueillir sans danger
+## Apprenez à cueillir prudemment
 
 Le **guide du cueilleur** reprend tout depuis le début : où et quand chercher, comment lire une forêt, et les règles
 d'or pour ne jamais se mettre en danger. **96 espèces à connaître**, de « facile » à « avec un expert », chacune avec
@@ -50,10 +50,10 @@ grimpe de Débutant à Expert au fil des parties.
 
 ## Sachez quand et où y aller
 
-Les champignons reviennent d'une année à l'autre, au même endroit et à la même période. SnapSpot vous dit **si c'est le
-bon moment** : un indice de conditions de pousse tiré de la pluie, de l'humidité et de la température du sol, que l'IA
+Les champignons reviennent d'une année à l'autre, au même endroit et à la même période. SnapSpot vous dit **si la période
+est favorable** : un indice de conditions de pousse tiré de la pluie, de l'humidité et de la température du sol, que l'IA
 du téléphone explique en quelques phrases. Créez une **alerte** sur vos lieux préférés : le vendredi matin, un bulletin
-vous dit où les conditions seront favorables ce week-end, et rien n'arrive s'il n'y a rien à espérer. Et quand vous
+vous dit où les conditions seront favorables ce week-end, et vous ne recevez rien quand aucun lieu ne s'annonce favorable. Et quand vous
 hésitez, **« Où aller ? »** désigne parmi vos coins celui qui s'annonce le mieux.
 
 Pour découvrir de nouveaux coins, les **cartes IGN** (forêts, essences, sols, pentes, relief) se téléchargent avant de
@@ -72,8 +72,9 @@ les versants frais où le sol garde son humidité.
 
 Un **modèle fait pour les champignons**, entraîné sur des milliers de photos d'espèces de France, tourne directement sur
 le téléphone, même en mode avion. Visez avec la caméra : l'app propose les espèces les plus probables, **signale les
-ressemblances dangereuses** et crée le spot. Elle ne vous dit jamais qu'un champignon se mange : elle vous donne des
-pistes et les critères à vérifier, puis vous faites valider votre récolte.
+ressemblances dangereuses** et crée le spot. Elle ne dit jamais si votre champignon se mange : elle affiche le classement
+de comestibilité de l'espèce pressentie, qui peut être fausse. Elle vous donne des pistes et les critères à vérifier, puis
+vous faites valider votre récolte.
 
 <p class="video"><video src="images/identification-direct.mp4" poster="images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -209,8 +210,8 @@ l'app** : faites-le vérifier par un pharmacien ou une association mycologique.
 <details markdown="1">
 <summary>Mes coins sont-ils partagés ou visibles par d'autres ?</summary>
 
-Non. Il n'y a ni compte ni serveur SnapSpot : vos photos et vos spots restent sur votre téléphone. Seuls des services
-publics de cartes et de météo sont contactés, sans vos photos ni vos spots. Détails dans la
+Non. Il n'y a ni compte ni serveur SnapSpot : vos photos et vos spots restent sur votre téléphone. Des services de
+cartes et de météo reçoivent une position, arrondie à environ 1 km pour la météo, jamais vos photos ni la liste de vos spots. Détails dans la
 [politique de confidentialité](confidentialite).
 </details>
 

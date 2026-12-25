@@ -7,9 +7,9 @@ title: "SnapSpot: Funghi e Sentieri"
 
 # <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Funghi e Sentieri
 
-<p class="hero">Impara a raccogliere.<br>Tieni i tuoi posti.</p>
+<p class="hero">Meno uscite a vuoto.<br>Ritrova i tuoi posti.</p>
 
-<p class="lead"><b>La guida per iniziare bene, il taccuino per non dimenticare nulla.</b> SnapSpot ti insegna a cercare e riconoscere i funghi, poi conserva i tuoi posti migliori e ti ci riporta, anche dal polso. <b>Pensato per la Francia</b>, su iPhone e Android, anche senza rete.</p>
+<p class="lead"><b>Il taccuino di campo del cercatore di funghi.</b> SnapSpot ti insegna a cercare e riconoscere i funghi, poi conserva i tuoi posti migliori e ti ci riporta, anche dal polso. <b>Pensato per la Francia</b>, su iPhone e Android, anche senza rete, senza account né abbonamento.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-it.svg" alt="Scarica su App Store"></a>
@@ -28,7 +28,7 @@ title: "SnapSpot: Funghi e Sentieri"
 
 <p class="caption">Ritrovare un vecchio spot in realtà aumentata: il sonar si allarga sul terreno, alla dimensione reale della zona.</p>
 
-## Impara a raccogliere senza pericoli
+## Impara a raccogliere con prudenza
 
 La **guida del raccoglitore** riparte dall'inizio: dove e quando cercare, come leggere un bosco e le regole d'oro per non metterti mai in pericolo. **96 specie da conoscere**, da «facile» a «con un esperto», ognuna con tre gesti per riconoscerla, il suo ambiente, la sua stagione e i suoi sosia a confronto. Le **specie pericolose** hanno un capitolo tutto loro, con le confusioni che causano più incidenti.
 
@@ -44,7 +44,7 @@ Poi mettiti alla prova: **più di 500 domande** di quiz, una domanda del giorno 
 
 ## Sapere quando e dove andare
 
-I funghi tornano anno dopo anno, nello stesso posto e nello stesso periodo. SnapSpot ti dice **se è il momento giusto**: un indice delle condizioni di crescita basato su pioggia, umidità e temperatura del suolo, che l'IA del telefono spiega in poche frasi. Crea un **avviso** per i tuoi luoghi preferiti: il venerdì mattina un bollettino ti dice dove le condizioni saranno favorevoli nel fine settimana, e non arriva nulla se non c'è nulla da sperare. E quando sei indeciso, **«Dove andare?»** indica il più promettente dei tuoi posti.
+I funghi tornano anno dopo anno, nello stesso posto e nello stesso periodo. SnapSpot ti dice **se il periodo è favorevole**: un indice delle condizioni di crescita basato su pioggia, umidità e temperatura del suolo, che l'IA del telefono spiega in poche frasi. Crea un **avviso** per i tuoi luoghi preferiti: il venerdì mattina un bollettino ti dice dove le condizioni saranno favorevoli nel fine settimana, e non ricevi nulla quando nessun luogo si annuncia favorevole. E quando sei indeciso, **«Dove andare?»** indica il più promettente dei tuoi posti.
 
 Per scoprire nuovi posti, le **mappe IGN** (foreste, essenze, suoli, pendenze, rilievo) si scaricano prima di partire e si leggono con una pressione prolungata. In **3D**, il rilievo prende forma sotto i tuoi occhi, e l'ombra secondo l'ora mostra i versanti freschi dove il suolo resta umido.
 
@@ -58,7 +58,7 @@ Per scoprire nuovi posti, le **mappe IGN** (foreste, essenze, suoli, pendenze, r
 
 ## Identifica in pieno bosco, senza rete
 
-Un **modello fatto per i funghi**, addestrato su migliaia di foto di specie della Francia, funziona direttamente sul telefono, anche in modalità aereo. Inquadra con la fotocamera: l'app propone le specie più probabili, **segnala le somiglianze pericolose** e crea lo spot. Non ti dice mai che un fungo si può mangiare: ti dà delle piste e i criteri da verificare, poi fai controllare il tuo raccolto.
+Un **modello fatto per i funghi**, addestrato su migliaia di foto di specie della Francia, funziona direttamente sul telefono, anche in modalità aereo. Inquadra con la fotocamera: l'app propone le specie più probabili, **segnala le somiglianze pericolose** e crea lo spot. Non dice mai se il tuo fungo si può mangiare: mostra la classificazione di commestibilità della specie ipotizzata, che può essere sbagliata. Ti dà delle piste e i criteri da verificare, poi fai controllare il tuo raccolto.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -173,7 +173,7 @@ No, mai. L'identificazione è indicativa e può sbagliare: l'app propone più ip
 <details markdown="1">
 <summary>I miei posti sono condivisi o visibili ad altri?</summary>
 
-No. Non ci sono né account né server SnapSpot: le tue foto e i tuoi spot restano sul telefono. Vengono contattati solo servizi pubblici di mappe e meteo, senza le tue foto né i tuoi spot. Dettagli nell'[informativa sulla privacy](privacy).
+No. Non ci sono né account né server SnapSpot: le tue foto e i tuoi spot restano sul telefono. I servizi di mappe e meteo ricevono una posizione, arrotondata a circa 1 km per il meteo, mai le tue foto né l'elenco dei tuoi spot. Dettagli nell'[informativa sulla privacy](privacy).
 </details>
 
 <details markdown="1">

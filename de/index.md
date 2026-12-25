@@ -7,9 +7,9 @@ title: "SnapSpot: Pilze & Wandern"
 
 # <img class="app-icon" width="40" height="40" src="../images/app-icon.png" alt=""> SnapSpot: Pilze & Wandern
 
-<p class="hero">Pilze sammeln lernen.<br>Ihre Plätze behalten.</p>
+<p class="hero">Weniger vergebliche Touren.<br>Ihre Plätze wiederfinden.</p>
 
-<p class="lead"><b>Der Leitfaden für den Einstieg, das Notizbuch, damit nichts verloren geht.</b> SnapSpot bringt Ihnen bei, Pilze zu suchen und zu erkennen, bewahrt dann Ihre besten Plätze und führt Sie dorthin zurück, sogar am Handgelenk. <b>Für Frankreich gemacht</b>, auf iPhone und Android, auch ohne Netz.</p>
+<p class="lead"><b>Das Feldbuch für Pilzsammler.</b> SnapSpot bringt Ihnen bei, Pilze zu suchen und zu erkennen, bewahrt dann Ihre besten Plätze und führt Sie dorthin zurück, sogar am Handgelenk. <b>Für Frankreich gemacht</b>, auf iPhone und Android, auch ohne Netz, ohne Konto und ohne Abo.</p>
 
 <p class="stores">
 <a class="store is-off" href="#" aria-disabled="true" tabindex="-1"><img class="apple" height="40" src="../images/stores/appstore-de.svg" alt="Laden im App Store"></a>
@@ -28,7 +28,7 @@ title: "SnapSpot: Pilze & Wandern"
 
 <p class="caption">Einen alten Spot in Augmented Reality wiederfinden: Das Sonar breitet sich in der echten Größe der Zone am Boden aus.</p>
 
-## Sicher sammeln lernen
+## Mit Bedacht sammeln lernen
 
 Der **Pilzsammler-Leitfaden** fängt ganz von vorn an: wo und wann suchen, wie man einen Wald liest, und die goldenen Regeln, um sich nie in Gefahr zu bringen. **96 Arten, die man kennen sollte**, von „leicht“ bis „mit einem Experten“, jede mit drei Merkmalen zum Erkennen, ihrem Lebensraum, ihrer Saison und ihren Doppelgängern im direkten Vergleich. Die **gefährlichen Arten** haben ein eigenes Kapitel, mit den Verwechslungen, die die meisten Unfälle verursachen.
 
@@ -44,7 +44,7 @@ Dann testen Sie sich: **mehr als 500 Quizfragen**, auf Wunsch eine Frage des Tag
 
 ## Wissen, wann und wohin
 
-Pilze kommen Jahr für Jahr wieder, am selben Ort und zur selben Zeit. SnapSpot sagt Ihnen, **ob der richtige Moment gekommen ist**: ein Wachstumsindex aus Regen, Bodenfeuchte und Bodentemperatur, den die KI des Telefons in wenigen Sätzen erklärt. Legen Sie einen **Alarm** für Ihre Lieblingsorte an: Am Freitagmorgen sagt Ihnen ein Bulletin, wo die Bedingungen am Wochenende günstig sind, und es kommt nichts, wenn es nichts zu hoffen gibt. Und wenn Sie zögern, zeigt **„Wohin?“** den vielversprechendsten Ihrer Plätze.
+Pilze kommen Jahr für Jahr wieder, am selben Ort und zur selben Zeit. SnapSpot sagt Ihnen, **ob die Zeit günstig ist**: ein Wachstumsindex aus Regen, Bodenfeuchte und Bodentemperatur, den die KI des Telefons in wenigen Sätzen erklärt. Legen Sie einen **Alarm** für Ihre Lieblingsorte an: Am Freitagmorgen sagt Ihnen ein Bulletin, wo die Bedingungen am Wochenende günstig sind, und Sie erhalten nichts, wenn kein Ort günstig aussieht. Und wenn Sie zögern, zeigt **„Wohin?“** den vielversprechendsten Ihrer Plätze.
 
 Um neue Plätze zu entdecken, lassen sich die **IGN-Karten** (Wälder, Baumarten, Böden, Hänge, Relief) vor dem Aufbruch herunterladen und per langem Druck lesen. In **3D** entsteht das Relief vor Ihren Augen, und der Schatten nach Tageszeit zeigt die kühlen Hänge, an denen der Boden feucht bleibt.
 
@@ -58,7 +58,7 @@ Um neue Plätze zu entdecken, lassen sich die **IGN-Karten** (Wälder, Baumarten
 
 ## Mitten im Wald bestimmen, ohne Netz
 
-Ein **für Pilze gemachtes Modell**, trainiert mit Tausenden Fotos von Arten aus Frankreich, läuft direkt auf dem Telefon, auch im Flugmodus. Zielen Sie mit der Kamera: Die App schlägt die wahrscheinlichsten Arten vor, **weist auf gefährliche Doppelgänger hin** und legt den Spot an. Sie sagt Ihnen nie, dass ein Pilz essbar ist: Sie gibt Ihnen Hinweise und die zu prüfenden Merkmale, dann lassen Sie Ihre Ernte kontrollieren.
+Ein **für Pilze gemachtes Modell**, trainiert mit Tausenden Fotos von Arten aus Frankreich, läuft direkt auf dem Telefon, auch im Flugmodus. Zielen Sie mit der Kamera: Die App schlägt die wahrscheinlichsten Arten vor, **weist auf gefährliche Doppelgänger hin** und legt den Spot an. Sie sagt nie, ob Ihr Pilz essbar ist: Sie zeigt die Einstufung der vermuteten Art, die falsch sein kann. Sie gibt Ihnen Hinweise und die zu prüfenden Merkmale, dann lassen Sie Ihre Ernte kontrollieren.
 
 <p class="video"><video src="../images/identification-direct.mp4" poster="../images/identification-direct-poster.jpg" controls muted playsinline preload="none"></video></p>
 
@@ -173,7 +173,7 @@ Nein, niemals. Die Bestimmung ist ein Hinweis und kann sich irren: Die App schl�
 <details markdown="1">
 <summary>Werden meine Plätze geteilt oder sind sie für andere sichtbar?</summary>
 
-Nein. Es gibt weder Konto noch SnapSpot-Server: Ihre Fotos und Spots bleiben auf Ihrem Telefon. Nur öffentliche Karten- und Wetterdienste werden kontaktiert, ohne Ihre Fotos oder Spots. Details in der [Datenschutzerklärung](privacy).
+Nein. Es gibt weder Konto noch SnapSpot-Server: Ihre Fotos und Spots bleiben auf Ihrem Telefon. Karten- und Wetterdienste erhalten eine Position, für das Wetter auf etwa 1 km gerundet, nie Ihre Fotos oder die Liste Ihrer Spots. Details in der [Datenschutzerklärung](privacy).
 </details>
 
 <details markdown="1">

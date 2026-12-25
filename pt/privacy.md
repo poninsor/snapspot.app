@@ -7,7 +7,7 @@ title: Política de privacidade
 
 # Política de privacidade do SnapSpot
 
-*Última atualização: 17 de dezembro de 2026*
+*Última atualização: 25 de dezembro de 2026*
 
 O SnapSpot, para iPhone e Android, é desenvolvido por Ponin Sor («nós»). Esta página explica que dados a app utiliza, onde ficam e que serviços contacta.
 
@@ -15,7 +15,7 @@ O SnapSpot, para iPhone e Android, é desenvolvido por Ponin Sor («nós»). Est
 
 - **Não recolhemos quaisquer dados**: sem conta, sem publicidade, sem rastreio, sem estatísticas de utilização.
 - As suas fotos, spots, percursos, marcadores e fichas ficam **no seu telemóvel**. Não temos servidor.
-- Para algumas funções (mapas, meteorologia), a app consulta serviços públicos, sem nunca lhes enviar as suas fotos.
+- Para algumas funções (mapas, meteorologia), a app consulta serviços externos, que recebem a posição pedida, nunca as suas fotos.
 
 ## No seu telemóvel
 
@@ -45,7 +45,7 @@ Por predefinição, os modelos são descarregados por Wi-Fi.
 Como em qualquer página web, estes serviços veem o seu endereço IP e o pedido; não recebem mais nada.
 
 - **IGN – Géoplateforme** (data.geopf.fr): mapas, fotos aéreas, florestas, cadastro, geologia, declives, altitudes do mapa em 3D. Recebe também a posição do ponto tocado (ficha «Aqui»), as de um itinerário se optar por seguir trilhos e pontos do traçado de uma caminhada cuja altitude falta. No Android, responde também à pesquisa de moradas e indica o nome dos locais. A pesquisa de caminhadas, essa, é feita na app, sem rede.
-- **Open-Meteo** (open-meteo.com): meteorologia dos últimos 14 dias e previsão, para a ficha «Aqui», o detalhe de uma apanha, os alertas de crescimento, «Para onde ir?» e «As minhas condições ideais» (a meteorologia dos 14 dias anteriores a cada saída, pedida uma única vez). Recebe a posição arredondada a cerca de 1 km (e a data da apanha); para os alertas, o pedido pode ocorrer em segundo plano.
+- **Open-Meteo** (open-meteo.com): meteorologia dos dias anteriores (14 dias, até 60 nos gráficos) e previsão, para a ficha «Aqui», o detalhe de uma apanha, os alertas de crescimento, «Para onde ir?» e «As minhas condições ideais» (a meteorologia dos 14 dias anteriores a cada saída, pedida uma única vez). Recebe a posição arredondada a cerca de 1 km (e a data da apanha); para os alertas, o pedido pode ocorrer em segundo plano.
 - **Mapas da Apple** (iPhone): mapas base, pesquisa de moradas e nomes dos locais das suas fotos e percursos, segundo a política de privacidade da Apple.
 - **OpenStreetMap, OpenTopoMap**: apenas se escolher estes mapas base.
 - **GitHub, Hugging Face**: descarga, a seu pedido, de um modelo de IA ou das fotos da galeria de espécies. Nenhum dado da app é enviado.

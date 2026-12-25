@@ -7,7 +7,7 @@ title: Politique de confidentialité
 
 # Politique de confidentialité de SnapSpot
 
-*Dernière mise à jour : 17 décembre 2026*
+*Dernière mise à jour : 25 décembre 2026*
 
 SnapSpot, pour iPhone et Android, est développée par Ponin Sor (« nous »). Cette page indique quelles données l'app
 utilise, où elles restent et quels services elle contacte.
@@ -16,7 +16,8 @@ utilise, où elles restent et quels services elle contacte.
 
 - **Nous ne collectons aucune donnée** : ni compte, ni publicité, ni suivi, ni statistiques d'usage.
 - Vos photos, spots, parcours, repères et fiches restent **sur votre téléphone**. Nous n'avons pas de serveur.
-- Pour certaines fonctions (cartes, météo), l'app interroge des services publics, sans jamais leur envoyer vos photos.
+- Pour certaines fonctions (cartes, météo), l'app interroge des services extérieurs, qui reçoivent la position demandée,
+  jamais vos photos.
 
 ## Sur votre téléphone
 
@@ -64,7 +65,7 @@ Comme pour toute page web, ces services voient votre adresse IP et la demande ; 
   aussi la position du point touché (fiche « Ici »), celles d'un itinéraire si vous choisissez de passer par les
   sentiers, et des points du tracé d'une randonnée dont l'altitude manque. Sur Android, il répond aussi à la recherche
   d'adresses et donne le nom des lieux. La recherche de randonnées, elle, se fait dans l'app, sans réseau.
-- **Open-Meteo** (open-meteo.com) : météo des 14 derniers jours et prévision, pour la fiche « Ici », le détail d'une
+- **Open-Meteo** (open-meteo.com) : météo des jours précédents (14 jours, jusqu'à 60 pour les graphiques) et prévision, pour la fiche « Ici », le détail d'une
   cueillette, les alertes de pousse, « Où aller ? » et « Mes conditions idéales » (la météo des 14 jours avant chaque
   sortie, demandée une seule fois). Il reçoit la position arrondie à environ 1 km (et la date de la cueillette) ; pour
   les alertes, la demande peut avoir lieu en arrière-plan.

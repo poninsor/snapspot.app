@@ -8,6 +8,7 @@
     {%- when "guide" -%}{%- assign path = "/guide" -%}
     {%- when "privacy" -%}{%- assign path = "/confidentialite" -%}
     {%- when "support" -%}{%- assign path = "/assistance" -%}
+    {%- when "indice" -%}{%- assign path = "/indice" -%}
     {%- else -%}{%- assign path = "/" -%}
   {%- endcase -%}
 {%- else -%}
@@ -15,6 +16,7 @@
     {%- when "guide" -%}{%- assign path = include.lang.prefix | append: "/guide" -%}
     {%- when "privacy" -%}{%- assign path = include.lang.prefix | append: "/privacy" -%}
     {%- when "support" -%}{%- assign path = include.lang.prefix | append: "/support" -%}
+    {%- when "indice" -%}{%- assign path = include.lang.prefix | append: "/growth-index" -%}
     {%- else -%}{%- assign path = include.lang.prefix | append: "/" -%}
   {%- endcase -%}
 {%- endif -%}
