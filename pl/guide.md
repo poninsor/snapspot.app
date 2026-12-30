@@ -8,7 +8,7 @@ title: "Przewodnik po SnapSpot"
 # Przewodnik po SnapSpot
 {:.no_toc}
 
-Wszystkie funkcje aplikacji, szczegółowo. SnapSpot działa na iPhone'ach i Androidzie, z tymi samymi funkcjami: zrzuty ekranu, wykonane na iPhonie, na Androidzie wyglądają niemal identycznie. Aplikacja podąża za jasnym lub ciemnym trybem telefonu, a zrzuty pokazują na przemian oba. Funkcje oznaczone <span class="pro">Pro</span> należą do SnapSpot Pro, jednorazowego zakupu bez subskrypcji ([co jest bezpłatne](./#faq)).
+Wszystkie funkcje aplikacji, szczegółowo. SnapSpot jest dostępny na iPhone'a i Androida, z tymi samymi funkcjami: zrzuty ekranu, zrobione na iPhonie, wyglądają na Androidzie niemal tak samo. Aplikacja przyjmuje jasny lub ciemny motyw telefonu. Funkcje oznaczone <span class="pro">Pro</span> należą do SnapSpot Pro, jednorazowego zakupu bez subskrypcji ([co jest bezpłatne](./#faq)).
 
 [← Powrót do strony głównej](./)
 
@@ -32,30 +32,32 @@ Ilustrowany kurs, dostępny offline, by dobrze zacząć i robić postępy. Otwie
 - **Niebezpieczne**: 5 pułapek, których trzeba unikać, złote zasady, gatunki trujące i śmiertelne oraz pojedynki, które powodują najwięcej wypadków (po lewej ten dobry, po prawej pułapka).
 - **Quiz**: zob. poniżej.
 
-Każdy rozdział prowadzi wprost do odpowiedniej funkcji aplikacji, a towarzystwa mykologiczne są podane, by można było zweryfikować zbiory. Karty „Czy wiesz, że…?” ze źródłami opowiadają ciekawostkę o grzybach.
+Każdy rozdział prowadzi prosto do odpowiedniej funkcji aplikacji, a towarzystwa mykologiczne są podane, byś mógł sprawdzić zbiory. Karty „Czy wiesz, że…?”, ze źródłami, opowiadają ciekawostkę o grzybach, najpierw te nieprzeczytane.
 
 <div class="shots">
-<figure><img src="../images/guide-a-connaitre.jpg" alt="„Warto znać”: gatunki do szukania w tym miesiącu." loading="lazy"><figcaption>„Warto znać”: gatunki do szukania w tym miesiącu.</figcaption></figure>
-<figure><img src="../images/guide-espece.jpg" alt="Gatunek: jego poziom i trzy cechy do rozpoznania." loading="lazy"><figcaption>Gatunek: jego poziom i trzy cechy do rozpoznania.</figcaption></figure>
-<figure><img src="../images/guide-duels.jpg" alt="Pojedynki: ten dobry i pułapka." loading="lazy"><figcaption>Pojedynki: ten dobry i pułapka.</figcaption></figure>
+<figure><img src="../images/guide-a-connaitre.jpg" width="460" height="1000" alt="„Warto znać”: gatunki do szukania w tym miesiącu." loading="lazy"><figcaption>„Warto znać”: gatunki do szukania w tym miesiącu.</figcaption></figure>
+<figure><img src="../images/guide-espece.jpg" width="460" height="1000" alt="Gatunek: jego poziom i trzy cechy do rozpoznania." loading="lazy"><figcaption>Gatunek: jego poziom i trzy cechy do rozpoznania.</figcaption></figure>
+<figure><img src="../images/guide-duels.jpg" width="460" height="1000" alt="Pojedynki: ten dobry i pułapka." loading="lazy"><figcaption>Pojedynki: ten dobry i pułapka.</figcaption></figure>
 </div>
 
 ### Quiz i pytanie dnia
 
-**Ponad 500 pytań** na podstawie zdjęć z poradnika: dobry czy do unikania, nazwa gatunku, wskazówki, pojedynki sobowtórów oraz prawda czy fałsz. Gatunki, przy których się mylisz, wracają częściej, a Twój poziom zmienia się z każdą grą: Początkujący, Uczeń, Zaawansowany, Ekspert.
+**Ponad 1000 pytań** ze zdjęciami 220 gatunków: dobry czy do unikania, nazwa gatunku, wskazówki, pojedynki sobowtórów oraz prawda czy fałsz. Gatunki, przy których się mylisz, wracają częściej, a Twój poziom zmienia się z każdą grą: Początkujący, Uczeń, Zaawansowany, Ekspert.
 
 - **Pytanie dnia**: jedno pytanie, z serią kolejnych dni. Może przyjść jako powiadomienie ze zdjęciem: odpowiadasz z powiadomienia, bez otwierania aplikacji.
+- **Nadrabianie**: pytania dnia bez odpowiedzi można uzupełnić później.
 - **Sprawdź się z tego gatunku**: krótki quiz o jednym gatunku i jego sobowtórach.
+- **Twoje statystyki** (poziom, postępy) możesz sprawdzić w każdej chwili, bez grania.
 - **Twoje wyniki zostają w telefonie** i usuniesz je jednym dotknięciem.
 
 <div class="shots one">
-<figure><img src="../images/quiz-resultat.jpg" alt="Koniec gry: wynik i gatunki do powtórki." loading="lazy"><figcaption>Koniec gry: wynik i gatunki do powtórki.</figcaption></figure>
+<figure><img src="../images/quiz-resultat.jpg" width="460" height="1000" alt="Koniec gry: wynik i gatunki do powtórki." loading="lazy"><figcaption>Koniec gry: wynik i gatunki do powtórki.</figcaption></figure>
 </div>
 
 ### Bezpieczeństwo, przed i po zbiorach
 
 - **Nigdy werdykt**: aplikacja nigdy nie mówi, czy Twój grzyb jest jadalny. Pokazuje klasyfikację przypuszczanego gatunku, proponuje wskazówki i uczy, jak je sprawdzić; weryfikacja pozostaje ludzka (niektórzy farmaceuci, towarzystwa mykologiczne).
-- **Karta posiłku**: przed gotowaniem zanotuj godzinę, osoby przy stole, ilości i zdjęcia grzybów. W razie złego samopoczucia pomoże to specjaliście, który Ci odpowie. Ostatnie karty pozostają dostępne.
+- **Karta posiłku**: przed gotowaniem zapisz godzinę, jedzących, ilość i zdjęcia grzybów, a potem resztek. „Udostępnij kartę (PDF)” zbiera wszystko razem, z numerami 15, 112 i ośrodkami toksykologicznymi. Następnego ranka może przyjść przypomnienie „Jak się czujesz?”.
 - **Karta awaryjna**: co robić w razie złego samopoczucia, z numerami alarmowymi i ośrodkami toksykologicznymi, dostępna offline.
 - **Przed wyjściem**: lista „Gotowy do lasu?” i przypomnienie zasad zbierania (las publiczny czy prywatny, przepisy lokalne).
 
@@ -69,14 +71,15 @@ Mapy IGN można pobrać z wyprzedzeniem: zdjęcia lotnicze, plan, rzeźba terenu
 
 - **Mapa gleb (INRAE)** obok warstw leśnych: typ gleby z legendą odczytasz długim naciśnięciem.
 - **Każda warstwa ma własną przezroczystość**, a globalny suwak pozwala zobaczyć przez nie zdjęcie satelitarne.
+- **Nazwy miejsc**: miejscowości i lasy są wyświetlane na zdjęciu lotniczym, w 2D, w 3D i offline.
 - **Wyszukiwanie na mapie**: miejsce, adres, współrzędne albo jedno z Twoich znalezisk, trasa, znacznik.
 - **Deszcz i księżyc**: opady z ostatnich 14 dni i wilgotność gleby na karcie „Tutaj”, oraz faza księżyca danego dnia, orientacyjnie.
 - **Warstwy eksperckie** <span class="pro">Pro</span>: gleby, LiDAR (dokładna rzeźba terenu pod drzewami) i stare lasy.
 
 <div class="shots">
-<figure><img src="../images/carte-couches.jpg" alt="Arkusz Warstwy: krycie ogólne, mapa bazowa, potem warstwy IGN według działów, każda z własną przezroczystością." loading="lazy"><figcaption>Arkusz Warstwy: krycie ogólne, mapa bazowa, potem warstwy IGN według działów, każda z własną przezroczystością.</figcaption></figure>
-<figure><img src="../images/carte-ici.jpg" alt="Długie naciśnięcie: co pokazują tu warstwy (las, status, gleba, nachylenie), opady z 7 dni, „Wzrost: mało sprzyjający” i „Idź tam”." loading="lazy"><figcaption>Długie naciśnięcie: co pokazują tu warstwy (las, status, gleba, nachylenie), opady z 7 dni, „Wzrost: mało sprzyjający” i „Idź tam”.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" alt="Ustawienia › Mapa: mapa bazowa, krycie warstw, potem warstwy według działów." loading="lazy"><figcaption>Ustawienia › Mapa: mapa bazowa, krycie warstw, potem warstwy według działów.</figcaption></figure>
+<figure><img src="../images/v3/couches.jpg" width="602" height="1310" alt="Panel Warstwy: przezroczystość, mapa bazowa, a potem warstwy IGN." loading="lazy"><figcaption>Panel Warstwy: przezroczystość, mapa bazowa, a potem warstwy IGN.</figcaption></figure>
+<figure><img src="../images/v3/ici.jpg" width="602" height="1310" alt="Długie naciśnięcie: las, jego status, gleba, nachylenie i deszcz." loading="lazy"><figcaption>Długie naciśnięcie: las, jego status, gleba, nachylenie i deszcz.</figcaption></figure>
+<figure><img src="../images/reglages-carte.jpg" width="460" height="1000" alt="Ustawienia › Mapa: mapy offline, mapa bazowa, przezroczystość warstw, warstwy IGN i wyświetlane trasy." loading="lazy"><figcaption>Ustawienia › Mapa: mapy offline, mapa bazowa, przezroczystość warstw, warstwy IGN i wyświetlane trasy.</figcaption></figure>
 </div>
 
 ### Mapa 3D <span class="pro">Pro</span>
@@ -89,10 +92,10 @@ Przycisk **3D** zmienia mapę w rzeźbę terenu bez zmiany ekranu: pojawiają si
 - **Nawigacja w 3D**: nawigacja do miejsca też może przejść na rzeźbę terenu.
 
 <div class="shots one">
-<figure><img src="../images/carte-3d.jpg" alt="Ślad i Twoje obszary zbiorów na rzeźbie terenu." loading="lazy"><figcaption>Ślad i Twoje obszary zbiorów na rzeźbie terenu.</figcaption></figure>
+<figure><img src="../images/v3/3d.jpg" width="602" height="1310" alt="Ślad i Twoje obszary zbiorów na rzeźbie terenu." loading="lazy"><figcaption>Ślad i Twoje obszary zbiorów na rzeźbie terenu.</figcaption></figure>
 </div>
 
-### Wskaźnik warunków wzrostu
+### Wskaźnik warunków wzrostu {#pousse}
 
 [Co indeks potrafi, a czego nie](growth-index)
 
@@ -103,12 +106,19 @@ SnapSpot analizuje pogodę z ostatnich i nadchodzących dni w wybranym miejscu: 
 - **Napisane w Twoim telefonie**: nic nie jest nigdzie wysyłane. Pobierane są tylko publiczne dane pogodowe.
 - **Wygeneruj ponownie, posłuchaj, czytanie automatyczne**: inne sformułowanie jednym dotknięciem lub czytanie na głos.
 - **Orientacyjnie, nigdy obietnica**: pomoc w wyborze, gdzie i kiedy szukać, bez mówienia, czy grzyb jest jadalny.
-- **Moje idealne warunki** <span class="pro">Pro</span>: po trzech udanych wyjściach na dany gatunek aplikacja odczytuje pogodę z 14 dni przed każdym z nich i dopasowuje wskaźnik do Twoich znalezisk.
+- **Moje idealne warunki** <span class="pro">Pro</span>: po trzech udanych wyjściach po dany gatunek aplikacja ponownie odczytuje pogodę z 14 dni przed każdym z nich i dopasowuje indeks do Twoich znalezisk. Karta gatunku pokazuje je szczegółowo.
 
 <div class="shots">
-<figure><img src="../images/indice-pousse-ia.jpg" alt="Wskaźnik wzrostu i jego interpretacja napisana przez AI telefonu." loading="lazy"><figcaption>Wskaźnik wzrostu i jego interpretacja napisana przez AI telefonu.</figcaption></figure>
-<figure><img src="../images/photo-conditions-pousse.jpg" alt="Warunki wzrostu znaleziska: 4 kryteria, potem premie i kary za miejsce." loading="lazy"><figcaption>Warunki wzrostu znaleziska: 4 kryteria, potem premie i kary za miejsce.</figcaption></figure>
-<figure><img src="../images/carte-lune.jpg" alt="Faza księżyca i kolejne pełnie, orientacyjnie." loading="lazy"><figcaption>Faza księżyca i kolejne pełnie, orientacyjnie.</figcaption></figure>
+<figure><img src="../images/v3/conditions.jpg" width="602" height="1310" alt="Indeks wzrostu i jego interpretacja napisana w telefonie." loading="lazy"><figcaption>Indeks wzrostu i jego interpretacja napisana w telefonie.</figcaption></figure>
+<figure><img src="../images/photo-conditions-pousse.jpg" width="460" height="1000" alt="Pogoda przed zbiorem: 4 kryteria, a potem plusy i minusy miejsca." loading="lazy"><figcaption>Pogoda przed zbiorem: 4 kryteria, a potem plusy i minusy miejsca.</figcaption></figure>
+</div>
+
+### Planuj jednym spojrzeniem
+
+Przycisk **„Prognoza”** na mapie zbiera indeks miejsca, „Dokąd iść?”, Twoje alerty, to, co przygotować przed wyjściem (mapę offline okolicy, godzinę zachodu słońca) i fazę księżyca.
+
+<div class="shots one">
+<figure><img src="../images/v3/prevoir.jpg" width="602" height="1310" alt="„Prognoza”: co wiedzieć przed wyjściem." loading="lazy"><figcaption>„Prognoza”: co wiedzieć przed wyjściem.</figcaption></figure>
 </div>
 
 ### Alerty o wzroście i biuletyn
@@ -123,8 +133,8 @@ Utwórz **alert o wzroście** dla miejsca i gatunku, z wybranym kryterium: minim
 - **Jeden alert bezpłatnie, do 30** <span class="pro">Pro</span>.
 
 <div class="shots">
-<figure><img src="../images/alertes-pousse-reglages.jpg" alt="Ustawienia alertów o wzroście: dni i godzina biuletynu, obserwowane miejsca i następny biuletyn." loading="lazy"><figcaption>Ustawienia alertów o wzroście: dni i godzina biuletynu, obserwowane miejsca i następny biuletyn.</figcaption></figure>
-<figure><img src="../images/bulletin-pousse.jpg" alt="Biuletyn prognozy: dla każdego obserwowanego miejsca wskaźnik na nadchodzące dni i najlepszy dzień." loading="lazy"><figcaption>Biuletyn prognozy: dla każdego obserwowanego miejsca wskaźnik na nadchodzące dni i najlepszy dzień.</figcaption></figure>
+<figure><img src="../images/alertes-pousse-reglages.jpg" width="460" height="1000" alt="Ustawienia alertów o wzroście: dni i godzina biuletynu, obserwowane miejsca i następny biuletyn." loading="lazy"><figcaption>Ustawienia alertów o wzroście: dni i godzina biuletynu, obserwowane miejsca i następny biuletyn.</figcaption></figure>
+<figure><img src="../images/bulletin-pousse.jpg" width="460" height="1000" alt="Biuletyn prognozy: dla każdego obserwowanego miejsca indeks na najbliższe dni i dobra pora." loading="lazy"><figcaption>Biuletyn prognozy: dla każdego obserwowanego miejsca indeks na najbliższe dni i dobra pora.</figcaption></figure>
 </div>
 
 ### Dokąd iść?
@@ -144,14 +154,14 @@ Rozpoznawanie opiera się na **wyspecjalizowanym modelu**, wytrenowanym na tysi�
 - **Gatunki trujące lub śmiertelne są zawsze sygnalizowane.** Możesz też ukryć z mapy gatunki niejadalne.
 
 <div class="wide">
-<figure><img src="../images/02-identifier-photo.jpg" alt="Rozpoznawanie na żywo: ramka celowania, propozycje i opis AI." loading="lazy"><figcaption>Rozpoznawanie na żywo: ramka celowania, propozycje i opis AI.</figcaption></figure>
-<figure><img src="../images/identification-spot-cree.jpg" alt="Po zdjęciu miejsce jest utworzone: najbardziej prawdopodobny trop, inne tropy i ostrzeżenie. Gatunek wybierasz sam." loading="lazy"><figcaption>Po zdjęciu miejsce jest utworzone: najbardziej prawdopodobny trop, inne tropy i ostrzeżenie. Gatunek wybierasz sam.</figcaption></figure>
+<figure><img src="../images/02-identifier-photo.jpg" width="460" height="1000" alt="Rozpoznawanie na żywo: ramka celowania, propozycje i opis AI." loading="lazy"><figcaption>Rozpoznawanie na żywo: ramka celowania, propozycje i opis AI.</figcaption></figure>
+<figure><img src="../images/identification-spot-cree.jpg" width="460" height="1000" alt="Po zdjęciu miejsce jest utworzone: najbardziej prawdopodobny trop, inne tropy i ostrzeżenie. Gatunek wybierasz sam." loading="lazy"><figcaption>Po zdjęciu miejsce jest utworzone: najbardziej prawdopodobny trop, inne tropy i ostrzeżenie. Gatunek wybierasz sam.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/identifier-choix.jpg" alt="Rozpoznawanie: na żywo, zrób zdjęcie, z Twoich zdjęć albo miejsce bez zdjęcia." loading="lazy"><figcaption>Rozpoznawanie: na żywo, zrób zdjęcie, z Twoich zdjęć albo miejsce bez zdjęcia.</figcaption></figure>
-<figure><img src="../images/12-identification-avion.jpg" alt="W trybie samolotowym wszystko działa." loading="lazy"><figcaption>W trybie samolotowym wszystko działa.</figcaption></figure>
-<figure><img src="../images/photo-detail.jpg" alt="Znalezisko: zdjęcie, gatunek i jadalność, miejsce i data, warunki wzrostu, opinia AI i „Prowadź mnie”." loading="lazy"><figcaption>Znalezisko: zdjęcie, gatunek i jadalność, miejsce i data, warunki wzrostu, opinia AI i „Prowadź mnie”.</figcaption></figure>
+<figure><img src="../images/identifier-choix.jpg" width="460" height="1000" alt="Rozpoznawanie: na żywo, zrób zdjęcie, z Twoich zdjęć albo miejsce bez zdjęcia." loading="lazy"><figcaption>Rozpoznawanie: na żywo, zrób zdjęcie, z Twoich zdjęć albo miejsce bez zdjęcia.</figcaption></figure>
+<figure><img src="../images/12-identification-avion.jpg" width="460" height="1000" alt="W trybie samolotowym wszystko działa." loading="lazy"><figcaption>W trybie samolotowym wszystko działa.</figcaption></figure>
+<figure><img src="../images/photo-detail.jpg" width="460" height="1000" alt="Znalezisko: zdjęcie, gatunek i jadalność, miejsce i data, warunki wzrostu, opinia AI i „Prowadź mnie”." loading="lazy"><figcaption>Znalezisko: zdjęcie, gatunek i jadalność, miejsce i data, warunki wzrostu, opinia AI i „Prowadź mnie”.</figcaption></figure>
 </div>
 
 ### Karty gatunków
@@ -159,9 +169,9 @@ Rozpoznawanie opiera się na **wyspecjalizowanym modelu**, wytrenowanym na tysi�
 Ponad 200 kart, dostępnych bez sieci: sezony, siedliska, jadalność, niebezpieczne sobowtóry, wolne od praw zdjęcia i informacje o autorach.
 
 <div class="shots">
-<figure><img src="../images/especes-catalogue.jpg" alt="Katalog: wyszukiwanie, filtry, sezon i jadalność każdego gatunku." loading="lazy"><figcaption>Katalog: wyszukiwanie, filtry, sezon i jadalność każdego gatunku.</figcaption></figure>
-<figure><img src="../images/espece-fiche.jpg" alt="Jedna karta na gatunek, dostępna bez sieci." loading="lazy"><figcaption>Jedna karta na gatunek, dostępna bez sieci.</figcaption></figure>
-<figure><img src="../images/13-fiche-saison.jpg" alt="Sezon każdego gatunku." loading="lazy"><figcaption>Sezon każdego gatunku.</figcaption></figure>
+<figure><img src="../images/especes-catalogue.jpg" width="460" height="1000" alt="Katalog: wyszukiwanie, filtry, sezon i jadalność każdego gatunku." loading="lazy"><figcaption>Katalog: wyszukiwanie, filtry, sezon i jadalność każdego gatunku.</figcaption></figure>
+<figure><img src="../images/espece-fiche.jpg" width="460" height="1000" alt="Jedna karta na gatunek, dostępna bez sieci." loading="lazy"><figcaption>Jedna karta na gatunek, dostępna bez sieci.</figcaption></figure>
+<figure><img src="../images/13-fiche-saison.jpg" width="460" height="1000" alt="Sezon każdego gatunku." loading="lazy"><figcaption>Sezon każdego gatunku.</figcaption></figure>
 </div>
 
 > **Ważne**: rozpoznawanie jest orientacyjne i może się mylić. Nigdy nie jedz grzyba na podstawie aplikacji: daj go do sprawdzenia farmaceucie lub stowarzyszeniu mykologicznemu.
@@ -175,13 +185,13 @@ Każde zdjęcie z lokalizacją staje się miejscem. Przeglądaj je w siatce lub 
 **Moje podsumowanie**: po trzech wyjściach w danym okresie SnapSpot streszcza Twoje wyjścia, gatunki i kilometry w kartach do przeglądania (gatunek sezonu, podium, rytm, nawyki, przybliżona mapa Twoich obszarów, poziom quizu). Każdą kartę udostępniasz jako obraz, bez pozycji i współrzędnych.
 
 <div class="shots">
-<figure><img src="../images/cueillettes-liste.jpg" alt="Lista: zdjęcie, data, miejsce, gatunek i jadalność każdego znaleziska." loading="lazy"><figcaption>Lista: zdjęcie, data, miejsce, gatunek i jadalność każdego znaleziska.</figcaption></figure>
-<figure><img src="../images/cueillettes-plus.jpg" alt="Więcej działań: dodaj zdjęcia i posprzątaj (duplikaty, zdjęcia bez grzyba)." loading="lazy"><figcaption>Więcej działań: dodaj zdjęcia i posprzątaj (duplikaty, zdjęcia bez grzyba).</figcaption></figure>
-<figure><img src="../images/carte-filtres.jpg" alt="Filtry mapy: okres, jadalność, gatunek i „Dopasuj mapę” do Twoich znalezisk." loading="lazy"><figcaption>Filtry mapy: okres, jadalność, gatunek i „Dopasuj mapę” do Twoich znalezisk.</figcaption></figure>
+<figure><img src="../images/cueillettes-liste.jpg" width="460" height="1000" alt="Lista: zdjęcie, data, miejsce, gatunek i jadalność każdego znaleziska." loading="lazy"><figcaption>Lista: zdjęcie, data, miejsce, gatunek i jadalność każdego znaleziska.</figcaption></figure>
+<figure><img src="../images/cueillettes-plus.jpg" width="460" height="1000" alt="Więcej działań: zaznaczanie, karta posiłku, dodawanie zdjęć, usuwanie duplikatów." loading="lazy"><figcaption>Więcej działań: zaznaczanie, karta posiłku, dodawanie zdjęć, usuwanie duplikatów.</figcaption></figure>
+<figure><img src="../images/carte-filtres.jpg" width="460" height="1000" alt="Filtry mapy: okres, jadalność, gatunek i „Dopasuj mapę” do Twoich znalezisk." loading="lazy"><figcaption>Filtry mapy: okres, jadalność, gatunek i „Dopasuj mapę” do Twoich znalezisk.</figcaption></figure>
 </div>
 
 <div class="shots one">
-<figure><img src="../images/carte-zone.jpg" alt="Strefa: zdjęcia zrobione w tym samym miejscu, z „Zobacz zdjęcia” i „Prowadź mnie”." loading="lazy"><figcaption>Strefa: zdjęcia zrobione w tym samym miejscu, z „Zobacz zdjęcia” i „Prowadź mnie”.</figcaption></figure>
+<figure><img src="../images/carte-zone.jpg" width="460" height="1000" alt="Strefa: zdjęcia zrobione w tym samym miejscu, z „Zobacz zdjęcia” i „Prowadź mnie”." loading="lazy"><figcaption>Strefa: zdjęcia zrobione w tym samym miejscu, z „Zobacz zdjęcia” i „Prowadź mnie”.</figcaption></figure>
 </div>
 
 ### Udostępnianie i przenoszenie
@@ -193,10 +203,11 @@ Każde zdjęcie z lokalizacją staje się miejscem. Przeglądaj je w siatce lub 
 
 Prowadzenie zabiera Cię pieszo do miejsca: odległość, kierunek, czas marszu, a w rzeczywistości rozszerzonej sonar na ziemi pokazujący strefę. Przy zablokowanym ekranie sygnały i wibracje mówią, czy idziesz we właściwym kierunku, a głos może korygować kurs.
 
-<p class="video"><video src="../images/guidage-ra.mp4" poster="../images/guidage-ra-poster.jpg" controls muted loop playsinline preload="none"></video></p>
+<p class="video"><video width="459" height="1000" src="../images/guidage-ra.mp4" poster="../images/guidage-ra-poster.jpg" controls muted loop playsinline preload="none"></video></p>
 
 *Sonar: fala wychodzi od miejsca i rozchodzi się po ziemi w rzeczywistej wielkości strefy, by ocenić odległość.*
 
+- **Zablokowany ekran**: podczas nagrywanej wycieczki strzałka wskazuje kierunek, a na trasie przyciski przechodzą do następnego lub poprzedniego punktu.
 - **Trzy widoki**: mapa, kompas radarowy lub rzeczywistość rozszerzona, z szufladą, którą podciągasz po szczegóły albo minimalizujesz, by mieć oko na mapę.
 - **Kilka punktów po kolei**: połącz miejsca w trasę albo postaw punkty na mapie i pozwól SnapSpot prowadzić Cię od jednego do drugiego.
 - **Telefon w kieszeni**: dźwięki, wibracje kierunku i głosowy pilot ustawisz jednym gestem.
@@ -204,21 +215,21 @@ Prowadzenie zabiera Cię pieszo do miejsca: odległość, kierunek, czas marszu,
 - **Albo w innej aplikacji**: długie naciśnięcie „Idź tam” lub „Prowadź mnie” proponuje Mapy Apple, Google Maps lub Waze (samochodem powyżej 10 km). Przekazywany jest tylko cel. W lesie, bez sieci, zostań przy nawigacji SnapSpot.
 
 <div class="shots">
-<figure><img src="../images/guidage-carte-chemin.jpg" alt="Prowadzenie na mapie: przerywana ścieżka prowadzi do strefy 4 zdjęć, 106 m dalej." loading="lazy"><figcaption>Prowadzenie na mapie: przerywana ścieżka prowadzi do strefy 4 zdjęć, 106 m dalej.</figcaption></figure>
-<figure><img src="../images/09-realite-augmentee.jpg" alt="W rzeczywistości rozszerzonej dawne miejsce borowików pojawia się 53 m dalej." loading="lazy"><figcaption>W rzeczywistości rozszerzonej dawne miejsce borowików pojawia się 53 m dalej.</figcaption></figure>
-<figure><img src="../images/guidage-ra-decouverte.jpg" alt="14 m dalej kolejne dawne miejsce: karta przypomina gatunek, jadalność i datę." loading="lazy"><figcaption>14 m dalej kolejne dawne miejsce: karta przypomina gatunek, jadalność i datę.</figcaption></figure>
+<figure><img src="../images/v3/guidage.jpg" width="602" height="1310" alt="Prowadzenie na mapie: kropkowana ścieżka prowadzi do obszaru." loading="lazy"><figcaption>Prowadzenie na mapie: kropkowana ścieżka prowadzi do obszaru.</figcaption></figure>
+<figure><img src="../images/09-realite-augmentee.jpg" width="460" height="1000" alt="W rzeczywistości rozszerzonej dawne miejsce borowików pojawia się 53 m dalej." loading="lazy"><figcaption>W rzeczywistości rozszerzonej dawne miejsce borowików pojawia się 53 m dalej.</figcaption></figure>
+<figure><img src="../images/guidage-ra-decouverte.jpg" width="460" height="1000" alt="14 m dalej kolejne dawne miejsce: karta przypomina gatunek, jadalność i datę." loading="lazy"><figcaption>14 m dalej kolejne dawne miejsce: karta przypomina gatunek, jadalność i datę.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/guidage-minimise.jpg" alt="Tryb Kompas: radar znalezisk wokół Ciebie, kierunek i czas marszu." loading="lazy"><figcaption>Tryb Kompas: radar znalezisk wokół Ciebie, kierunek i czas marszu.</figcaption></figure>
-<figure><img src="../images/guidage-reglages.jpg" alt="Szybkie ustawienia prowadzenia: dźwięki, wibracje, głosowy pilot i orientacja ekranu." loading="lazy"><figcaption>Szybkie ustawienia prowadzenia: dźwięki, wibracje, głosowy pilot i orientacja ekranu.</figcaption></figure>
-<figure><img src="../images/guidage-tiroir-detaille.jpg" alt="Rozwinięta szuflada: następny skręt, dokładność, pozostała odległość i kolejne punkty." loading="lazy"><figcaption>Rozwinięta szuflada: następny skręt, dokładność, pozostała odległość i kolejne punkty.</figcaption></figure>
+<figure><img src="../images/v3/boussole.jpg" width="602" height="1310" alt="Kompas: „Cel na właściwym kursie”." loading="lazy"><figcaption>Kompas: „Cel na właściwym kursie”.</figcaption></figure>
+<figure><img src="../images/guidage-reglages.jpg" width="460" height="1000" alt="Szybkie ustawienia prowadzenia: trasa, dźwięki, wibracje, głosowy pilot i orientacja ekranu." loading="lazy"><figcaption>Szybkie ustawienia prowadzenia: trasa, dźwięki, wibracje, głosowy pilot i orientacja ekranu.</figcaption></figure>
+<figure><img src="../images/guidage-tiroir-detaille.jpg" width="460" height="1000" alt="Rozwinięty panel: kurs, czas marszu, dokładność i pozostała odległość." loading="lazy"><figcaption>Rozwinięty panel: kurs, czas marszu, dokładność i pozostała odległość.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/guidage-colonne-depliee.jpg" alt="Rozwinięta kolumna przycisków: wibracje, dźwięki, znacznik, rozpoznawanie, nagrywanie." loading="lazy"><figcaption>Rozwinięta kolumna przycisków: wibracje, dźwięki, znacznik, rozpoznawanie, nagrywanie.</figcaption></figure>
-<figure><img src="../images/guidage-carte-minimise.jpg" alt="Zminimalizowane prowadzenie: zwykły pasek u góry." loading="lazy"><figcaption>Zminimalizowane prowadzenie: zwykły pasek u góry.</figcaption></figure>
-<figure><img src="../images/11-live-activity.jpg" alt="Twoja wycieczka na ekranie blokady." loading="lazy"><figcaption>Twoja wycieczka na ekranie blokady.</figcaption></figure>
+<figure><img src="../images/guidage-colonne-depliee.jpg" width="460" height="1000" alt="Rozwinięta kolumna przycisków: ścieżki, wibracje, dźwięki, widok 3D (Pro), znacznik, rozpoznawanie i śledzenie." loading="lazy"><figcaption>Rozwinięta kolumna przycisków: ścieżki, wibracje, dźwięki, widok 3D (Pro), znacznik, rozpoznawanie i śledzenie.</figcaption></figure>
+<figure><img src="../images/guidage-carte-minimise.jpg" width="460" height="1000" alt="Zminimalizowane prowadzenie: zwykły pasek u góry." loading="lazy"><figcaption>Zminimalizowane prowadzenie: zwykły pasek u góry.</figcaption></figure>
+<figure><img src="../images/11-live-activity.jpg" width="460" height="1000" alt="Na ekranie blokady: strzałka, następny punkt i pozostała odległość." loading="lazy"><figcaption>Na ekranie blokady: strzałka, następny punkt i pozostała odległość.</figcaption></figure>
 </div>
 
 *Zrzuty ekranu wykonane na danych demonstracyjnych.*
@@ -228,7 +239,7 @@ Prowadzenie zabiera Cię pieszo do miejsca: odległość, kierunek, czas marszu,
 SnapSpot jest dostępny także na **Apple Watch** i **zegarkach Wear OS**. Aplikacja sama otwiera się na zegarku, gdy uruchamiasz nawigację lub wycieczkę, i pozostaje aktywna przy opuszczonym nadgarstku do końca wyjścia.
 
 - **Nawigacja na nadgarstku**: radar z odległością, wibracje, które mówią, w którą stronę skręcić, i ten sam sygnał kursu co w telefonie, który może zostać w kieszeni.
-- **Mapa IGN offline** na zegarku (plan lub satelita), z Twoimi miejscami i bieżącym śladem, kolorowanym według prędkości.
+- **Mapa IGN offline** na zegarku (plan lub satelita), z Twoimi miejscami, bieżącą trasą w kolorach prędkości i ścieżką do celu.
 - **Pauza, stop, powrót do startu**: dotknięcie ekranu pokazuje przyciski.
 - **Znacznik tutaj**: podyktowana notatka i typ (grzyb widziany, miejsce do odwiedzenia, do sprawdzenia), postawiony tam, gdzie jesteś.
 - **Identyfikuj** z zegarka i komplikacja na tarczy.
@@ -236,8 +247,8 @@ SnapSpot jest dostępny także na **Apple Watch** i **zegarkach Wear OS**. Aplik
 Bez Pro zegarek podąża za nawigacją telefonu i oferuje Identyfikuj; mapa, wibracje, dźwięki, własny GPS i znaczniki są w Pro.
 
 <div class="shots two watch">
-<figure><img src="../images/montre-radar.jpg" alt="Radar: prosto, 230 m." loading="lazy"><figcaption>Radar: prosto, 230 m.</figcaption></figure>
-<figure><img src="../images/montre-carte.jpg" alt="Mapa IGN, nawet bez sieci." loading="lazy"><figcaption>Mapa IGN, nawet bez sieci.</figcaption></figure>
+<figure><img src="../images/v3/montre-radar.jpg" width="422" height="514" alt="Radar: prosto, 178 m." loading="lazy"><figcaption>Radar: prosto, 178 m.</figcaption></figure>
+<figure><img src="../images/v3/montre-map.jpg" width="422" height="514" alt="Mapa IGN i ścieżka do celu." loading="lazy"><figcaption>Mapa IGN i ścieżka do celu.</figcaption></figure>
 </div>
 
 ## Wędrować {#marcher}
@@ -253,15 +264,15 @@ Bez Pro zegarek podąża za nawigacją telefonu i oferuje Identyfikuj; mapa, wib
 - **Zdrowie**: wycieczki można zapisywać jako piesze wędrówki w Zdrowiu (iPhone) lub Health Connect (Android), tylko zapis.
 
 <div class="shots">
-<figure><img src="../images/balades-parcours.jpg" alt="Wycieczki: Twoje trasy według daty, z podsumowaniem okresu." loading="lazy"><figcaption>Wycieczki: Twoje trasy według daty, z podsumowaniem okresu.</figcaption></figure>
-<figure><img src="../images/balade-detail.jpg" alt="Wędrówka: ślad kolorowany prędkością, zrobione zdjęcia, liczby i profil." loading="lazy"><figcaption>Wędrówka: ślad kolorowany prędkością, zrobione zdjęcia, liczby i profil.</figcaption></figure>
-<figure><img src="../images/enregistrement-detaille.jpg" alt="Trwające nagrywanie: czas, dystans, prędkość, przewyższenie i „Powrót do startu”." loading="lazy"><figcaption>Trwające nagrywanie: czas, dystans, prędkość, przewyższenie i „Powrót do startu”.</figcaption></figure>
+<figure><img src="../images/balades-parcours.jpg" width="460" height="1000" alt="Wycieczki: Twoje trasy według daty, z podsumowaniem okresu." loading="lazy"><figcaption>Wycieczki: Twoje trasy według daty, z podsumowaniem okresu.</figcaption></figure>
+<figure><img src="../images/balade-detail.jpg" width="460" height="1000" alt="Wędrówka: ślad kolorowany prędkością, zrobione zdjęcia, liczby i profil." loading="lazy"><figcaption>Wędrówka: ślad kolorowany prędkością, zrobione zdjęcia, liczby i profil.</figcaption></figure>
+<figure><img src="../images/enregistrement-detaille.jpg" width="460" height="1000" alt="Trwające nagrywanie: czas, dystans, prędkość, przewyższenie i „Powrót do startu”." loading="lazy"><figcaption>Trwające nagrywanie: czas, dystans, prędkość, przewyższenie i „Powrót do startu”.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/fin-de-parcours.jpg" alt="Koniec wycieczki: zapisz, wznów lub usuń." loading="lazy"><figcaption>Koniec wycieczki: zapisz, wznów lub usuń.</figcaption></figure>
-<figure><img src="../images/balades-mes-itineraires.jpg" alt="Moje trasy: utwórz, narysuj palcem lub zaimportuj plik .snapspot." loading="lazy"><figcaption>Moje trasy: utwórz, narysuj palcem lub zaimportuj plik .snapspot.</figcaption></figure>
-<figure><img src="../images/balade-actions.jpg" alt="Działania wycieczki: zmień nazwę, dodaj notatkę, przytnij, scal GPX, przekształć w trasę." loading="lazy"><figcaption>Działania wycieczki: zmień nazwę, dodaj notatkę, przytnij, scal GPX, przekształć w trasę.</figcaption></figure>
+<figure><img src="../images/fin-de-parcours.jpg" width="460" height="1000" alt="Koniec wycieczki: zapisz, wznów lub usuń." loading="lazy"><figcaption>Koniec wycieczki: zapisz, wznów lub usuń.</figcaption></figure>
+<figure><img src="../images/balades-mes-itineraires.jpg" width="460" height="1000" alt="Moje trasy: utwórz, narysuj palcem lub zaimportuj plik .snapspot." loading="lazy"><figcaption>Moje trasy: utwórz, narysuj palcem lub zaimportuj plik .snapspot.</figcaption></figure>
+<figure><img src="../images/balade-actions.jpg" width="460" height="1000" alt="Działania na wycieczce: zmiana nazwy, notatki, przycinanie, łączenie, powrót do startu." loading="lazy"><figcaption>Działania na wycieczce: zmiana nazwy, notatki, przycinanie, łączenie, powrót do startu.</figcaption></figure>
 </div>
 
 ### Trasy piesze
@@ -273,9 +284,9 @@ Katalog prawie 38 000 tras we Francji (OpenStreetMap, IGN) jest wbudowany w apli
 - **Moje trasy**: narysuj własną ręcznie lub punkt po punkcie, przyciąganą do sieci szlaków IGN (wymaga sieci), a potem udostępnij ją na inny telefon lub wyeksportuj do GPX.
 
 <div class="shots">
-<figure><img src="../images/randonnees-catalogue.jpg" alt="Katalog tras: mapa i lista z dystansem, przewyższeniem i trudnością." loading="lazy"><figcaption>Katalog tras: mapa i lista z dystansem, przewyższeniem i trudnością.</figcaption></figure>
-<figure><img src="../images/randonnee-fiche.jpg" alt="Karta trasy: „Start”, mapy do pobrania, liczby i profil wysokości." loading="lazy"><figcaption>Karta trasy: „Start”, mapy do pobrania, liczby i profil wysokości.</figcaption></figure>
-<figure><img src="../images/randonnee-demarrage.jpg" alt="Trasa z prowadzeniem: komunikat „Skręć w lewo” i ścieżka do następnego punktu." loading="lazy"><figcaption>Trasa z prowadzeniem: komunikat „Skręć w lewo” i ścieżka do następnego punktu.</figcaption></figure>
+<figure><img src="../images/v3/randonnees.jpg" width="602" height="1310" alt="Katalog tras pieszych: mapa, filtry i lista." loading="lazy"><figcaption>Katalog tras pieszych: mapa, filtry i lista.</figcaption></figure>
+<figure><img src="../images/randonnee-fiche.jpg" width="460" height="1000" alt="Karta trasy: „Start”, mapy do pobrania, liczby i profil wysokości." loading="lazy"><figcaption>Karta trasy: „Start”, mapy do pobrania, liczby i profil wysokości.</figcaption></figure>
+<figure><img src="../images/randonnee-demarrage.jpg" width="460" height="1000" alt="Trasa z prowadzeniem: komunikat „Skręć w lewo” i ścieżka do następnego punktu." loading="lazy"><figcaption>Trasa z prowadzeniem: komunikat „Skręć w lewo” i ścieżka do następnego punktu.</figcaption></figure>
 </div>
 
 ## Interfejs {#interface}
@@ -283,7 +294,7 @@ Katalog prawie 38 000 tras we Francji (OpenStreetMap, IGN) jest wbudowany w apli
 Interfejs SnapSpot zaprojektowano z myślą o tym, jak używa się telefonu w lesie: jedna ręka, mało czasu, czasem słaby zasięg.
 
 - **Pięć kart**: Mapa, Znaleziska, Identyfikuj (duży przycisk pośrodku), Wycieczki i Gatunki.
-- **Prosty lub Ekspert**: w trybie Prosty szczegóły są zwinięte za małym przyciskiem; w trybie Ekspert są rozwinięte. Wszystkie funkcje i dane pozostają dostępne w obu, a ostrzeżenia bezpieczeństwa nigdy nie są zwijane. Możesz zmienić w każdej chwili.
+- **Prosty lub Ekspercki**: w trybie Prostym szczegóły są zwinięte, a zaawansowane ustawienia ukryte; w Eksperckim widać wszystko. Dane są w obu te same, ostrzeżenia dotyczące bezpieczeństwa nigdy nie są zwijane, a tryb zmienisz w każdej chwili.
 - **Jasny lub ciemny, pionowo lub poziomo**: interfejs podąża za telefonem, a orientację ekranu można wymusić w ustawieniach.
 - **Wbudowana pomoc**: przewodnik po aplikacji, centrum pomocy według tematów z ilustracjami i wyszukiwarką, linki otwierające bezpośrednio funkcję i wskazówki, które pojawiają się tylko raz.
 - **Tarcza „Północ”**: gdy mapa się obraca, mała tarcza pokazuje północ; jedno dotknięcie ustawia ją z powrotem u góry.
@@ -292,14 +303,14 @@ Interfejs SnapSpot zaprojektowano z myślą o tym, jak używa się telefonu w le
 - **Dziewięć języków**: francuski, angielski, niemiecki, hiszpański, włoski, portugalski, niderlandzki, polski i szwedzki.
 
 <div class="shots">
-<figure><img src="../images/choix-affichage.jpg" alt="Prosty lub Ekspert: te same funkcje i dane, szczegóły zwinięte lub rozwinięte." loading="lazy"><figcaption>Prosty lub Ekspert: te same funkcje i dane, szczegóły zwinięte lub rozwinięte.</figcaption></figure>
-<figure><img src="../images/centre-aide.jpg" alt="Centrum pomocy: przewodnik i tematy." loading="lazy"><figcaption>Centrum pomocy: przewodnik i tematy.</figcaption></figure>
-<figure><img src="../images/carte-sombre.jpg" alt="Tryb ciemny na mapie." loading="lazy"><figcaption>Tryb ciemny na mapie.</figcaption></figure>
+<figure><img src="../images/choix-affichage.jpg" width="460" height="1000" alt="Prosty lub Ekspercki: te same dane, tryb Prosty pokazuje mniej ustawień." loading="lazy"><figcaption>Prosty lub Ekspercki: te same dane, tryb Prosty pokazuje mniej ustawień.</figcaption></figure>
+<figure><img src="../images/centre-aide.jpg" width="460" height="1000" alt="Centrum pomocy: przewodnik i tematy." loading="lazy"><figcaption>Centrum pomocy: przewodnik i tematy.</figcaption></figure>
+<figure><img src="../images/carte-sombre.jpg" width="460" height="1000" alt="Tryb ciemny na mapie." loading="lazy"><figcaption>Tryb ciemny na mapie.</figcaption></figure>
 </div>
 
 <div class="wide">
-<figure><img src="../images/paysage-carte.jpg" alt="Mapa w poziomie: karty w pasku po lewej, przyciski po prawej." loading="lazy"><figcaption>Mapa w poziomie: karty w pasku po lewej, przyciski po prawej.</figcaption></figure>
-<figure><img src="../images/paysage-cueillettes.jpg" alt="Karta Znaleziska w poziomie, z filtrami w etykietach." loading="lazy"><figcaption>Karta Znaleziska w poziomie, z filtrami w etykietach.</figcaption></figure>
+<figure><img src="../images/paysage-carte.jpg" width="1000" height="460" alt="Mapa w poziomie: karty w pasku po lewej, przyciski po prawej." loading="lazy"><figcaption>Mapa w poziomie: karty w pasku po lewej, przyciski po prawej.</figcaption></figure>
+<figure><img src="../images/paysage-cueillettes.jpg" width="1000" height="460" alt="Karta Znaleziska w poziomie, z filtrami w etykietach." loading="lazy"><figcaption>Karta Znaleziska w poziomie, z filtrami w etykietach.</figcaption></figure>
 </div>
 
 [← Powrót do strony głównej](./) · [Polityka prywatności](privacy) · [Pomoc](support) · Kontakt: snapspot.app@outlook.com

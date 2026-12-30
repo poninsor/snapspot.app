@@ -9,8 +9,7 @@ title: "Guide de SnapSpot"
 {:.no_toc}
 
 Toutes les fonctions de l'app, en détail. SnapSpot existe sur iPhone et sur Android, avec les mêmes fonctions : les
-captures, faites sur iPhone, sont presque identiques sur Android. L'app suit le mode clair ou sombre du téléphone, et
-les captures alternent les deux. Les fonctions marquées <span class="pro">Pro</span> font partie de SnapSpot Pro, un achat unique
+captures, faites sur iPhone, sont presque identiques sur Android. L'app suit le mode clair ou sombre du téléphone. Les fonctions marquées <span class="pro">Pro</span> font partie de SnapSpot Pro, un achat unique
 sans abonnement ([le détail de ce qui est gratuit](./#faq)).
 
 [← Retour à l'accueil](./)
@@ -41,27 +40,30 @@ espèces ou l'accueil de l'aide, en quatre pages :
 - **Quiz** : voir plus bas.
 
 Chaque chapitre renvoie directement à la fonction de l'app qui va avec, et les sociétés de mycologie sont citées pour
-faire valider vos récoltes. Des cartes « Le saviez-vous ? », sourcées, racontent une anecdote sur les champignons.
+faire valider vos récoltes. Des cartes « Le saviez-vous ? », sourcées, racontent une anecdote sur les champignons, les
+cartes non lues d'abord.
 
 <div class="shots">
-<figure><img src="images/guide-a-connaitre.jpg" alt="Le guide du cueilleur, onglet « À connaître » : les espèces de saison, avec leur comestibilité et leur difficulté" loading="lazy"><figcaption>« À connaître » : les espèces à chercher ce mois-ci.</figcaption></figure>
-<figure><img src="images/guide-espece.jpg" alt="Page d'une espèce du guide : photo, comestibilité, niveau, « Pour la reconnaître » et « Reconnaître en 3 gestes »" loading="lazy"><figcaption>Une espèce : niveau, et trois gestes pour la reconnaître.</figcaption></figure>
-<figure><img src="images/guide-duels.jpg" alt="Les duels à connaître : à gauche le bon champignon, à droite le piège, avec ce qui les distingue" loading="lazy"><figcaption>Les duels : le bon, et le piège.</figcaption></figure>
+<figure><img src="images/guide-a-connaitre.jpg" width="460" height="1000" alt="Le guide du cueilleur, onglet « À connaître » : les espèces de saison, avec leur comestibilité et leur difficulté" loading="lazy"><figcaption>« À connaître » : les espèces à chercher ce mois-ci.</figcaption></figure>
+<figure><img src="images/guide-espece.jpg" width="460" height="1000" alt="Page d'une espèce du guide : photo, comestibilité, niveau, « Pour la reconnaître » et « Reconnaître en 3 gestes »" loading="lazy"><figcaption>Une espèce : niveau, et trois gestes pour la reconnaître.</figcaption></figure>
+<figure><img src="images/guide-duels.jpg" width="460" height="1000" alt="Les duels à connaître : à gauche le bon champignon, à droite le piège, avec ce qui les distingue" loading="lazy"><figcaption>Les duels : le bon, et le piège.</figcaption></figure>
 </div>
 
 ### Le quiz et la question du jour
 
-**Plus de 500 questions** tirées des photos du guide : bon ou à éviter, nom de l'espèce, indices, duels de sosies et
-vrai ou faux. Les espèces ratées reviennent plus souvent, et votre niveau évolue au fil des parties : Débutant,
+**Plus de 1 000 questions**, avec les photos de 220 espèces : bon ou à éviter, nom de l'espèce, indices, duels de
+sosies et vrai ou faux. Les espèces ratées reviennent plus souvent, et votre niveau évolue au fil des parties : Débutant,
 Apprenti, Confirmé, Expert.
 
 - **Question du jour** : une seule question, avec votre série de jours consécutifs. Elle peut arriver par
   notification, avec sa photo : vous répondez depuis la notification, sans ouvrir l'app.
+- **Rattrapage** : les questions du jour restées sans réponse se rattrapent.
 - **Testez-vous sur cette espèce** : un quiz court centré sur une espèce et ses sosies.
+- **Vos statistiques** (niveau, progression) se consultent à tout moment, sans jouer.
 - **Vos résultats restent sur le téléphone** et s'effacent d'un toucher.
 
 <div class="shots one">
-<figure><img src="images/quiz-resultat.jpg" alt="Résultat d'une partie de quiz : 8 sur 10, et les espèces à réviser" loading="lazy"><figcaption>Fin de partie : le score et les espèces à réviser.</figcaption></figure>
+<figure><img src="images/quiz-resultat.jpg" width="460" height="1000" alt="Résultat d'une partie de quiz : 8 sur 10, et les espèces à réviser" loading="lazy"><figcaption>Fin de partie : le score et les espèces à réviser.</figcaption></figure>
 </div>
 
 ### Sécurité, avant et après la cueillette
@@ -69,8 +71,9 @@ Apprenti, Confirmé, Expert.
 - **Jamais de verdict** : l'app ne dit jamais si votre champignon se mange. Elle affiche le classement de l'espèce
   pressentie, propose des pistes et vous apprend à
   les vérifier ; la validation reste humaine (certains pharmaciens, sociétés de mycologie).
-- **Fiche du repas** : avant de cuisiner, notez l'heure, les convives, les quantités et les photos des champignons.
-  En cas de malaise, elle aide le professionnel qui vous répond. Les dernières fiches restent consultables.
+- **Fiche du repas** : avant de cuisiner, notez l'heure, les convives, la quantité et les photos des champignons,
+  puis des restes. « Partager la fiche (PDF) » réunit tout, avec le 15, le 112 et les centres antipoison. Un rappel
+  « Comment allez-vous ? » peut suivre le lendemain matin.
 - **Fiche d'urgence** : que faire en cas de malaise, avec le 15, le 112 et les centres antipoison, consultable hors
   réseau.
 - **Avant de partir** : une liste « Prêt pour la forêt ? », et un rappel des règles de cueillette (forêt publique ou
@@ -88,15 +91,16 @@ montre la couche à cet endroit.
 
 - **Carte des sols (INRAE)** à côté des couches forestières : le type de sol, avec sa légende, se lit par un appui long.
 - **Chaque couche a sa propre transparence**, et un curseur global permet de voir la photo satellite à travers.
+- **Noms des lieux** : villes et forêts s'affichent par-dessus la photo aérienne, en 2D, en 3D et hors ligne.
 - **Rechercher sur la carte** : un lieu, une adresse, des coordonnées, ou une de vos cueillettes, un parcours, un repère.
 - **Pluie et lune** : la pluie des 14 derniers jours et l'humidité du sol sur la fiche « Ici », et la phase de la lune
   du jour, à titre indicatif.
 - **Couches expertes** <span class="pro">Pro</span> : sols, LiDAR (relief fin sous les arbres) et forêts anciennes.
 
 <div class="shots">
-<figure><img src="images/carte-couches.jpg" alt="La feuille Couches : opacité globale, fond de carte, puis les couches IGN par rubrique, chacune avec sa transparence" loading="lazy"><figcaption>La feuille Couches : opacité globale, fond de carte, puis les couches IGN par rubrique, chacune avec sa transparence.</figcaption></figure>
-<figure><img src="images/carte-ici.jpg" alt="Un appui long : ce que montrent les couches ici (forêt, statut, sol, pente), la pluie sur 7 jours, « Pousse : peu favorable » et « Y aller »" loading="lazy"><figcaption>Un appui long : ce que montrent les couches ici (forêt, statut, sol, pente), la pluie sur 7 jours, « Pousse : peu favorable » et « Y aller ».</figcaption></figure>
-<figure><img src="images/reglages-carte.jpg" alt="Réglages › Carte : fond de carte, opacité des couches, puis les couches par rubrique (forêt et végétation, sol et eau, relief et pentes)" loading="lazy"><figcaption>Réglages › Carte : fond de carte, opacité des couches, puis les couches par rubrique.</figcaption></figure>
+<figure><img src="images/v3/couches.jpg" width="602" height="1310" alt="La feuille Couches : opacité globale, fond de carte, puis les couches IGN de forêt et de végétation" loading="lazy"><figcaption>La feuille Couches : opacité, fond de carte, puis les couches IGN.</figcaption></figure>
+<figure><img src="images/v3/ici.jpg" width="602" height="1310" alt="Un appui long : forêt de hêtres, forêt domaniale, type de sol, pente, pluie sur 7 jours et « Y aller »" loading="lazy"><figcaption>Un appui long : la forêt, son statut, le sol, la pente et la pluie.</figcaption></figure>
+<figure><img src="images/reglages-carte.jpg" width="460" height="1000" alt="Réglages › Carte : cartes hors ligne, fond de carte, opacité des couches, couches IGN et parcours affichés" loading="lazy"><figcaption>Réglages › Carte : cartes hors ligne, fond de carte, opacité des couches, couches IGN et parcours affichés.</figcaption></figure>
 </div>
 
 ### La carte en 3D <span class="pro">Pro</span>
@@ -111,10 +115,10 @@ cueillettes, vos zones et vos parcours posés sur le terrain. Inclinez et tourne
 - **Guidage en 3D** : le guidage vers un spot peut, lui aussi, passer en relief.
 
 <div class="shots one">
-<figure><img src="images/carte-3d.jpg" alt="La carte en 3D : un parcours de 2,8 km et des secteurs de cueillette posés sur le relief, avec le réglage de l'heure du soleil" loading="lazy"><figcaption>Un parcours et vos secteurs de cueillette, posés sur le relief.</figcaption></figure>
+<figure><img src="images/v3/3d.jpg" width="602" height="1310" alt="La carte en 3D : un parcours et des secteurs de cueillette posés sur le relief, avec le réglage de l'heure du soleil" loading="lazy"><figcaption>Un parcours et vos secteurs de cueillette, posés sur le relief.</figcaption></figure>
 </div>
 
-### L'indice de conditions de pousse
+### L'indice de conditions de pousse {#pousse}
 
 [Ce que l'indice sait faire, et ce qu'il ne sait pas faire](indice)
 
@@ -130,12 +134,20 @@ une interprétation en langage courant : les conditions sont-elles propices, pou
 - **Indicatif, jamais une promesse** : une aide pour choisir où et quand chercher, sans jamais dire si un champignon se
   mange.
 - **Mes conditions idéales** <span class="pro">Pro</span> : dès trois sorties réussies pour une espèce, l'app relit la météo des 14 jours
-  qui les ont précédées et ajuste l'indice à vos propres trouvailles.
+  qui les ont précédées et ajuste l'indice à vos propres trouvailles. La fiche de l'espèce les détaille.
 
 <div class="shots">
-<figure><img src="images/indice-pousse-ia.jpg" alt="L'indice de pousse et son interprétation rédigée par l'IA du téléphone" loading="lazy"><figcaption>L'indice de pousse et son interprétation rédigée par l'IA du téléphone.</figcaption></figure>
-<figure><img src="images/photo-conditions-pousse.jpg" alt="Conditions de pousse d'une cueillette : indice 31 sur 100, les 4 critères, puis les bonus et malus du lieu" loading="lazy"><figcaption>Conditions de pousse d'une cueillette : les 4 critères, puis les bonus et malus du lieu.</figcaption></figure>
-<figure><img src="images/carte-lune.jpg" alt="La phase de la lune et les prochaines lunes, à titre indicatif" loading="lazy"><figcaption>La phase de la lune et les prochaines lunes, à titre indicatif.</figcaption></figure>
+<figure><img src="images/v3/conditions.jpg" width="602" height="1310" alt="Conditions de pousse : indice 100 sur 100, très favorable, et l'interprétation rédigée sur le téléphone" loading="lazy"><figcaption>L'indice de pousse et son interprétation rédigée sur le téléphone.</figcaption></figure>
+<figure><img src="images/photo-conditions-pousse.jpg" width="460" height="1000" alt="La météo avant une cueillette : les 4 critères, puis les bonus et malus du lieu" loading="lazy"><figcaption>La météo avant la cueillette : les 4 critères, puis les bonus et malus du lieu.</figcaption></figure>
+</div>
+
+### Prévoir, d'un coup d'œil
+
+Le bouton **« Prévoir »** de la carte réunit l'indice du lieu, « Où aller ? », vos alertes, ce qu'il faut préparer avant de
+partir (la carte hors ligne du secteur, l'heure du coucher du soleil) et la phase de la lune.
+
+<div class="shots one">
+<figure><img src="images/v3/prevoir.jpg" width="602" height="1310" alt="L'écran « Prévoir » : indice du lieu, « Où aller ? », alertes, carte hors ligne, coucher du soleil et lune" loading="lazy"><figcaption>« Prévoir » : quoi savoir avant de partir.</figcaption></figure>
 </div>
 
 ### Les alertes de pousse et le bulletin
@@ -156,8 +168,8 @@ qui résume les jours à venir de tous vos lieux.
 - **Une alerte gratuite, jusqu'à 30** <span class="pro">Pro</span>.
 
 <div class="shots">
-<figure><img src="images/alertes-pousse-reglages.jpg" alt="Réglages des alertes de pousse : jours et heure du bulletin, lieux surveillés et prochain bulletin." loading="lazy"><figcaption>Réglages des alertes de pousse : jours et heure du bulletin, lieux surveillés et prochain bulletin.</figcaption></figure>
-<figure><img src="images/bulletin-pousse.jpg" alt="Le bulletin de prévision : pour chaque lieu surveillé, l'indice des jours à venir et le meilleur jour." loading="lazy"><figcaption>Le bulletin de prévision : pour chaque lieu surveillé, l'indice des jours à venir et le meilleur jour.</figcaption></figure>
+<figure><img src="images/alertes-pousse-reglages.jpg" width="460" height="1000" alt="Réglages des alertes de pousse : jours et heure du bulletin, lieux surveillés et prochain bulletin." loading="lazy"><figcaption>Réglages des alertes de pousse : jours et heure du bulletin, lieux surveillés et prochain bulletin.</figcaption></figure>
+<figure><img src="images/bulletin-pousse.jpg" width="460" height="1000" alt="Le bulletin de prévision : pour chaque lieu surveillé, l'indice des jours à venir et la bonne période." loading="lazy"><figcaption>Le bulletin de prévision : pour chaque lieu surveillé, l'indice des jours à venir et la bonne période.</figcaption></figure>
 </div>
 
 ### Où aller ?
@@ -189,14 +201,14 @@ modèles plus précis peuvent être téléchargés une fois, à votre demande, s
   de la carte.
 
 <div class="wide">
-<figure><img src="images/02-identifier-photo.jpg" alt="L'identification en direct : cadre de visée, propositions et description de l'IA." loading="lazy"><figcaption>L'identification en direct : cadre de visée, propositions et description de l'IA.</figcaption></figure>
-<figure><img src="images/identification-spot-cree.jpg" alt="Après la photo, le spot est créé : piste la plus probable, autres pistes et mise en garde. L'espèce, c'est à vous de la choisir." loading="lazy"><figcaption>Après la photo, le spot est créé : piste la plus probable, autres pistes et mise en garde. L'espèce, c'est à vous de la choisir.</figcaption></figure>
+<figure><img src="images/02-identifier-photo.jpg" width="460" height="1000" alt="L'identification en direct : cadre de visée, propositions et description de l'IA." loading="lazy"><figcaption>L'identification en direct : cadre de visée, propositions et description de l'IA.</figcaption></figure>
+<figure><img src="images/identification-spot-cree.jpg" width="460" height="1000" alt="Après la photo, le spot est créé : piste la plus probable, autres pistes et mise en garde. L'espèce, c'est à vous de la choisir." loading="lazy"><figcaption>Après la photo, le spot est créé : piste la plus probable, autres pistes et mise en garde. L'espèce, c'est à vous de la choisir.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="images/identifier-choix.jpg" alt="Identifier : en direct, prendre une photo, depuis vos photos, ou un spot sans photo" loading="lazy"><figcaption>Identifier : en direct, prendre une photo, depuis vos photos, ou un spot sans photo.</figcaption></figure>
-<figure><img src="images/12-identification-avion.jpg" alt="Identification en mode avion" loading="lazy"><figcaption>En mode avion, tout fonctionne.</figcaption></figure>
-<figure><img src="images/photo-detail.jpg" alt="Une cueillette : photo, espèce et comestibilité, lieu et date, conditions de pousse, avis de l'IA et « Me guider »" loading="lazy"><figcaption>Une cueillette : photo, espèce et comestibilité, lieu et date, conditions de pousse, avis de l'IA et « Me guider ».</figcaption></figure>
+<figure><img src="images/identifier-choix.jpg" width="460" height="1000" alt="Identifier : en direct, prendre une photo, depuis vos photos, ou un spot sans photo" loading="lazy"><figcaption>Identifier : en direct, prendre une photo, depuis vos photos, ou un spot sans photo.</figcaption></figure>
+<figure><img src="images/12-identification-avion.jpg" width="460" height="1000" alt="Identification en mode avion" loading="lazy"><figcaption>En mode avion, tout fonctionne.</figcaption></figure>
+<figure><img src="images/photo-detail.jpg" width="460" height="1000" alt="Une cueillette : photo, espèce et comestibilité, lieu et date, conditions de pousse, avis de l'IA et « Me guider »" loading="lazy"><figcaption>Une cueillette : photo, espèce et comestibilité, lieu et date, conditions de pousse, avis de l'IA et « Me guider ».</figcaption></figure>
 </div>
 
 ### Les fiches d'espèces
@@ -205,9 +217,9 @@ Plus de 200 fiches, consultables hors réseau : saisons, milieux, comestibilité
 libres de droits et crédits.
 
 <div class="shots">
-<figure><img src="images/especes-catalogue.jpg" alt="Le catalogue : 224 fiches, recherche, filtres, saison et comestibilité de chaque espèce" loading="lazy"><figcaption>Le catalogue : recherche, filtres, saison et comestibilité de chaque espèce.</figcaption></figure>
-<figure><img src="images/espece-fiche.jpg" alt="Fiche d'espèce" loading="lazy"><figcaption>Une fiche par espèce, consultable hors réseau.</figcaption></figure>
-<figure><img src="images/13-fiche-saison.jpg" alt="Courbe de saison d'une espèce" loading="lazy"><figcaption>La saison de chaque espèce.</figcaption></figure>
+<figure><img src="images/especes-catalogue.jpg" width="460" height="1000" alt="Le catalogue : 224 fiches, recherche, filtres, saison et comestibilité de chaque espèce" loading="lazy"><figcaption>Le catalogue : recherche, filtres, saison et comestibilité de chaque espèce.</figcaption></figure>
+<figure><img src="images/espece-fiche.jpg" width="460" height="1000" alt="Fiche d'espèce" loading="lazy"><figcaption>Une fiche par espèce, consultable hors réseau.</figcaption></figure>
+<figure><img src="images/13-fiche-saison.jpg" width="460" height="1000" alt="Courbe de saison d'une espèce" loading="lazy"><figcaption>La saison de chaque espèce.</figcaption></figure>
 </div>
 
 > **Important** : l'identification est indicative et peut se tromper. Ne consommez jamais un champignon sur la foi de
@@ -229,13 +241,13 @@ Photos sur iPhone, galerie sur Android) et n'en garde que de petites miniatures.
 photothèque (prises dans l'app sans y être enregistrées, ou reçues d'une autre app) sont gardées dans SnapSpot.
 
 <div class="shots">
-<figure><img src="images/cueillettes-liste.jpg" alt="La liste : photo, date, lieu, espèce et comestibilité de chaque cueillette" loading="lazy"><figcaption>La liste : photo, date, lieu, espèce et comestibilité de chaque cueillette.</figcaption></figure>
-<figure><img src="images/cueillettes-plus.jpg" alt="Plus d'actions : ajouter des photos et nettoyer (doublons, photos sans champignon)" loading="lazy"><figcaption>Plus d'actions : ajouter des photos et nettoyer (doublons, photos sans champignon).</figcaption></figure>
-<figure><img src="images/carte-filtres.jpg" alt="Filtres de la carte : période, comestibilité, espèce, et « Cadrer la carte » sur vos cueillettes" loading="lazy"><figcaption>Filtres de la carte : période, comestibilité, espèce, et « Cadrer la carte » sur vos cueillettes.</figcaption></figure>
+<figure><img src="images/cueillettes-liste.jpg" width="460" height="1000" alt="La liste : photo, date, lieu, espèce et comestibilité de chaque cueillette" loading="lazy"><figcaption>La liste : photo, date, lieu, espèce et comestibilité de chaque cueillette.</figcaption></figure>
+<figure><img src="images/cueillettes-plus.jpg" width="460" height="1000" alt="Plus d'actions : sélectionner, préparer la fiche du repas, ajouter des photos, retirer les doublons" loading="lazy"><figcaption>Plus d'actions : sélectionner, préparer la fiche du repas, ajouter des photos, retirer les doublons.</figcaption></figure>
+<figure><img src="images/carte-filtres.jpg" width="460" height="1000" alt="Filtres de la carte : période, comestibilité, espèce, et « Cadrer la carte » sur vos cueillettes" loading="lazy"><figcaption>Filtres de la carte : période, comestibilité, espèce, et « Cadrer la carte » sur vos cueillettes.</figcaption></figure>
 </div>
 
 <div class="shots one">
-<figure><img src="images/carte-zone.jpg" alt="Une zone : les 3 photos prises au même endroit, avec « Voir les photos » et « Me guider »" loading="lazy"><figcaption>Une zone : les photos prises au même endroit, avec « Voir les photos » et « Me guider ».</figcaption></figure>
+<figure><img src="images/carte-zone.jpg" width="460" height="1000" alt="Une zone : les 3 photos prises au même endroit, avec « Voir les photos » et « Me guider »" loading="lazy"><figcaption>Une zone : les photos prises au même endroit, avec « Voir les photos » et « Me guider ».</figcaption></figure>
 </div>
 
 ### Partager et transférer
@@ -250,10 +262,12 @@ Le guidage vous mène à pied jusqu'à un spot : distance, direction, temps de m
 au sol qui montre la zone. Écran verrouillé, des bips et des vibrations vous disent si vous allez dans la bonne
 direction, et une voix peut vous corriger le cap.
 
-<p class="video"><video src="images/guidage-ra.mp4" poster="images/guidage-ra-poster.jpg" controls muted loop playsinline preload="none"></video></p>
+<p class="video"><video width="459" height="1000" src="images/guidage-ra.mp4" poster="images/guidage-ra-poster.jpg" controls muted loop playsinline preload="none"></video></p>
 
 *Le sonar : une onde part du spot et s'élargit au sol, à la taille réelle de la zone, pour juger de la distance.*
 
+- **Écran verrouillé** : pendant un parcours enregistré, une flèche indique la direction à suivre, et, sur un
+  itinéraire, des boutons passent au point suivant ou précédent.
 - **Trois vues** : carte, boussole radar ou réalité augmentée, avec un tiroir qu'on tire vers le haut pour le détail
   ou qu'on minimise pour garder un œil sur la carte.
 - **Plusieurs points à la suite** : enchaînez des spots en un itinéraire, ou posez des points sur la carte et laissez
@@ -266,21 +280,21 @@ direction, et une voix peut vous corriger le cap.
   SnapSpot.
 
 <div class="shots">
-<figure><img src="images/guidage-carte-chemin.jpg" alt="Le guidage sur la carte : le chemin en pointillés mène à la zone de 4 photos, à 106 m." loading="lazy"><figcaption>Le guidage sur la carte : le chemin en pointillés mène à la zone de 4 photos, à 106 m.</figcaption></figure>
-<figure><img src="images/09-realite-augmentee.jpg" alt="En réalité augmentée, un ancien spot de cèpes de Bordeaux apparaît à 53 m, avec « Me guider »." loading="lazy"><figcaption>En réalité augmentée, un ancien spot de cèpes de Bordeaux apparaît à 53 m.</figcaption></figure>
-<figure><img src="images/guidage-ra-decouverte.jpg" alt="À 14 m, un autre ancien spot de cèpes de Bordeaux : la fiche rappelle l'espèce, la comestibilité et la date." loading="lazy"><figcaption>À 14 m, un autre ancien spot : la fiche rappelle l'espèce, la comestibilité et la date.</figcaption></figure>
+<figure><img src="images/v3/guidage.jpg" width="602" height="1310" alt="Le guidage sur la carte : le chemin en pointillés mène à la zone de 12 photos, à 74 m" loading="lazy"><figcaption>Le guidage sur la carte : le chemin en pointillés mène à la zone.</figcaption></figure>
+<figure><img src="images/09-realite-augmentee.jpg" width="460" height="1000" alt="En réalité augmentée, un ancien spot de cèpes de Bordeaux apparaît à 53 m, avec « Me guider »." loading="lazy"><figcaption>En réalité augmentée, un ancien spot de cèpes de Bordeaux apparaît à 53 m.</figcaption></figure>
+<figure><img src="images/guidage-ra-decouverte.jpg" width="460" height="1000" alt="À 14 m, un autre ancien spot de cèpes de Bordeaux : la fiche rappelle l'espèce, la comestibilité et la date." loading="lazy"><figcaption>À 14 m, un autre ancien spot : la fiche rappelle l'espèce, la comestibilité et la date.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="images/guidage-minimise.jpg" alt="Le guidage en mode Boussole : radar des cueillettes autour de vous, direction et durée à pied dans le tiroir" loading="lazy"><figcaption>Le mode Boussole : radar des cueillettes autour de vous, direction et durée à pied.</figcaption></figure>
-<figure><img src="images/guidage-reglages.jpg" alt="Réglages rapides du guidage : sons, vibrations, copilote vocal et orientation de l'écran" loading="lazy"><figcaption>Réglages rapides du guidage : sons, vibrations, copilote vocal et orientation de l'écran.</figcaption></figure>
-<figure><img src="images/guidage-tiroir-detaille.jpg" alt="Le tiroir déplié en mode Carte : prochain virage, précision, distance restante et prochains points" loading="lazy"><figcaption>Le tiroir déplié : prochain virage, précision, distance restante et prochains points.</figcaption></figure>
+<figure><img src="images/v3/boussole.jpg" width="602" height="1310" alt="Le guidage à la boussole : radar des coins alentour, la cible à 78 m dans le bon cap" loading="lazy"><figcaption>La boussole : « Cible dans le bon cap ».</figcaption></figure>
+<figure><img src="images/guidage-reglages.jpg" width="460" height="1000" alt="Réglages rapides du guidage : trajet, sons, vibrations, copilote vocal et orientation de l'écran" loading="lazy"><figcaption>Réglages rapides du guidage : trajet, sons, vibrations, copilote vocal et orientation de l'écran.</figcaption></figure>
+<figure><img src="images/guidage-tiroir-detaille.jpg" width="460" height="1000" alt="Le tiroir déplié : cap, temps à pied, précision et distance restante" loading="lazy"><figcaption>Le tiroir déplié : cap, temps à pied, précision et distance restante.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="images/guidage-colonne-depliee.jpg" alt="La colonne de boutons dépliée : vibrations, sons, repère, identifier, enregistrement" loading="lazy"><figcaption>La colonne de boutons dépliée : vibrations, sons, repère, identifier, enregistrement.</figcaption></figure>
-<figure><img src="images/guidage-carte-minimise.jpg" alt="Le guidage minimisé : un simple bandeau en haut, pendant que vous consultez la fiche de la randonnée" loading="lazy"><figcaption>Le guidage minimisé : un simple bandeau en haut.</figcaption></figure>
-<figure><img src="images/11-live-activity.jpg" alt="La balade sur l'écran verrouillé" loading="lazy"><figcaption>Votre balade sur l'écran verrouillé.</figcaption></figure>
+<figure><img src="images/guidage-colonne-depliee.jpg" width="460" height="1000" alt="La colonne de boutons dépliée : sentiers, vibrations, sons, vue 3D, repère, identifier et suivre" loading="lazy"><figcaption>La colonne de boutons dépliée : sentiers, vibrations, sons, vue 3D (Pro), repère, identifier et suivre.</figcaption></figure>
+<figure><img src="images/guidage-carte-minimise.jpg" width="460" height="1000" alt="Le guidage minimisé : un simple bandeau en haut, pendant que vous consultez la fiche de la randonnée" loading="lazy"><figcaption>Le guidage minimisé : un simple bandeau en haut.</figcaption></figure>
+<figure><img src="images/11-live-activity.jpg" width="460" height="1000" alt="L'écran verrouillé pendant une randonnée guidée : flèche de direction, prochain point, distance restante et boutons d'enregistrement" loading="lazy"><figcaption>Sur l'écran verrouillé : la flèche, le prochain point et la distance restante.</figcaption></figure>
 </div>
 
 *Captures réalisées avec des données de démonstration.*
@@ -292,8 +306,8 @@ démarrez un guidage ou un parcours, et reste active poignet baissé jusqu'à la
 
 - **Guidage au poignet** : un radar avec la distance, des vibrations qui disent de quel côté tourner et le même bip
   de cap que sur le téléphone, qui peut rester dans la poche.
-- **Carte IGN hors ligne** sur la montre (plan ou satellite), avec vos spots et votre trajet en cours, coloré selon
-  la vitesse.
+- **Carte IGN hors ligne** sur la montre (plan ou satellite), avec vos spots, votre trajet en cours coloré selon la
+  vitesse et le chemin vers la cible.
 - **Pause, arrêt, retour au départ** : un toucher sur l'écran fait apparaître les boutons.
 - **Repère ici** : une note dictée et un type (champignon vu, coin à revoir, à prospecter), posé à l'endroit où vous
   êtes.
@@ -303,8 +317,8 @@ Sans le Pro, la montre suit le guidage du téléphone et propose Identifier ; la
 autonome et les repères sont dans le Pro.
 
 <div class="shots two watch">
-<figure><img src="images/montre-radar.jpg" alt="Sur la montre, le radar de guidage : le coin est droit devant, à 230 m" loading="lazy"><figcaption>Le radar : droit devant, à 230 m.</figcaption></figure>
-<figure><img src="images/montre-carte.jpg" alt="Sur la montre, la carte satellite IGN hors ligne, avec les spots et le trajet en cours" loading="lazy"><figcaption>La carte IGN, même sans réseau.</figcaption></figure>
+<figure><img src="images/v3/montre-radar.jpg" width="422" height="514" alt="Sur la montre, le radar de guidage : la cible droit devant, à 178 m" loading="lazy"><figcaption>Le radar : droit devant, à 178 m.</figcaption></figure>
+<figure><img src="images/v3/montre-map.jpg" width="422" height="514" alt="Sur la montre, la carte satellite IGN avec le trajet parcouru et le chemin vers la cible" loading="lazy"><figcaption>La carte IGN et le chemin vers la cible.</figcaption></figure>
 </div>
 
 ## Marcher {#marcher}
@@ -325,15 +339,15 @@ autonome et les repères sont dans le Pro.
   en écriture seulement.
 
 <div class="shots">
-<figure><img src="images/balades-parcours.jpg" alt="Balades : vos parcours par date, avec le bilan de la période et le nombre de photos de chacun" loading="lazy"><figcaption>Balades : vos parcours par date, avec le bilan de la période.</figcaption></figure>
-<figure><img src="images/balade-detail.jpg" alt="Une balade : tracé coloré selon la vitesse, miniatures des photos prises, chiffres et profil" loading="lazy"><figcaption>Une balade : tracé coloré selon la vitesse, photos prises, chiffres et profil.</figcaption></figure>
-<figure><img src="images/enregistrement-detaille.jpg" alt="L'enregistrement en cours : durée, distance, vitesse, dénivelé, et « Retour au départ »" loading="lazy"><figcaption>L'enregistrement en cours : durée, distance, vitesse, dénivelé, et « Retour au départ ».</figcaption></figure>
+<figure><img src="images/balades-parcours.jpg" width="460" height="1000" alt="Balades : vos parcours par date, avec le bilan de la période et le nombre de photos de chacun" loading="lazy"><figcaption>Balades : vos parcours par date, avec le bilan de la période.</figcaption></figure>
+<figure><img src="images/balade-detail.jpg" width="460" height="1000" alt="Une balade : tracé coloré selon la vitesse, miniatures des photos prises, chiffres et profil" loading="lazy"><figcaption>Une balade : tracé coloré selon la vitesse, photos prises, chiffres et profil.</figcaption></figure>
+<figure><img src="images/enregistrement-detaille.jpg" width="460" height="1000" alt="L'enregistrement en cours : durée, distance, vitesse, dénivelé, et « Retour au départ »" loading="lazy"><figcaption>L'enregistrement en cours : durée, distance, vitesse, dénivelé, et « Retour au départ ».</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="images/fin-de-parcours.jpg" alt="Fin d'une balade : enregistrer, reprendre l'enregistrement ou supprimer" loading="lazy"><figcaption>Fin d'une balade : enregistrer, reprendre ou supprimer.</figcaption></figure>
-<figure><img src="images/balades-mes-itineraires.jpg" alt="Mes itinéraires : créer un itinéraire, le dessiner au doigt ou importer un fichier .snapspot" loading="lazy"><figcaption>Mes itinéraires : créer, dessiner au doigt ou importer un fichier .snapspot.</figcaption></figure>
-<figure><img src="images/balade-actions.jpg" alt="Actions d'une balade : renommer, annoter, recadrer, fusionner un GPX ; retourner au départ, suivre en points, convertir en itinéraire" loading="lazy"><figcaption>Actions d'une balade : renommer, annoter, recadrer, fusionner un GPX, convertir en itinéraire.</figcaption></figure>
+<figure><img src="images/fin-de-parcours.jpg" width="460" height="1000" alt="Fin d'une balade : enregistrer, reprendre l'enregistrement ou supprimer" loading="lazy"><figcaption>Fin d'une balade : enregistrer, reprendre ou supprimer.</figcaption></figure>
+<figure><img src="images/balades-mes-itineraires.jpg" width="460" height="1000" alt="Mes itinéraires : créer un itinéraire, le dessiner au doigt ou importer un fichier .snapspot" loading="lazy"><figcaption>Mes itinéraires : créer, dessiner au doigt ou importer un fichier .snapspot.</figcaption></figure>
+<figure><img src="images/balade-actions.jpg" width="460" height="1000" alt="Actions d'une balade : renommer, annoter, recadrer, fusionner ; retourner au départ ou suivre en points" loading="lazy"><figcaption>Actions d'une balade : renommer, annoter, recadrer, fusionner, retourner au départ.</figcaption></figure>
 </div>
 
 ### Les randonnées
@@ -348,9 +362,9 @@ ligne : distance, dénivelé, profil d'altitude, durée et difficulté, calculé
   requis), puis partagez-le à un autre téléphone ou exportez-le en GPX.
 
 <div class="shots">
-<figure><img src="images/randonnees-catalogue.jpg" alt="Le catalogue de randonnées : carte et liste avec distance, dénivelé, difficulté et source de chaque itinéraire" loading="lazy"><figcaption>Le catalogue de randonnées : carte et liste avec distance, dénivelé et difficulté.</figcaption></figure>
-<figure><img src="images/randonnee-fiche.jpg" alt="Fiche d'une randonnée : « Démarrer », choix d'enregistrer ou non, cartes à télécharger, chiffres et profil d'altitude" loading="lazy"><figcaption>Fiche d'une randonnée : « Démarrer », cartes à télécharger, chiffres et profil d'altitude.</figcaption></figure>
-<figure><img src="images/randonnee-demarrage.jpg" alt="Randonnée guidée : consigne « Tourner à gauche » et chemin en pointillés jusqu'au prochain point" loading="lazy"><figcaption>Randonnée guidée : consigne « Tourner à gauche » et chemin jusqu'au prochain point.</figcaption></figure>
+<figure><img src="images/v3/randonnees.jpg" width="602" height="1310" alt="Le catalogue de randonnées : carte des itinéraires, filtres et liste avec distance, durée et difficulté" loading="lazy"><figcaption>Le catalogue de randonnées : carte, filtres et liste.</figcaption></figure>
+<figure><img src="images/randonnee-fiche.jpg" width="460" height="1000" alt="Fiche d'une randonnée : « Démarrer », choix d'enregistrer ou non, cartes à télécharger, chiffres et profil d'altitude" loading="lazy"><figcaption>Fiche d'une randonnée : « Démarrer », cartes à télécharger, chiffres et profil d'altitude.</figcaption></figure>
+<figure><img src="images/randonnee-demarrage.jpg" width="460" height="1000" alt="Randonnée guidée : consigne « Tourner à gauche » et chemin en pointillés jusqu'au prochain point" loading="lazy"><figcaption>Randonnée guidée : consigne « Tourner à gauche » et chemin jusqu'au prochain point.</figcaption></figure>
 </div>
 
 ## L'interface {#interface}
@@ -359,9 +373,9 @@ L'interface de SnapSpot a été pensée pour la façon dont on se sert d'un tél
 parfois peu de réseau.
 
 - **Cinq onglets** : Carte, Cueillettes, Identifier (le grand bouton du milieu), Balades et Espèces.
-- **Simple ou Expert** : en Simple, les détails sont repliés derrière un petit bouton ; en Expert, ils sont dépliés.
-  Toutes les fonctions et toutes les données restent disponibles dans les deux, et les avertissements de sécurité ne
-  sont jamais repliés. Vous changez à tout moment.
+- **Simple ou Expert** : en Simple, les détails sont repliés et les réglages pointus masqués ; en Expert, tout est
+  affiché. Vos données sont les mêmes dans les deux, les avertissements de sécurité ne sont jamais repliés, et vous
+  changez à tout moment.
 - **Clair ou sombre, portrait ou paysage** : l'interface suit le téléphone, et l'orientation de l'écran peut être
   imposée dans les réglages.
 - **Aide intégrée** : une visite guidée, un centre d'aide par thème avec des illustrations et une recherche, des
@@ -374,14 +388,14 @@ parfois peu de réseau.
 - **Neuf langues** : français, anglais, allemand, espagnol, italien, portugais, néerlandais, polonais et suédois.
 
 <div class="shots">
-<figure><img src="images/choix-affichage.jpg" alt="Simple ou Expert : mêmes fonctions et mêmes données, détails repliés ou dépliés" loading="lazy"><figcaption>Simple ou Expert : mêmes fonctions et mêmes données, détails repliés ou dépliés.</figcaption></figure>
-<figure><img src="images/centre-aide.jpg" alt="Le centre d'aide : visite guidée et thèmes (carte, identification, cueillettes, balades, guidage…)" loading="lazy"><figcaption>Le centre d'aide : visite guidée et thèmes.</figcaption></figure>
-<figure><img src="images/carte-sombre.jpg" alt="Le mode sombre sur la carte : même interface, couleurs adaptées" loading="lazy"><figcaption>Le mode sombre sur la carte.</figcaption></figure>
+<figure><img src="images/choix-affichage.jpg" width="460" height="1000" alt="Simple ou Expert : mêmes données, le Simple montre moins de réglages" loading="lazy"><figcaption>Simple ou Expert : mêmes données, le Simple montre moins de réglages.</figcaption></figure>
+<figure><img src="images/centre-aide.jpg" width="460" height="1000" alt="Le centre d'aide : visite guidée et thèmes (carte, identification, cueillettes, balades, guidage…)" loading="lazy"><figcaption>Le centre d'aide : visite guidée et thèmes.</figcaption></figure>
+<figure><img src="images/carte-sombre.jpg" width="460" height="1000" alt="Le mode sombre sur la carte : même interface, couleurs adaptées" loading="lazy"><figcaption>Le mode sombre sur la carte.</figcaption></figure>
 </div>
 
 <div class="wide">
-<figure><img src="images/paysage-carte.jpg" alt="La carte en paysage : onglets en rail à gauche, boutons à droite" loading="lazy"><figcaption>La carte en paysage : onglets en rail à gauche, boutons à droite.</figcaption></figure>
-<figure><img src="images/paysage-cueillettes.jpg" alt="L'onglet Cueillettes en paysage, avec ses filtres en puces" loading="lazy"><figcaption>L'onglet Cueillettes en paysage, avec ses filtres en puces.</figcaption></figure>
+<figure><img src="images/paysage-carte.jpg" width="1000" height="460" alt="La carte en paysage : onglets en rail à gauche, boutons à droite" loading="lazy"><figcaption>La carte en paysage : onglets en rail à gauche, boutons à droite.</figcaption></figure>
+<figure><img src="images/paysage-cueillettes.jpg" width="1000" height="460" alt="L'onglet Cueillettes en paysage, avec ses filtres en puces" loading="lazy"><figcaption>L'onglet Cueillettes en paysage, avec ses filtres en puces.</figcaption></figure>
 </div>
 
 [← Retour à l'accueil](./) · [Politique de confidentialité](confidentialite) · [Assistance](assistance) · Contact : snapspot.app@outlook.com

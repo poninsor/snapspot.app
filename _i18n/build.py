@@ -1,13 +1,13 @@
-"""Génère {lang}/index.md, guide.md, privacy.md et support.md depuis les gabarits et les textes de texts/.
+"""Génère {lang}/index.html, guide.md, privacy.md et support.md depuis les gabarits et les textes de texts/.
 Usage (depuis la racine du site) : python3 -I _i18n/build.py [LANG ...]
-Sans langue : toutes. Le français (index.md, guide.md, confidentialite.md, assistance.md à la racine) s'édite à la main."""
+Sans langue : toutes. Le français (index.html, guide.md, confidentialite.md, assistance.md à la racine) s'édite à la main."""
 import json, re, sys, pathlib
 
 here = pathlib.Path(__file__).resolve().parent
 site = here.parent
 CODES = {"en": "en", "de": "de", "es": "es", "it": "it", "pt": "pt-PT", "nl": "nl", "pl": "pl", "sv": "sv"}
 # gabarit, page produite, fichier de textes ({lang} remplacé)
-PAGES = (("index.tpl", "index.md", "{lang}.json"),
+PAGES = (("index.tpl", "index.html", "{lang}.json"),
          ("guide.tpl", "guide.md", "{lang}.json"),
          ("privacy.tpl", "privacy.md", "privacy-{lang}.json"),
          ("support.tpl", "support.md", "support-{lang}.json"),
@@ -26,6 +26,9 @@ for lang in sys.argv[1:] or CODES:
             v = S[k]
             if 'alt="{{%s}}"' % k in t:  # texte alternatif : sans balisage
                 t = t.replace('alt="{{%s}}"' % k, 'alt="%s"' % re.sub(r"\*\*|\[|\]\([^)]*\)", "", v).replace('"', "&quot;"))
+            if out.endswith(".html"):  # Markdown non lu dans une page HTML
+                v = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", v)
+                v = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', v)
             t = t.replace("{{%s}}" % k, v)
         (site / lang / out).write_text(t, encoding="utf-8")
         print(lang, out, "ok")

@@ -1,0 +1,13 @@
+{%- assign plang = page.lang | default: site.lang -%}
+{%- assign L = site.data.langs | where: "code", plang | first -%}
+{%- include page-path.html lang=L pid="home" -%}{%- assign u_home = path | relative_url -%}
+{%- include page-path.html lang=L pid="guide" -%}{%- assign u_guide = path | relative_url -%}
+{%- include page-path.html lang=L pid="support" -%}{%- assign u_support = path | relative_url -%}
+<header class="topbar">
+  <a class="brand" href="{{ u_home }}"><img src="{{ '/images/app-icon.png' | relative_url }}" width="36" height="36" alt=""><span>SnapSpot</span></a>
+  <nav>
+    <a href="{{ u_guide }}">{{ L.nav.guide }}</a>
+    <a href="{{ u_home }}#faq">{{ L.nav.faq }}</a>
+    <a href="{{ u_support }}">{{ L.nav.support }}</a>
+  </nav>
+</header>

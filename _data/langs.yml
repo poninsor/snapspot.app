@@ -8,6 +8,14 @@
   locale: fr_FR
   app: "SnapSpot : coins à champignons"
   tagline: "De la première cueillette à vos coins secrets, même sans réseau."
+  nav:
+    guide: "Guide"
+    faq: "Questions"
+    support: "Assistance"
+    privacy: "Confidentialité"
+    indice: "Indice de pousse"
+    langs: "Langues"
+  legal: "Apple, iPhone, Apple Watch et Apple Intelligence sont des marques d'Apple Inc. Google Play, Android et Wear OS sont des marques de Google LLC."
   desc:
     home: "Apprenez à chercher et à reconnaître les champignons avec un guide et un quiz, puis gardez vos coins et retrouvez-les, même au poignet. iPhone et Android, même sans réseau."
     guide: "Le guide complet de SnapSpot : cartes et indice de pousse, identification hors ligne, cueillettes, guidage en réalité augmentée, balades et randonnées."
@@ -21,6 +29,14 @@
   locale: en_GB
   app: "SnapSpot: Mushrooms & Hikes"
   tagline: "From your first find to your secret spots, even without a network."
+  nav:
+    guide: "Guide"
+    faq: "FAQ"
+    support: "Support"
+    privacy: "Privacy"
+    indice: "Growth index"
+    langs: "Languages"
+  legal: "Apple, iPhone, Apple Watch and Apple Intelligence are trademarks of Apple Inc. Google Play, Android and Wear OS are trademarks of Google LLC."
   desc:
     home: "Learn to search for and recognise mushrooms with a guide and a quiz, then keep your spots and find them again, even from your wrist. iPhone and Android, even without a network."
     guide: "The complete SnapSpot guide: maps and growth index, offline identification, finds, augmented-reality guidance, walks and hikes."
@@ -34,6 +50,14 @@
   locale: de_DE
   app: "SnapSpot: Pilze & Wandern"
   tagline: "Vom ersten Fund bis zu Ihren geheimen Plätzen, auch ohne Netz."
+  nav:
+    guide: "Leitfaden"
+    faq: "Fragen"
+    support: "Support"
+    privacy: "Datenschutz"
+    indice: "Wachstumsindex"
+    langs: "Sprachen"
+  legal: "Apple, iPhone, Apple Watch und Apple Intelligence sind Marken der Apple Inc. Google Play, Android und Wear OS sind Marken von Google LLC."
   desc:
     home: "Lernen Sie mit Leitfaden und Quiz, Pilze zu suchen und zu erkennen, dann bewahren Sie Ihre Plätze und finden sie wieder, sogar am Handgelenk. iPhone und Android, auch ohne Netz."
     guide: "Die vollständige SnapSpot-Anleitung: Karten und Wachstumsindex, Offline-Bestimmung, Funde, Navigation mit Augmented Reality, Touren und Wanderungen."
@@ -47,6 +71,14 @@
   locale: es_ES
   app: "SnapSpot: Setas y Rutas"
   tagline: "De tu primera recolección a tus rincones secretos, incluso sin cobertura."
+  nav:
+    guide: "Guía"
+    faq: "Preguntas"
+    support: "Asistencia"
+    privacy: "Privacidad"
+    indice: "Índice de crecimiento"
+    langs: "Idiomas"
+  legal: "Apple, iPhone, Apple Watch y Apple Intelligence son marcas de Apple Inc. Google Play, Android y Wear OS son marcas de Google LLC."
   desc:
     home: "Aprende a buscar y reconocer setas con una guía y un quiz, luego guarda tus rincones y vuelve a encontrarlos, incluso desde la muñeca. iPhone y Android, incluso sin cobertura."
     guide: "La guía completa de SnapSpot: mapas e índice de crecimiento, identificación sin conexión, recolecciones, guiado en realidad aumentada, salidas y rutas."
@@ -60,6 +92,14 @@
   locale: it_IT
   app: "SnapSpot: Funghi e Sentieri"
   tagline: "Dalla prima raccolta ai tuoi posti segreti, anche senza rete."
+  nav:
+    guide: "Guida"
+    faq: "Domande"
+    support: "Assistenza"
+    privacy: "Privacy"
+    indice: "Indice di crescita"
+    langs: "Lingue"
+  legal: "Apple, iPhone, Apple Watch e Apple Intelligence sono marchi di Apple Inc. Google Play, Android e Wear OS sono marchi di Google LLC."
   desc:
     home: "Impara a cercare e riconoscere i funghi con una guida e un quiz, poi conserva i tuoi posti e ritrovali, anche dal polso. iPhone e Android, anche senza rete."
     guide: "La guida completa di SnapSpot: mappe e indice di crescita, identificazione offline, raccolte, guida in realtà aumentata, uscite ed escursioni."
@@ -73,6 +113,14 @@
   locale: pt_PT
   app: "SnapSpot: Cogumelos e Trilhos"
   tagline: "Da primeira apanha aos seus cantinhos secretos, mesmo sem rede."
+  nav:
+    guide: "Guia"
+    faq: "Perguntas"
+    support: "Assistência"
+    privacy: "Privacidade"
+    indice: "Índice de crescimento"
+    langs: "Idiomas"
+  legal: "Apple, iPhone, Apple Watch e Apple Intelligence são marcas da Apple Inc. Google Play, Android e Wear OS são marcas da Google LLC."
   desc:
     home: "Aprenda a procurar e a reconhecer cogumelos com um guia e um quiz, depois guarde os seus cantinhos e volte a encontrá-los, até a partir do pulso. iPhone e Android, mesmo sem rede."
     guide: "O guia completo do SnapSpot: mapas e índice de crescimento, identificação sem rede, apanhas, orientação em realidade aumentada, passeios e caminhadas."
@@ -86,6 +134,14 @@
   locale: nl_NL
   app: "SnapSpot: Paddenstoelen"
   tagline: "Van je eerste vondst tot je geheime plekjes, ook zonder netwerk."
+  nav:
+    guide: "Gids"
+    faq: "Vragen"
+    support: "Ondersteuning"
+    privacy: "Privacy"
+    indice: "Groei-index"
+    langs: "Talen"
+  legal: "Apple, iPhone, Apple Watch en Apple Intelligence zijn handelsmerken van Apple Inc. Google Play, Android en Wear OS zijn handelsmerken van Google LLC."
   desc:
     home: "Leer paddenstoelen zoeken en herkennen met een gids en een quiz, bewaar daarna je plekjes en vind ze terug, zelfs vanaf je pols. iPhone en Android, ook zonder netwerk."
     guide: "De volledige SnapSpot-handleiding: kaarten en groei-index, offline herkenning, vondsten, navigatie met augmented reality, tochten en wandelingen."
@@ -99,6 +155,14 @@
   locale: pl_PL
   app: "SnapSpot: Grzyby i Szlaki"
   tagline: "Od pierwszego znaleziska do Twoich tajnych miejsc, także bez sieci."
+  nav:
+    guide: "Poradnik"
+    faq: "Pytania"
+    support: "Pomoc"
+    privacy: "Prywatność"
+    indice: "Wskaźnik wzrostu"
+    langs: "Języki"
+  legal: "Apple, iPhone, Apple Watch i Apple Intelligence są znakami towarowymi Apple Inc. Google Play, Android i Wear OS są znakami towarowymi Google LLC."
   desc:
     home: "Naucz się szukać i rozpoznawać grzyby z poradnikiem i quizem, a potem zachowaj swoje miejsca i odnajduj je, nawet z nadgarstka. iPhone i Android, także bez sieci."
     guide: "Pełny przewodnik po SnapSpot: mapy i wskaźnik wzrostu, rozpoznawanie offline, znaleziska, nawigacja w rzeczywistości rozszerzonej, wycieczki i wędrówki."
@@ -112,6 +176,14 @@
   locale: sv_SE
   app: "SnapSpot: Svamp & Vandring"
   tagline: "Från ditt första fynd till dina hemliga ställen, även utan nät."
+  nav:
+    guide: "Guide"
+    faq: "Frågor"
+    support: "Hjälp"
+    privacy: "Integritet"
+    indice: "Tillväxtindex"
+    langs: "Språk"
+  legal: "Apple, iPhone, Apple Watch och Apple Intelligence är varumärken som tillhör Apple Inc. Google Play, Android och Wear OS är varumärken som tillhör Google LLC."
   desc:
     home: "Lär dig leta efter och känna igen svamp med en guide och ett quiz, spara sedan dina ställen och hitta tillbaka till dem, till och med från handleden. iPhone och Android, även utan nät."
     guide: "Den kompletta SnapSpot-guiden: kartor och tillväxtindex, artbestämning offline, fynd, vägledning med förstärkt verklighet, turer och vandringar."

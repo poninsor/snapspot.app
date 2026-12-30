@@ -1,0 +1,12 @@
+{%- assign plang = page.lang | default: site.lang -%}
+{%- assign L = site.data.langs | where: "code", plang | first -%}
+{%- include page-path.html lang=L pid="guide" -%}{%- assign u_guide = path | relative_url -%}
+{%- include page-path.html lang=L pid="indice" -%}{%- assign u_indice = path | relative_url -%}
+{%- include page-path.html lang=L pid="privacy" -%}{%- assign u_privacy = path | relative_url -%}
+{%- include page-path.html lang=L pid="support" -%}{%- assign u_support = path | relative_url -%}
+<footer class="bottom">
+  <div class="wrap">
+    <p class="bottom-links"><a href="{{ u_guide }}">{{ L.nav.guide }}</a> <a href="{{ u_indice }}">{{ L.nav.indice }}</a> <a href="{{ u_privacy }}">{{ L.nav.privacy }}</a> <a href="{{ u_support }}">{{ L.nav.support }}</a> <a href="mailto:snapspot.app@outlook.com">snapspot.app@outlook.com</a></p>
+    <p class="bottom-legal">{{ L.legal }}</p>
+  </div>
+</footer>

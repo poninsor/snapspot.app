@@ -4,7 +4,7 @@ Non publié (Jekyll ignore les dossiers commençant par `_`).
 
 | Gabarit | Page produite | Textes | Modèle français |
 |---|---|---|---|
-| `index.tpl` | `{lang}/index.md` | `texts/{lang}.json` | `index.md` |
+| `index.tpl` | `{lang}/index.html` | `texts/{lang}.json` | `index.html` |
 | `guide.tpl` | `{lang}/guide.md` | `texts/{lang}.json` | `guide.md` |
 | `privacy.tpl` | `{lang}/privacy.md` | `texts/privacy-{lang}.json` | `confidentialite.md` |
 | `support.tpl` | `{lang}/support.md` | `texts/support-{lang}.json` | `assistance.md` |
