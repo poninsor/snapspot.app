@@ -35,9 +35,9 @@ Ein bebilderter Kurs, offline verfügbar, für den Einstieg und um besser zu wer
 Jedes Kapitel führt direkt zur passenden Funktion der App, und Pilzvereine sind genannt, damit Sie Ihre Ernte prüfen lassen können. Karten „Schon gewusst?“ mit Quellenangabe erzählen eine Anekdote über Pilze, die ungelesenen zuerst.
 
 <div class="shots">
-<figure><img src="../images/guide-a-connaitre.jpg" width="460" height="1000" alt="„Wissenswert“: die Arten, die man diesen Monat suchen sollte." loading="lazy"><figcaption>„Wissenswert“: die Arten, die man diesen Monat suchen sollte.</figcaption></figure>
-<figure><img src="../images/guide-espece.jpg" width="460" height="1000" alt="Eine Art: ihr Niveau und drei Merkmale zum Erkennen." loading="lazy"><figcaption>Eine Art: ihr Niveau und drei Merkmale zum Erkennen.</figcaption></figure>
-<figure><img src="../images/guide-duels.jpg" width="460" height="1000" alt="Die Duelle: der gute Pilz und die Falle." loading="lazy"><figcaption>Die Duelle: der gute Pilz und die Falle.</figcaption></figure>
+<figure><img src="../images/en/guide-a-connaitre.jpg" width="460" height="1000" alt="„Wissenswert“: die Arten, die man diesen Monat suchen sollte." loading="lazy"><figcaption>„Wissenswert“: die Arten, die man diesen Monat suchen sollte.</figcaption></figure>
+<figure><img src="../images/en/guide-espece.jpg" width="460" height="1000" alt="Eine Art: ihr Niveau und drei Merkmale zum Erkennen." loading="lazy"><figcaption>Eine Art: ihr Niveau und drei Merkmale zum Erkennen.</figcaption></figure>
+<figure><img src="../images/en/guide-duels.jpg" width="460" height="1000" alt="Die Duelle: der gute Pilz und die Falle." loading="lazy"><figcaption>Die Duelle: der gute Pilz und die Falle.</figcaption></figure>
 </div>
 
 ### Das Quiz und die Frage des Tages
@@ -51,7 +51,7 @@ Jedes Kapitel führt direkt zur passenden Funktion der App, und Pilzvereine sind
 - **Ihre Ergebnisse bleiben auf dem Telefon** und lassen sich mit einem Tippen löschen.
 
 <div class="shots one">
-<figure><img src="../images/quiz-resultat.jpg" width="460" height="1000" alt="Ende einer Runde: die Punktzahl und die Arten zum Wiederholen." loading="lazy"><figcaption>Ende einer Runde: die Punktzahl und die Arten zum Wiederholen.</figcaption></figure>
+<figure><img src="../images/en/quiz-resultat.jpg" width="460" height="1000" alt="Ende einer Runde: die Punktzahl und die Arten zum Wiederholen." loading="lazy"><figcaption>Ende einer Runde: die Punktzahl und die Arten zum Wiederholen.</figcaption></figure>
 </div>
 
 ### Sicherheit, vor und nach dem Sammeln
@@ -77,9 +77,9 @@ Die IGN-Karten lassen sich vorab herunterladen: Luftbilder, Plan, Relief, Waldka
 - **Expertenebenen** <span class="pro">Pro</span>: Böden, LiDAR (feines Relief unter den Bäumen) und alte Wälder.
 
 <div class="shots">
-<figure><img src="../images/v3/couches.jpg" width="602" height="1310" alt="Das Blatt Ebenen: Deckkraft, Hintergrundkarte, dann die IGN-Ebenen." loading="lazy"><figcaption>Das Blatt Ebenen: Deckkraft, Hintergrundkarte, dann die IGN-Ebenen.</figcaption></figure>
-<figure><img src="../images/v3/ici.jpg" width="602" height="1310" alt="Langes Drücken: der Wald, sein Status, der Boden, das Gefälle und der Regen." loading="lazy"><figcaption>Langes Drücken: der Wald, sein Status, der Boden, das Gefälle und der Regen.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" width="460" height="1000" alt="Einstellungen › Karte: Offlinekarten, Hintergrundkarte, Deckkraft der Ebenen, IGN-Ebenen und angezeigte Strecken." loading="lazy"><figcaption>Einstellungen › Karte: Offlinekarten, Hintergrundkarte, Deckkraft der Ebenen, IGN-Ebenen und angezeigte Strecken.</figcaption></figure>
+<figure><img src="../images/en/v3/couches.jpg" width="602" height="1310" alt="Das Blatt Ebenen: Deckkraft, Hintergrundkarte, dann die IGN-Ebenen." loading="lazy"><figcaption>Das Blatt Ebenen: Deckkraft, Hintergrundkarte, dann die IGN-Ebenen.</figcaption></figure>
+<figure><img src="../images/en/v3/ici.jpg" width="602" height="1310" alt="Langes Drücken: der Wald, sein Status, der Boden, das Gefälle und der Regen." loading="lazy"><figcaption>Langes Drücken: der Wald, sein Status, der Boden, das Gefälle und der Regen.</figcaption></figure>
+<figure><img src="../images/en/reglages-carte.jpg" width="460" height="1000" alt="Einstellungen › Karte: Offlinekarten, Hintergrundkarte, Deckkraft der Ebenen, IGN-Ebenen und angezeigte Strecken." loading="lazy"><figcaption>Einstellungen › Karte: Offlinekarten, Hintergrundkarte, Deckkraft der Ebenen, IGN-Ebenen und angezeigte Strecken.</figcaption></figure>
 </div>
 
 ### Die 3D-Karte <span class="pro">Pro</span>
@@ -92,7 +92,7 @@ Die Schaltfläche **3D** zeigt die Karte als Relief, ohne den Bildschirm zu wech
 - **Navigation in 3D**: Auch die Navigation zu einem Spot kann ins Relief wechseln.
 
 <div class="shots one">
-<figure><img src="../images/v3/3d.jpg" width="602" height="1310" alt="Eine Tour und Ihre Sammelgebiete, auf das Relief gelegt." loading="lazy"><figcaption>Eine Tour und Ihre Sammelgebiete, auf das Relief gelegt.</figcaption></figure>
+<figure><img src="../images/en/v3/3d.jpg" width="602" height="1310" alt="Eine Tour und Ihre Sammelgebiete, auf das Relief gelegt." loading="lazy"><figcaption>Eine Tour und Ihre Sammelgebiete, auf das Relief gelegt.</figcaption></figure>
 </div>
 
 ### Der Wachstumsindex {#pousse}
@@ -109,8 +109,8 @@ Die **KI des Telefons** (Apple Intelligence auf dem iPhone, Gemini Nano oder ein
 - **Meine idealen Bedingungen** <span class="pro">Pro</span>: Nach drei erfolgreichen Ausflügen für eine Art liest die App das Wetter der 14 Tage davor erneut und passt den Index an Ihre eigenen Funde an. Das Artenblatt zeigt sie im Einzelnen.
 
 <div class="shots">
-<figure><img src="../images/v3/conditions.jpg" width="602" height="1310" alt="Der Wachstumsindex und seine auf dem Telefon geschriebene Deutung." loading="lazy"><figcaption>Der Wachstumsindex und seine auf dem Telefon geschriebene Deutung.</figcaption></figure>
-<figure><img src="../images/photo-conditions-pousse.jpg" width="460" height="1000" alt="Das Wetter vor dem Fund: die 4 Kriterien, dann Plus- und Minuspunkte des Ortes." loading="lazy"><figcaption>Das Wetter vor dem Fund: die 4 Kriterien, dann Plus- und Minuspunkte des Ortes.</figcaption></figure>
+<figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="Der Wachstumsindex und seine auf dem Telefon geschriebene Deutung." loading="lazy"><figcaption>Der Wachstumsindex und seine auf dem Telefon geschriebene Deutung.</figcaption></figure>
+<figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="Das Wetter vor dem Fund: die 4 Kriterien, dann Plus- und Minuspunkte des Ortes." loading="lazy"><figcaption>Das Wetter vor dem Fund: die 4 Kriterien, dann Plus- und Minuspunkte des Ortes.</figcaption></figure>
 </div>
 
 ### Vorausplanen, auf einen Blick
@@ -118,7 +118,7 @@ Die **KI des Telefons** (Apple Intelligence auf dem iPhone, Gemini Nano oder ein
 Die Taste **„Vorschau“** auf der Karte vereint den Index des Ortes, „Wohin?“, Ihre Warnungen, was vor dem Aufbruch vorzubereiten ist (die Offlinekarte des Gebiets, die Zeit des Sonnenuntergangs) und die Mondphase.
 
 <div class="shots one">
-<figure><img src="../images/v3/prevoir.jpg" width="602" height="1310" alt="„Vorschau“: was man vor dem Aufbruch wissen sollte." loading="lazy"><figcaption>„Vorschau“: was man vor dem Aufbruch wissen sollte.</figcaption></figure>
+<figure><img src="../images/en/v3/prevoir.jpg" width="602" height="1310" alt="„Vorschau“: was man vor dem Aufbruch wissen sollte." loading="lazy"><figcaption>„Vorschau“: was man vor dem Aufbruch wissen sollte.</figcaption></figure>
 </div>
 
 ### Wachstumsalarme und das Bulletin
@@ -133,8 +133,8 @@ Legen Sie einen **Wachstumsalarm** für einen Ort und eine Art an, mit dem Krite
 - **Ein Alarm kostenlos, bis zu 30** <span class="pro">Pro</span>.
 
 <div class="shots">
-<figure><img src="../images/alertes-pousse-reglages.jpg" width="460" height="1000" alt="Einstellungen der Wachstumsalarme: Tage und Uhrzeit des Bulletins, beobachtete Orte und nächstes Bulletin." loading="lazy"><figcaption>Einstellungen der Wachstumsalarme: Tage und Uhrzeit des Bulletins, beobachtete Orte und nächstes Bulletin.</figcaption></figure>
-<figure><img src="../images/bulletin-pousse.jpg" width="460" height="1000" alt="Der Vorschaubericht: für jeden beobachteten Ort der Index der kommenden Tage und die gute Zeit." loading="lazy"><figcaption>Der Vorschaubericht: für jeden beobachteten Ort der Index der kommenden Tage und die gute Zeit.</figcaption></figure>
+<figure><img src="../images/en/alertes-pousse-reglages.jpg" width="460" height="1000" alt="Einstellungen der Wachstumsalarme: Tage und Uhrzeit des Bulletins, beobachtete Orte und nächstes Bulletin." loading="lazy"><figcaption>Einstellungen der Wachstumsalarme: Tage und Uhrzeit des Bulletins, beobachtete Orte und nächstes Bulletin.</figcaption></figure>
+<figure><img src="../images/en/bulletin-pousse.jpg" width="460" height="1000" alt="Der Vorschaubericht: für jeden beobachteten Ort der Index der kommenden Tage und die gute Zeit." loading="lazy"><figcaption>Der Vorschaubericht: für jeden beobachteten Ort der Index der kommenden Tage und die gute Zeit.</figcaption></figure>
 </div>
 
 ### Wohin?
@@ -159,9 +159,9 @@ Die Bestimmung beruht auf einem **spezialisierten Modell**, trainiert mit Tausen
 </div>
 
 <div class="shots">
-<figure><img src="../images/identifier-choix.jpg" width="460" height="1000" alt="Bestimmen: live, Foto aufnehmen, aus Ihren Fotos oder ein Spot ohne Foto." loading="lazy"><figcaption>Bestimmen: live, Foto aufnehmen, aus Ihren Fotos oder ein Spot ohne Foto.</figcaption></figure>
+<figure><img src="../images/en/identifier-choix.jpg" width="460" height="1000" alt="Bestimmen: live, Foto aufnehmen, aus Ihren Fotos oder ein Spot ohne Foto." loading="lazy"><figcaption>Bestimmen: live, Foto aufnehmen, aus Ihren Fotos oder ein Spot ohne Foto.</figcaption></figure>
 <figure><img src="../images/12-identification-avion.jpg" width="460" height="1000" alt="Im Flugmodus funktioniert alles." loading="lazy"><figcaption>Im Flugmodus funktioniert alles.</figcaption></figure>
-<figure><img src="../images/photo-detail.jpg" width="460" height="1000" alt="Ein Fund: Foto, Art und Essbarkeit, Ort und Datum, Wachstumsbedingungen, Einschätzung der KI und „Mich führen“." loading="lazy"><figcaption>Ein Fund: Foto, Art und Essbarkeit, Ort und Datum, Wachstumsbedingungen, Einschätzung der KI und „Mich führen“.</figcaption></figure>
+<figure><img src="../images/en/photo-detail.jpg" width="460" height="1000" alt="Ein Fund: Foto, Art und Essbarkeit, Ort und Datum, Wachstumsbedingungen, Einschätzung der KI und „Mich führen“." loading="lazy"><figcaption>Ein Fund: Foto, Art und Essbarkeit, Ort und Datum, Wachstumsbedingungen, Einschätzung der KI und „Mich führen“.</figcaption></figure>
 </div>
 
 ### Die Artenblätter
@@ -169,9 +169,9 @@ Die Bestimmung beruht auf einem **spezialisierten Modell**, trainiert mit Tausen
 Über 200 Blätter, offline verfügbar: Saisons, Lebensräume, Essbarkeit, gefährliche Doppelgänger, lizenzfreie Fotos und Nachweise.
 
 <div class="shots">
-<figure><img src="../images/especes-catalogue.jpg" width="460" height="1000" alt="Der Katalog: Suche, Filter, Saison und Essbarkeit jeder Art." loading="lazy"><figcaption>Der Katalog: Suche, Filter, Saison und Essbarkeit jeder Art.</figcaption></figure>
-<figure><img src="../images/espece-fiche.jpg" width="460" height="1000" alt="Ein Blatt pro Art, offline verfügbar." loading="lazy"><figcaption>Ein Blatt pro Art, offline verfügbar.</figcaption></figure>
-<figure><img src="../images/13-fiche-saison.jpg" width="460" height="1000" alt="Die Saison jeder Art." loading="lazy"><figcaption>Die Saison jeder Art.</figcaption></figure>
+<figure><img src="../images/en/especes-catalogue.jpg" width="460" height="1000" alt="Der Katalog: Suche, Filter, Saison und Essbarkeit jeder Art." loading="lazy"><figcaption>Der Katalog: Suche, Filter, Saison und Essbarkeit jeder Art.</figcaption></figure>
+<figure><img src="../images/en/espece-fiche.jpg" width="460" height="1000" alt="Ein Blatt pro Art, offline verfügbar." loading="lazy"><figcaption>Ein Blatt pro Art, offline verfügbar.</figcaption></figure>
+<figure><img src="../images/en/13-fiche-saison.jpg" width="460" height="1000" alt="Die Saison jeder Art." loading="lazy"><figcaption>Die Saison jeder Art.</figcaption></figure>
 </div>
 
 > **Wichtig**: Die Bestimmung ist ein Hinweis und kann sich irren. Essen Sie nie einen Pilz auf das Wort der App hin: Lassen Sie ihn von einer Apotheke oder einem Pilzverein prüfen.
@@ -185,13 +185,13 @@ Jedes Foto mit Ortsangabe wird zum Spot. Blättern Sie im Raster oder in der Lis
 **Meine Bilanz**: Ab drei Ausflügen in einem Zeitraum fasst SnapSpot Ihre Ausflüge, Arten und Kilometer in Karten zum Durchblättern zusammen (Art der Saison, Podium, Rhythmus, Gewohnheiten, ungefähre Karte Ihrer Gebiete, Quiz-Niveau). Jede Karte wird als Bild geteilt, ohne Position und ohne Koordinaten.
 
 <div class="shots">
-<figure><img src="../images/cueillettes-liste.jpg" width="460" height="1000" alt="Die Liste: Foto, Datum, Ort, Art und Essbarkeit jedes Fundes." loading="lazy"><figcaption>Die Liste: Foto, Datum, Ort, Art und Essbarkeit jedes Fundes.</figcaption></figure>
-<figure><img src="../images/cueillettes-plus.jpg" width="460" height="1000" alt="Weitere Aktionen: auswählen, Mahlzeitenblatt erstellen, Fotos hinzufügen, Duplikate entfernen." loading="lazy"><figcaption>Weitere Aktionen: auswählen, Mahlzeitenblatt erstellen, Fotos hinzufügen, Duplikate entfernen.</figcaption></figure>
-<figure><img src="../images/carte-filtres.jpg" width="460" height="1000" alt="Kartenfilter: Zeitraum, Essbarkeit, Art und „Karte einpassen“ auf Ihre Funde." loading="lazy"><figcaption>Kartenfilter: Zeitraum, Essbarkeit, Art und „Karte einpassen“ auf Ihre Funde.</figcaption></figure>
+<figure><img src="../images/en/cueillettes-liste.jpg" width="460" height="1000" alt="Die Liste: Foto, Datum, Ort, Art und Essbarkeit jedes Fundes." loading="lazy"><figcaption>Die Liste: Foto, Datum, Ort, Art und Essbarkeit jedes Fundes.</figcaption></figure>
+<figure><img src="../images/en/cueillettes-plus.jpg" width="460" height="1000" alt="Weitere Aktionen: auswählen, Mahlzeitenblatt erstellen, Fotos hinzufügen, Duplikate entfernen." loading="lazy"><figcaption>Weitere Aktionen: auswählen, Mahlzeitenblatt erstellen, Fotos hinzufügen, Duplikate entfernen.</figcaption></figure>
+<figure><img src="../images/en/carte-filtres.jpg" width="460" height="1000" alt="Kartenfilter: Zeitraum, Essbarkeit, Art und „Karte einpassen“ auf Ihre Funde." loading="lazy"><figcaption>Kartenfilter: Zeitraum, Essbarkeit, Art und „Karte einpassen“ auf Ihre Funde.</figcaption></figure>
 </div>
 
 <div class="shots one">
-<figure><img src="../images/carte-zone.jpg" width="460" height="1000" alt="Eine Zone: die am selben Ort aufgenommenen Fotos, mit „Fotos ansehen“ und „Mich führen“." loading="lazy"><figcaption>Eine Zone: die am selben Ort aufgenommenen Fotos, mit „Fotos ansehen“ und „Mich führen“.</figcaption></figure>
+<figure><img src="../images/en/carte-zone.jpg" width="460" height="1000" alt="Eine Zone: die am selben Ort aufgenommenen Fotos, mit „Fotos ansehen“ und „Mich führen“." loading="lazy"><figcaption>Eine Zone: die am selben Ort aufgenommenen Fotos, mit „Fotos ansehen“ und „Mich führen“.</figcaption></figure>
 </div>
 
 ### Teilen und übertragen
@@ -215,21 +215,21 @@ Die Führung bringt Sie zu Fuß zu einem Spot: Entfernung, Richtung, Gehzeit, un
 - **Oder in einer anderen App**: Ein langer Druck auf „Hingehen“ oder „Navigieren“ bietet Apple Karten, Google Maps oder Waze an (mit dem Auto ab 10 km). Nur das Ziel wird übermittelt. Im Wald ohne Netz bleiben Sie besser bei der Navigation von SnapSpot.
 
 <div class="shots">
-<figure><img src="../images/v3/guidage.jpg" width="602" height="1310" alt="Navigation auf der Karte: der gepunktete Weg führt zum Bereich." loading="lazy"><figcaption>Navigation auf der Karte: der gepunktete Weg führt zum Bereich.</figcaption></figure>
+<figure><img src="../images/en/v3/guidage.jpg" width="602" height="1310" alt="Navigation auf der Karte: der gepunktete Weg führt zum Bereich." loading="lazy"><figcaption>Navigation auf der Karte: der gepunktete Weg führt zum Bereich.</figcaption></figure>
 <figure><img src="../images/09-realite-augmentee.jpg" width="460" height="1000" alt="In Augmented Reality erscheint ein alter Steinpilz-Spot in 53 m." loading="lazy"><figcaption>In Augmented Reality erscheint ein alter Steinpilz-Spot in 53 m.</figcaption></figure>
 <figure><img src="../images/guidage-ra-decouverte.jpg" width="460" height="1000" alt="In 14 m ein weiterer alter Spot: Das Blatt nennt Art, Essbarkeit und Datum." loading="lazy"><figcaption>In 14 m ein weiterer alter Spot: Das Blatt nennt Art, Essbarkeit und Datum.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/v3/boussole.jpg" width="602" height="1310" alt="Der Kompass: „Ziel auf dem richtigen Kurs“." loading="lazy"><figcaption>Der Kompass: „Ziel auf dem richtigen Kurs“.</figcaption></figure>
-<figure><img src="../images/guidage-reglages.jpg" width="460" height="1000" alt="Schnelleinstellungen der Navigation: Weg, Töne, Vibrationen, Sprach-Copilot und Bildschirmausrichtung." loading="lazy"><figcaption>Schnelleinstellungen der Navigation: Weg, Töne, Vibrationen, Sprach-Copilot und Bildschirmausrichtung.</figcaption></figure>
-<figure><img src="../images/guidage-tiroir-detaille.jpg" width="460" height="1000" alt="Die ausgeklappte Leiste: Kurs, Gehzeit, Genauigkeit und restliche Strecke." loading="lazy"><figcaption>Die ausgeklappte Leiste: Kurs, Gehzeit, Genauigkeit und restliche Strecke.</figcaption></figure>
+<figure><img src="../images/en/v3/boussole.jpg" width="602" height="1310" alt="Der Kompass: „Ziel auf dem richtigen Kurs“." loading="lazy"><figcaption>Der Kompass: „Ziel auf dem richtigen Kurs“.</figcaption></figure>
+<figure><img src="../images/en/guidage-reglages.jpg" width="460" height="1000" alt="Schnelleinstellungen der Navigation: Weg, Töne, Vibrationen, Sprach-Copilot und Bildschirmausrichtung." loading="lazy"><figcaption>Schnelleinstellungen der Navigation: Weg, Töne, Vibrationen, Sprach-Copilot und Bildschirmausrichtung.</figcaption></figure>
+<figure><img src="../images/en/guidage-tiroir-detaille.jpg" width="460" height="1000" alt="Die ausgeklappte Leiste: Kurs, Gehzeit, Genauigkeit und restliche Strecke." loading="lazy"><figcaption>Die ausgeklappte Leiste: Kurs, Gehzeit, Genauigkeit und restliche Strecke.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/guidage-colonne-depliee.jpg" width="460" height="1000" alt="Die aufgeklappte Knopfleiste: Pfade, Vibrationen, Töne, 3D-Ansicht (Pro), Markierung, Bestimmen und Folgen." loading="lazy"><figcaption>Die aufgeklappte Knopfleiste: Pfade, Vibrationen, Töne, 3D-Ansicht (Pro), Markierung, Bestimmen und Folgen.</figcaption></figure>
-<figure><img src="../images/guidage-carte-minimise.jpg" width="460" height="1000" alt="Die verkleinerte Führung: ein einfaches Band oben." loading="lazy"><figcaption>Die verkleinerte Führung: ein einfaches Band oben.</figcaption></figure>
-<figure><img src="../images/11-live-activity.jpg" width="460" height="1000" alt="Auf dem Sperrbildschirm: der Pfeil, der nächste Punkt und die restliche Strecke." loading="lazy"><figcaption>Auf dem Sperrbildschirm: der Pfeil, der nächste Punkt und die restliche Strecke.</figcaption></figure>
+<figure><img src="../images/en/guidage-colonne-depliee.jpg" width="460" height="1000" alt="Die aufgeklappte Knopfleiste: Pfade, Vibrationen, Töne, 3D-Ansicht (Pro), Markierung, Bestimmen und Folgen." loading="lazy"><figcaption>Die aufgeklappte Knopfleiste: Pfade, Vibrationen, Töne, 3D-Ansicht (Pro), Markierung, Bestimmen und Folgen.</figcaption></figure>
+<figure><img src="../images/en/guidage-carte-minimise.jpg" width="460" height="1000" alt="Die verkleinerte Führung: ein einfaches Band oben." loading="lazy"><figcaption>Die verkleinerte Führung: ein einfaches Band oben.</figcaption></figure>
+<figure><img src="../images/en/11-live-activity.jpg" width="460" height="1000" alt="Auf dem Sperrbildschirm: der Pfeil, der nächste Punkt und die restliche Strecke." loading="lazy"><figcaption>Auf dem Sperrbildschirm: der Pfeil, der nächste Punkt und die restliche Strecke.</figcaption></figure>
 </div>
 
 *Bildschirmfotos mit Demonstrationsdaten.*
@@ -247,8 +247,8 @@ SnapSpot gibt es auch für **Apple Watch** und **Wear-OS-Uhren**. Die App öffne
 Ohne Pro folgt die Uhr der Navigation des Telefons und bietet Bestimmen an; Karte, Vibrationen, Töne, eigenständiges GPS und Markierungen gehören zu Pro.
 
 <div class="shots two watch">
-<figure><img src="../images/v3/montre-radar.jpg" width="422" height="514" alt="Das Radar: geradeaus, 178 m." loading="lazy"><figcaption>Das Radar: geradeaus, 178 m.</figcaption></figure>
-<figure><img src="../images/v3/montre-map.jpg" width="422" height="514" alt="Die IGN-Karte und der Weg zum Ziel." loading="lazy"><figcaption>Die IGN-Karte und der Weg zum Ziel.</figcaption></figure>
+<figure><img src="../images/en/v3/montre-radar.jpg" width="422" height="514" alt="Das Radar: geradeaus, 180 m." loading="lazy"><figcaption>Das Radar: geradeaus, 180 m.</figcaption></figure>
+<figure><img src="../images/en/v3/montre-map.jpg" width="422" height="514" alt="Die IGN-Karte und der Weg zum Ziel." loading="lazy"><figcaption>Die IGN-Karte und der Weg zum Ziel.</figcaption></figure>
 </div>
 
 ## Unterwegs {#marcher}
@@ -264,15 +264,15 @@ Ohne Pro folgt die Uhr der Navigation des Telefons und bietet Bestimmen an; Kart
 - **Gesundheit**: Ihre Touren können als Wanderungen in Health (iPhone) oder Health Connect (Android) gespeichert werden, nur schreibend.
 
 <div class="shots">
-<figure><img src="../images/balades-parcours.jpg" width="460" height="1000" alt="Touren: Ihre Strecken nach Datum, mit der Bilanz des Zeitraums." loading="lazy"><figcaption>Touren: Ihre Strecken nach Datum, mit der Bilanz des Zeitraums.</figcaption></figure>
-<figure><img src="../images/balade-detail.jpg" width="460" height="1000" alt="Eine Tour: nach Geschwindigkeit gefärbte Spur, aufgenommene Fotos, Zahlen und Profil." loading="lazy"><figcaption>Eine Tour: nach Geschwindigkeit gefärbte Spur, aufgenommene Fotos, Zahlen und Profil.</figcaption></figure>
-<figure><img src="../images/enregistrement-detaille.jpg" width="460" height="1000" alt="Laufende Aufzeichnung: Dauer, Distanz, Geschwindigkeit, Höhenmeter und „Zurück zum Start“." loading="lazy"><figcaption>Laufende Aufzeichnung: Dauer, Distanz, Geschwindigkeit, Höhenmeter und „Zurück zum Start“.</figcaption></figure>
+<figure><img src="../images/en/balades-parcours.jpg" width="460" height="1000" alt="Touren: Ihre Strecken nach Datum, mit der Bilanz des Zeitraums." loading="lazy"><figcaption>Touren: Ihre Strecken nach Datum, mit der Bilanz des Zeitraums.</figcaption></figure>
+<figure><img src="../images/en/balade-detail.jpg" width="460" height="1000" alt="Eine Tour: nach Geschwindigkeit gefärbte Spur, aufgenommene Fotos, Zahlen und Profil." loading="lazy"><figcaption>Eine Tour: nach Geschwindigkeit gefärbte Spur, aufgenommene Fotos, Zahlen und Profil.</figcaption></figure>
+<figure><img src="../images/en/enregistrement-detaille.jpg" width="460" height="1000" alt="Laufende Aufzeichnung: Dauer, Distanz, Geschwindigkeit, Höhenmeter und „Zurück zum Start“." loading="lazy"><figcaption>Laufende Aufzeichnung: Dauer, Distanz, Geschwindigkeit, Höhenmeter und „Zurück zum Start“.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/fin-de-parcours.jpg" width="460" height="1000" alt="Ende einer Tour: speichern, fortsetzen oder löschen." loading="lazy"><figcaption>Ende einer Tour: speichern, fortsetzen oder löschen.</figcaption></figure>
-<figure><img src="../images/balades-mes-itineraires.jpg" width="460" height="1000" alt="Meine Routen: erstellen, mit dem Finger zeichnen oder eine .snapspot-Datei importieren." loading="lazy"><figcaption>Meine Routen: erstellen, mit dem Finger zeichnen oder eine .snapspot-Datei importieren.</figcaption></figure>
-<figure><img src="../images/balade-actions.jpg" width="460" height="1000" alt="Aktionen einer Tour: umbenennen, notieren, zuschneiden, zusammenführen, zum Start zurückkehren." loading="lazy"><figcaption>Aktionen einer Tour: umbenennen, notieren, zuschneiden, zusammenführen, zum Start zurückkehren.</figcaption></figure>
+<figure><img src="../images/en/fin-de-parcours.jpg" width="460" height="1000" alt="Ende einer Tour: speichern, fortsetzen oder löschen." loading="lazy"><figcaption>Ende einer Tour: speichern, fortsetzen oder löschen.</figcaption></figure>
+<figure><img src="../images/en/balades-mes-itineraires.jpg" width="460" height="1000" alt="Meine Routen: erstellen, mit dem Finger zeichnen oder eine .snapspot-Datei importieren." loading="lazy"><figcaption>Meine Routen: erstellen, mit dem Finger zeichnen oder eine .snapspot-Datei importieren.</figcaption></figure>
+<figure><img src="../images/en/balade-actions.jpg" width="460" height="1000" alt="Aktionen einer Tour: umbenennen, notieren, zuschneiden, zusammenführen, zum Start zurückkehren." loading="lazy"><figcaption>Aktionen einer Tour: umbenennen, notieren, zuschneiden, zusammenführen, zum Start zurückkehren.</figcaption></figure>
 </div>
 
 ### Die Wanderungen
@@ -284,9 +284,9 @@ Ein Katalog mit fast 38.000 Routen in Frankreich (OpenStreetMap, IGN) ist in die
 - **Meine Routen**: Zeichnen Sie Ihre eigene von Hand oder Punkt für Punkt, am IGN-Wegenetz ausgerichtet (Netz erforderlich), und teilen Sie sie dann mit einem anderen Telefon oder exportieren Sie sie als GPX.
 
 <div class="shots">
-<figure><img src="../images/v3/randonnees.jpg" width="602" height="1310" alt="Der Wanderkatalog: Karte, Filter und Liste." loading="lazy"><figcaption>Der Wanderkatalog: Karte, Filter und Liste.</figcaption></figure>
-<figure><img src="../images/randonnee-fiche.jpg" width="460" height="1000" alt="Blatt einer Wanderung: „Starten“, Karten zum Herunterladen, Zahlen und Höhenprofil." loading="lazy"><figcaption>Blatt einer Wanderung: „Starten“, Karten zum Herunterladen, Zahlen und Höhenprofil.</figcaption></figure>
-<figure><img src="../images/randonnee-demarrage.jpg" width="460" height="1000" alt="Geführte Wanderung: Anweisung „Links abbiegen“ und Weg zum nächsten Punkt." loading="lazy"><figcaption>Geführte Wanderung: Anweisung „Links abbiegen“ und Weg zum nächsten Punkt.</figcaption></figure>
+<figure><img src="../images/en/v3/randonnees.jpg" width="602" height="1310" alt="Der Wanderkatalog: Karte, Filter und Liste." loading="lazy"><figcaption>Der Wanderkatalog: Karte, Filter und Liste.</figcaption></figure>
+<figure><img src="../images/en/randonnee-fiche.jpg" width="460" height="1000" alt="Blatt einer Wanderung: „Starten“, Karten zum Herunterladen, Zahlen und Höhenprofil." loading="lazy"><figcaption>Blatt einer Wanderung: „Starten“, Karten zum Herunterladen, Zahlen und Höhenprofil.</figcaption></figure>
+<figure><img src="../images/en/randonnee-demarrage.jpg" width="460" height="1000" alt="Geführte Wanderung: Anweisung „Links abbiegen“ und Weg zum nächsten Punkt." loading="lazy"><figcaption>Geführte Wanderung: Anweisung „Links abbiegen“ und Weg zum nächsten Punkt.</figcaption></figure>
 </div>
 
 ## Die Oberfläche {#interface}
@@ -303,14 +303,14 @@ Die Oberfläche von SnapSpot ist dafür gemacht, wie man ein Telefon im Wald ben
 - **Neun Sprachen**: Französisch, Englisch, Deutsch, Spanisch, Italienisch, Portugiesisch, Niederländisch, Polnisch und Schwedisch.
 
 <div class="shots">
-<figure><img src="../images/choix-affichage.jpg" width="460" height="1000" alt="Einfach oder Experte: dieselben Daten, „Einfach“ zeigt weniger Einstellungen." loading="lazy"><figcaption>Einfach oder Experte: dieselben Daten, „Einfach“ zeigt weniger Einstellungen.</figcaption></figure>
-<figure><img src="../images/centre-aide.jpg" width="460" height="1000" alt="Das Hilfezentrum: geführte Tour und Themen." loading="lazy"><figcaption>Das Hilfezentrum: geführte Tour und Themen.</figcaption></figure>
-<figure><img src="../images/carte-sombre.jpg" width="460" height="1000" alt="Der dunkle Modus auf der Karte." loading="lazy"><figcaption>Der dunkle Modus auf der Karte.</figcaption></figure>
+<figure><img src="../images/en/choix-affichage.jpg" width="460" height="1000" alt="Einfach oder Experte: dieselben Daten, „Einfach“ zeigt weniger Einstellungen." loading="lazy"><figcaption>Einfach oder Experte: dieselben Daten, „Einfach“ zeigt weniger Einstellungen.</figcaption></figure>
+<figure><img src="../images/en/centre-aide.jpg" width="460" height="1000" alt="Das Hilfezentrum: geführte Tour und Themen." loading="lazy"><figcaption>Das Hilfezentrum: geführte Tour und Themen.</figcaption></figure>
+<figure><img src="../images/en/carte-sombre.jpg" width="460" height="1000" alt="Der dunkle Modus auf der Karte." loading="lazy"><figcaption>Der dunkle Modus auf der Karte.</figcaption></figure>
 </div>
 
 <div class="wide">
-<figure><img src="../images/paysage-carte.jpg" width="1000" height="460" alt="Die Karte im Querformat: Tabs als Leiste links, Knöpfe rechts." loading="lazy"><figcaption>Die Karte im Querformat: Tabs als Leiste links, Knöpfe rechts.</figcaption></figure>
-<figure><img src="../images/paysage-cueillettes.jpg" width="1000" height="460" alt="Der Tab Funde im Querformat, mit seinen Filterchips." loading="lazy"><figcaption>Der Tab Funde im Querformat, mit seinen Filterchips.</figcaption></figure>
+<figure><img src="../images/en/paysage-carte.jpg" width="1000" height="460" alt="Die Karte im Querformat: Tabs als Leiste links, Knöpfe rechts." loading="lazy"><figcaption>Die Karte im Querformat: Tabs als Leiste links, Knöpfe rechts.</figcaption></figure>
+<figure><img src="../images/en/paysage-cueillettes.jpg" width="1000" height="460" alt="Der Tab Funde im Querformat, mit seinen Filterchips." loading="lazy"><figcaption>Der Tab Funde im Querformat, mit seinen Filterchips.</figcaption></figure>
 </div>
 
 [← Zurück zur Startseite](./) · [Datenschutzerklärung](privacy) · [Support](support) · Kontakt: snapspot.app@outlook.com

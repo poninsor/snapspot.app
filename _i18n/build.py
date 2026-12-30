@@ -30,5 +30,8 @@ for lang in sys.argv[1:] or CODES:
                 v = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", v)
                 v = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', v)
             t = t.replace("{{%s}}" % k, v)
+        # Captures en anglais quand elles existent (images/en/…), sinon la capture française du même nom.
+        t = re.sub(r"\.\./images/([\w./-]+\.(?:jpg|png))",
+                   lambda m: f"../images/en/{m[1]}" if (site / "images" / "en" / m[1]).exists() else m[0], t)
         (site / lang / out).write_text(t, encoding="utf-8")
         print(lang, out, "ok")

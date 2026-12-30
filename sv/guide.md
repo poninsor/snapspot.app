@@ -35,9 +35,9 @@ En illustrerad kurs, tillgänglig offline, för att komma igång och bli bättre
 Varje kapitel leder direkt till motsvarande funktion i appen, och mykologiska föreningar anges så att du kan få skörden kontrollerad. Kort av typen ”Visste du att?”, med källor, berättar en anekdot om svamp, de olästa först.
 
 <div class="shots">
-<figure><img src="../images/guide-a-connaitre.jpg" width="460" height="1000" alt="”Att känna till”: arterna att leta efter den här månaden." loading="lazy"><figcaption>”Att känna till”: arterna att leta efter den här månaden.</figcaption></figure>
-<figure><img src="../images/guide-espece.jpg" width="460" height="1000" alt="En art: dess nivå och tre kontroller för att känna igen den." loading="lazy"><figcaption>En art: dess nivå och tre kontroller för att känna igen den.</figcaption></figure>
-<figure><img src="../images/guide-duels.jpg" width="460" height="1000" alt="Dueller: den goda och fällan." loading="lazy"><figcaption>Dueller: den goda och fällan.</figcaption></figure>
+<figure><img src="../images/en/guide-a-connaitre.jpg" width="460" height="1000" alt="”Att känna till”: arterna att leta efter den här månaden." loading="lazy"><figcaption>”Att känna till”: arterna att leta efter den här månaden.</figcaption></figure>
+<figure><img src="../images/en/guide-espece.jpg" width="460" height="1000" alt="En art: dess nivå och tre kontroller för att känna igen den." loading="lazy"><figcaption>En art: dess nivå och tre kontroller för att känna igen den.</figcaption></figure>
+<figure><img src="../images/en/guide-duels.jpg" width="460" height="1000" alt="Dueller: den goda och fällan." loading="lazy"><figcaption>Dueller: den goda och fällan.</figcaption></figure>
 </div>
 
 ### Quizet och dagens fråga
@@ -51,7 +51,7 @@ Varje kapitel leder direkt till motsvarande funktion i appen, och mykologiska f�
 - **Dina resultat stannar i telefonen** och raderas med ett tryck.
 
 <div class="shots one">
-<figure><img src="../images/quiz-resultat.jpg" width="460" height="1000" alt="Slut på omgången: poängen och arterna att repetera." loading="lazy"><figcaption>Slut på omgången: poängen och arterna att repetera.</figcaption></figure>
+<figure><img src="../images/en/quiz-resultat.jpg" width="460" height="1000" alt="Slut på omgången: poängen och arterna att repetera." loading="lazy"><figcaption>Slut på omgången: poängen och arterna att repetera.</figcaption></figure>
 </div>
 
 ### Säkerhet, före och efter plockningen
@@ -77,9 +77,9 @@ IGN-kartorna kan laddas ned i förväg: flygfoton, plan, terräng, skogskarta, a
 - **Expertlager** <span class="pro">Pro</span>: jordar, LiDAR (fin terräng under träden) och gammelskogar.
 
 <div class="shots">
-<figure><img src="../images/v3/couches.jpg" width="602" height="1310" alt="Panelen Lager: opacitet, bakgrundskarta och sedan IGN-lagren." loading="lazy"><figcaption>Panelen Lager: opacitet, bakgrundskarta och sedan IGN-lagren.</figcaption></figure>
-<figure><img src="../images/v3/ici.jpg" width="602" height="1310" alt="Ett långtryck: skogen, dess status, marken, lutningen och regnet." loading="lazy"><figcaption>Ett långtryck: skogen, dess status, marken, lutningen och regnet.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" width="460" height="1000" alt="Inställningar › Karta: offlinekartor, bakgrundskarta, lagrens opacitet, IGN-lager och visade rutter." loading="lazy"><figcaption>Inställningar › Karta: offlinekartor, bakgrundskarta, lagrens opacitet, IGN-lager och visade rutter.</figcaption></figure>
+<figure><img src="../images/en/v3/couches.jpg" width="602" height="1310" alt="Panelen Lager: opacitet, bakgrundskarta och sedan IGN-lagren." loading="lazy"><figcaption>Panelen Lager: opacitet, bakgrundskarta och sedan IGN-lagren.</figcaption></figure>
+<figure><img src="../images/en/v3/ici.jpg" width="602" height="1310" alt="Ett långtryck: skogen, dess status, marken, lutningen och regnet." loading="lazy"><figcaption>Ett långtryck: skogen, dess status, marken, lutningen och regnet.</figcaption></figure>
+<figure><img src="../images/en/reglages-carte.jpg" width="460" height="1000" alt="Inställningar › Karta: offlinekartor, bakgrundskarta, lagrens opacitet, IGN-lager och visade rutter." loading="lazy"><figcaption>Inställningar › Karta: offlinekartor, bakgrundskarta, lagrens opacitet, IGN-lager och visade rutter.</figcaption></figure>
 </div>
 
 ### 3D-kartan <span class="pro">Pro</span>
@@ -92,7 +92,7 @@ Knappen **3D** visar kartan i terräng utan att byta skärm: dalar, sänkor och 
 - **Vägledning i 3D**: även vägledningen till ett ställe kan gå över till terräng.
 
 <div class="shots one">
-<figure><img src="../images/v3/3d.jpg" width="602" height="1310" alt="Ett spår och dina plockområden, på terrängen." loading="lazy"><figcaption>Ett spår och dina plockområden, på terrängen.</figcaption></figure>
+<figure><img src="../images/en/v3/3d.jpg" width="602" height="1310" alt="Ett spår och dina plockområden, på terrängen." loading="lazy"><figcaption>Ett spår och dina plockområden, på terrängen.</figcaption></figure>
 </div>
 
 ### Tillväxtindexet {#pousse}
@@ -109,8 +109,8 @@ SnapSpot analyserar vädret de senaste och kommande dagarna på den valda platse
 - **Mina idealiska förhållanden** <span class="pro">Pro</span>: efter tre lyckade turer för en art läser appen om vädret de 14 dagarna före var och en och anpassar indexet till dina egna fynd. Artbladet visar dem i detalj.
 
 <div class="shots">
-<figure><img src="../images/v3/conditions.jpg" width="602" height="1310" alt="Tillväxtindexet och dess tolkning skriven i telefonen." loading="lazy"><figcaption>Tillväxtindexet och dess tolkning skriven i telefonen.</figcaption></figure>
-<figure><img src="../images/photo-conditions-pousse.jpg" width="460" height="1000" alt="Vädret före fyndet: de 4 kriterierna, sedan platsens plus- och minuspoäng." loading="lazy"><figcaption>Vädret före fyndet: de 4 kriterierna, sedan platsens plus- och minuspoäng.</figcaption></figure>
+<figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="Tillväxtindexet och dess tolkning skriven i telefonen." loading="lazy"><figcaption>Tillväxtindexet och dess tolkning skriven i telefonen.</figcaption></figure>
+<figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="Vädret före fyndet: de 4 kriterierna, sedan platsens plus- och minuspoäng." loading="lazy"><figcaption>Vädret före fyndet: de 4 kriterierna, sedan platsens plus- och minuspoäng.</figcaption></figure>
 </div>
 
 ### Planera med en blick
@@ -118,7 +118,7 @@ SnapSpot analyserar vädret de senaste och kommande dagarna på den valda platse
 Knappen **”Prognos”** på kartan samlar platsens index, ”Vart ska jag gå?”, dina aviseringar, det du bör förbereda innan du ger dig av (områdets offlinekarta, tiden för solnedgången) och månfasen.
 
 <div class="shots one">
-<figure><img src="../images/v3/prevoir.jpg" width="602" height="1310" alt="”Prognos”: vad du bör veta före avfärd." loading="lazy"><figcaption>”Prognos”: vad du bör veta före avfärd.</figcaption></figure>
+<figure><img src="../images/en/v3/prevoir.jpg" width="602" height="1310" alt="”Prognos”: vad du bör veta före avfärd." loading="lazy"><figcaption>”Prognos”: vad du bör veta före avfärd.</figcaption></figure>
 </div>
 
 ### Tillväxtaviseringar och bulletinen
@@ -133,8 +133,8 @@ Skapa en **tillväxtavisering** för en plats och en art, med det kriterium du v
 - **En avisering gratis, upp till 30** <span class="pro">Pro</span>.
 
 <div class="shots">
-<figure><img src="../images/alertes-pousse-reglages.jpg" width="460" height="1000" alt="Inställningar för tillväxtaviseringar: bulletinens dagar och tid, bevakade platser och nästa bulletin." loading="lazy"><figcaption>Inställningar för tillväxtaviseringar: bulletinens dagar och tid, bevakade platser och nästa bulletin.</figcaption></figure>
-<figure><img src="../images/bulletin-pousse.jpg" width="460" height="1000" alt="Prognosrapporten: för varje bevakad plats indexet för de kommande dagarna och den rätta tiden." loading="lazy"><figcaption>Prognosrapporten: för varje bevakad plats indexet för de kommande dagarna och den rätta tiden.</figcaption></figure>
+<figure><img src="../images/en/alertes-pousse-reglages.jpg" width="460" height="1000" alt="Inställningar för tillväxtaviseringar: bulletinens dagar och tid, bevakade platser och nästa bulletin." loading="lazy"><figcaption>Inställningar för tillväxtaviseringar: bulletinens dagar och tid, bevakade platser och nästa bulletin.</figcaption></figure>
+<figure><img src="../images/en/bulletin-pousse.jpg" width="460" height="1000" alt="Prognosrapporten: för varje bevakad plats indexet för de kommande dagarna och den rätta tiden." loading="lazy"><figcaption>Prognosrapporten: för varje bevakad plats indexet för de kommande dagarna och den rätta tiden.</figcaption></figure>
 </div>
 
 ### Vart ska jag gå?
@@ -159,9 +159,9 @@ Artbestämningen bygger på en **specialiserad modell**, tränad på tusentals f
 </div>
 
 <div class="shots">
-<figure><img src="../images/identifier-choix.jpg" width="460" height="1000" alt="Bestäm: live, ta ett foto, från dina foton, eller ett ställe utan foto." loading="lazy"><figcaption>Bestäm: live, ta ett foto, från dina foton, eller ett ställe utan foto.</figcaption></figure>
+<figure><img src="../images/en/identifier-choix.jpg" width="460" height="1000" alt="Bestäm: live, ta ett foto, från dina foton, eller ett ställe utan foto." loading="lazy"><figcaption>Bestäm: live, ta ett foto, från dina foton, eller ett ställe utan foto.</figcaption></figure>
 <figure><img src="../images/12-identification-avion.jpg" width="460" height="1000" alt="I flygplansläge fungerar allt." loading="lazy"><figcaption>I flygplansläge fungerar allt.</figcaption></figure>
-<figure><img src="../images/photo-detail.jpg" width="460" height="1000" alt="Ett fynd: foto, art och ätlighet, plats och datum, tillväxtförhållanden, AI:ns utlåtande och ”Vägled mig”." loading="lazy"><figcaption>Ett fynd: foto, art och ätlighet, plats och datum, tillväxtförhållanden, AI:ns utlåtande och ”Vägled mig”.</figcaption></figure>
+<figure><img src="../images/en/photo-detail.jpg" width="460" height="1000" alt="Ett fynd: foto, art och ätlighet, plats och datum, tillväxtförhållanden, AI:ns utlåtande och ”Vägled mig”." loading="lazy"><figcaption>Ett fynd: foto, art och ätlighet, plats och datum, tillväxtförhållanden, AI:ns utlåtande och ”Vägled mig”.</figcaption></figure>
 </div>
 
 ### Artbladen
@@ -169,9 +169,9 @@ Artbestämningen bygger på en **specialiserad modell**, tränad på tusentals f
 Över 200 artblad, tillgängliga utan nät: säsonger, livsmiljöer, ätlighet, farliga förväxlingsarter, rättighetsfria foton och erkännanden.
 
 <div class="shots">
-<figure><img src="../images/especes-catalogue.jpg" width="460" height="1000" alt="Katalogen: sökning, filter, säsong och ätlighet för varje art." loading="lazy"><figcaption>Katalogen: sökning, filter, säsong och ätlighet för varje art.</figcaption></figure>
-<figure><img src="../images/espece-fiche.jpg" width="460" height="1000" alt="Ett blad per art, tillgängligt utan nät." loading="lazy"><figcaption>Ett blad per art, tillgängligt utan nät.</figcaption></figure>
-<figure><img src="../images/13-fiche-saison.jpg" width="460" height="1000" alt="Varje arts säsong." loading="lazy"><figcaption>Varje arts säsong.</figcaption></figure>
+<figure><img src="../images/en/especes-catalogue.jpg" width="460" height="1000" alt="Katalogen: sökning, filter, säsong och ätlighet för varje art." loading="lazy"><figcaption>Katalogen: sökning, filter, säsong och ätlighet för varje art.</figcaption></figure>
+<figure><img src="../images/en/espece-fiche.jpg" width="460" height="1000" alt="Ett blad per art, tillgängligt utan nät." loading="lazy"><figcaption>Ett blad per art, tillgängligt utan nät.</figcaption></figure>
+<figure><img src="../images/en/13-fiche-saison.jpg" width="460" height="1000" alt="Varje arts säsong." loading="lazy"><figcaption>Varje arts säsong.</figcaption></figure>
 </div>
 
 > **Viktigt**: artbestämningen är vägledande och kan ha fel. Ät aldrig en svamp på appens ord: låt ett apotek eller en mykologisk förening kontrollera den.
@@ -185,13 +185,13 @@ Varje geotaggat foto blir ett ställe. Bläddra i rutnät eller lista, filtrera 
 **Min sammanfattning**: efter tre turer under en period sammanfattar SnapSpot dina turer, arter och kilometer i kort att bläddra i (säsongens art, pallplatser, rytm, vanor, ungefärlig karta över dina områden, quiznivå). Varje kort delas som en bild, utan position eller koordinater.
 
 <div class="shots">
-<figure><img src="../images/cueillettes-liste.jpg" width="460" height="1000" alt="Listan: foto, datum, plats, art och ätlighet för varje fynd." loading="lazy"><figcaption>Listan: foto, datum, plats, art och ätlighet för varje fynd.</figcaption></figure>
-<figure><img src="../images/cueillettes-plus.jpg" width="460" height="1000" alt="Fler åtgärder: markera, skapa måltidsbladet, lägga till bilder, ta bort dubbletter." loading="lazy"><figcaption>Fler åtgärder: markera, skapa måltidsbladet, lägga till bilder, ta bort dubbletter.</figcaption></figure>
-<figure><img src="../images/carte-filtres.jpg" width="460" height="1000" alt="Kartfilter: period, ätlighet, art, och ”Anpassa kartan” till dina fynd." loading="lazy"><figcaption>Kartfilter: period, ätlighet, art, och ”Anpassa kartan” till dina fynd.</figcaption></figure>
+<figure><img src="../images/en/cueillettes-liste.jpg" width="460" height="1000" alt="Listan: foto, datum, plats, art och ätlighet för varje fynd." loading="lazy"><figcaption>Listan: foto, datum, plats, art och ätlighet för varje fynd.</figcaption></figure>
+<figure><img src="../images/en/cueillettes-plus.jpg" width="460" height="1000" alt="Fler åtgärder: markera, skapa måltidsbladet, lägga till bilder, ta bort dubbletter." loading="lazy"><figcaption>Fler åtgärder: markera, skapa måltidsbladet, lägga till bilder, ta bort dubbletter.</figcaption></figure>
+<figure><img src="../images/en/carte-filtres.jpg" width="460" height="1000" alt="Kartfilter: period, ätlighet, art, och ”Anpassa kartan” till dina fynd." loading="lazy"><figcaption>Kartfilter: period, ätlighet, art, och ”Anpassa kartan” till dina fynd.</figcaption></figure>
 </div>
 
 <div class="shots one">
-<figure><img src="../images/carte-zone.jpg" width="460" height="1000" alt="En zon: fotona tagna på samma plats, med ”Visa fotona” och ”Vägled mig”." loading="lazy"><figcaption>En zon: fotona tagna på samma plats, med ”Visa fotona” och ”Vägled mig”.</figcaption></figure>
+<figure><img src="../images/en/carte-zone.jpg" width="460" height="1000" alt="En zon: fotona tagna på samma plats, med ”Visa fotona” och ”Vägled mig”." loading="lazy"><figcaption>En zon: fotona tagna på samma plats, med ”Visa fotona” och ”Vägled mig”.</figcaption></figure>
 </div>
 
 ### Dela och överföra
@@ -215,21 +215,21 @@ Vägledningen leder dig till fots till ett ställe: avstånd, riktning, gångtid
 - **Eller i en annan app**: en lång tryckning på ”Gå dit” eller ”Vägled mig” erbjuder Apple Kartor, Google Maps eller Waze (med bil över 10 km). Bara målet skickas vidare. I skogen, utan nät, håll dig till SnapSpots vägledning.
 
 <div class="shots">
-<figure><img src="../images/v3/guidage.jpg" width="602" height="1310" alt="Vägledning på kartan: den prickade stigen leder till området." loading="lazy"><figcaption>Vägledning på kartan: den prickade stigen leder till området.</figcaption></figure>
+<figure><img src="../images/en/v3/guidage.jpg" width="602" height="1310" alt="Vägledning på kartan: den prickade stigen leder till området." loading="lazy"><figcaption>Vägledning på kartan: den prickade stigen leder till området.</figcaption></figure>
 <figure><img src="../images/09-realite-augmentee.jpg" width="460" height="1000" alt="I förstärkt verklighet dyker ett gammalt Karljohansställe upp 53 m bort." loading="lazy"><figcaption>I förstärkt verklighet dyker ett gammalt Karljohansställe upp 53 m bort.</figcaption></figure>
 <figure><img src="../images/guidage-ra-decouverte.jpg" width="460" height="1000" alt="14 m bort ett annat gammalt ställe: bladet påminner om art, ätlighet och datum." loading="lazy"><figcaption>14 m bort ett annat gammalt ställe: bladet påminner om art, ätlighet och datum.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/v3/boussole.jpg" width="602" height="1310" alt="Kompassen: ”Målet på rätt kurs”." loading="lazy"><figcaption>Kompassen: ”Målet på rätt kurs”.</figcaption></figure>
-<figure><img src="../images/guidage-reglages.jpg" width="460" height="1000" alt="Snabbinställningar för vägledningen: rutt, ljud, vibrationer, röstpilot och skärmorientering." loading="lazy"><figcaption>Snabbinställningar för vägledningen: rutt, ljud, vibrationer, röstpilot och skärmorientering.</figcaption></figure>
-<figure><img src="../images/guidage-tiroir-detaille.jpg" width="460" height="1000" alt="Den utfällda panelen: kurs, gångtid, noggrannhet och återstående sträcka." loading="lazy"><figcaption>Den utfällda panelen: kurs, gångtid, noggrannhet och återstående sträcka.</figcaption></figure>
+<figure><img src="../images/en/v3/boussole.jpg" width="602" height="1310" alt="Kompassen: ”Målet på rätt kurs”." loading="lazy"><figcaption>Kompassen: ”Målet på rätt kurs”.</figcaption></figure>
+<figure><img src="../images/en/guidage-reglages.jpg" width="460" height="1000" alt="Snabbinställningar för vägledningen: rutt, ljud, vibrationer, röstpilot och skärmorientering." loading="lazy"><figcaption>Snabbinställningar för vägledningen: rutt, ljud, vibrationer, röstpilot och skärmorientering.</figcaption></figure>
+<figure><img src="../images/en/guidage-tiroir-detaille.jpg" width="460" height="1000" alt="Den utfällda panelen: kurs, gångtid, noggrannhet och återstående sträcka." loading="lazy"><figcaption>Den utfällda panelen: kurs, gångtid, noggrannhet och återstående sträcka.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/guidage-colonne-depliee.jpg" width="460" height="1000" alt="Den utfällda knappkolumnen: stigar, vibrationer, ljud, 3D-vy (Pro), markering, bestäm och följ." loading="lazy"><figcaption>Den utfällda knappkolumnen: stigar, vibrationer, ljud, 3D-vy (Pro), markering, bestäm och följ.</figcaption></figure>
-<figure><img src="../images/guidage-carte-minimise.jpg" width="460" height="1000" alt="Minimerad vägledning: ett enkelt band överst." loading="lazy"><figcaption>Minimerad vägledning: ett enkelt band överst.</figcaption></figure>
-<figure><img src="../images/11-live-activity.jpg" width="460" height="1000" alt="På låsskärmen: pilen, nästa punkt och återstående sträcka." loading="lazy"><figcaption>På låsskärmen: pilen, nästa punkt och återstående sträcka.</figcaption></figure>
+<figure><img src="../images/en/guidage-colonne-depliee.jpg" width="460" height="1000" alt="Den utfällda knappkolumnen: stigar, vibrationer, ljud, 3D-vy (Pro), markering, bestäm och följ." loading="lazy"><figcaption>Den utfällda knappkolumnen: stigar, vibrationer, ljud, 3D-vy (Pro), markering, bestäm och följ.</figcaption></figure>
+<figure><img src="../images/en/guidage-carte-minimise.jpg" width="460" height="1000" alt="Minimerad vägledning: ett enkelt band överst." loading="lazy"><figcaption>Minimerad vägledning: ett enkelt band överst.</figcaption></figure>
+<figure><img src="../images/en/11-live-activity.jpg" width="460" height="1000" alt="På låsskärmen: pilen, nästa punkt och återstående sträcka." loading="lazy"><figcaption>På låsskärmen: pilen, nästa punkt och återstående sträcka.</figcaption></figure>
 </div>
 
 *Skärmbilder tagna med demonstrationsdata.*
@@ -247,8 +247,8 @@ SnapSpot finns också för **Apple Watch** och **Wear OS-klockor**. Appen öppna
 Utan Pro följer klockan telefonens vägledning och erbjuder Identifiera; kartan, vibrationerna, ljuden, egen GPS och markeringarna ingår i Pro.
 
 <div class="shots two watch">
-<figure><img src="../images/v3/montre-radar.jpg" width="422" height="514" alt="Radarn: rakt fram, 178 m." loading="lazy"><figcaption>Radarn: rakt fram, 178 m.</figcaption></figure>
-<figure><img src="../images/v3/montre-map.jpg" width="422" height="514" alt="IGN-kartan och vägen till målet." loading="lazy"><figcaption>IGN-kartan och vägen till målet.</figcaption></figure>
+<figure><img src="../images/en/v3/montre-radar.jpg" width="422" height="514" alt="Radarn: rakt fram, 180 m." loading="lazy"><figcaption>Radarn: rakt fram, 180 m.</figcaption></figure>
+<figure><img src="../images/en/v3/montre-map.jpg" width="422" height="514" alt="IGN-kartan och vägen till målet." loading="lazy"><figcaption>IGN-kartan och vägen till målet.</figcaption></figure>
 </div>
 
 ## Gå {#marcher}
@@ -264,15 +264,15 @@ Utan Pro följer klockan telefonens vägledning och erbjuder Identifiera; kartan
 - **Hälsa**: dina turer kan sparas som vandringar i Hälsa (iPhone) eller Health Connect (Android), endast skrivning.
 
 <div class="shots">
-<figure><img src="../images/balades-parcours.jpg" width="460" height="1000" alt="Turer: dina spår per datum, med sammanfattning av perioden." loading="lazy"><figcaption>Turer: dina spår per datum, med sammanfattning av perioden.</figcaption></figure>
-<figure><img src="../images/balade-detail.jpg" width="460" height="1000" alt="En tur: spår färgat efter hastighet, tagna foton, siffror och profil." loading="lazy"><figcaption>En tur: spår färgat efter hastighet, tagna foton, siffror och profil.</figcaption></figure>
-<figure><img src="../images/enregistrement-detaille.jpg" width="460" height="1000" alt="Pågående inspelning: tid, distans, hastighet, höjdmeter och ”Tillbaka till start”." loading="lazy"><figcaption>Pågående inspelning: tid, distans, hastighet, höjdmeter och ”Tillbaka till start”.</figcaption></figure>
+<figure><img src="../images/en/balades-parcours.jpg" width="460" height="1000" alt="Turer: dina spår per datum, med sammanfattning av perioden." loading="lazy"><figcaption>Turer: dina spår per datum, med sammanfattning av perioden.</figcaption></figure>
+<figure><img src="../images/en/balade-detail.jpg" width="460" height="1000" alt="En tur: spår färgat efter hastighet, tagna foton, siffror och profil." loading="lazy"><figcaption>En tur: spår färgat efter hastighet, tagna foton, siffror och profil.</figcaption></figure>
+<figure><img src="../images/en/enregistrement-detaille.jpg" width="460" height="1000" alt="Pågående inspelning: tid, distans, hastighet, höjdmeter och ”Tillbaka till start”." loading="lazy"><figcaption>Pågående inspelning: tid, distans, hastighet, höjdmeter och ”Tillbaka till start”.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/fin-de-parcours.jpg" width="460" height="1000" alt="Slut på en tur: spara, återuppta eller radera." loading="lazy"><figcaption>Slut på en tur: spara, återuppta eller radera.</figcaption></figure>
-<figure><img src="../images/balades-mes-itineraires.jpg" width="460" height="1000" alt="Mina rutter: skapa, rita med fingret eller importera en .snapspot-fil." loading="lazy"><figcaption>Mina rutter: skapa, rita med fingret eller importera en .snapspot-fil.</figcaption></figure>
-<figure><img src="../images/balade-actions.jpg" width="460" height="1000" alt="Åtgärder för en tur: byta namn, anteckna, beskära, slå ihop, gå tillbaka till start." loading="lazy"><figcaption>Åtgärder för en tur: byta namn, anteckna, beskära, slå ihop, gå tillbaka till start.</figcaption></figure>
+<figure><img src="../images/en/fin-de-parcours.jpg" width="460" height="1000" alt="Slut på en tur: spara, återuppta eller radera." loading="lazy"><figcaption>Slut på en tur: spara, återuppta eller radera.</figcaption></figure>
+<figure><img src="../images/en/balades-mes-itineraires.jpg" width="460" height="1000" alt="Mina rutter: skapa, rita med fingret eller importera en .snapspot-fil." loading="lazy"><figcaption>Mina rutter: skapa, rita med fingret eller importera en .snapspot-fil.</figcaption></figure>
+<figure><img src="../images/en/balade-actions.jpg" width="460" height="1000" alt="Åtgärder för en tur: byta namn, anteckna, beskära, slå ihop, gå tillbaka till start." loading="lazy"><figcaption>Åtgärder för en tur: byta namn, anteckna, beskära, slå ihop, gå tillbaka till start.</figcaption></figure>
 </div>
 
 ### Vandringarna
@@ -284,9 +284,9 @@ En katalog med nästan 38 000 leder i Frankrike (OpenStreetMap, IGN) är inbyggd
 - **Mina rutter**: rita din egen för hand eller punkt för punkt, fäst vid IGN:s stignät (nät krävs), och dela den sedan till en annan telefon eller exportera den som GPX.
 
 <div class="shots">
-<figure><img src="../images/v3/randonnees.jpg" width="602" height="1310" alt="Vandringskatalogen: karta, filter och lista." loading="lazy"><figcaption>Vandringskatalogen: karta, filter och lista.</figcaption></figure>
-<figure><img src="../images/randonnee-fiche.jpg" width="460" height="1000" alt="Blad för en vandring: ”Starta”, kartor att ladda ned, siffror och höjdprofil." loading="lazy"><figcaption>Blad för en vandring: ”Starta”, kartor att ladda ned, siffror och höjdprofil.</figcaption></figure>
-<figure><img src="../images/randonnee-demarrage.jpg" width="460" height="1000" alt="Guidad vandring: instruktionen ”Sväng vänster” och vägen till nästa punkt." loading="lazy"><figcaption>Guidad vandring: instruktionen ”Sväng vänster” och vägen till nästa punkt.</figcaption></figure>
+<figure><img src="../images/en/v3/randonnees.jpg" width="602" height="1310" alt="Vandringskatalogen: karta, filter och lista." loading="lazy"><figcaption>Vandringskatalogen: karta, filter och lista.</figcaption></figure>
+<figure><img src="../images/en/randonnee-fiche.jpg" width="460" height="1000" alt="Blad för en vandring: ”Starta”, kartor att ladda ned, siffror och höjdprofil." loading="lazy"><figcaption>Blad för en vandring: ”Starta”, kartor att ladda ned, siffror och höjdprofil.</figcaption></figure>
+<figure><img src="../images/en/randonnee-demarrage.jpg" width="460" height="1000" alt="Guidad vandring: instruktionen ”Sväng vänster” och vägen till nästa punkt." loading="lazy"><figcaption>Guidad vandring: instruktionen ”Sväng vänster” och vägen till nästa punkt.</figcaption></figure>
 </div>
 
 ## Gränssnittet {#interface}
@@ -303,14 +303,14 @@ SnapSpots gränssnitt är utformat för hur man använder en telefon i skogen: e
 - **Nio språk**: franska, engelska, tyska, spanska, italienska, portugisiska, nederländska, polska och svenska.
 
 <div class="shots">
-<figure><img src="../images/choix-affichage.jpg" width="460" height="1000" alt="Enkel eller Expert: samma data, Enkel visar färre inställningar." loading="lazy"><figcaption>Enkel eller Expert: samma data, Enkel visar färre inställningar.</figcaption></figure>
-<figure><img src="../images/centre-aide.jpg" width="460" height="1000" alt="Hjälpcentret: guidad rundtur och ämnen." loading="lazy"><figcaption>Hjälpcentret: guidad rundtur och ämnen.</figcaption></figure>
-<figure><img src="../images/carte-sombre.jpg" width="460" height="1000" alt="Mörkt läge på kartan." loading="lazy"><figcaption>Mörkt läge på kartan.</figcaption></figure>
+<figure><img src="../images/en/choix-affichage.jpg" width="460" height="1000" alt="Enkel eller Expert: samma data, Enkel visar färre inställningar." loading="lazy"><figcaption>Enkel eller Expert: samma data, Enkel visar färre inställningar.</figcaption></figure>
+<figure><img src="../images/en/centre-aide.jpg" width="460" height="1000" alt="Hjälpcentret: guidad rundtur och ämnen." loading="lazy"><figcaption>Hjälpcentret: guidad rundtur och ämnen.</figcaption></figure>
+<figure><img src="../images/en/carte-sombre.jpg" width="460" height="1000" alt="Mörkt läge på kartan." loading="lazy"><figcaption>Mörkt läge på kartan.</figcaption></figure>
 </div>
 
 <div class="wide">
-<figure><img src="../images/paysage-carte.jpg" width="1000" height="460" alt="Kartan liggande: flikar som list till vänster, knappar till höger." loading="lazy"><figcaption>Kartan liggande: flikar som list till vänster, knappar till höger.</figcaption></figure>
-<figure><img src="../images/paysage-cueillettes.jpg" width="1000" height="460" alt="Fliken Fynd liggande, med sina filterchips." loading="lazy"><figcaption>Fliken Fynd liggande, med sina filterchips.</figcaption></figure>
+<figure><img src="../images/en/paysage-carte.jpg" width="1000" height="460" alt="Kartan liggande: flikar som list till vänster, knappar till höger." loading="lazy"><figcaption>Kartan liggande: flikar som list till vänster, knappar till höger.</figcaption></figure>
+<figure><img src="../images/en/paysage-cueillettes.jpg" width="1000" height="460" alt="Fliken Fynd liggande, med sina filterchips." loading="lazy"><figcaption>Fliken Fynd liggande, med sina filterchips.</figcaption></figure>
 </div>
 
 [← Tillbaka till startsidan](./) · [Integritetspolicy](privacy) · [Support](support) · Kontakt: snapspot.app@outlook.com

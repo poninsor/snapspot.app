@@ -35,9 +35,9 @@ Een geïllustreerde cursus, offline beschikbaar, om goed te beginnen en beter te
 Elk hoofdstuk verwijst rechtstreeks naar de bijbehorende functie van de app, en mycologische verenigingen worden genoemd om je oogst te laten controleren. Kaartjes „Wist je dat?”, met bronnen, vertellen een weetje over paddenstoelen, de ongelezen eerst.
 
 <div class="shots">
-<figure><img src="../images/guide-a-connaitre.jpg" width="460" height="1000" alt="‘Om te kennen’: de soorten om deze maand te zoeken." loading="lazy"><figcaption>‘Om te kennen’: de soorten om deze maand te zoeken.</figcaption></figure>
-<figure><img src="../images/guide-espece.jpg" width="460" height="1000" alt="Een soort: het niveau en drie controles om hem te herkennen." loading="lazy"><figcaption>Een soort: het niveau en drie controles om hem te herkennen.</figcaption></figure>
-<figure><img src="../images/guide-duels.jpg" width="460" height="1000" alt="De duels: de goede en de valkuil." loading="lazy"><figcaption>De duels: de goede en de valkuil.</figcaption></figure>
+<figure><img src="../images/en/guide-a-connaitre.jpg" width="460" height="1000" alt="‘Om te kennen’: de soorten om deze maand te zoeken." loading="lazy"><figcaption>‘Om te kennen’: de soorten om deze maand te zoeken.</figcaption></figure>
+<figure><img src="../images/en/guide-espece.jpg" width="460" height="1000" alt="Een soort: het niveau en drie controles om hem te herkennen." loading="lazy"><figcaption>Een soort: het niveau en drie controles om hem te herkennen.</figcaption></figure>
+<figure><img src="../images/en/guide-duels.jpg" width="460" height="1000" alt="De duels: de goede en de valkuil." loading="lazy"><figcaption>De duels: de goede en de valkuil.</figcaption></figure>
 </div>
 
 ### De quiz en de vraag van de dag
@@ -51,7 +51,7 @@ Elk hoofdstuk verwijst rechtstreeks naar de bijbehorende functie van de app, en 
 - **Je resultaten blijven op de telefoon** en wis je met één tik.
 
 <div class="shots one">
-<figure><img src="../images/quiz-resultat.jpg" width="460" height="1000" alt="Einde van een spel: de score en de soorten om te herhalen." loading="lazy"><figcaption>Einde van een spel: de score en de soorten om te herhalen.</figcaption></figure>
+<figure><img src="../images/en/quiz-resultat.jpg" width="460" height="1000" alt="Einde van een spel: de score en de soorten om te herhalen." loading="lazy"><figcaption>Einde van een spel: de score en de soorten om te herhalen.</figcaption></figure>
 </div>
 
 ### Veiligheid, voor en na het plukken
@@ -77,9 +77,9 @@ De IGN-kaarten zijn vooraf te downloaden: luchtfoto's, plattegrond, reliëf, bos
 - **Expertlagen** <span class="pro">Pro</span>: bodems, LiDAR (fijn reliëf onder de bomen) en oude bossen.
 
 <div class="shots">
-<figure><img src="../images/v3/couches.jpg" width="602" height="1310" alt="Het blad Lagen: dekking, achtergrondkaart en dan de IGN-lagen." loading="lazy"><figcaption>Het blad Lagen: dekking, achtergrondkaart en dan de IGN-lagen.</figcaption></figure>
-<figure><img src="../images/v3/ici.jpg" width="602" height="1310" alt="Lang indrukken: het bos, zijn status, de bodem, de helling en de regen." loading="lazy"><figcaption>Lang indrukken: het bos, zijn status, de bodem, de helling en de regen.</figcaption></figure>
-<figure><img src="../images/reglages-carte.jpg" width="460" height="1000" alt="Instellingen › Kaart: offline kaarten, achtergrondkaart, dekking van de lagen, IGN-lagen en getoonde routes." loading="lazy"><figcaption>Instellingen › Kaart: offline kaarten, achtergrondkaart, dekking van de lagen, IGN-lagen en getoonde routes.</figcaption></figure>
+<figure><img src="../images/en/v3/couches.jpg" width="602" height="1310" alt="Het blad Lagen: dekking, achtergrondkaart en dan de IGN-lagen." loading="lazy"><figcaption>Het blad Lagen: dekking, achtergrondkaart en dan de IGN-lagen.</figcaption></figure>
+<figure><img src="../images/en/v3/ici.jpg" width="602" height="1310" alt="Lang indrukken: het bos, zijn status, de bodem, de helling en de regen." loading="lazy"><figcaption>Lang indrukken: het bos, zijn status, de bodem, de helling en de regen.</figcaption></figure>
+<figure><img src="../images/en/reglages-carte.jpg" width="460" height="1000" alt="Instellingen › Kaart: offline kaarten, achtergrondkaart, dekking van de lagen, IGN-lagen en getoonde routes." loading="lazy"><figcaption>Instellingen › Kaart: offline kaarten, achtergrondkaart, dekking van de lagen, IGN-lagen en getoonde routes.</figcaption></figure>
 </div>
 
 ### De 3D-kaart <span class="pro">Pro</span>
@@ -92,7 +92,7 @@ De knop **3D** zet de kaart om in reliëf zonder van scherm te wisselen: dalen, 
 - **Navigatie in 3D**: ook de navigatie naar een spot kan naar reliëf overschakelen.
 
 <div class="shots one">
-<figure><img src="../images/v3/3d.jpg" width="602" height="1310" alt="Een spoor en je plukgebieden, op het reliëf." loading="lazy"><figcaption>Een spoor en je plukgebieden, op het reliëf.</figcaption></figure>
+<figure><img src="../images/en/v3/3d.jpg" width="602" height="1310" alt="Een spoor en je plukgebieden, op het reliëf." loading="lazy"><figcaption>Een spoor en je plukgebieden, op het reliëf.</figcaption></figure>
 </div>
 
 ### De groei-index {#pousse}
@@ -109,8 +109,8 @@ De **AI van je telefoon** (Apple Intelligence op iPhone, Gemini Nano of een gedo
 - **Mijn ideale omstandigheden** <span class="pro">Pro</span>: na drie geslaagde tochten voor een soort leest de app het weer van de 14 dagen vóór elke tocht opnieuw en stemt de index af op je eigen vondsten. De soortenfiche toont ze in detail.
 
 <div class="shots">
-<figure><img src="../images/v3/conditions.jpg" width="602" height="1310" alt="De groei-index en de uitleg die op de telefoon is geschreven." loading="lazy"><figcaption>De groei-index en de uitleg die op de telefoon is geschreven.</figcaption></figure>
-<figure><img src="../images/photo-conditions-pousse.jpg" width="460" height="1000" alt="Het weer vóór de vondst: de 4 criteria, dan de plus- en minpunten van de plek." loading="lazy"><figcaption>Het weer vóór de vondst: de 4 criteria, dan de plus- en minpunten van de plek.</figcaption></figure>
+<figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="De groei-index en de uitleg die op de telefoon is geschreven." loading="lazy"><figcaption>De groei-index en de uitleg die op de telefoon is geschreven.</figcaption></figure>
+<figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="Het weer vóór de vondst: de 4 criteria, dan de plus- en minpunten van de plek." loading="lazy"><figcaption>Het weer vóór de vondst: de 4 criteria, dan de plus- en minpunten van de plek.</figcaption></figure>
 </div>
 
 ### Vooruitkijken, in één oogopslag
@@ -118,7 +118,7 @@ De **AI van je telefoon** (Apple Intelligence op iPhone, Gemini Nano of een gedo
 De knop **„Vooruitzicht”** op de kaart brengt de index van de plek, „Waarheen?”, je meldingen, wat je vóór vertrek moet voorbereiden (de offline kaart van het gebied, het uur van zonsondergang) en de maanfase samen.
 
 <div class="shots one">
-<figure><img src="../images/v3/prevoir.jpg" width="602" height="1310" alt="„Vooruitzicht”: wat je moet weten voor vertrek." loading="lazy"><figcaption>„Vooruitzicht”: wat je moet weten voor vertrek.</figcaption></figure>
+<figure><img src="../images/en/v3/prevoir.jpg" width="602" height="1310" alt="„Vooruitzicht”: wat je moet weten voor vertrek." loading="lazy"><figcaption>„Vooruitzicht”: wat je moet weten voor vertrek.</figcaption></figure>
 </div>
 
 ### Groeimeldingen en het bulletin
@@ -133,8 +133,8 @@ Maak een **groeimelding** voor een plaats en een soort, met het criterium van je
 - **Eén melding gratis, tot 30** <span class="pro">Pro</span>.
 
 <div class="shots">
-<figure><img src="../images/alertes-pousse-reglages.jpg" width="460" height="1000" alt="Instellingen van de groeimeldingen: dagen en uur van het bulletin, bewaakte plaatsen en volgend bulletin." loading="lazy"><figcaption>Instellingen van de groeimeldingen: dagen en uur van het bulletin, bewaakte plaatsen en volgend bulletin.</figcaption></figure>
-<figure><img src="../images/bulletin-pousse.jpg" width="460" height="1000" alt="Het voorspellingsbericht: voor elke gevolgde plek de index van de komende dagen en de goede periode." loading="lazy"><figcaption>Het voorspellingsbericht: voor elke gevolgde plek de index van de komende dagen en de goede periode.</figcaption></figure>
+<figure><img src="../images/en/alertes-pousse-reglages.jpg" width="460" height="1000" alt="Instellingen van de groeimeldingen: dagen en uur van het bulletin, bewaakte plaatsen en volgend bulletin." loading="lazy"><figcaption>Instellingen van de groeimeldingen: dagen en uur van het bulletin, bewaakte plaatsen en volgend bulletin.</figcaption></figure>
+<figure><img src="../images/en/bulletin-pousse.jpg" width="460" height="1000" alt="Het voorspellingsbericht: voor elke gevolgde plek de index van de komende dagen en de goede periode." loading="lazy"><figcaption>Het voorspellingsbericht: voor elke gevolgde plek de index van de komende dagen en de goede periode.</figcaption></figure>
 </div>
 
 ### Waarheen?
@@ -159,9 +159,9 @@ Het determineren berust op een **gespecialiseerd model**, getraind op duizenden 
 </div>
 
 <div class="shots">
-<figure><img src="../images/identifier-choix.jpg" width="460" height="1000" alt="Determineren: live, een foto maken, uit je foto's, of een spot zonder foto." loading="lazy"><figcaption>Determineren: live, een foto maken, uit je foto's, of een spot zonder foto.</figcaption></figure>
+<figure><img src="../images/en/identifier-choix.jpg" width="460" height="1000" alt="Determineren: live, een foto maken, uit je foto's, of een spot zonder foto." loading="lazy"><figcaption>Determineren: live, een foto maken, uit je foto's, of een spot zonder foto.</figcaption></figure>
 <figure><img src="../images/12-identification-avion.jpg" width="460" height="1000" alt="In vliegtuigmodus werkt alles." loading="lazy"><figcaption>In vliegtuigmodus werkt alles.</figcaption></figure>
-<figure><img src="../images/photo-detail.jpg" width="460" height="1000" alt="Een vondst: foto, soort en eetbaarheid, plaats en datum, groeiomstandigheden, advies van de AI en „Leid me”." loading="lazy"><figcaption>Een vondst: foto, soort en eetbaarheid, plaats en datum, groeiomstandigheden, advies van de AI en „Leid me”.</figcaption></figure>
+<figure><img src="../images/en/photo-detail.jpg" width="460" height="1000" alt="Een vondst: foto, soort en eetbaarheid, plaats en datum, groeiomstandigheden, advies van de AI en „Leid me”." loading="lazy"><figcaption>Een vondst: foto, soort en eetbaarheid, plaats en datum, groeiomstandigheden, advies van de AI en „Leid me”.</figcaption></figure>
 </div>
 
 ### De soortenfiches
@@ -169,9 +169,9 @@ Het determineren berust op een **gespecialiseerd model**, getraind op duizenden 
 Meer dan 200 fiches, zonder netwerk te raadplegen: seizoenen, leefgebieden, eetbaarheid, gevaarlijke dubbelgangers, rechtenvrije foto's en vermeldingen.
 
 <div class="shots">
-<figure><img src="../images/especes-catalogue.jpg" width="460" height="1000" alt="De catalogus: zoeken, filters, seizoen en eetbaarheid van elke soort." loading="lazy"><figcaption>De catalogus: zoeken, filters, seizoen en eetbaarheid van elke soort.</figcaption></figure>
-<figure><img src="../images/espece-fiche.jpg" width="460" height="1000" alt="Eén fiche per soort, zonder netwerk te raadplegen." loading="lazy"><figcaption>Eén fiche per soort, zonder netwerk te raadplegen.</figcaption></figure>
-<figure><img src="../images/13-fiche-saison.jpg" width="460" height="1000" alt="Het seizoen van elke soort." loading="lazy"><figcaption>Het seizoen van elke soort.</figcaption></figure>
+<figure><img src="../images/en/especes-catalogue.jpg" width="460" height="1000" alt="De catalogus: zoeken, filters, seizoen en eetbaarheid van elke soort." loading="lazy"><figcaption>De catalogus: zoeken, filters, seizoen en eetbaarheid van elke soort.</figcaption></figure>
+<figure><img src="../images/en/espece-fiche.jpg" width="460" height="1000" alt="Eén fiche per soort, zonder netwerk te raadplegen." loading="lazy"><figcaption>Eén fiche per soort, zonder netwerk te raadplegen.</figcaption></figure>
+<figure><img src="../images/en/13-fiche-saison.jpg" width="460" height="1000" alt="Het seizoen van elke soort." loading="lazy"><figcaption>Het seizoen van elke soort.</figcaption></figure>
 </div>
 
 > **Belangrijk**: determineren is indicatief en kan fout zijn. Eet nooit een paddenstoel op het woord van de app: laat hem controleren door een apotheker of een mycologische vereniging.
@@ -185,13 +185,13 @@ Elke foto met locatie wordt een spot. Blader in raster of lijst, filter op perio
 **Mijn terugblik**: na drie tochten in een periode vat SnapSpot je tochten, soorten en kilometers samen in kaarten om door te bladeren (soort van het seizoen, podium, ritme, gewoontes, globale kaart van je gebieden, quizniveau). Elke kaart deel je als afbeelding, zonder positie of coördinaten.
 
 <div class="shots">
-<figure><img src="../images/cueillettes-liste.jpg" width="460" height="1000" alt="De lijst: foto, datum, plaats, soort en eetbaarheid van elke vondst." loading="lazy"><figcaption>De lijst: foto, datum, plaats, soort en eetbaarheid van elke vondst.</figcaption></figure>
-<figure><img src="../images/cueillettes-plus.jpg" width="460" height="1000" alt="Meer acties: selecteren, de maaltijdfiche maken, foto's toevoegen, dubbele verwijderen." loading="lazy"><figcaption>Meer acties: selecteren, de maaltijdfiche maken, foto's toevoegen, dubbele verwijderen.</figcaption></figure>
-<figure><img src="../images/carte-filtres.jpg" width="460" height="1000" alt="Kaartfilters: periode, eetbaarheid, soort, en „Kaart passend maken” op je vondsten." loading="lazy"><figcaption>Kaartfilters: periode, eetbaarheid, soort, en „Kaart passend maken” op je vondsten.</figcaption></figure>
+<figure><img src="../images/en/cueillettes-liste.jpg" width="460" height="1000" alt="De lijst: foto, datum, plaats, soort en eetbaarheid van elke vondst." loading="lazy"><figcaption>De lijst: foto, datum, plaats, soort en eetbaarheid van elke vondst.</figcaption></figure>
+<figure><img src="../images/en/cueillettes-plus.jpg" width="460" height="1000" alt="Meer acties: selecteren, de maaltijdfiche maken, foto's toevoegen, dubbele verwijderen." loading="lazy"><figcaption>Meer acties: selecteren, de maaltijdfiche maken, foto's toevoegen, dubbele verwijderen.</figcaption></figure>
+<figure><img src="../images/en/carte-filtres.jpg" width="460" height="1000" alt="Kaartfilters: periode, eetbaarheid, soort, en „Kaart passend maken” op je vondsten." loading="lazy"><figcaption>Kaartfilters: periode, eetbaarheid, soort, en „Kaart passend maken” op je vondsten.</figcaption></figure>
 </div>
 
 <div class="shots one">
-<figure><img src="../images/carte-zone.jpg" width="460" height="1000" alt="Een zone: de foto's op dezelfde plek gemaakt, met „Foto's bekijken” en „Leid me”." loading="lazy"><figcaption>Een zone: de foto's op dezelfde plek gemaakt, met „Foto's bekijken” en „Leid me”.</figcaption></figure>
+<figure><img src="../images/en/carte-zone.jpg" width="460" height="1000" alt="Een zone: de foto's op dezelfde plek gemaakt, met „Foto's bekijken” en „Leid me”." loading="lazy"><figcaption>Een zone: de foto's op dezelfde plek gemaakt, met „Foto's bekijken” en „Leid me”.</figcaption></figure>
 </div>
 
 ### Delen en overzetten
@@ -215,21 +215,21 @@ De begeleiding brengt je te voet naar een spot: afstand, richting, looptijd, en 
 - **Of in een andere app**: lang indrukken op ‘Ga erheen’ of ‘Navigeer’ biedt Apple Kaarten, Google Maps of Waze aan (met de auto vanaf 10 km). Alleen de bestemming wordt doorgegeven. In het bos, zonder netwerk, blijf je beter bij de navigatie van SnapSpot.
 
 <div class="shots">
-<figure><img src="../images/v3/guidage.jpg" width="602" height="1310" alt="Begeleiding op de kaart: het stippelpad leidt naar het gebied." loading="lazy"><figcaption>Begeleiding op de kaart: het stippelpad leidt naar het gebied.</figcaption></figure>
+<figure><img src="../images/en/v3/guidage.jpg" width="602" height="1310" alt="Begeleiding op de kaart: het stippelpad leidt naar het gebied." loading="lazy"><figcaption>Begeleiding op de kaart: het stippelpad leidt naar het gebied.</figcaption></figure>
 <figure><img src="../images/09-realite-augmentee.jpg" width="460" height="1000" alt="In augmented reality verschijnt een oude eekhoorntjesbroodspot op 53 m." loading="lazy"><figcaption>In augmented reality verschijnt een oude eekhoorntjesbroodspot op 53 m.</figcaption></figure>
 <figure><img src="../images/guidage-ra-decouverte.jpg" width="460" height="1000" alt="Op 14 m nog een oude spot: de fiche herinnert aan soort, eetbaarheid en datum." loading="lazy"><figcaption>Op 14 m nog een oude spot: de fiche herinnert aan soort, eetbaarheid en datum.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/v3/boussole.jpg" width="602" height="1310" alt="Het kompas: „Doel op de juiste koers”." loading="lazy"><figcaption>Het kompas: „Doel op de juiste koers”.</figcaption></figure>
-<figure><img src="../images/guidage-reglages.jpg" width="460" height="1000" alt="Snelle instellingen van de begeleiding: route, geluiden, trillingen, gesproken copiloot en schermstand." loading="lazy"><figcaption>Snelle instellingen van de begeleiding: route, geluiden, trillingen, gesproken copiloot en schermstand.</figcaption></figure>
-<figure><img src="../images/guidage-tiroir-detaille.jpg" width="460" height="1000" alt="Het uitgeklapte paneel: koers, looptijd, nauwkeurigheid en resterende afstand." loading="lazy"><figcaption>Het uitgeklapte paneel: koers, looptijd, nauwkeurigheid en resterende afstand.</figcaption></figure>
+<figure><img src="../images/en/v3/boussole.jpg" width="602" height="1310" alt="Het kompas: „Doel op de juiste koers”." loading="lazy"><figcaption>Het kompas: „Doel op de juiste koers”.</figcaption></figure>
+<figure><img src="../images/en/guidage-reglages.jpg" width="460" height="1000" alt="Snelle instellingen van de begeleiding: route, geluiden, trillingen, gesproken copiloot en schermstand." loading="lazy"><figcaption>Snelle instellingen van de begeleiding: route, geluiden, trillingen, gesproken copiloot en schermstand.</figcaption></figure>
+<figure><img src="../images/en/guidage-tiroir-detaille.jpg" width="460" height="1000" alt="Het uitgeklapte paneel: koers, looptijd, nauwkeurigheid en resterende afstand." loading="lazy"><figcaption>Het uitgeklapte paneel: koers, looptijd, nauwkeurigheid en resterende afstand.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/guidage-colonne-depliee.jpg" width="460" height="1000" alt="De uitgeklapte knoppenkolom: paden, trillingen, geluiden, 3D-weergave (Pro), markering, determineren en volgen." loading="lazy"><figcaption>De uitgeklapte knoppenkolom: paden, trillingen, geluiden, 3D-weergave (Pro), markering, determineren en volgen.</figcaption></figure>
-<figure><img src="../images/guidage-carte-minimise.jpg" width="460" height="1000" alt="De geminimaliseerde begeleiding: een eenvoudige balk bovenaan." loading="lazy"><figcaption>De geminimaliseerde begeleiding: een eenvoudige balk bovenaan.</figcaption></figure>
-<figure><img src="../images/11-live-activity.jpg" width="460" height="1000" alt="Op het vergrendelscherm: de pijl, het volgende punt en de resterende afstand." loading="lazy"><figcaption>Op het vergrendelscherm: de pijl, het volgende punt en de resterende afstand.</figcaption></figure>
+<figure><img src="../images/en/guidage-colonne-depliee.jpg" width="460" height="1000" alt="De uitgeklapte knoppenkolom: paden, trillingen, geluiden, 3D-weergave (Pro), markering, determineren en volgen." loading="lazy"><figcaption>De uitgeklapte knoppenkolom: paden, trillingen, geluiden, 3D-weergave (Pro), markering, determineren en volgen.</figcaption></figure>
+<figure><img src="../images/en/guidage-carte-minimise.jpg" width="460" height="1000" alt="De geminimaliseerde begeleiding: een eenvoudige balk bovenaan." loading="lazy"><figcaption>De geminimaliseerde begeleiding: een eenvoudige balk bovenaan.</figcaption></figure>
+<figure><img src="../images/en/11-live-activity.jpg" width="460" height="1000" alt="Op het vergrendelscherm: de pijl, het volgende punt en de resterende afstand." loading="lazy"><figcaption>Op het vergrendelscherm: de pijl, het volgende punt en de resterende afstand.</figcaption></figure>
 </div>
 
 *Schermafbeeldingen gemaakt met demonstratiegegevens.*
@@ -247,8 +247,8 @@ SnapSpot is er ook voor **Apple Watch** en **Wear OS-horloges**. De app opent va
 Zonder Pro volgt het horloge de navigatie van de telefoon en biedt het Determineer; de kaart, trillingen, geluiden, eigen gps en markeringen zitten in Pro.
 
 <div class="shots two watch">
-<figure><img src="../images/v3/montre-radar.jpg" width="422" height="514" alt="De radar: rechtdoor, op 178 m." loading="lazy"><figcaption>De radar: rechtdoor, op 178 m.</figcaption></figure>
-<figure><img src="../images/v3/montre-map.jpg" width="422" height="514" alt="De IGN-kaart en het pad naar het doel." loading="lazy"><figcaption>De IGN-kaart en het pad naar het doel.</figcaption></figure>
+<figure><img src="../images/en/v3/montre-radar.jpg" width="422" height="514" alt="De radar: rechtdoor, op 180 m." loading="lazy"><figcaption>De radar: rechtdoor, op 180 m.</figcaption></figure>
+<figure><img src="../images/en/v3/montre-map.jpg" width="422" height="514" alt="De IGN-kaart en het pad naar het doel." loading="lazy"><figcaption>De IGN-kaart en het pad naar het doel.</figcaption></figure>
 </div>
 
 ## Wandelen {#marcher}
@@ -264,15 +264,15 @@ Zonder Pro volgt het horloge de navigatie van de telefoon en biedt het Determine
 - **Gezondheid**: je tochten kunnen worden opgeslagen als wandelingen in Gezondheid (iPhone) of Health Connect (Android), alleen schrijven.
 
 <div class="shots">
-<figure><img src="../images/balades-parcours.jpg" width="460" height="1000" alt="Tochten: je routes per datum, met het overzicht van de periode." loading="lazy"><figcaption>Tochten: je routes per datum, met het overzicht van de periode.</figcaption></figure>
-<figure><img src="../images/balade-detail.jpg" width="460" height="1000" alt="Een tocht: spoor gekleurd naar snelheid, gemaakte foto's, cijfers en profiel." loading="lazy"><figcaption>Een tocht: spoor gekleurd naar snelheid, gemaakte foto's, cijfers en profiel.</figcaption></figure>
-<figure><img src="../images/enregistrement-detaille.jpg" width="460" height="1000" alt="De lopende opname: duur, afstand, snelheid, hoogteverschil en „Terug naar het begin”." loading="lazy"><figcaption>De lopende opname: duur, afstand, snelheid, hoogteverschil en „Terug naar het begin”.</figcaption></figure>
+<figure><img src="../images/en/balades-parcours.jpg" width="460" height="1000" alt="Tochten: je routes per datum, met het overzicht van de periode." loading="lazy"><figcaption>Tochten: je routes per datum, met het overzicht van de periode.</figcaption></figure>
+<figure><img src="../images/en/balade-detail.jpg" width="460" height="1000" alt="Een tocht: spoor gekleurd naar snelheid, gemaakte foto's, cijfers en profiel." loading="lazy"><figcaption>Een tocht: spoor gekleurd naar snelheid, gemaakte foto's, cijfers en profiel.</figcaption></figure>
+<figure><img src="../images/en/enregistrement-detaille.jpg" width="460" height="1000" alt="De lopende opname: duur, afstand, snelheid, hoogteverschil en „Terug naar het begin”." loading="lazy"><figcaption>De lopende opname: duur, afstand, snelheid, hoogteverschil en „Terug naar het begin”.</figcaption></figure>
 </div>
 
 <div class="shots">
-<figure><img src="../images/fin-de-parcours.jpg" width="460" height="1000" alt="Einde van een tocht: opslaan, hervatten of verwijderen." loading="lazy"><figcaption>Einde van een tocht: opslaan, hervatten of verwijderen.</figcaption></figure>
-<figure><img src="../images/balades-mes-itineraires.jpg" width="460" height="1000" alt="Mijn routes: maken, met de vinger tekenen of een .snapspot-bestand importeren." loading="lazy"><figcaption>Mijn routes: maken, met de vinger tekenen of een .snapspot-bestand importeren.</figcaption></figure>
-<figure><img src="../images/balade-actions.jpg" width="460" height="1000" alt="Acties van een tocht: hernoemen, notities maken, bijsnijden, samenvoegen, terug naar start." loading="lazy"><figcaption>Acties van een tocht: hernoemen, notities maken, bijsnijden, samenvoegen, terug naar start.</figcaption></figure>
+<figure><img src="../images/en/fin-de-parcours.jpg" width="460" height="1000" alt="Einde van een tocht: opslaan, hervatten of verwijderen." loading="lazy"><figcaption>Einde van een tocht: opslaan, hervatten of verwijderen.</figcaption></figure>
+<figure><img src="../images/en/balades-mes-itineraires.jpg" width="460" height="1000" alt="Mijn routes: maken, met de vinger tekenen of een .snapspot-bestand importeren." loading="lazy"><figcaption>Mijn routes: maken, met de vinger tekenen of een .snapspot-bestand importeren.</figcaption></figure>
+<figure><img src="../images/en/balade-actions.jpg" width="460" height="1000" alt="Acties van een tocht: hernoemen, notities maken, bijsnijden, samenvoegen, terug naar start." loading="lazy"><figcaption>Acties van een tocht: hernoemen, notities maken, bijsnijden, samenvoegen, terug naar start.</figcaption></figure>
 </div>
 
 ### De wandelingen
@@ -284,9 +284,9 @@ Een catalogus van bijna 38.000 routes in Frankrijk (OpenStreetMap, IGN) is ingeb
 - **Mijn routes**: teken je eigen route met de hand of punt voor punt, vastgemaakt aan het IGN-padennetwerk (netwerk vereist), en deel hem daarna met een andere telefoon of exporteer hem als GPX.
 
 <div class="shots">
-<figure><img src="../images/v3/randonnees.jpg" width="602" height="1310" alt="De wandelcatalogus: kaart, filters en lijst." loading="lazy"><figcaption>De wandelcatalogus: kaart, filters en lijst.</figcaption></figure>
-<figure><img src="../images/randonnee-fiche.jpg" width="460" height="1000" alt="Fiche van een wandeling: „Starten”, kaarten om te downloaden, cijfers en hoogteprofiel." loading="lazy"><figcaption>Fiche van een wandeling: „Starten”, kaarten om te downloaden, cijfers en hoogteprofiel.</figcaption></figure>
-<figure><img src="../images/randonnee-demarrage.jpg" width="460" height="1000" alt="Begeleide wandeling: aanwijzing „Sla linksaf” en pad naar het volgende punt." loading="lazy"><figcaption>Begeleide wandeling: aanwijzing „Sla linksaf” en pad naar het volgende punt.</figcaption></figure>
+<figure><img src="../images/en/v3/randonnees.jpg" width="602" height="1310" alt="De wandelcatalogus: kaart, filters en lijst." loading="lazy"><figcaption>De wandelcatalogus: kaart, filters en lijst.</figcaption></figure>
+<figure><img src="../images/en/randonnee-fiche.jpg" width="460" height="1000" alt="Fiche van een wandeling: „Starten”, kaarten om te downloaden, cijfers en hoogteprofiel." loading="lazy"><figcaption>Fiche van een wandeling: „Starten”, kaarten om te downloaden, cijfers en hoogteprofiel.</figcaption></figure>
+<figure><img src="../images/en/randonnee-demarrage.jpg" width="460" height="1000" alt="Begeleide wandeling: aanwijzing „Sla linksaf” en pad naar het volgende punt." loading="lazy"><figcaption>Begeleide wandeling: aanwijzing „Sla linksaf” en pad naar het volgende punt.</figcaption></figure>
 </div>
 
 ## De interface {#interface}
@@ -303,14 +303,14 @@ De interface van SnapSpot is ontworpen voor hoe je een telefoon in het bos gebru
 - **Negen talen**: Frans, Engels, Duits, Spaans, Italiaans, Portugees, Nederlands, Pools en Zweeds.
 
 <div class="shots">
-<figure><img src="../images/choix-affichage.jpg" width="460" height="1000" alt="Eenvoudig of Expert: dezelfde gegevens, Eenvoudig toont minder instellingen." loading="lazy"><figcaption>Eenvoudig of Expert: dezelfde gegevens, Eenvoudig toont minder instellingen.</figcaption></figure>
-<figure><img src="../images/centre-aide.jpg" width="460" height="1000" alt="Het hulpcentrum: rondleiding en thema's." loading="lazy"><figcaption>Het hulpcentrum: rondleiding en thema's.</figcaption></figure>
-<figure><img src="../images/carte-sombre.jpg" width="460" height="1000" alt="De donkere modus op de kaart." loading="lazy"><figcaption>De donkere modus op de kaart.</figcaption></figure>
+<figure><img src="../images/en/choix-affichage.jpg" width="460" height="1000" alt="Eenvoudig of Expert: dezelfde gegevens, Eenvoudig toont minder instellingen." loading="lazy"><figcaption>Eenvoudig of Expert: dezelfde gegevens, Eenvoudig toont minder instellingen.</figcaption></figure>
+<figure><img src="../images/en/centre-aide.jpg" width="460" height="1000" alt="Het hulpcentrum: rondleiding en thema's." loading="lazy"><figcaption>Het hulpcentrum: rondleiding en thema's.</figcaption></figure>
+<figure><img src="../images/en/carte-sombre.jpg" width="460" height="1000" alt="De donkere modus op de kaart." loading="lazy"><figcaption>De donkere modus op de kaart.</figcaption></figure>
 </div>
 
 <div class="wide">
-<figure><img src="../images/paysage-carte.jpg" width="1000" height="460" alt="De kaart liggend: tabbladen als balk links, knoppen rechts." loading="lazy"><figcaption>De kaart liggend: tabbladen als balk links, knoppen rechts.</figcaption></figure>
-<figure><img src="../images/paysage-cueillettes.jpg" width="1000" height="460" alt="Het tabblad Vondsten liggend, met zijn filterchips." loading="lazy"><figcaption>Het tabblad Vondsten liggend, met zijn filterchips.</figcaption></figure>
+<figure><img src="../images/en/paysage-carte.jpg" width="1000" height="460" alt="De kaart liggend: tabbladen als balk links, knoppen rechts." loading="lazy"><figcaption>De kaart liggend: tabbladen als balk links, knoppen rechts.</figcaption></figure>
+<figure><img src="../images/en/paysage-cueillettes.jpg" width="1000" height="460" alt="Het tabblad Vondsten liggend, met zijn filterchips." loading="lazy"><figcaption>Het tabblad Vondsten liggend, met zijn filterchips.</figcaption></figure>
 </div>
 
 [← Terug naar de startpagina](./) · [Privacybeleid](privacy) · [Ondersteuning](support) · Contact: snapspot.app@outlook.com
