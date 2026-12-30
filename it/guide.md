@@ -109,6 +109,7 @@ L'**IA del telefono** (Apple Intelligence su iPhone, Gemini Nano o un modello sc
 - **Le mie condizioni ideali** <span class="pro">Pro</span>: dopo tre uscite riuscite per una specie, l'app rilegge il meteo dei 14 giorni precedenti a ciascuna e adatta l'indice ai tuoi ritrovamenti. La scheda della specie le riporta in dettaglio.
 
 <div class="shots">
+<figure><img src="../images/en/conditions-pousse.jpg" width="460" height="1000" alt="L'indice e il meteo del luogo: il riepilogo, poi i 4 criteri." loading="lazy"><figcaption>L'indice e il meteo del luogo: il riepilogo, poi i 4 criteri.</figcaption></figure>
 <figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="L'indice di crescita e la sua interpretazione scritta sul telefono." loading="lazy"><figcaption>L'indice di crescita e la sua interpretazione scritta sul telefono.</figcaption></figure>
 <figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="Il meteo prima della raccolta: i 4 criteri, poi i punti a favore e contro del luogo." loading="lazy"><figcaption>Il meteo prima della raccolta: i 4 criteri, poi i punti a favore e contro del luogo.</figcaption></figure>
 </div>

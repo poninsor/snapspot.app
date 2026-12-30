@@ -109,6 +109,7 @@ La **IA del teléfono** (Apple Intelligence en iPhone, Gemini Nano o un modelo d
 - **Mis condiciones ideales** <span class="pro">Pro</span>: a partir de tres salidas con éxito para una especie, la app vuelve a leer el tiempo de los 14 días anteriores a cada una y ajusta el índice a tus propios hallazgos. La ficha de la especie los detalla.
 
 <div class="shots">
+<figure><img src="../images/en/conditions-pousse.jpg" width="460" height="1000" alt="El índice y la meteorología del lugar: el resumen y luego los 4 criterios." loading="lazy"><figcaption>El índice y la meteorología del lugar: el resumen y luego los 4 criterios.</figcaption></figure>
 <figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="El índice de crecimiento y su interpretación redactada en el teléfono." loading="lazy"><figcaption>El índice de crecimiento y su interpretación redactada en el teléfono.</figcaption></figure>
 <figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="El tiempo antes de la recolección: los 4 criterios y los puntos a favor y en contra del lugar." loading="lazy"><figcaption>El tiempo antes de la recolección: los 4 criterios y los puntos a favor y en contra del lugar.</figcaption></figure>
 </div>

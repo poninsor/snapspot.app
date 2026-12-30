@@ -109,6 +109,7 @@ Die **KI des Telefons** (Apple Intelligence auf dem iPhone, Gemini Nano oder ein
 - **Meine idealen Bedingungen** <span class="pro">Pro</span>: Nach drei erfolgreichen Ausflügen für eine Art liest die App das Wetter der 14 Tage davor erneut und passt den Index an Ihre eigenen Funde an. Das Artenblatt zeigt sie im Einzelnen.
 
 <div class="shots">
+<figure><img src="../images/en/conditions-pousse.jpg" width="460" height="1000" alt="Der Index und das Wetter am Ort: die Zusammenfassung, dann die 4 Kriterien." loading="lazy"><figcaption>Der Index und das Wetter am Ort: die Zusammenfassung, dann die 4 Kriterien.</figcaption></figure>
 <figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="Der Wachstumsindex und seine auf dem Telefon geschriebene Deutung." loading="lazy"><figcaption>Der Wachstumsindex und seine auf dem Telefon geschriebene Deutung.</figcaption></figure>
 <figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="Das Wetter vor dem Fund: die 4 Kriterien, dann Plus- und Minuspunkte des Ortes." loading="lazy"><figcaption>Das Wetter vor dem Fund: die 4 Kriterien, dann Plus- und Minuspunkte des Ortes.</figcaption></figure>
 </div>

@@ -109,6 +109,7 @@ The **phone's AI** (Apple Intelligence on iPhone, Gemini Nano or a downloaded mo
 - **My ideal conditions** <span class="pro">Pro</span>: after three successful outings for a species, the app rereads the weather of the 14 days before each of them and adjusts the index to your own finds. The species sheet details them.
 
 <div class="shots">
+<figure><img src="../images/en/conditions-pousse.jpg" width="460" height="1000" alt="The index and the weather at the place: the summary, then the 4 criteria." loading="lazy"><figcaption>The index and the weather at the place: the summary, then the 4 criteria.</figcaption></figure>
 <figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="The growth index and its interpretation written on the phone." loading="lazy"><figcaption>The growth index and its interpretation written on the phone.</figcaption></figure>
 <figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="The weather before the find: the 4 criteria, then the bonuses and penalties of the place." loading="lazy"><figcaption>The weather before the find: the 4 criteria, then the bonuses and penalties of the place.</figcaption></figure>
 </div>

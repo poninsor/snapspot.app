@@ -109,6 +109,7 @@ title: "{{g_title}}"
 - {{idx_b4}}
 
 <div class="shots">
+<figure><img src="../images/conditions-pousse.jpg" width="460" height="1000" alt="{{c_meteo}}" loading="lazy"><figcaption>{{c_meteo}}</figcaption></figure>
 <figure><img src="../images/v3/conditions.jpg" width="602" height="1310" alt="{{c_indice}}" loading="lazy"><figcaption>{{c_indice}}</figcaption></figure>
 <figure><img src="../images/photo-conditions-pousse.jpg" width="460" height="1000" alt="{{c_conditions}}" loading="lazy"><figcaption>{{c_conditions}}</figcaption></figure>
 </div>

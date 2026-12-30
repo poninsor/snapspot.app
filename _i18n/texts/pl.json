@@ -343,5 +343,6 @@
 "c_prevoir": "„Prognoza”: co wiedzieć przed wyjściem.",
 "ret_b0": "**Zablokowany ekran**: podczas nagrywanej wycieczki strzałka wskazuje kierunek, a na trasie przyciski przechodzą do następnego lub poprzedniego punktu.",
 "h_h1": "Mniej wypraw na próżno.<br><em>Wracaj na swoje miejsca.</em>",
-"c3c3": "Mapa 3D <span class=\"pro\">Pro</span>"
+"c3c3": "Mapa 3D <span class=\"pro\">Pro</span>",
+"c_meteo": "Indeks i pogoda w danym miejscu: podsumowanie, a potem 4 kryteria."
 }

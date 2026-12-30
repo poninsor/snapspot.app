@@ -109,6 +109,7 @@ SnapSpot analyserar vädret de senaste och kommande dagarna på den valda platse
 - **Mina idealiska förhållanden** <span class="pro">Pro</span>: efter tre lyckade turer för en art läser appen om vädret de 14 dagarna före var och en och anpassar indexet till dina egna fynd. Artbladet visar dem i detalj.
 
 <div class="shots">
+<figure><img src="../images/en/conditions-pousse.jpg" width="460" height="1000" alt="Indexet och vädret på platsen: sammanfattningen och sedan de 4 kriterierna." loading="lazy"><figcaption>Indexet och vädret på platsen: sammanfattningen och sedan de 4 kriterierna.</figcaption></figure>
 <figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="Tillväxtindexet och dess tolkning skriven i telefonen." loading="lazy"><figcaption>Tillväxtindexet och dess tolkning skriven i telefonen.</figcaption></figure>
 <figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="Vädret före fyndet: de 4 kriterierna, sedan platsens plus- och minuspoäng." loading="lazy"><figcaption>Vädret före fyndet: de 4 kriterierna, sedan platsens plus- och minuspoäng.</figcaption></figure>
 </div>

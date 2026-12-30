@@ -137,6 +137,7 @@ une interprétation en langage courant : les conditions sont-elles propices, pou
   qui les ont précédées et ajuste l'indice à vos propres trouvailles. La fiche de l'espèce les détaille.
 
 <div class="shots">
+<figure><img src="images/conditions-pousse.jpg" width="460" height="1000" alt="Conditions de pousse : indice 100 sur 100, très favorable, le résumé de la pluie et du sol, puis les 4 critères" loading="lazy"><figcaption>L'indice et la météo du lieu : le résumé, puis les 4 critères.</figcaption></figure>
 <figure><img src="images/v3/conditions.jpg" width="602" height="1310" alt="Conditions de pousse : indice 100 sur 100, très favorable, et l'interprétation rédigée sur le téléphone" loading="lazy"><figcaption>L'indice de pousse et son interprétation rédigée sur le téléphone.</figcaption></figure>
 <figure><img src="images/photo-conditions-pousse.jpg" width="460" height="1000" alt="La météo avant une cueillette : les 4 critères, puis les bonus et malus du lieu" loading="lazy"><figcaption>La météo avant la cueillette : les 4 critères, puis les bonus et malus du lieu.</figcaption></figure>
 </div>

@@ -343,5 +343,6 @@
 "c_prevoir": "«Prever»: qué saber antes de salir.",
 "ret_b0": "**Pantalla bloqueada**: durante un recorrido grabado, una flecha indica la dirección que seguir y, en un itinerario, unos botones pasan al punto siguiente o anterior.",
 "h_h1": "Menos salidas en balde.<br><em>Vuelve a tus rincones.</em>",
-"c3c3": "El mapa en 3D <span class=\"pro\">Pro</span>"
+"c3c3": "El mapa en 3D <span class=\"pro\">Pro</span>",
+"c_meteo": "El índice y la meteorología del lugar: el resumen y luego los 4 criterios."
 }

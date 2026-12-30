@@ -343,5 +343,6 @@
 "c_prevoir": "“Forecast”: what to know before you leave.",
 "ret_b0": "**Locked screen**: during a recorded walk, an arrow shows the direction to follow and, on a route, buttons move to the next or previous point.",
 "h_h1": "Fewer wasted outings.<br><em>Find your spots again.</em>",
-"c3c3": "The 3D map <span class=\"pro\">Pro</span>"
+"c3c3": "The 3D map <span class=\"pro\">Pro</span>",
+"c_meteo": "The index and the weather at the place: the summary, then the 4 criteria."
 }

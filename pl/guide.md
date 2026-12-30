@@ -109,6 +109,7 @@ SnapSpot analizuje pogodę z ostatnich i nadchodzących dni w wybranym miejscu: 
 - **Moje idealne warunki** <span class="pro">Pro</span>: po trzech udanych wyjściach po dany gatunek aplikacja ponownie odczytuje pogodę z 14 dni przed każdym z nich i dopasowuje indeks do Twoich znalezisk. Karta gatunku pokazuje je szczegółowo.
 
 <div class="shots">
+<figure><img src="../images/en/conditions-pousse.jpg" width="460" height="1000" alt="Indeks i pogoda w danym miejscu: podsumowanie, a potem 4 kryteria." loading="lazy"><figcaption>Indeks i pogoda w danym miejscu: podsumowanie, a potem 4 kryteria.</figcaption></figure>
 <figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="Indeks wzrostu i jego interpretacja napisana w telefonie." loading="lazy"><figcaption>Indeks wzrostu i jego interpretacja napisana w telefonie.</figcaption></figure>
 <figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="Pogoda przed zbiorem: 4 kryteria, a potem plusy i minusy miejsca." loading="lazy"><figcaption>Pogoda przed zbiorem: 4 kryteria, a potem plusy i minusy miejsca.</figcaption></figure>
 </div>

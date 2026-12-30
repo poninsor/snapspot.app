@@ -343,5 +343,6 @@
 "c_prevoir": "”Prognos”: vad du bör veta före avfärd.",
 "ret_b0": "**Låst skärm**: under en inspelad tur visar en pil riktningen, och på en rutt går knappar till nästa eller föregående punkt.",
 "h_h1": "Färre turer förgäves.<br><em>Hitta tillbaka till dina ställen.</em>",
-"c3c3": "3D-kartan <span class=\"pro\">Pro</span>"
+"c3c3": "3D-kartan <span class=\"pro\">Pro</span>",
+"c_meteo": "Indexet och vädret på platsen: sammanfattningen och sedan de 4 kriterierna."
 }

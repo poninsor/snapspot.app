@@ -109,6 +109,7 @@ De **AI van je telefoon** (Apple Intelligence op iPhone, Gemini Nano of een gedo
 - **Mijn ideale omstandigheden** <span class="pro">Pro</span>: na drie geslaagde tochten voor een soort leest de app het weer van de 14 dagen vóór elke tocht opnieuw en stemt de index af op je eigen vondsten. De soortenfiche toont ze in detail.
 
 <div class="shots">
+<figure><img src="../images/en/conditions-pousse.jpg" width="460" height="1000" alt="De index en het weer op de plek: de samenvatting en daarna de 4 criteria." loading="lazy"><figcaption>De index en het weer op de plek: de samenvatting en daarna de 4 criteria.</figcaption></figure>
 <figure><img src="../images/en/v3/conditions.jpg" width="602" height="1310" alt="De groei-index en de uitleg die op de telefoon is geschreven." loading="lazy"><figcaption>De groei-index en de uitleg die op de telefoon is geschreven.</figcaption></figure>
 <figure><img src="../images/en/photo-conditions-pousse.jpg" width="460" height="1000" alt="Het weer vóór de vondst: de 4 criteria, dan de plus- en minpunten van de plek." loading="lazy"><figcaption>Het weer vóór de vondst: de 4 criteria, dan de plus- en minpunten van de plek.</figcaption></figure>
 </div>
