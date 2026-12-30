@@ -103,7 +103,7 @@ SnapSpot analyserar vädret de senaste och kommande dagarna på den valda platse
 
 **Telefonens AI** (Apple Intelligence på iPhone, Gemini Nano eller en nedladdad modell på Android) skriver sedan en tolkning på vardagligt språk: är förhållandena gynnsamma, varför, och när ska du gå ut igen.
 
-- **Skrivet i din telefon**: inget skickas någonstans. Bara offentliga väderdata laddas ned.
+- **Skrivet i din telefon**: dina data skickas ingenstans. Bara offentliga väderdata laddas ned.
 - **Skriv om, lyssna, automatisk uppläsning**: en annan formulering med ett tryck, eller uppläsning.
 - **Vägledande, aldrig ett löfte**: en hjälp att välja var och när du ska leta, utan att någonsin säga om en svamp är ätlig.
 - **Mina idealiska förhållanden** <span class="pro">Pro</span>: efter tre lyckade turer för en art läser appen om vädret de 14 dagarna före var och en och anpassar indexet till dina egna fynd. Artbladet visar dem i detalj.

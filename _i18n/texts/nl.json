@@ -35,7 +35,7 @@
 "idx_h": "De groei-index",
 "idx_t1": "SnapSpot analyseert het weer van de afgelopen en komende dagen op de gekozen plek: regen, bodemvochtigheid en -temperatuur, seizoen, leefgebied. Daaruit volgt een **groei-index** op 100, opgesplitst in vier criteria (ontvangen water, moment van de regen, bodemvochtigheid, bodemtemperatuur), met de bonussen en minpunten van de plek.",
 "idx_t2": "De **AI van je telefoon** (Apple Intelligence op iPhone, Gemini Nano of een gedownload model op Android) schrijft vervolgens een duiding in gewone taal: zijn de omstandigheden gunstig, waarom, en wanneer ga je weer op pad.",
-"idx_b1": "**Geschreven op je telefoon**: er wordt niets verstuurd. Alleen openbare weergegevens worden gedownload.",
+"idx_b1": "**Geschreven op je telefoon**: je gegevens worden nergens naartoe gestuurd. Alleen openbare weergegevens worden gedownload.",
 "idx_b2": "**Opnieuw formuleren, beluisteren, automatisch voorlezen**: een andere formulering met één tik, of voorlezen.",
 "idx_b3": "**Een indicatie, nooit een belofte**: een hulp om te kiezen waar en wanneer je zoekt, zonder ooit te zeggen of een paddenstoel eetbaar is.",
 "c_indice": "De groei-index en de uitleg die op de telefoon is geschreven.",

@@ -35,7 +35,7 @@
 "idx_h": "Wskaźnik warunków wzrostu",
 "idx_t1": "SnapSpot analizuje pogodę z ostatnich i nadchodzących dni w wybranym miejscu: opady, wilgotność i temperaturę gleby, sezon, siedlisko. Wylicza z tego **wskaźnik warunków wzrostu** w skali do 100, rozłożony na cztery kryteria (otrzymana woda, moment opadów, wilgotność gleby, temperatura gleby), z premiami i karami za miejsce.",
 "idx_t2": "**AI telefonu** (Apple Intelligence na iPhonie, Gemini Nano lub pobrany model na Androidzie) pisze następnie interpretację prostym językiem: czy warunki są sprzyjające, dlaczego i kiedy znów wyjść.",
-"idx_b1": "**Napisane w Twoim telefonie**: nic nie jest nigdzie wysyłane. Pobierane są tylko publiczne dane pogodowe.",
+"idx_b1": "**Napisane w Twoim telefonie**: Twoje dane nie są nigdzie wysyłane. Pobierane są tylko publiczne dane pogodowe.",
 "idx_b2": "**Wygeneruj ponownie, posłuchaj, czytanie automatyczne**: inne sformułowanie jednym dotknięciem lub czytanie na głos.",
 "idx_b3": "**Orientacyjnie, nigdy obietnica**: pomoc w wyborze, gdzie i kiedy szukać, bez mówienia, czy grzyb jest jadalny.",
 "c_indice": "Indeks wzrostu i jego interpretacja napisana w telefonie.",

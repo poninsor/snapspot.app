@@ -103,7 +103,7 @@ SnapSpot analyses the weather of the past and coming days at the chosen place: r
 
 The **phone's AI** (Apple Intelligence on iPhone, Gemini Nano or a downloaded model on Android) then writes an interpretation in plain language: are conditions favourable, why, and when to go out again.
 
-- **Written on your phone**: nothing is sent anywhere. Only public weather data is downloaded.
+- **Written on your phone**: your data is not sent anywhere. Only public weather data is downloaded.
 - **Regenerate, listen, auto-read**: another wording with one tap, or reading aloud.
 - **A guide, never a promise**: help to choose where and when to search, without ever saying whether a mushroom is edible.
 - **My ideal conditions** <span class="pro">Pro</span>: after three successful outings for a species, the app rereads the weather of the 14 days before each of them and adjusts the index to your own finds. The species sheet details them.

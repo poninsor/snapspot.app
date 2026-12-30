@@ -4,7 +4,7 @@
 "updated": "Última atualização: 30 de dezembro de 2026",
 "intro": "O SnapSpot, para iPhone e Android, é desenvolvido por Ponin Sor («nós»). Esta página explica que dados a app utiliza, onde ficam e que serviços contacta.",
 "h_brief": "Em resumo",
-"b1": "**A app não nos envia nenhum dado**: sem conta, sem publicidade, sem rastreio, sem estatísticas de utilização.",
+"b1": "**A app não nos envia nenhum dado**: sem conta, sem publicidade, sem rastreio, sem estatísticas de utilização. No Android, componentes da Google enviam medições à Google.",
 "b2": "As suas fotos, spots, percursos, marcadores e fichas ficam **no seu telemóvel**. Não temos servidor.",
 "b3": "Para algumas funções (mapas, meteorologia), a app consulta serviços externos, que recebem a posição pedida, nunca as suas fotos.",
 "h_phone": "No seu telemóvel",
@@ -46,5 +46,10 @@
 "s_ext": "**Mapas da Apple, Google Maps, Waze**: só se escolher ser guiado por uma destas apps (toque prolongado em «Ir para lá»); recebe o destino, nunca a sua posição nem os seus spots.",
 "s_store": "**App Store, Google Play**: a compra do SnapSpot Pro é tratada pela loja, segundo a sua política de privacidade. Não recebemos o seu nome nem o seu meio de pagamento; a app verifica a compra no telemóvel, mesmo sem rede.",
 "h_mail": "Quando nos escreve",
-"mail": "Recebemos o seu endereço de e-mail, a sua mensagem e os anexos, por exemplo o diagnóstico da app (versão, dispositivo, números e registos técnicos, sem fotografias nem localização). Usamo-los apenas para lhe responder e corrigir problemas, e apagamo-los no máximo um ano após o último contacto, ou assim que o pedir. A caixa de correio é da Microsoft (Outlook)."
+"mail": "Recebemos o seu endereço de e-mail, a sua mensagem e os anexos, por exemplo o diagnóstico da app (versão, dispositivo, números e registos técnicos, sem fotografias nem localização). Usamo-los apenas para lhe responder e corrigir problemas, e apagamo-los no máximo um ano após o último contacto, ou assim que o pedir. A caixa de correio é da Microsoft (Outlook).",
+"h_gc": "Componentes da Google (aplicação Android)",
+"gc_intro": "A aplicação Android inclui componentes da Google que enviam dados à Google. O SnapSpot não os recebe.",
+"gc_ar": "**Realidade aumentada**: funciona com os [Serviços do Google Play para RA](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), fornecidos pela Google e regidos pela [Política de Privacidade da Google](https://policies.google.com/privacy). A Google recebe um identificador (da sua conta Google, se tiver sessão iniciada; caso contrário, do dispositivo), medições de desempenho e a utilização das funções de realidade aumentada.",
+"gc_ml": "**Textos redigidos pelo Gemini Nano**: a biblioteca ML Kit da Google envia medições técnicas (modelo do telemóvel, versões, durações, erros, idiomas configurados, identificadores do dispositivo ou da instalação) para diagnóstico e estatísticas de utilização. Os textos e as imagens tratados ficam no telemóvel.",
+"gc_off": "A Google não documenta nenhuma forma de desativar estes envios."
 }

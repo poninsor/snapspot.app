@@ -103,7 +103,7 @@ SnapSpot analizza il meteo dei giorni passati e futuri nel luogo scelto: pioggia
 
 L'**IA del telefono** (Apple Intelligence su iPhone, Gemini Nano o un modello scaricato su Android) scrive poi un'interpretazione in linguaggio corrente: le condizioni sono favorevoli, perché, e quando tornare a uscire.
 
-- **Scritto sul tuo telefono**: nulla viene inviato da nessuna parte. Si scaricano solo dati meteo pubblici.
+- **Scritto sul tuo telefono**: i tuoi dati non vengono inviati da nessuna parte. Si scaricano solo dati meteo pubblici.
 - **Rigenerare, ascoltare, lettura automatica**: un'altra formulazione con un tocco, o la lettura ad alta voce.
 - **Indicativo, mai una promessa**: un aiuto per scegliere dove e quando cercare, senza mai dire se un fungo è commestibile.
 - **Le mie condizioni ideali** <span class="pro">Pro</span>: dopo tre uscite riuscite per una specie, l'app rilegge il meteo dei 14 giorni precedenti a ciascuna e adatta l'indice ai tuoi ritrovamenti. La scheda della specie le riporta in dettaglio.

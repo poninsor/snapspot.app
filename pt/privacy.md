@@ -13,7 +13,7 @@ O SnapSpot, para iPhone e Android, é desenvolvido por Ponin Sor («nós»). Est
 
 ## Em resumo
 
-- **A app não nos envia nenhum dado**: sem conta, sem publicidade, sem rastreio, sem estatísticas de utilização.
+- **A app não nos envia nenhum dado**: sem conta, sem publicidade, sem rastreio, sem estatísticas de utilização. No Android, componentes da Google enviam medições à Google.
 - As suas fotos, spots, percursos, marcadores e fichas ficam **no seu telemóvel**. Não temos servidor.
 - Para algumas funções (mapas, meteorologia), a app consulta serviços externos, que recebem a posição pedida, nunca as suas fotos.
 
@@ -55,6 +55,15 @@ Como em qualquer página web, estes serviços veem o seu endereço IP e o pedido
 - **Wikipédia e fontes citadas**: só se tocar na ligação de um artigo ou de uma fonte («Sabia que…?»).
 
 Os mapas consultados e as zonas descarregadas ficam no telemóvel para utilização sem rede.
+
+## Componentes da Google (aplicação Android)
+
+A aplicação Android inclui componentes da Google que enviam dados à Google. O SnapSpot não os recebe.
+
+- **Realidade aumentada**: funciona com os [Serviços do Google Play para RA](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), fornecidos pela Google e regidos pela [Política de Privacidade da Google](https://policies.google.com/privacy). A Google recebe um identificador (da sua conta Google, se tiver sessão iniciada; caso contrário, do dispositivo), medições de desempenho e a utilização das funções de realidade aumentada.
+- **Textos redigidos pelo Gemini Nano**: a biblioteca ML Kit da Google envia medições técnicas (modelo do telemóvel, versões, durações, erros, idiomas configurados, identificadores do dispositivo ou da instalação) para diagnóstico e estatísticas de utilização. Os textos e as imagens tratados ficam no telemóvel.
+
+A Google não documenta nenhuma forma de desativar estes envios.
 
 ## Quando nos escreve
 

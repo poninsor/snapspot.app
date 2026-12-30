@@ -4,7 +4,7 @@
 "updated": "Última actualización: 30 de diciembre de 2026",
 "intro": "SnapSpot, para iPhone y Android, está desarrollada por Ponin Sor («nosotros»). Esta página explica qué datos usa la app, dónde se quedan y qué servicios contacta.",
 "h_brief": "En resumen",
-"b1": "**La app no nos envía ningún dato**: ni cuenta, ni publicidad, ni seguimiento, ni estadísticas de uso.",
+"b1": "**La app no nos envía ningún dato**: ni cuenta, ni publicidad, ni seguimiento, ni estadísticas de uso. En Android, componentes de Google envían mediciones a Google.",
 "b2": "Tus fotos, spots, recorridos, marcadores y fichas se quedan **en tu teléfono**. No tenemos servidor.",
 "b3": "Para algunas funciones (mapas, meteorología), la app consulta servicios externos, que reciben la posición pedida, nunca tus fotos.",
 "h_phone": "En tu teléfono",
@@ -46,5 +46,10 @@
 "s_ext": "**Mapas de Apple, Google Maps, Waze**: solo si eliges que una de estas apps te guíe (pulsación larga en «Ir allí»); recibe el destino, nunca tu posición ni tus spots.",
 "s_store": "**App Store, Google Play**: la compra de SnapSpot Pro la gestiona la tienda, según su política de privacidad. No recibimos ni tu nombre ni tu medio de pago; la app comprueba la compra en el teléfono, incluso sin conexión.",
 "h_mail": "Cuando nos escribes",
-"mail": "Recibimos tu dirección de correo, tu mensaje y lo que adjuntes, por ejemplo el diagnóstico de la app (versión, dispositivo, cifras y registros técnicos, sin fotos ni ubicación). Solo los usamos para responderte y corregir problemas, y los borramos como máximo un año después del último intercambio, o en cuanto lo pidas. El buzón es de Microsoft (Outlook)."
+"mail": "Recibimos tu dirección de correo, tu mensaje y lo que adjuntes, por ejemplo el diagnóstico de la app (versión, dispositivo, cifras y registros técnicos, sin fotos ni ubicación). Solo los usamos para responderte y corregir problemas, y los borramos como máximo un año después del último intercambio, o en cuanto lo pidas. El buzón es de Microsoft (Outlook).",
+"h_gc": "Componentes de Google (aplicación Android)",
+"gc_intro": "La aplicación Android incluye componentes de Google que envían datos a Google. SnapSpot no los recibe.",
+"gc_ar": "**Realidad aumentada**: funciona con los [Servicios de Google Play para RA](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), proporcionados por Google y regidos por la [Política de Privacidad de Google](https://policies.google.com/privacy). Google recibe un identificador (de tu cuenta de Google si has iniciado sesión; si no, del dispositivo), mediciones de rendimiento y el uso de las funciones de realidad aumentada.",
+"gc_ml": "**Textos redactados por Gemini Nano**: la biblioteca ML Kit de Google envía mediciones técnicas (modelo del teléfono, versiones, duraciones, errores, idiomas configurados, identificadores del dispositivo o de la instalación) para el diagnóstico y las estadísticas de uso. Los textos y las imágenes tratados se quedan en el teléfono.",
+"gc_off": "Google no documenta ninguna forma de desactivar estos envíos."
 }

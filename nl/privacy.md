@@ -13,7 +13,7 @@ SnapSpot, voor iPhone en Android, wordt ontwikkeld door Ponin Sor (‘wij’). D
 
 ## In het kort
 
-- **De app stuurt ons geen gegevens**: geen account, geen reclame, geen tracking, geen gebruiksstatistieken.
+- **De app stuurt ons geen gegevens**: geen account, geen reclame, geen tracking, geen gebruiksstatistieken. Op Android sturen onderdelen van Google meetgegevens naar Google.
 - Je foto's, spots, tochten, markeringen en soortenkaarten blijven **op je telefoon**. Wij hebben geen server.
 - Voor sommige functies (kaarten, weer) raadpleegt de app externe diensten, die de gevraagde positie ontvangen, nooit je foto's.
 
@@ -55,6 +55,15 @@ Zoals bij elke webpagina zien deze diensten je IP-adres en het verzoek; verder o
 - **Wikipedia en geciteerde bronnen**: alleen als je op de link van een artikel of bron tikt (‘Wist je dat?’).
 
 Bekeken kaarten en gedownloade gebieden blijven op de telefoon voor offline gebruik.
+
+## Onderdelen van Google (Android-app)
+
+De Android-app bevat onderdelen van Google die gegevens naar Google sturen. SnapSpot ontvangt die niet.
+
+- **Augmented reality**: dit werkt met [Google Play-services voor AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), geleverd door Google en onderworpen aan het [Privacybeleid van Google](https://policies.google.com/privacy). Google ontvangt een identificatie (van je Google-account als je bent ingelogd, anders van het apparaat), prestatiemetingen en het gebruik van de AR-functies.
+- **Teksten geschreven door Gemini Nano**: de bibliotheek ML Kit van Google verstuurt technische meetgegevens (telefoonmodel, versies, tijdsduren, fouten, ingestelde talen, apparaat- of installatie-identificaties) voor diagnose en gebruiksstatistieken. De verwerkte teksten en afbeeldingen blijven op de telefoon.
+
+Google documenteert geen manier om deze verzending uit te schakelen.
 
 ## Als je ons schrijft
 

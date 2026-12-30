@@ -103,7 +103,7 @@ O SnapSpot analisa a meteorologia dos dias passados e seguintes no local escolhi
 
 A **IA do telemóvel** (Apple Intelligence no iPhone, Gemini Nano ou um modelo descarregado no Android) redige depois uma interpretação em linguagem corrente: as condições são propícias, porquê, e quando voltar a sair.
 
-- **Escrito no seu telemóvel**: nada é enviado para lado nenhum. Só são descarregados dados meteorológicos públicos.
+- **Escrito no seu telemóvel**: os seus dados não são enviados para lado nenhum. Só são descarregados dados meteorológicos públicos.
 - **Gerar de novo, ouvir, leitura automática**: outra formulação com um toque, ou leitura em voz alta.
 - **Indicativo, nunca uma promessa**: uma ajuda para escolher onde e quando procurar, sem nunca dizer se um cogumelo se come.
 - **As minhas condições ideais** <span class="pro">Pro</span>: a partir de três saídas bem-sucedidas para uma espécie, a app volta a ler o tempo dos 14 dias anteriores a cada uma e ajusta o índice aos seus próprios achados. A ficha da espécie apresenta-as em pormenor.

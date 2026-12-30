@@ -13,7 +13,7 @@ SnapSpot na iPhone'a i Androida rozwija Ponin Sor („my”). Ta strona wyjaśni
 
 ## W skrócie
 
-- **Aplikacja nie wysyła nam żadnych danych**: bez konta, reklam, śledzenia i statystyk użycia.
+- **Aplikacja nie wysyła nam żadnych danych**: bez konta, reklam, śledzenia i statystyk użycia. W systemie Android komponenty Google wysyłają pomiary do Google.
 - Twoje zdjęcia, miejsca, trasy, znaczniki i karty gatunków pozostają **na Twoim telefonie**. Nie mamy serwera.
 - Do niektórych funkcji (mapy, pogoda) aplikacja odpytuje usługi zewnętrzne, które otrzymują zapytaną pozycję, nigdy Twoje zdjęcia.
 
@@ -55,6 +55,15 @@ Jak w przypadku każdej strony internetowej, usługi te widzą Twój adres IP i 
 - **Wikipedia i cytowane źródła**: tylko jeśli dotkniesz linku do artykułu lub źródła („Czy wiesz, że…?”).
 
 Przeglądane mapy i pobrane obszary pozostają na telefonie do użytku offline.
+
+## Komponenty Google (aplikacja na Androida)
+
+Aplikacja na Androida zawiera komponenty Google, które wysyłają dane do Google. SnapSpot ich nie otrzymuje.
+
+- **Rozszerzona rzeczywistość**: działa dzięki [Usługom Google Play dla AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), dostarczanym przez Google i podlegającym [Polityce prywatności Google](https://policies.google.com/privacy). Google otrzymuje identyfikator (Twojego konta Google po zalogowaniu, w przeciwnym razie urządzenia), pomiary wydajności i informacje o korzystaniu z funkcji AR.
+- **Teksty pisane przez Gemini Nano**: biblioteka ML Kit firmy Google wysyła pomiary techniczne (model telefonu, wersje, czasy, błędy, ustawione języki, identyfikatory urządzenia lub instalacji) na potrzeby diagnostyki i statystyk użycia. Przetwarzane teksty i obrazy pozostają na telefonie.
+
+Google nie podaje żadnego sposobu wyłączenia tego przesyłania.
 
 ## Gdy do nas piszesz
 

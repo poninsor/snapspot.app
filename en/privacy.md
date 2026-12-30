@@ -13,7 +13,7 @@ SnapSpot, for iPhone and Android, is developed by Ponin Sor (“we”). This pag
 
 ## In short
 
-- **The app sends us no data**: no account, no advertising, no tracking, no usage statistics.
+- **The app sends us no data**: no account, no advertising, no tracking, no usage statistics. On Android, Google components send measurements to Google.
 - Your photos, spots, walks, markers and species sheets stay **on your phone**. We have no server.
 - For some features (maps, weather), the app queries outside services, which receive the position asked about, never your photos.
 
@@ -55,6 +55,15 @@ As with any web page, these services see your IP address and the request; they r
 - **Wikipedia and cited sources**: only if you tap the link of an article or a source (“Did you know?”).
 
 Maps you have viewed and downloaded areas stay on the phone for offline use.
+
+## Google components (Android app)
+
+The Android app includes Google components that send data to Google. SnapSpot does not receive it.
+
+- **Augmented reality**: this application runs on [Google Play Services for AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy). Google receives an identifier (of your Google account if you are signed in, otherwise of the device), performance measurements and the use of augmented reality features.
+- **Texts written by Gemini Nano**: Google's ML Kit library sends technical measurements (phone model, versions, durations, errors, configured languages, device or installation identifiers) for diagnostics and usage statistics. The texts and images being processed stay on the phone.
+
+Google documents no way to turn off this sending.
 
 ## When you write to us
 

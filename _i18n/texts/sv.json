@@ -35,7 +35,7 @@
 "idx_h": "Tillväxtindexet",
 "idx_t1": "SnapSpot analyserar vädret de senaste och kommande dagarna på den valda platsen: regn, markfuktighet och marktemperatur, säsong, livsmiljö. Ur det får den ett **tillväxtindex** av 100, uppdelat i fyra kriterier (mottaget vatten, regnets tidpunkt, markfuktighet, marktemperatur), med platsens plus och minus.",
 "idx_t2": "**Telefonens AI** (Apple Intelligence på iPhone, Gemini Nano eller en nedladdad modell på Android) skriver sedan en tolkning på vardagligt språk: är förhållandena gynnsamma, varför, och när ska du gå ut igen.",
-"idx_b1": "**Skrivet i din telefon**: inget skickas någonstans. Bara offentliga väderdata laddas ned.",
+"idx_b1": "**Skrivet i din telefon**: dina data skickas ingenstans. Bara offentliga väderdata laddas ned.",
 "idx_b2": "**Skriv om, lyssna, automatisk uppläsning**: en annan formulering med ett tryck, eller uppläsning.",
 "idx_b3": "**Vägledande, aldrig ett löfte**: en hjälp att välja var och när du ska leta, utan att någonsin säga om en svamp är ätlig.",
 "c_indice": "Tillväxtindexet och dess tolkning skriven i telefonen.",

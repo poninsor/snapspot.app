@@ -35,7 +35,7 @@
 "idx_h": "O índice de condições de crescimento",
 "idx_t1": "O SnapSpot analisa a meteorologia dos dias passados e seguintes no local escolhido: chuva, humidade e temperatura do solo, estação, habitat. Daí tira um **índice de condições de crescimento** em 100, dividido em quatro critérios (água recebida, momento da chuva, humidade do solo, temperatura do solo), com os bónus e penalizações do local.",
 "idx_t2": "A **IA do telemóvel** (Apple Intelligence no iPhone, Gemini Nano ou um modelo descarregado no Android) redige depois uma interpretação em linguagem corrente: as condições são propícias, porquê, e quando voltar a sair.",
-"idx_b1": "**Escrito no seu telemóvel**: nada é enviado para lado nenhum. Só são descarregados dados meteorológicos públicos.",
+"idx_b1": "**Escrito no seu telemóvel**: os seus dados não são enviados para lado nenhum. Só são descarregados dados meteorológicos públicos.",
 "idx_b2": "**Gerar de novo, ouvir, leitura automática**: outra formulação com um toque, ou leitura em voz alta.",
 "idx_b3": "**Indicativo, nunca uma promessa**: uma ajuda para escolher onde e quando procurar, sem nunca dizer se um cogumelo se come.",
 "c_indice": "O índice de crescimento e a sua interpretação redigida no telemóvel.",

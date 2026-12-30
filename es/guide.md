@@ -103,7 +103,7 @@ SnapSpot analiza el tiempo de los días pasados y venideros en el lugar elegido:
 
 La **IA del teléfono** (Apple Intelligence en iPhone, Gemini Nano o un modelo descargado en Android) redacta después una interpretación en lenguaje corriente: ¿son propicias las condiciones, por qué, y cuándo volver a salir?
 
-- **Escrito en tu teléfono**: no se envía nada a ninguna parte. Solo se descargan datos meteorológicos públicos.
+- **Escrito en tu teléfono**: tus datos no se envían a ninguna parte. Solo se descargan datos meteorológicos públicos.
 - **Volver a generar, escuchar, lectura automática**: otra formulación con un toque, o lectura en voz alta.
 - **Orientativo, nunca una promesa**: una ayuda para elegir dónde y cuándo buscar, sin decir nunca si una seta se come.
 - **Mis condiciones ideales** <span class="pro">Pro</span>: a partir de tres salidas con éxito para una especie, la app vuelve a leer el tiempo de los 14 días anteriores a cada una y ajusta el índice a tus propios hallazgos. La ficha de la especie los detalla.

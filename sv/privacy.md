@@ -13,7 +13,7 @@ SnapSpot, för iPhone och Android, utvecklas av Ponin Sor (”vi”). Den här s
 
 ## I korthet
 
-- **Appen skickar inga data till oss**: inget konto, ingen reklam, ingen spårning, ingen användningsstatistik.
+- **Appen skickar inga data till oss**: inget konto, ingen reklam, ingen spårning, ingen användningsstatistik. På Android skickar komponenter från Google mätvärden till Google.
 - Dina foton, ställen, turer, markeringar och artblad stannar **på din telefon**. Vi har ingen server.
 - För vissa funktioner (kartor, väder) frågar appen externa tjänster, som får den efterfrågade positionen, aldrig dina foton.
 
@@ -55,6 +55,15 @@ Som för alla webbsidor ser dessa tjänster din IP-adress och förfrågan; de f�
 - **Wikipedia och citerade källor**: bara om du trycker på länken till en artikel eller en källa (”Visste du att…?”).
 
 Kartor du har tittat på och nedladdade områden stannar på telefonen för användning offline.
+
+## Komponenter från Google (Android-appen)
+
+Android-appen innehåller komponenter från Google som skickar data till Google. SnapSpot får dem inte.
+
+- **Förstärkt verklighet**: den fungerar med [Google Play-tjänster för AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), som tillhandahålls av Google och omfattas av [Googles integritetspolicy](https://policies.google.com/privacy). Google får en identifierare (för ditt Google-konto om du är inloggad, annars för enheten), prestandamätningar och uppgifter om hur AR-funktionerna används.
+- **Texter skrivna av Gemini Nano**: Googles bibliotek ML Kit skickar tekniska mätvärden (telefonmodell, versioner, tidsåtgång, fel, inställda språk, enhets- eller installationsidentifierare) för felsökning och användningsstatistik. Texterna och bilderna som behandlas stannar på telefonen.
+
+Google dokumenterar inget sätt att stänga av dessa överföringar.
 
 ## När du skriver till oss
 

@@ -103,7 +103,7 @@ SnapSpot analizuje pogodę z ostatnich i nadchodzących dni w wybranym miejscu: 
 
 **AI telefonu** (Apple Intelligence na iPhonie, Gemini Nano lub pobrany model na Androidzie) pisze następnie interpretację prostym językiem: czy warunki są sprzyjające, dlaczego i kiedy znów wyjść.
 
-- **Napisane w Twoim telefonie**: nic nie jest nigdzie wysyłane. Pobierane są tylko publiczne dane pogodowe.
+- **Napisane w Twoim telefonie**: Twoje dane nie są nigdzie wysyłane. Pobierane są tylko publiczne dane pogodowe.
 - **Wygeneruj ponownie, posłuchaj, czytanie automatyczne**: inne sformułowanie jednym dotknięciem lub czytanie na głos.
 - **Orientacyjnie, nigdy obietnica**: pomoc w wyborze, gdzie i kiedy szukać, bez mówienia, czy grzyb jest jadalny.
 - **Moje idealne warunki** <span class="pro">Pro</span>: po trzech udanych wyjściach po dany gatunek aplikacja ponownie odczytuje pogodę z 14 dni przed każdym z nich i dopasowuje indeks do Twoich znalezisk. Karta gatunku pokazuje je szczegółowo.

@@ -129,7 +129,7 @@ moment de la pluie, humidité du sol, température du sol), avec les bonus et ma
 L'**IA du téléphone** (Apple Intelligence sur iPhone, Gemini Nano ou un modèle téléchargé sur Android) rédige ensuite
 une interprétation en langage courant : les conditions sont-elles propices, pourquoi, et quand ressortir.
 
-- **Écrit sur votre téléphone** : rien n'est envoyé nulle part. Seules les données météo publiques sont téléchargées.
+- **Écrit sur votre téléphone** : vos données ne sont envoyées nulle part. Seules les données météo publiques sont téléchargées.
 - **Relancer, écouter, lecture auto** : une autre formulation d'un appui, ou lecture à voix haute.
 - **Indicatif, jamais une promesse** : une aide pour choisir où et quand chercher, sans jamais dire si un champignon se
   mange.

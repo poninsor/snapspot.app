@@ -4,7 +4,7 @@
 "updated": "Zuletzt aktualisiert: 30. Dezember 2026",
 "intro": "SnapSpot für iPhone und Android wird von Ponin Sor („wir“) entwickelt. Diese Seite erklärt, welche Daten die App nutzt, wo sie bleiben und welche Dienste sie kontaktiert.",
 "h_brief": "Kurz gesagt",
-"b1": "**Die App schickt uns keine Daten**: kein Konto, keine Werbung, kein Tracking, keine Nutzungsstatistiken.",
+"b1": "**Die App schickt uns keine Daten**: kein Konto, keine Werbung, kein Tracking, keine Nutzungsstatistiken. Unter Android senden Komponenten von Google Messwerte an Google.",
 "b2": "Ihre Fotos, Spots, Touren, Markierungen und Artensteckbriefe bleiben **auf Ihrem Telefon**. Wir haben keinen Server.",
 "b3": "Für einige Funktionen (Karten, Wetter) fragt die App externe Dienste ab; sie erhalten die angefragte Position, nie Ihre Fotos.",
 "h_phone": "Auf Ihrem Telefon",
@@ -46,5 +46,10 @@
 "s_ext": "**Apple Karten, Google Maps, Waze**: nur wenn Sie sich von einer dieser Apps führen lassen (langer Druck auf „Hingehen“); sie erhält das Ziel, nie Ihre Position oder Ihre Spots.",
 "s_store": "**App Store, Google Play**: Der Kauf von SnapSpot Pro wird vom Store abgewickelt, nach dessen Datenschutzerklärung. Wir erhalten weder Ihren Namen noch Ihr Zahlungsmittel; die App prüft den Kauf auf dem Telefon, auch ohne Netz.",
 "h_mail": "Wenn Sie uns schreiben",
-"mail": "Wir erhalten Ihre E-Mail-Adresse, Ihre Nachricht und Ihre Anhänge, zum Beispiel die Diagnose der App (Version, Gerät, Zahlen und technische Protokolle, ohne Foto oder Standort). Wir nutzen sie nur, um Ihnen zu antworten und Fehler zu beheben, und löschen sie spätestens ein Jahr nach dem letzten Austausch oder sobald Sie es verlangen. Das Postfach stammt von Microsoft (Outlook)."
+"mail": "Wir erhalten Ihre E-Mail-Adresse, Ihre Nachricht und Ihre Anhänge, zum Beispiel die Diagnose der App (Version, Gerät, Zahlen und technische Protokolle, ohne Foto oder Standort). Wir nutzen sie nur, um Ihnen zu antworten und Fehler zu beheben, und löschen sie spätestens ein Jahr nach dem letzten Austausch oder sobald Sie es verlangen. Das Postfach stammt von Microsoft (Outlook).",
+"h_gc": "Komponenten von Google (Android-App)",
+"gc_intro": "Die Android-App enthält Komponenten von Google, die Daten an Google senden. SnapSpot erhält diese nicht.",
+"gc_ar": "**Erweiterte Realität**: Sie läuft mit den [Google Play-Diensten für AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), die von Google bereitgestellt werden und der [Datenschutzerklärung von Google](https://policies.google.com/privacy) unterliegen. Google erhält eine Kennung (Ihres Google-Kontos, wenn Sie angemeldet sind, sonst des Geräts), Leistungsmesswerte und Angaben zur Nutzung der AR-Funktionen.",
+"gc_ml": "**Von Gemini Nano verfasste Texte**: Die Bibliothek ML Kit von Google sendet technische Messwerte (Telefonmodell, Versionen, Dauer, Fehler, eingestellte Sprachen, Geräte- oder Installationskennungen) zur Diagnose und für Nutzungsstatistiken. Die verarbeiteten Texte und Bilder bleiben auf dem Telefon.",
+"gc_off": "Google dokumentiert keine Möglichkeit, diese Übermittlungen abzuschalten."
 }

@@ -4,7 +4,7 @@
 "updated": "Laatst bijgewerkt: 30 december 2026",
 "intro": "SnapSpot, voor iPhone en Android, wordt ontwikkeld door Ponin Sor (‘wij’). Deze pagina legt uit welke gegevens de app gebruikt, waar ze blijven en welke diensten ze benadert.",
 "h_brief": "In het kort",
-"b1": "**De app stuurt ons geen gegevens**: geen account, geen reclame, geen tracking, geen gebruiksstatistieken.",
+"b1": "**De app stuurt ons geen gegevens**: geen account, geen reclame, geen tracking, geen gebruiksstatistieken. Op Android sturen onderdelen van Google meetgegevens naar Google.",
 "b2": "Je foto's, spots, tochten, markeringen en soortenkaarten blijven **op je telefoon**. Wij hebben geen server.",
 "b3": "Voor sommige functies (kaarten, weer) raadpleegt de app externe diensten, die de gevraagde positie ontvangen, nooit je foto's.",
 "h_phone": "Op je telefoon",
@@ -46,5 +46,10 @@
 "s_ext": "**Apple Kaarten, Google Maps, Waze**: alleen als je ervoor kiest je door een van deze apps te laten leiden (lang indrukken op ‘Ga erheen’); die krijgt de bestemming, nooit je positie of je spots.",
 "s_store": "**App Store, Google Play**: de aankoop van SnapSpot Pro wordt door de winkel afgehandeld, volgens diens privacybeleid. Wij ontvangen je naam noch je betaalmiddel; de app controleert de aankoop op de telefoon, ook zonder netwerk.",
 "h_mail": "Als je ons schrijft",
-"mail": "We ontvangen je e-mailadres, je bericht en wat je meestuurt, bijvoorbeeld de diagnose van de app (versie, toestel, aantallen en technische logboeken, zonder foto of locatie). We gebruiken die alleen om je te antwoorden en problemen op te lossen, en wissen ze uiterlijk een jaar na het laatste contact, of zodra je erom vraagt. De mailbox is van Microsoft (Outlook)."
+"mail": "We ontvangen je e-mailadres, je bericht en wat je meestuurt, bijvoorbeeld de diagnose van de app (versie, toestel, aantallen en technische logboeken, zonder foto of locatie). We gebruiken die alleen om je te antwoorden en problemen op te lossen, en wissen ze uiterlijk een jaar na het laatste contact, of zodra je erom vraagt. De mailbox is van Microsoft (Outlook).",
+"h_gc": "Onderdelen van Google (Android-app)",
+"gc_intro": "De Android-app bevat onderdelen van Google die gegevens naar Google sturen. SnapSpot ontvangt die niet.",
+"gc_ar": "**Augmented reality**: dit werkt met [Google Play-services voor AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), geleverd door Google en onderworpen aan het [Privacybeleid van Google](https://policies.google.com/privacy). Google ontvangt een identificatie (van je Google-account als je bent ingelogd, anders van het apparaat), prestatiemetingen en het gebruik van de AR-functies.",
+"gc_ml": "**Teksten geschreven door Gemini Nano**: de bibliotheek ML Kit van Google verstuurt technische meetgegevens (telefoonmodel, versies, tijdsduren, fouten, ingestelde talen, apparaat- of installatie-identificaties) voor diagnose en gebruiksstatistieken. De verwerkte teksten en afbeeldingen blijven op de telefoon.",
+"gc_off": "Google documenteert geen manier om deze verzending uit te schakelen."
 }

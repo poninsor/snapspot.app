@@ -56,6 +56,15 @@ title: {{title}}
 
 {{svc_offline}}
 
+## {{h_gc}}
+
+{{gc_intro}}
+
+- {{gc_ar}}
+- {{gc_ml}}
+
+{{gc_off}}
+
 ## {{h_mail}}
 
 {{mail}}

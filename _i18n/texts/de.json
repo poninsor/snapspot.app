@@ -35,7 +35,7 @@
 "idx_h": "Der Wachstumsindex",
 "idx_t1": "SnapSpot analysiert das Wetter der vergangenen und kommenden Tage am gewählten Ort: Regen, Bodenfeuchte und Bodentemperatur, Saison, Lebensraum. Daraus ergibt sich ein **Wachstumsindex** von 0 bis 100, aufgeschlüsselt in vier Kriterien (erhaltenes Wasser, Zeitpunkt des Regens, Bodenfeuchte, Bodentemperatur), mit den Boni und Mali des Ortes.",
 "idx_t2": "Die **KI des Telefons** (Apple Intelligence auf dem iPhone, Gemini Nano oder ein heruntergeladenes Modell auf Android) schreibt dann eine Einschätzung in Alltagssprache: Sind die Bedingungen günstig, warum, und wann lohnt es sich wieder hinauszugehen.",
-"idx_b1": "**Auf Ihrem Telefon geschrieben**: Nichts wird irgendwohin gesendet. Nur öffentliche Wetterdaten werden heruntergeladen.",
+"idx_b1": "**Auf Ihrem Telefon geschrieben**: Ihre Daten werden nirgendwohin gesendet. Nur öffentliche Wetterdaten werden heruntergeladen.",
 "idx_b2": "**Neu formulieren, anhören, automatisch vorlesen**: eine andere Formulierung mit einem Tipp oder Vorlesen.",
 "idx_b3": "**Ein Hinweis, nie ein Versprechen**: eine Hilfe bei der Wahl, wo und wann man sucht, ohne je zu sagen, ob ein Pilz essbar ist.",
 "c_indice": "Der Wachstumsindex und seine auf dem Telefon geschriebene Deutung.",

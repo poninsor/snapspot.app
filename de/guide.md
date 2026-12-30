@@ -103,7 +103,7 @@ SnapSpot analysiert das Wetter der vergangenen und kommenden Tage am gewählten 
 
 Die **KI des Telefons** (Apple Intelligence auf dem iPhone, Gemini Nano oder ein heruntergeladenes Modell auf Android) schreibt dann eine Einschätzung in Alltagssprache: Sind die Bedingungen günstig, warum, und wann lohnt es sich wieder hinauszugehen.
 
-- **Auf Ihrem Telefon geschrieben**: Nichts wird irgendwohin gesendet. Nur öffentliche Wetterdaten werden heruntergeladen.
+- **Auf Ihrem Telefon geschrieben**: Ihre Daten werden nirgendwohin gesendet. Nur öffentliche Wetterdaten werden heruntergeladen.
 - **Neu formulieren, anhören, automatisch vorlesen**: eine andere Formulierung mit einem Tipp oder Vorlesen.
 - **Ein Hinweis, nie ein Versprechen**: eine Hilfe bei der Wahl, wo und wann man sucht, ohne je zu sagen, ob ein Pilz essbar ist.
 - **Meine idealen Bedingungen** <span class="pro">Pro</span>: Nach drei erfolgreichen Ausflügen für eine Art liest die App das Wetter der 14 Tage davor erneut und passt den Index an Ihre eigenen Funde an. Das Artenblatt zeigt sie im Einzelnen.

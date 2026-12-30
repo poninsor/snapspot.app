@@ -4,7 +4,7 @@
 "updated": "Last updated: 30 December 2026",
 "intro": "SnapSpot, for iPhone and Android, is developed by Ponin Sor (“we”). This page explains which data the app uses, where it stays and which services it contacts.",
 "h_brief": "In short",
-"b1": "**The app sends us no data**: no account, no advertising, no tracking, no usage statistics.",
+"b1": "**The app sends us no data**: no account, no advertising, no tracking, no usage statistics. On Android, Google components send measurements to Google.",
 "b2": "Your photos, spots, walks, markers and species sheets stay **on your phone**. We have no server.",
 "b3": "For some features (maps, weather), the app queries outside services, which receive the position asked about, never your photos.",
 "h_phone": "On your phone",
@@ -46,5 +46,10 @@
 "s_ext": "**Apple Maps, Google Maps, Waze**: only if you choose to be guided by one of these apps (long press on “Go there”); it receives the destination, never your position or your spots.",
 "s_store": "**App Store, Google Play**: the purchase of SnapSpot Pro is handled by the store, under its privacy policy. We receive neither your name nor your payment method; the app checks the purchase on the phone, even without a network.",
 "h_mail": "When you write to us",
-"mail": "We receive your email address, your message and anything you attach, such as the app's diagnostic (version, device, counts and technical logs, with no photo or location). We use them only to reply to you and fix problems, and delete them at the latest one year after the last exchange, or as soon as you ask. The mailbox is provided by Microsoft (Outlook)."
+"mail": "We receive your email address, your message and anything you attach, such as the app's diagnostic (version, device, counts and technical logs, with no photo or location). We use them only to reply to you and fix problems, and delete them at the latest one year after the last exchange, or as soon as you ask. The mailbox is provided by Microsoft (Outlook).",
+"h_gc": "Google components (Android app)",
+"gc_intro": "The Android app includes Google components that send data to Google. SnapSpot does not receive it.",
+"gc_ar": "**Augmented reality**: this application runs on [Google Play Services for AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy). Google receives an identifier (of your Google account if you are signed in, otherwise of the device), performance measurements and the use of augmented reality features.",
+"gc_ml": "**Texts written by Gemini Nano**: Google's ML Kit library sends technical measurements (phone model, versions, durations, errors, configured languages, device or installation identifiers) for diagnostics and usage statistics. The texts and images being processed stay on the phone.",
+"gc_off": "Google documents no way to turn off this sending."
 }

@@ -103,7 +103,7 @@ SnapSpot analyseert het weer van de afgelopen en komende dagen op de gekozen ple
 
 De **AI van je telefoon** (Apple Intelligence op iPhone, Gemini Nano of een gedownload model op Android) schrijft vervolgens een duiding in gewone taal: zijn de omstandigheden gunstig, waarom, en wanneer ga je weer op pad.
 
-- **Geschreven op je telefoon**: er wordt niets verstuurd. Alleen openbare weergegevens worden gedownload.
+- **Geschreven op je telefoon**: je gegevens worden nergens naartoe gestuurd. Alleen openbare weergegevens worden gedownload.
 - **Opnieuw formuleren, beluisteren, automatisch voorlezen**: een andere formulering met één tik, of voorlezen.
 - **Een indicatie, nooit een belofte**: een hulp om te kiezen waar en wanneer je zoekt, zonder ooit te zeggen of een paddenstoel eetbaar is.
 - **Mijn ideale omstandigheden** <span class="pro">Pro</span>: na drie geslaagde tochten voor een soort leest de app het weer van de 14 dagen vóór elke tocht opnieuw en stemt de index af op je eigen vondsten. De soortenfiche toont ze in detail.

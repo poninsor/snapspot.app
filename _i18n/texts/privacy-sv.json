@@ -4,7 +4,7 @@
 "updated": "Senast uppdaterad: 30 december 2026",
 "intro": "SnapSpot, för iPhone och Android, utvecklas av Ponin Sor (”vi”). Den här sidan förklarar vilka data appen använder, var de stannar och vilka tjänster den kontaktar.",
 "h_brief": "I korthet",
-"b1": "**Appen skickar inga data till oss**: inget konto, ingen reklam, ingen spårning, ingen användningsstatistik.",
+"b1": "**Appen skickar inga data till oss**: inget konto, ingen reklam, ingen spårning, ingen användningsstatistik. På Android skickar komponenter från Google mätvärden till Google.",
 "b2": "Dina foton, ställen, turer, markeringar och artblad stannar **på din telefon**. Vi har ingen server.",
 "b3": "För vissa funktioner (kartor, väder) frågar appen externa tjänster, som får den efterfrågade positionen, aldrig dina foton.",
 "h_phone": "På din telefon",
@@ -46,5 +46,10 @@
 "s_ext": "**Apple Kartor, Google Maps, Waze**: bara om du väljer att vägledas av en av dessa appar (lång tryckning på ”Gå dit”); den får målet, aldrig din position eller dina ställen.",
 "s_store": "**App Store, Google Play**: köpet av SnapSpot Pro hanteras av butiken, enligt dess integritetspolicy. Vi får varken ditt namn eller ditt betalningsmedel; appen kontrollerar köpet i telefonen, även utan nät.",
 "h_mail": "När du skriver till oss",
-"mail": "Vi får din e-postadress, ditt meddelande och det du bifogar, till exempel appens diagnostik (version, enhet, antal och tekniska loggar, utan foton eller plats). Vi använder det bara för att svara dig och rätta fel, och raderar det senast ett år efter den sista kontakten, eller så snart du ber om det. Brevlådan tillhandahålls av Microsoft (Outlook)."
+"mail": "Vi får din e-postadress, ditt meddelande och det du bifogar, till exempel appens diagnostik (version, enhet, antal och tekniska loggar, utan foton eller plats). Vi använder det bara för att svara dig och rätta fel, och raderar det senast ett år efter den sista kontakten, eller så snart du ber om det. Brevlådan tillhandahålls av Microsoft (Outlook).",
+"h_gc": "Komponenter från Google (Android-appen)",
+"gc_intro": "Android-appen innehåller komponenter från Google som skickar data till Google. SnapSpot får dem inte.",
+"gc_ar": "**Förstärkt verklighet**: den fungerar med [Google Play-tjänster för AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), som tillhandahålls av Google och omfattas av [Googles integritetspolicy](https://policies.google.com/privacy). Google får en identifierare (för ditt Google-konto om du är inloggad, annars för enheten), prestandamätningar och uppgifter om hur AR-funktionerna används.",
+"gc_ml": "**Texter skrivna av Gemini Nano**: Googles bibliotek ML Kit skickar tekniska mätvärden (telefonmodell, versioner, tidsåtgång, fel, inställda språk, enhets- eller installationsidentifierare) för felsökning och användningsstatistik. Texterna och bilderna som behandlas stannar på telefonen.",
+"gc_off": "Google dokumenterar inget sätt att stänga av dessa överföringar."
 }

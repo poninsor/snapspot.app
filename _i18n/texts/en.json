@@ -35,7 +35,7 @@
 "idx_h": "The growth-conditions index",
 "idx_t1": "SnapSpot analyses the weather of the past and coming days at the chosen place: rain, soil moisture and temperature, season, habitat. It derives a **growth-conditions index** out of 100, broken down into four criteria (water received, timing of the rain, soil moisture, soil temperature), with the bonuses and penalties of the place.",
 "idx_t2": "The **phone's AI** (Apple Intelligence on iPhone, Gemini Nano or a downloaded model on Android) then writes an interpretation in plain language: are conditions favourable, why, and when to go out again.",
-"idx_b1": "**Written on your phone**: nothing is sent anywhere. Only public weather data is downloaded.",
+"idx_b1": "**Written on your phone**: your data is not sent anywhere. Only public weather data is downloaded.",
 "idx_b2": "**Regenerate, listen, auto-read**: another wording with one tap, or reading aloud.",
 "idx_b3": "**A guide, never a promise**: help to choose where and when to search, without ever saying whether a mushroom is edible.",
 "c_indice": "The growth index and its interpretation written on the phone.",

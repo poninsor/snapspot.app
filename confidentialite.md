@@ -15,6 +15,7 @@ utilise, où elles restent et quels services elle contacte.
 ## En bref
 
 - **L'app ne nous envoie aucune donnée** : ni compte, ni publicité, ni suivi, ni statistiques d'usage.
+  Sur Android, des composants de Google envoient des mesures à Google.
 - Vos photos, spots, parcours, repères et fiches restent **sur votre téléphone**. Nous n'avons pas de serveur.
 - Pour certaines fonctions (cartes, météo), l'app interroge des services extérieurs, qui reçoivent la position demandée,
   jamais vos photos.
@@ -87,6 +88,15 @@ Comme pour toute page web, ces services voient votre adresse IP et la demande ; 
 - **Wikipédia et sources citées** : seulement si vous touchez le lien d'un article ou d'une source (« Le saviez-vous ? »).
 
 Les cartes consultées et les zones téléchargées restent sur le téléphone pour un usage hors réseau.
+
+## Composants de Google (application Android)
+
+L'application Android intègre des composants de Google qui envoient des données à Google. SnapSpot ne les reçoit pas.
+
+- **Réalité augmentée** : elle fonctionne avec les [Services Google Play pour la RA](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), fournis par Google et régis par les [Règles de confidentialité de Google](https://policies.google.com/privacy). Google reçoit un identifiant (de votre compte Google si vous êtes connecté, sinon de l'appareil), des mesures de performance et l'usage des fonctions de réalité augmentée.
+- **Textes rédigés par Gemini Nano** : la bibliothèque ML Kit de Google envoie des mesures techniques (modèle du téléphone, versions, durées, erreurs, langues configurées, identifiants d'appareil ou d'installation) pour le diagnostic et les statistiques d'usage. Les textes et les images traités restent sur le téléphone.
+
+Google ne documente aucun moyen de désactiver ces envois.
 
 ## Quand vous nous écrivez
 
