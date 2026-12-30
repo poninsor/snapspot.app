@@ -7,13 +7,13 @@ title: Integritetspolicy
 
 # SnapSpots integritetspolicy
 
-*Senast uppdaterad: 25 december 2026*
+*Senast uppdaterad: 30 december 2026*
 
 SnapSpot, för iPhone och Android, utvecklas av Ponin Sor (”vi”). Den här sidan förklarar vilka data appen använder, var de stannar och vilka tjänster den kontaktar.
 
 ## I korthet
 
-- **Vi samlar inte in några data**: inget konto, ingen reklam, ingen spårning, ingen användningsstatistik.
+- **Appen skickar inga data till oss**: inget konto, ingen reklam, ingen spårning, ingen användningsstatistik.
 - Dina foton, ställen, turer, markeringar och artblad stannar **på din telefon**. Vi har ingen server.
 - För vissa funktioner (kartor, väder) frågar appen externa tjänster, som får den efterfrågade positionen, aldrig dina foton.
 
@@ -45,16 +45,20 @@ Modeller laddas som standard ner via wifi.
 Som för alla webbsidor ser dessa tjänster din IP-adress och förfrågan; de får inget annat.
 
 - **IGN – Géoplateforme** (data.geopf.fr): kartor, flygfoton, skogar, fastighetskarta, geologi, lutningar, höjddata för 3D-kartan. Tjänsten får också positionen för punkten du trycker på (bladet ”Här”), positionerna för en rutt om du väljer att gå via stigar, och punkter längs spåret för en vandring vars höjd saknas. På Android svarar den även på adressökningar och ger ortnamn. Själva sökningen efter vandringar sker i appen, utan nät.
-- **Open-Meteo** (open-meteo.com): väder för tidigare dagar (14 dagar, upp till 60 för diagrammen) och prognos, för bladet ”Här”, detaljerna för ett fynd, tillväxtaviseringarna, ”Vart ska jag gå?” och ”Mina idealiska förhållanden” (vädret de 14 dagarna före varje tur, hämtat en enda gång). Tjänsten får positionen avrundad till cirka 1 km (och fyndets datum); för aviseringarna kan förfrågan ske i bakgrunden.
+- **Open-Meteo** (open-meteo.com): väder för tidigare dagar (14 dagar, upp till 60 för diagrammen) och prognos, för bladet ”Här”, detaljerna för ett fynd, tillväxtaviseringarna, ”Vart ska jag gå?” och ”Mina idealiska förhållanden” (vädret de 14 dagarna före varje tur, hämtat en enda gång). Tjänsten får positionen avrundad till cirka 1 km (och fyndets datum); för aviseringarna kan förfrågan ske i bakgrunden. Open-Meteo sparar i 90 dagar tekniska loggar som kan innehålla dessa positioner, och uppger att de inte delas.
 - **Apple Kartor** (iPhone): baskartor, adressökning och ortnamn för dina foton och turer, enligt Apples integritetspolicy.
 - **OpenStreetMap, OpenTopoMap**: bara om du väljer dessa baskartor.
-- **GitHub, Hugging Face**: nedladdning, om du vill, av en AI-modell eller av fotona i artgalleriet. Inga appdata skickas.
+- **GitHub, Hugging Face**: fotona till artsidorna hämtas automatiskt (cirka 110 MB, via wifi eller mobildata; du kan radera dem i inställningarna); en AI-modell hämtas bara om du vill. Inga appdata skickas.
 - **Google Play-tjänster** (Android): plats, upptäckt av fordonsresor, förstärkt verklighet (ARCore) och Gemini Nano, som för alla Android-appar. SnapSpot skickar varken foton eller plats till Google och använder ingen karttjänst från Google.
 - **Apple Kartor, Google Maps, Waze**: bara om du väljer att vägledas av en av dessa appar (lång tryckning på ”Gå dit”); den får målet, aldrig din position eller dina ställen.
 - **App Store, Google Play**: köpet av SnapSpot Pro hanteras av butiken, enligt dess integritetspolicy. Vi får varken ditt namn eller ditt betalningsmedel; appen kontrollerar köpet i telefonen, även utan nät.
 - **Wikipedia och citerade källor**: bara om du trycker på länken till en artikel eller en källa (”Visste du att…?”).
 
 Kartor du har tittat på och nedladdade områden stannar på telefonen för användning offline.
+
+## När du skriver till oss
+
+Vi får din e-postadress, ditt meddelande och det du bifogar, till exempel appens diagnostik (version, enhet, antal och tekniska loggar, utan foton eller plats). Vi använder det bara för att svara dig och rätta fel, och raderar det senast ett år efter den sista kontakten, eller så snart du ber om det. Brevlådan tillhandahålls av Microsoft (Outlook).
 
 ## Delning, säkerhetskopiering och radering
 
@@ -64,7 +68,7 @@ Kartor du har tittat på och nedladdade områden stannar på telefonen för anv�
 
 ## Dina rättigheter
 
-Vi har inga data om dig: dina rättigheter till tillgång, rättelse och radering (GDPR) utövar du direkt i appen, genom att ändra eller radera dina data. Du kan också vända dig till den franska dataskyddsmyndigheten CNIL (www.cnil.fr). SnapSpot samlar inte in några data, inte heller från barn.
+Appen överför inga data till oss: dina rättigheter till tillgång, rättelse och radering (GDPR) för dina ställen, foton och rutter utövar du direkt i appen, genom att ändra eller radera dem. Gäller det meddelanden du har skickat oss, skriv till oss. Du kan också vända dig till den franska dataskyddsmyndigheten CNIL (www.cnil.fr). Det gäller även barn.
 
 ## Den här webbplatsen
 

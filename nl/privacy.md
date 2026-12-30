@@ -7,13 +7,13 @@ title: Privacybeleid
 
 # Privacybeleid van SnapSpot
 
-*Laatst bijgewerkt: 25 december 2026*
+*Laatst bijgewerkt: 30 december 2026*
 
 SnapSpot, voor iPhone en Android, wordt ontwikkeld door Ponin Sor (‘wij’). Deze pagina legt uit welke gegevens de app gebruikt, waar ze blijven en welke diensten ze benadert.
 
 ## In het kort
 
-- **Wij verzamelen geen gegevens**: geen account, geen advertenties, geen tracking, geen gebruiksstatistieken.
+- **De app stuurt ons geen gegevens**: geen account, geen reclame, geen tracking, geen gebruiksstatistieken.
 - Je foto's, spots, tochten, markeringen en soortenkaarten blijven **op je telefoon**. Wij hebben geen server.
 - Voor sommige functies (kaarten, weer) raadpleegt de app externe diensten, die de gevraagde positie ontvangen, nooit je foto's.
 
@@ -45,16 +45,20 @@ Modellen worden standaard via wifi gedownload.
 Zoals bij elke webpagina zien deze diensten je IP-adres en het verzoek; verder ontvangen ze niets.
 
 - **IGN – Géoplateforme** (data.geopf.fr): kaarten, luchtfoto's, bossen, kadaster, geologie, hellingen, hoogtegegevens van de 3D-kaart. De dienst ontvangt ook de positie van het aangetikte punt (kaart ‘Hier’), die van een route als je via paden wilt gaan, en punten van het spoor van een wandeling waarvan de hoogte ontbreekt. Op Android beantwoordt hij ook het zoeken naar adressen en geeft hij plaatsnamen. Het zoeken naar wandelingen gebeurt zelf in de app, zonder netwerk.
-- **Open-Meteo** (open-meteo.com): weer van de voorbije dagen (14 dagen, tot 60 voor de grafieken) en verwachting, voor de kaart ‘Hier’, de details van een vondst, de groeimeldingen, ‘Waarheen?’ en ‘Mijn ideale omstandigheden’ (het weer van de 14 dagen vóór elke tocht, één keer opgevraagd). De dienst ontvangt de positie afgerond op ongeveer 1 km (en de datum van de vondst); voor de meldingen kan het verzoek op de achtergrond plaatsvinden.
+- **Open-Meteo** (open-meteo.com): weer van de voorbije dagen (14 dagen, tot 60 voor de grafieken) en verwachting, voor de kaart ‘Hier’, de details van een vondst, de groeimeldingen, ‘Waarheen?’ en ‘Mijn ideale omstandigheden’ (het weer van de 14 dagen vóór elke tocht, één keer opgevraagd). De dienst ontvangt de positie afgerond op ongeveer 1 km (en de datum van de vondst); voor de meldingen kan het verzoek op de achtergrond plaatsvinden. Open-Meteo bewaart 90 dagen lang technische logbestanden die deze posities kunnen bevatten, en geeft aan ze niet te delen.
 - **Apple Kaarten** (iPhone): basiskaarten, zoeken naar adressen en plaatsnamen van je foto's en tochten, volgens het privacybeleid van Apple.
 - **OpenStreetMap, OpenTopoMap**: alleen als je deze basiskaarten kiest.
-- **GitHub, Hugging Face**: download, op jouw verzoek, van een AI-model of van de foto's van de soortengalerij. Er worden geen app-gegevens verstuurd.
+- **GitHub, Hugging Face**: de foto's van de soortfiches worden automatisch gedownload (ongeveer 110 MB, via wifi of mobiele data; je kunt ze wissen in de instellingen); een AI-model wordt alleen op jouw verzoek gedownload. Er worden geen app-gegevens verstuurd.
 - **Google Play-services** (Android): locatie, detectie van ritten in een voertuig, augmented reality (ARCore) en Gemini Nano, zoals bij elke Android-app. SnapSpot stuurt Google geen foto's en geen locatie, en gebruikt geen kaartdienst van Google.
 - **Apple Kaarten, Google Maps, Waze**: alleen als je ervoor kiest je door een van deze apps te laten leiden (lang indrukken op ‘Ga erheen’); die krijgt de bestemming, nooit je positie of je spots.
 - **App Store, Google Play**: de aankoop van SnapSpot Pro wordt door de winkel afgehandeld, volgens diens privacybeleid. Wij ontvangen je naam noch je betaalmiddel; de app controleert de aankoop op de telefoon, ook zonder netwerk.
 - **Wikipedia en geciteerde bronnen**: alleen als je op de link van een artikel of bron tikt (‘Wist je dat?’).
 
 Bekeken kaarten en gedownloade gebieden blijven op de telefoon voor offline gebruik.
+
+## Als je ons schrijft
+
+We ontvangen je e-mailadres, je bericht en wat je meestuurt, bijvoorbeeld de diagnose van de app (versie, toestel, aantallen en technische logboeken, zonder foto of locatie). We gebruiken die alleen om je te antwoorden en problemen op te lossen, en wissen ze uiterlijk een jaar na het laatste contact, of zodra je erom vraagt. De mailbox is van Microsoft (Outlook).
 
 ## Delen, back-up en verwijderen
 
@@ -64,7 +68,7 @@ Bekeken kaarten en gedownloade gebieden blijven op de telefoon voor offline gebr
 
 ## Je rechten
 
-Wij bezitten geen gegevens over jou: je rechten op inzage, rectificatie en wissing (AVG) oefen je rechtstreeks in de app uit, door je gegevens te wijzigen of te verwijderen. Je kunt je ook wenden tot de Franse toezichthouder, de CNIL (www.cnil.fr). SnapSpot verzamelt geen gegevens, ook niet van kinderen.
+De app stuurt ons geen gegevens: je rechten op inzage, rectificatie en wissing (AVG) voor je spots, foto's en tochten oefen je rechtstreeks in de app uit, door ze te wijzigen of te wissen. Voor de berichten die je ons hebt gestuurd, schrijf je ons. Je kunt ook terecht bij de Franse toezichthouder, de CNIL (www.cnil.fr). Dit geldt ook voor kinderen.
 
 ## Deze website
 

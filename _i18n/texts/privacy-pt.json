@@ -1,10 +1,10 @@
 {
 "title": "Política de privacidade",
 "h1": "Política de privacidade do SnapSpot",
-"updated": "Última atualização: 25 de dezembro de 2026",
+"updated": "Última atualização: 30 de dezembro de 2026",
 "intro": "O SnapSpot, para iPhone e Android, é desenvolvido por Ponin Sor («nós»). Esta página explica que dados a app utiliza, onde ficam e que serviços contacta.",
 "h_brief": "Em resumo",
-"b1": "**Não recolhemos quaisquer dados**: sem conta, sem publicidade, sem rastreio, sem estatísticas de utilização.",
+"b1": "**A app não nos envia nenhum dado**: sem conta, sem publicidade, sem rastreio, sem estatísticas de utilização.",
 "b2": "As suas fotos, spots, percursos, marcadores e fichas ficam **no seu telemóvel**. Não temos servidor.",
 "b3": "Para algumas funções (mapas, meteorologia), a app consulta serviços externos, que recebem a posição pedida, nunca as suas fotos.",
 "h_phone": "No seu telemóvel",
@@ -24,10 +24,10 @@
 "h_services": "Serviços contactados",
 "svc_intro": "Como em qualquer página web, estes serviços veem o seu endereço IP e o pedido; não recebem mais nada.",
 "s_ign": "**IGN – Géoplateforme** (data.geopf.fr): mapas, fotos aéreas, florestas, cadastro, geologia, declives, altitudes do mapa em 3D. Recebe também a posição do ponto tocado (ficha «Aqui»), as de um itinerário se optar por seguir trilhos e pontos do traçado de uma caminhada cuja altitude falta. No Android, responde também à pesquisa de moradas e indica o nome dos locais. A pesquisa de caminhadas, essa, é feita na app, sem rede.",
-"s_meteo": "**Open-Meteo** (open-meteo.com): meteorologia dos dias anteriores (14 dias, até 60 nos gráficos) e previsão, para a ficha «Aqui», o detalhe de uma apanha, os alertas de crescimento, «Para onde ir?» e «As minhas condições ideais» (a meteorologia dos 14 dias anteriores a cada saída, pedida uma única vez). Recebe a posição arredondada a cerca de 1 km (e a data da apanha); para os alertas, o pedido pode ocorrer em segundo plano.",
+"s_meteo": "**Open-Meteo** (open-meteo.com): meteorologia dos dias anteriores (14 dias, até 60 nos gráficos) e previsão, para a ficha «Aqui», o detalhe de uma apanha, os alertas de crescimento, «Para onde ir?» e «As minhas condições ideais» (a meteorologia dos 14 dias anteriores a cada saída, pedida uma única vez). Recebe a posição arredondada a cerca de 1 km (e a data da apanha); para os alertas, o pedido pode ocorrer em segundo plano. A Open-Meteo guarda durante 90 dias registos técnicos que podem conter estas posições, e indica que não os partilha.",
 "s_apple": "**Mapas da Apple** (iPhone): mapas base, pesquisa de moradas e nomes dos locais das suas fotos e percursos, segundo a política de privacidade da Apple.",
 "s_osm": "**OpenStreetMap, OpenTopoMap**: apenas se escolher estes mapas base.",
-"s_gh": "**GitHub, Hugging Face**: descarga, a seu pedido, de um modelo de IA ou das fotos da galeria de espécies. Nenhum dado da app é enviado.",
+"s_gh": "**GitHub, Hugging Face**: as fotos das fichas de espécies são descarregadas automaticamente (cerca de 110 MB, por Wi-Fi ou dados móveis; pode apagá-las nas definições); um modelo de IA só é descarregado a seu pedido. Nenhum dado da app é enviado.",
 "s_gplay": "**Serviços Google Play** (Android): localização, deteção de viagens em veículo, realidade aumentada (ARCore) e Gemini Nano, como em qualquer app Android. O SnapSpot não envia à Google nem fotos nem localização, e não usa nenhum serviço de mapas da Google.",
 "s_wiki": "**Wikipédia e fontes citadas**: só se tocar na ligação de um artigo ou de uma fonte («Sabia que…?»).",
 "svc_offline": "Os mapas consultados e as zonas descarregadas ficam no telemóvel para utilização sem rede.",
@@ -36,7 +36,7 @@
 "sh2": "Os dados da app estão incluídos na cópia de segurança do telemóvel, se a utilizar (iCloud no iPhone; cópia de segurança Google e transferência para um novo telemóvel no Android). Configura-se nas definições do telemóvel.",
 "sh3": "**Eliminar a app apaga os seus dados do telemóvel.** As caminhadas guardadas no Saúde ou no Health Connect eliminam-se a partir dessas apps.",
 "h_rights": "Os seus direitos",
-"rights": "Não detemos quaisquer dados sobre si: os seus direitos de acesso, retificação e apagamento (RGPD) exercem-se diretamente na app, alterando ou eliminando os seus dados. Pode também recorrer à autoridade francesa de proteção de dados, a CNIL (www.cnil.fr). O SnapSpot não recolhe quaisquer dados, incluindo de crianças.",
+"rights": "A app não nos transmite nenhum dado: os seus direitos de acesso, retificação e apagamento (RGPD) sobre os seus spots, fotografias e percursos são exercidos diretamente na app, alterando-os ou apagando-os. Para as mensagens que nos enviou, escreva-nos. Pode também contactar a autoridade francesa de proteção de dados, a CNIL (www.cnil.fr). Isto aplica-se também às crianças.",
 "h_site": "Este site",
 "site": "Está alojado no GitHub Pages, que pode guardar registos técnicos (endereço IP, página pedida). O SnapSpot não acrescenta rastreio nem cookies.",
 "h_contact": "Alterações e contacto",
@@ -44,5 +44,7 @@
 "p_watch": "**Relógio** (Apple Watch, Wear OS): o telemóvel e o relógio trocam diretamente o estado da orientação, os seus spots, as suas marcas e os mapas descarregados, sem passar pela Internet. A nota de uma marca ditada no pulso é transcrita pelo ditado do relógio.",
 "p_local": "**Quiz, guia, fichas da refeição e de emergência, balanço da época**: os seus resultados, as suas fichas e os seus balanços ficam no telemóvel. Um cartão do balanço partilhado é uma imagem sem posição nem coordenadas.",
 "s_ext": "**Mapas da Apple, Google Maps, Waze**: só se escolher ser guiado por uma destas apps (toque prolongado em «Ir para lá»); recebe o destino, nunca a sua posição nem os seus spots.",
-"s_store": "**App Store, Google Play**: a compra do SnapSpot Pro é tratada pela loja, segundo a sua política de privacidade. Não recebemos o seu nome nem o seu meio de pagamento; a app verifica a compra no telemóvel, mesmo sem rede."
+"s_store": "**App Store, Google Play**: a compra do SnapSpot Pro é tratada pela loja, segundo a sua política de privacidade. Não recebemos o seu nome nem o seu meio de pagamento; a app verifica a compra no telemóvel, mesmo sem rede.",
+"h_mail": "Quando nos escreve",
+"mail": "Recebemos o seu endereço de e-mail, a sua mensagem e os anexos, por exemplo o diagnóstico da app (versão, dispositivo, números e registos técnicos, sem fotografias nem localização). Usamo-los apenas para lhe responder e corrigir problemas, e apagamo-los no máximo um ano após o último contacto, ou assim que o pedir. A caixa de correio é da Microsoft (Outlook)."
 }

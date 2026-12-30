@@ -7,14 +7,14 @@ title: Politique de confidentialité
 
 # Politique de confidentialité de SnapSpot
 
-*Dernière mise à jour : 25 décembre 2026*
+*Dernière mise à jour : 30 décembre 2026*
 
 SnapSpot, pour iPhone et Android, est développée par Ponin Sor (« nous »). Cette page indique quelles données l'app
 utilise, où elles restent et quels services elle contacte.
 
 ## En bref
 
-- **Nous ne collectons aucune donnée** : ni compte, ni publicité, ni suivi, ni statistiques d'usage.
+- **L'app ne nous envoie aucune donnée** : ni compte, ni publicité, ni suivi, ni statistiques d'usage.
 - Vos photos, spots, parcours, repères et fiches restent **sur votre téléphone**. Nous n'avons pas de serveur.
 - Pour certaines fonctions (cartes, météo), l'app interroge des services extérieurs, qui reçoivent la position demandée,
   jamais vos photos.
@@ -68,12 +68,14 @@ Comme pour toute page web, ces services voient votre adresse IP et la demande ; 
 - **Open-Meteo** (open-meteo.com) : météo des jours précédents (14 jours, jusqu'à 60 pour les graphiques) et prévision, pour la fiche « Ici », le détail d'une
   cueillette, les alertes de pousse, « Où aller ? » et « Mes conditions idéales » (la météo des 14 jours avant chaque
   sortie, demandée une seule fois). Il reçoit la position arrondie à environ 1 km (et la date de la cueillette) ; pour
-  les alertes, la demande peut avoir lieu en arrière-plan.
+  les alertes, la demande peut avoir lieu en arrière-plan. Open-Meteo garde pendant 90 jours des journaux
+  techniques qui peuvent contenir ces positions, et indique ne pas les partager.
 - **Apple Plans** (iPhone) : fonds de carte, recherche d'adresses et noms des lieux de vos photos et parcours, selon
   la politique de confidentialité d'Apple.
 - **OpenStreetMap, OpenTopoMap** : seulement si vous choisissez ces fonds de carte.
-- **GitHub, Hugging Face** : téléchargement, à votre demande, d'un modèle d'IA ou des photos de la galerie des
-  espèces. Aucune donnée de l'app n'est envoyée.
+- **GitHub, Hugging Face** : les photos des fiches espèces se téléchargent automatiquement (environ 110 Mo, en Wi-Fi
+  comme en données mobiles ; vous pouvez les supprimer dans les réglages) ; un modèle d'IA n'est téléchargé qu'à votre
+  demande. Aucune donnée de l'app n'est envoyée.
 - **Services Google Play** (Android) : position, détection d'un trajet en véhicule, réalité augmentée (ARCore) et
   Gemini Nano, comme pour toute app Android. SnapSpot n'envoie à Google ni photo ni position, et n'utilise aucun
   service de cartes de Google.
@@ -86,6 +88,13 @@ Comme pour toute page web, ces services voient votre adresse IP et la demande ; 
 
 Les cartes consultées et les zones téléchargées restent sur le téléphone pour un usage hors réseau.
 
+## Quand vous nous écrivez
+
+Nous recevons votre adresse électronique, votre message et les pièces que vous joignez, par exemple le diagnostic de
+l'app (version, appareil, nombres et journaux techniques, sans photo ni position). Nous nous en servons seulement pour
+vous répondre et corriger les problèmes, et les supprimons au plus tard un an après le dernier échange, ou dès que vous
+le demandez. La messagerie est celle de Microsoft (Outlook).
+
 ## Partage, sauvegarde et suppression
 
 - Un spot, un parcours ou une sauvegarde ne quitte le téléphone que si vous le partagez vous-même.
@@ -96,9 +105,9 @@ Les cartes consultées et les zones téléchargées restent sur le téléphone p
 
 ## Vos droits
 
-Nous ne détenons aucune donnée vous concernant : vos droits d'accès, de rectification et d'effacement (RGPD)
-s'exercent directement dans l'app, en modifiant ou en supprimant vos données. Vous pouvez aussi saisir la CNIL
-(www.cnil.fr). SnapSpot ne collecte aucune donnée, y compris auprès des enfants.
+L'app ne nous transmet aucune donnée : vos droits d'accès, de rectification et d'effacement (RGPD) sur vos spots, vos
+photos et vos parcours s'exercent directement dans l'app, en les modifiant ou en les supprimant. Pour les messages que
+vous nous avez envoyés, écrivez-nous. Vous pouvez aussi saisir la CNIL (www.cnil.fr). Cela vaut aussi pour les enfants.
 
 ## Ce site
 

@@ -7,13 +7,13 @@ title: Política de privacidad
 
 # Política de privacidad de SnapSpot
 
-*Última actualización: 25 de diciembre de 2026*
+*Última actualización: 30 de diciembre de 2026*
 
 SnapSpot, para iPhone y Android, está desarrollada por Ponin Sor («nosotros»). Esta página explica qué datos usa la app, dónde se quedan y qué servicios contacta.
 
 ## En resumen
 
-- **No recogemos ningún dato**: ni cuenta, ni publicidad, ni seguimiento, ni estadísticas de uso.
+- **La app no nos envía ningún dato**: ni cuenta, ni publicidad, ni seguimiento, ni estadísticas de uso.
 - Tus fotos, spots, recorridos, marcadores y fichas se quedan **en tu teléfono**. No tenemos servidor.
 - Para algunas funciones (mapas, meteorología), la app consulta servicios externos, que reciben la posición pedida, nunca tus fotos.
 
@@ -45,16 +45,20 @@ Los modelos se descargan por wifi de forma predeterminada.
 Como con cualquier página web, estos servicios ven tu dirección IP y la petición; no reciben nada más.
 
 - **IGN – Géoplateforme** (data.geopf.fr): mapas, fotos aéreas, bosques, catastro, geología, pendientes, altitudes del mapa en 3D. También recibe la posición del punto que tocas (ficha «Aquí»), las de un itinerario si eliges ir por senderos y puntos del trazado de una ruta cuya altitud falta. En Android, también responde a la búsqueda de direcciones y da el nombre de los lugares. La búsqueda de rutas, en cambio, se hace en la app, sin red.
-- **Open-Meteo** (open-meteo.com): tiempo de los días anteriores (14 días, hasta 60 para los gráficos) y previsión, para la ficha «Aquí», el detalle de una recolección, las alertas de crecimiento, «¿Adónde ir?» y «Mis condiciones ideales» (el tiempo de los 14 días anteriores a cada salida, pedido una sola vez). Recibe la posición redondeada a 1 km aproximadamente (y la fecha de la recolección); para las alertas, la petición puede hacerse en segundo plano.
+- **Open-Meteo** (open-meteo.com): tiempo de los días anteriores (14 días, hasta 60 para los gráficos) y previsión, para la ficha «Aquí», el detalle de una recolección, las alertas de crecimiento, «¿Adónde ir?» y «Mis condiciones ideales» (el tiempo de los 14 días anteriores a cada salida, pedido una sola vez). Recibe la posición redondeada a 1 km aproximadamente (y la fecha de la recolección); para las alertas, la petición puede hacerse en segundo plano. Open-Meteo conserva durante 90 días registros técnicos que pueden contener estas posiciones, e indica que no los comparte.
 - **Mapas de Apple** (iPhone): mapas base, búsqueda de direcciones y nombres de los lugares de tus fotos y recorridos, según la política de privacidad de Apple.
 - **OpenStreetMap, OpenTopoMap**: solo si eliges estos mapas base.
-- **GitHub, Hugging Face**: descarga, si lo pides, de un modelo de IA o de las fotos de la galería de especies. No se envía ningún dato de la app.
+- **GitHub, Hugging Face**: las fotos de las fichas de especies se descargan automáticamente (unos 110 MB, por wifi o con datos móviles; puedes borrarlas en los ajustes); un modelo de IA solo se descarga si lo pides. No se envía ningún dato de la app.
 - **Servicios de Google Play** (Android): ubicación, detección de trayectos en vehículo, realidad aumentada (ARCore) y Gemini Nano, como en cualquier app Android. SnapSpot no envía a Google ni fotos ni ubicación, y no usa ningún servicio de mapas de Google.
 - **Mapas de Apple, Google Maps, Waze**: solo si eliges que una de estas apps te guíe (pulsación larga en «Ir allí»); recibe el destino, nunca tu posición ni tus spots.
 - **App Store, Google Play**: la compra de SnapSpot Pro la gestiona la tienda, según su política de privacidad. No recibimos ni tu nombre ni tu medio de pago; la app comprueba la compra en el teléfono, incluso sin conexión.
 - **Wikipedia y fuentes citadas**: solo si tocas el enlace de un artículo o de una fuente («¿Sabías que…?»).
 
 Los mapas consultados y las zonas descargadas se quedan en el teléfono para usarlos sin conexión.
+
+## Cuando nos escribes
+
+Recibimos tu dirección de correo, tu mensaje y lo que adjuntes, por ejemplo el diagnóstico de la app (versión, dispositivo, cifras y registros técnicos, sin fotos ni ubicación). Solo los usamos para responderte y corregir problemas, y los borramos como máximo un año después del último intercambio, o en cuanto lo pidas. El buzón es de Microsoft (Outlook).
 
 ## Compartir, copia de seguridad y eliminación
 
@@ -64,7 +68,7 @@ Los mapas consultados y las zonas descargadas se quedan en el teléfono para usa
 
 ## Tus derechos
 
-No tenemos ningún dato sobre ti: tus derechos de acceso, rectificación y supresión (RGPD) se ejercen directamente en la app, modificando o eliminando tus datos. También puedes dirigirte a la autoridad francesa de protección de datos, la CNIL (www.cnil.fr). SnapSpot no recoge ningún dato, tampoco de niños.
+La app no nos transmite ningún dato: tus derechos de acceso, rectificación y supresión (RGPD) sobre tus spots, fotos y recorridos se ejercen directamente en la app, modificándolos o borrándolos. Para los mensajes que nos hayas enviado, escríbenos. También puedes acudir a la autoridad francesa de protección de datos, la CNIL (www.cnil.fr). Esto vale también para los niños.
 
 ## Este sitio
 

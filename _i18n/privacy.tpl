@@ -56,6 +56,10 @@ title: {{title}}
 
 {{svc_offline}}
 
+## {{h_mail}}
+
+{{mail}}
+
 ## {{h_share}}
 
 - {{sh1}}

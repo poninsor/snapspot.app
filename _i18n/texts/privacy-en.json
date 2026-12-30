@@ -1,10 +1,10 @@
 {
 "title": "Privacy policy",
 "h1": "SnapSpot privacy policy",
-"updated": "Last updated: 25 December 2026",
+"updated": "Last updated: 30 December 2026",
 "intro": "SnapSpot, for iPhone and Android, is developed by Ponin Sor (“we”). This page explains which data the app uses, where it stays and which services it contacts.",
 "h_brief": "In short",
-"b1": "**We collect no data**: no account, no advertising, no tracking, no usage statistics.",
+"b1": "**The app sends us no data**: no account, no advertising, no tracking, no usage statistics.",
 "b2": "Your photos, spots, walks, markers and species sheets stay **on your phone**. We have no server.",
 "b3": "For some features (maps, weather), the app queries outside services, which receive the position asked about, never your photos.",
 "h_phone": "On your phone",
@@ -24,10 +24,10 @@
 "h_services": "Services contacted",
 "svc_intro": "As with any web page, these services see your IP address and the request; they receive nothing else.",
 "s_ign": "**IGN – Géoplateforme** (data.geopf.fr): maps, aerial photos, forests, land registry, geology, slopes, elevation data for the 3D map. It also receives the position of the point you touch (“Here” sheet), those of a route if you choose to follow trails, and points of a hike's track when its altitude is missing. On Android, it also handles address search and gives place names. Hike search itself happens in the app, without a network.",
-"s_meteo": "**Open-Meteo** (open-meteo.com): weather of the previous days (14 days, up to 60 for the charts) and forecast, for the “Here” sheet, a harvest's details, growth alerts, “Where to go?” and “My ideal conditions” (the weather of the 14 days before each outing, requested only once). It receives the position rounded to about 1 km (and the harvest date); for alerts, the request may happen in the background.",
+"s_meteo": "**Open-Meteo** (open-meteo.com): weather of the previous days (14 days, up to 60 for the charts) and forecast, for the “Here” sheet, a harvest's details, growth alerts, “Where to go?” and “My ideal conditions” (the weather of the 14 days before each outing, requested only once). It receives the position rounded to about 1 km (and the harvest date); for alerts, the request may happen in the background. Open-Meteo keeps technical logs for 90 days, which may contain these positions, and states that it does not share them.",
 "s_apple": "**Apple Maps** (iPhone): base maps, address search and place names for your photos and walks, under Apple's privacy policy.",
 "s_osm": "**OpenStreetMap, OpenTopoMap**: only if you choose these base maps.",
-"s_gh": "**GitHub, Hugging Face**: download, at your request, of an AI model or of the species gallery photos. No app data is sent.",
+"s_gh": "**GitHub, Hugging Face**: the species sheet photos download automatically (about 110 MB, over Wi-Fi or mobile data; you can delete them in Settings); an AI model is downloaded only at your request. No app data is sent.",
 "s_gplay": "**Google Play services** (Android): location, vehicle journey detection, augmented reality (ARCore) and Gemini Nano, as for any Android app. SnapSpot sends Google neither photos nor location, and uses no Google map service.",
 "s_wiki": "**Wikipedia and cited sources**: only if you tap the link of an article or a source (“Did you know?”).",
 "svc_offline": "Maps you have viewed and downloaded areas stay on the phone for offline use.",
@@ -36,7 +36,7 @@
 "sh2": "App data is included in the phone's backup, if you use it (iCloud on iPhone; Google backup and transfer to a new phone on Android). It is set in the phone's settings.",
 "sh3": "**Deleting the app erases its data from the phone.** Hikes saved in Health or Health Connect are deleted from those apps.",
 "h_rights": "Your rights",
-"rights": "We hold no data about you: your rights of access, rectification and erasure (GDPR) are exercised directly in the app, by editing or deleting your data. You can also contact the French data protection authority, the CNIL (www.cnil.fr). SnapSpot collects no data, including from children.",
+"rights": "The app sends us no data: your rights of access, rectification and erasure (GDPR) over your spots, photos and walks are exercised directly in the app, by editing or deleting them. For the messages you have sent us, write to us. You can also contact the French data protection authority, the CNIL (www.cnil.fr). This also applies to children.",
 "h_site": "This site",
 "site": "It is hosted by GitHub Pages, which may keep technical logs (IP address, page requested). SnapSpot adds no tracking and no cookies.",
 "h_contact": "Changes and contact",
@@ -44,5 +44,7 @@
 "p_watch": "**Watch** (Apple Watch, Wear OS): the phone and the watch directly exchange the guidance state, your spots, your markers and downloaded maps, without going through the Internet. The note of a marker dictated on the wrist is transcribed by the watch's dictation.",
 "p_local": "**Quiz, guide, meal and emergency sheets, season recap**: your results, sheets and recaps stay on the phone. A shared recap card is an image without position or coordinates.",
 "s_ext": "**Apple Maps, Google Maps, Waze**: only if you choose to be guided by one of these apps (long press on “Go there”); it receives the destination, never your position or your spots.",
-"s_store": "**App Store, Google Play**: the purchase of SnapSpot Pro is handled by the store, under its privacy policy. We receive neither your name nor your payment method; the app checks the purchase on the phone, even without a network."
+"s_store": "**App Store, Google Play**: the purchase of SnapSpot Pro is handled by the store, under its privacy policy. We receive neither your name nor your payment method; the app checks the purchase on the phone, even without a network.",
+"h_mail": "When you write to us",
+"mail": "We receive your email address, your message and anything you attach, such as the app's diagnostic (version, device, counts and technical logs, with no photo or location). We use them only to reply to you and fix problems, and delete them at the latest one year after the last exchange, or as soon as you ask. The mailbox is provided by Microsoft (Outlook)."
 }
